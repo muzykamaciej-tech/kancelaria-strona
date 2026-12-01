@@ -156,8 +156,9 @@ const MAX_FILE_MB = 10;
 const CONTACT_EMAIL = 'maciej.muzyka@mecenasodnieruchomosci.pl';
 const MAILTO_CASE = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Sprawa do bezpłatnej analizy')}`;
 
-/* preset (strona oferty, offers.jsx): { service, packages, pakiet, onPakiet, situation, placeholder } —
-   usługa i wybrany pakiet trafiają do pól zgłoszenia i do tematu maila */
+/* preset: { service, packages, pakiet, onPakiet, situation, placeholder } — usługa i wybrany pakiet trafiają do pól
+   zgłoszenia i do tematu maila. Od 1.12.2026 nieużywany (strony ofert z pakietami usunięte: każda sprawa wyceniana
+   indywidualnie); bez presetu formularz działa jak zwykle. */
 /* collapseOptional: na telefonie pola opcjonalne pod przyciskiem „Dodaj szczegóły (opcjonalnie)” (na komputerze widać wszystko) */
 function QualificationForm({ compact = false, preset, collapseOptional = false }) {
   const [state, setState] = lUseState({ name: '', email: '', phone: '', kw: '', situation: (preset && preset.situation) || '', message: '' });

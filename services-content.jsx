@@ -4,7 +4,7 @@
    Loaded after services-data.jsx. */
 
 /* Standard copy reused where a page needs the generic cost line (no prices anywhere) */
-const COST_TEXT = 'Stałą cenę i termin podaję w ofercie, którą wysyłam razem z bezpłatną wstępną analizą Twojej sprawy — zanim cokolwiek zlecisz.';
+const COST_TEXT = 'Każdą sprawę wyceniam indywidualnie. Opisz ją w formularzu – w ciągu 24 h roboczych odpiszę, co trzeba zrobić, i prześlę ofertę z ceną i terminem.';
 
 const SERVICE_CONTENT = {
   /* ===== WZORCOWA (flagowa) — Audyt stanu prawnego ===== */
@@ -241,7 +241,7 @@ const SERVICE_CONTENT = {
     when: [
       {
         b: 'Termin u notariusza jest za tydzień, a projekt umowy dopiero przyszedł.',
-        t: 'Podaj datę aktu w formularzu. Szybkie sprawdzenie umowy daje wynik w 2 dni robocze, a pakiet premium pierwsze wyniki w 3 dni robocze. Zmiany prospektu wprowadzone po jego doręczeniu muszą być w umowie wyraźnie podkreślone i wiążą Cię tylko za Twoją zgodą (art. 35 ust. 2–3 u.d.).',
+        t: 'Podaj datę aktu w formularzu: sprawdzę, czy zdążę przed nią, i termin wpiszę do oferty. Zmiany prospektu wprowadzone po jego doręczeniu muszą być w umowie wyraźnie podkreślone i wiążą Cię tylko za Twoją zgodą (art. 35 ust. 2–3 u.d.).',
       },
       {
         b: 'Deweloper mówi, że wszyscy podpisują bez zmian.',
@@ -260,13 +260,15 @@ const SERVICE_CONTENT = {
         t: 'Przeniesienie wierzytelności z umowy (potocznie: cesja) jest dopuszczalne przy jednym lokalu, jeżeli w ciągu 3 lat wcześniej nie było innej Twojej cesji (art. 37a ust. 1 u.d.). Limit nie dotyczy cesji na rzecz osoby z I albo II grupy podatkowej (art. 37a ust. 2 u.d.). Cesja wymaga aktu notarialnego i oświadczenia pod rygorem odpowiedzialności karnej (art. 37a ust. 4, art. 40 ust. 1 u.d.).',
       },
     ],
-    /* pakiety z cenami z offers-data.jsx (te same co na /oferta/sprawdzenie-umowy-deweloperskiej) */
-    offer: {
-      slug: 'sprawdzenie-umowy-deweloperskiej',
-      eyebrow: 'Pakiety i ceny',
-      heading: 'Co dostajesz: trzy pakiety sprawdzenia umowy z deweloperem',
-      intro: 'Bezpieczeństwo zakupu zależy od umowy, od stanu prawnego gruntu i od spółki, która buduje. Wyższy pakiet obejmuje wszystko z niższego.',
-    },
+    /* zakres pracy (dawniej trzy pakiety z cenami; od 1.12.2026 bez cennika, cena w ofercie) */
+    doForTitle: 'Co dostajesz: sprawdzenie umowy, dewelopera i gruntu',
+    doFor: [
+      'Sprawdzam projekt umowy deweloperskiej, rezerwacyjnej albo przedwstępnej razem z załącznikami i wskazuję zapisy niekorzystne, nietypowe albo sprzeczne z przepisami.',
+      'Porównuję umowę z prospektem informacyjnym i sprawdzam zasady wpłat na rachunek powierniczy oraz warunki zwrotu pieniędzy.',
+      'Sprawdzam dewelopera w KRS i Krajowym Rejestrze Zadłużonych, a także księgę wieczystą działki i drogi dojazdowej.',
+      'Przesyłam pisemny raport z uwagami i listę zapisów do negocjacji z gotowym brzmieniem zmian, do przekazania deweloperowi.',
+      'Na Twoje zlecenie negocjuję z deweloperem i sprawdzam ostateczny projekt aktu przed podpisaniem.',
+    ],
     lists: [
       {
         eyebrow: 'Na co zwrócić uwagę',
@@ -295,9 +297,9 @@ const SERVICE_CONTENT = {
     stepsHeading: 'Od projektu umowy do aktu notarialnego: jak pracujemy',
     steps: [
       'Przesyłasz projekt umowy deweloperskiej, prospekt informacyjny z załącznikami i datę aktu, jeśli notariusz już ją wyznaczył.',
-      'Wybierasz pakiet w formularzu. W 24 h roboczych potwierdzam zakres i termin, a jeśli nie wiesz, który pakiet wybrać, piszę, czy wystarczy sprawdzić samą umowę, czy trzeba też sprawdzić dewelopera i księgę wieczystą gruntu.',
-      'Po otrzymaniu kompletu dokumentów i wpłaty wynagrodzenia sprawdzam dokumenty i w terminie pakietu wysyłam wynik ze zmianami do umowy.',
-      'Zmiany przekazujesz deweloperowi samodzielnie albo negocjuję je w Twoim imieniu (pakiet premium).',
+      'W 24 h roboczych odpisuję, czy wystarczy sprawdzić samą umowę, czy trzeba też sprawdzić dewelopera i księgę wieczystą gruntu, i przesyłam ofertę z ceną i terminem.',
+      'Po otrzymaniu kompletu dokumentów i wpłaty wynagrodzenia sprawdzam dokumenty i w terminie z oferty wysyłam wynik ze zmianami do umowy.',
+      'Zmiany przekazujesz deweloperowi samodzielnie albo negocjuję je w Twoim imieniu.',
       'Krok nieodwracalny: podpis aktu notarialnego. Każda późniejsza zmiana to aneks w formie aktu notarialnego (art. 77 § 1 k.c. i art. 40 ust. 1 u.d.), dlatego zmiany ustalamy przed podpisem.',
     ],
     faq: [
@@ -323,7 +325,7 @@ const SERVICE_CONTENT = {
       },
       {
         q: 'Ile kosztuje sprawdzenie umowy deweloperskiej przez prawnika?',
-        a: `Szybkie sprawdzenie umowy kosztuje ${plainPln(DEV_NET.szybkie)} netto (${plainPln(grossPrice(DEV_NET.szybkie))} brutto), pełna analiza dokumentów z deweloperem i księgą wieczystą ${plainPln(DEV_NET.pelna)} netto (${plainPln(grossPrice(DEV_NET.pelna))} brutto), a pakiet premium z negocjacjami do podpisania aktu ${plainPln(DEV_NET.premium)} netto (${plainPln(grossPrice(DEV_NET.premium))} brutto). Jeśli po szybkim sprawdzeniu wybierzesz wyższy pakiet, dopłacasz tylko różnicę w cenie.`,
+        a: 'Każdą sprawę wyceniam indywidualnie. Cena zależy od zakresu: czy sprawdzam samą umowę, także dewelopera i księgę wieczystą gruntu, czy prowadzę też negocjacje z deweloperem. Opisz sprawę w formularzu – w ciągu 24 h roboczych odpiszę, co trzeba zrobić, i prześlę ofertę z ceną i terminem.',
       },
     ],
     law: {
@@ -360,9 +362,9 @@ const SERVICE_CONTENT = {
     seeAlso: ['klauzule-abuzywne-deweloper', 'kary-za-opoznienie-dewelopera', 'rekojmia-wady-lokalu'],
     cta: {
       heading: 'Nie podpisuj umowy deweloperskiej w ciemno.',
-      lead: 'Wybierz pakiet i prześlij projekt umowy, prospekt oraz datę aktu. W 24 h roboczych potwierdzę zakres i termin. Nie wiesz, który pakiet wybrać? Zostaw „doradź mi”, a odpiszę, czy wystarczy sprawdzić samą umowę, czy także dewelopera i grunt.',
+      lead: 'Prześlij projekt umowy, prospekt oraz datę aktu. W 24 h roboczych odpiszę, czy wystarczy sprawdzić samą umowę, czy także dewelopera i grunt, i prześlę ofertę z ceną i terminem.',
     },
-    updated: '2026-10-29',
+    updated: '2026-12-01',
     faqHeading: 'Pytania przed wizytą u notariusza',
   },
 

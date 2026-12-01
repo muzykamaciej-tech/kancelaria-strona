@@ -401,7 +401,7 @@ const TRUST_PILLARS = [
   {
     icon: 'handshake',
     title: 'Jasne zasady współpracy',
-    text: 'Bezpłatna wstępna analiza Twojej sprawy w 24 h, a przed zleceniem — stała cena i termin. Kontakt prowadzę przede wszystkim mailowo i obsługuję sprawy w całej Polsce.',
+    text: 'Bezpłatna wstępna analiza Twojej sprawy w 24 h, a przed zleceniem — oferta z ceną i terminem. Kontakt prowadzę przede wszystkim mailowo i obsługuję sprawy w całej Polsce.',
   },
 ];
 

@@ -53,7 +53,7 @@ console.log('build: ocena Google ' + (rating ? rating.rating + ' / ' + rating.co
 
 /* Treść ładowana na żądanie. Wpisy bloga (blog-data*.jsx, ok. 3,3 MB) i treść stron usług i filarów (services-content
    i pliki, które do niej dopisują, ok. 0,85 MB) nie trafiają do app.js. Build wykonuje te pliki danych raz (w kolejności
-   index.html, razem z plikami danych przed nimi: data.jsx, services-data.jsx, offers-data.jsx) i dzieli wynik:
+   index.html, razem z plikami danych przed nimi: data.jsx, services-data.jsx) i dzieli wynik:
    - w app.js zostaje lekki indeks w miejscu tych plików: przy wpisach wszystko poza treścią (tytuły, daty, excerpt,
      okładki, tagi, related, meta), przy usługach i filarach tylko pola potrzebne poza ich stroną (`keep`);
    - reszta pól każdego wpisu, usługi i filaru idzie do /content/<rodzaj>/<klucz>.<hash>.js, ładowanego tylko na jego
@@ -118,7 +118,7 @@ const valueOf = (k) => (k in sandbox.window ? sandbox.window[k] : sandbox[k]);
 const chunkStats = {};
 let evaluated = 0;
 for (const g of LAZY.filter((x) => x.list.length)) {
-  /* pliki przed grupą (dane, od których zależy: np. plainPln z offers-data.jsx) */
+  /* pliki przed grupą (dane, od których zależy, np. services-data.jsx) */
   for (const f of jsxFiles.slice(evaluated, jsxFiles.indexOf(g.list[0]))) {
     try { vm.runInContext(compiled[f], sandbox, { filename: f }); }
     catch (e) { throw new Error(`build: ${f} stoi przed plikami ${g.list[0]}… i musi dać się wykonać bez przeglądarki (same dane): ${e.message}`); }

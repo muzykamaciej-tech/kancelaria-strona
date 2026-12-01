@@ -46,6 +46,11 @@
       "permanent": true
     },
     {
+      "source": "/oferta/sprawdzenie-umowy-deweloperskiej",
+      "destination": "/uslugi/sprawdzenie-przed-zakupem/sprawdzenie-umowy-deweloperskiej",
+      "permanent": true
+    },
+    {
       "source": "/payment-request-page",
       "destination": "/kontakt",
       "permanent": true

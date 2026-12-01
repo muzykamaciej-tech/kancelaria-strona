@@ -797,7 +797,7 @@ window.BLOG.push(
         '**Po 14 dniach milczenia** powołaj się na art. 561⁵ k.c. Gdy deweloper odmawia, zbierz opinię techniczną i policz obniżenie ceny.',
         '**Pilnuj przedawnienia** i nie czekaj z pozwem do ostatniego miesiąca.',
       ]],
-      ['p', 'Jeżeli deweloper odsyła Cię do producenta, zasłania się końcem gwarancji albo milczy, mogę ustalić terminy z Twoich dokumentów i przygotować żądanie do dewelopera i zgłoszenie do gwaranta. Gdy to nie wystarczy, przygotuję oświadczenie o obniżeniu ceny albo pozew. Jeżeli dopiero podpisujesz umowę deweloperską, zapisy o gwarancji i odbiorze sprawdzę w ramach pakietu opisanego na stronie Pakiety i ceny. Nie obiecuję wyniku.'],
+      ['p', 'Jeżeli deweloper odsyła Cię do producenta, zasłania się końcem gwarancji albo milczy, mogę ustalić terminy z Twoich dokumentów i przygotować żądanie do dewelopera i zgłoszenie do gwaranta. Gdy to nie wystarczy, przygotuję oświadczenie o obniżeniu ceny albo pozew. Jeżeli dopiero podpisujesz umowę deweloperską, zapisy o gwarancji i odbiorze sprawdzę razem z całą umową. Każdą sprawę wyceniam indywidualnie, więc cenę podam w ofercie. Nie obiecuję wyniku.'],
       ['p', 'Masz podobną sytuację? Opisz ją w formularzu poniżej. W ciągu 24 h roboczych odpiszę, co trzeba zrobić, i prześlę ofertę z ceną i terminem. Do akceptacji oferty nic nie płacisz.'],
       ['h2', 'Najczęstsze pytania'],
       ['h3', 'Jaka jest gwarancja na mieszkanie od dewelopera?'],
