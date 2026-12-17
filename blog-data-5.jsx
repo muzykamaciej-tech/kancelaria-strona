@@ -17,7 +17,7 @@ window.BLOG.push(
       { q: 'Kto płaci za operat szacunkowy?', a: 'Ten, kto go zamawia, chyba że w umowie z firmą ustalicie inaczej. W sądzie zaliczkę na biegłego wpłaca strona, która wnosi o dowód (art. 130⁴ § 1 k.p.c.). W sprawie o ustanowienie służebności każdy uczestnik co do zasady ponosi koszty swojego udziału, ale przy sprzecznych interesach sąd może je rozdzielić inaczej (art. 520 k.p.c.).' },
       { q: 'Czy operat od firmy przesyłowej jest wiążący?', a: 'Nie. To propozycja firmy, a w sądzie dokument prywatny (art. 245 k.p.c.). Sąd ustala kwotę zwykle na podstawie opinii biegłego (art. 278 § 1 k.p.c.).' },
       { q: 'Kupiłem działkę z gazociągiem. Czy wycena będzie niższa?', a: 'Może być. Gdy cena zakupu uwzględniała gazociąg, SN uznał za podstawowe kryterium obniżenie użyteczności działki, a nie spadek jej wartości (IV CSK 440/12). Za lata sprzed zakupu wynagrodzenia za bezumowne korzystanie możesz żądać tylko po przelewie roszczenia od poprzedniego właściciela (art. 509 § 1 k.c.).' },
-      { q: 'Czy kalkulator internetowy zastąpi operat?', a: 'Nie. Kalkulator na stronie mecenasodnieruchomosci.pl/kalkulator-slupy pokazuje orientacyjny przedział z typowych założeń, bez Twojego pasa, cen i planu. Kwotę do umowy albo do sądu ustala operat lub opinia biegłego.' },
+      { q: 'Czy kalkulator internetowy zastąpi operat?', a: 'Nie. Nasz kalkulator odszkodowania za słupy pokazuje orientacyjny przedział z typowych założeń, bez Twojego pasa, cen i planu. Kwotę do umowy albo do sądu ustala operat lub opinia biegłego.' },
     ],
     body: [
       ['lead', '**Krótka odpowiedź.** Za służebność przesyłu należy się „odpowiednie wynagrodzenie” (art. 305² Kodeksu cywilnego, dalej: k.c.), a jego wysokość wylicza rzeczoznawca majątkowy w operacie szacunkowym, w sądzie jako biegły. Gdy brak danych z rynku, wartość służebności to iloczyn powierzchni pasa, wartości 1 m² gruntu w pasie i współczynnika korzystania: do 0,3 dla urządzeń podziemnych, do 0,5 dla nadziemnych i 1 dla naziemnych (§ 32 ust. 5–6 rozporządzenia w sprawie wyceny nieruchomości z 5.09.2023 r.). Jeżeli urządzenie zmienia sposób korzystania z reszty działki, wycena nie powinna kończyć się na pasie (§ 32 ust. 2).'],
@@ -138,7 +138,7 @@ window.BLOG.push(
       ['h3', 'Kupiłem działkę z gazociągiem. Czy wycena będzie niższa?'],
       ['p', 'Może być. Gdy cena zakupu uwzględniała gazociąg, SN uznał za podstawowe kryterium obniżenie użyteczności działki, a nie spadek jej wartości (IV CSK 440/12). Za lata sprzed zakupu wynagrodzenia za bezumowne korzystanie możesz żądać tylko po przelewie roszczenia od poprzedniego właściciela (art. 509 § 1 k.c.).'],
       ['h3', 'Czy kalkulator internetowy zastąpi operat?'],
-      ['p', 'Nie. Kalkulator na stronie mecenasodnieruchomosci.pl/kalkulator-slupy pokazuje orientacyjny przedział z typowych założeń, bez Twojego pasa, cen i planu. Kwotę do umowy albo do sądu ustala operat lub opinia biegłego.'],
+      ['p', 'Nie. Nasz kalkulator odszkodowania za słupy pokazuje orientacyjny przedział z typowych założeń, bez Twojego pasa, cen i planu. Kwotę do umowy albo do sądu ustala operat lub opinia biegłego.'],
       ['h2', 'Źródła'],
       ['ul', [
         'Kodeks cywilny (t.j. [Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795/ogl)): art. 118, 224, 225, 230, 245, 305¹–305⁴, 352, 509.',
@@ -570,8 +570,8 @@ window.BLOG.push(
         ['firma twierdzi, że zasiedziała służebność', 'obrona: firma musi udowodnić przesłanki', 'art. 6, 172, 292, 305⁴ k.c.', '20 lat (dobra wiara) albo 30 lat (zła wiara)'],
       ]],
       ['h2', 'Ile za słup energetyczny na działce?'],
-      ['p', 'Stawki za słup ani za metr linii nie ma. Rzeczoznawca majątkowy, gdy brak danych rynkowych, mnoży powierzchnię pasa służebności, wartość gruntu w tym pasie i współczynnik korzystania: do 0,5 dla urządzeń nadziemnych, takich jak linia na słupach, i do 0,3 dla podziemnych, np. kabla albo gazociągu. W szczególnych przypadkach dopuszcza wyższy (§ 32 ust. 5–7 rozporządzenia w sprawie wyceny nieruchomości). Wzór krok po kroku opisuję w tekstach Służebność przesyłu: jak obliczyć wynagrodzenie za słupy i rury na działce? Praktyczny poradnik oraz Wycena służebności przesyłu – jak robi to rzeczoznawca majątkowy?'],
-      ['p', 'Orientacyjny przedział dla swojej działki policzysz w kalkulatorze wynagrodzenia za słupy (/kalkulator-slupy). To szacunek z typowych założeń, a nie wycena. Kwotę w sprawie wylicza biegły.'],
+      ['p', 'Stawki za słup ani za metr linii nie ma. Rzeczoznawca majątkowy, gdy brak danych rynkowych, mnoży powierzchnię pasa służebności, wartość gruntu w tym pasie i współczynnik korzystania: do 0,5 dla urządzeń nadziemnych, takich jak linia na słupach, i do 0,3 dla podziemnych, np. kabla albo gazociągu. W szczególnych przypadkach dopuszcza wyższy (§ 32 ust. 5–7 rozporządzenia w sprawie wyceny nieruchomości). Wzór krok po kroku opisuję w tekstach Wynagrodzenie za służebność przesyłu: jak je obliczyć? Wzór, tabela i przykłady dla słupów, linii i rur oraz Wycena służebności przesyłu – jak robi to rzeczoznawca majątkowy?'],
+      ['p', 'Orientacyjny przedział dla swojej działki policzy kalkulator odszkodowania za słupy. To szacunek z typowych założeń, a nie wycena. Kwotę w sprawie wylicza biegły.'],
       ['p', 'Przykłady kwot z orzeczeń (to nie stawki):'],
       ['table', [
         ['Orzeczenie', 'Co było na działce', 'Kwota'],

@@ -9,6 +9,15 @@ const COST_TEXT = 'Każdą sprawę wyceniam indywidualnie. Opisz ją w formularz
 const SERVICE_CONTENT = {
   /* ===== WZORCOWA (flagowa) — Audyt stanu prawnego ===== */
   'audyt-stanu-prawnego-nieruchomosci': {
+    remote: {
+      heading: 'Działka albo mieszkanie poza Lublinem: audyt przed zakupem w całej Polsce',
+      intro: 'Większość źródeł potrzebnych do audytu jest dostępna przez internet, dlatego nieruchomość w innym województwie sprawdzam tak samo jak lubelską.',
+      items: [
+        'Księgę wieczystą czytam w systemie Ministerstwa Sprawiedliwości, a plan i uzbrojenie terenu na mapach gminy i powiatu.',
+        'Dokumenty, których nie ma w sieci, zamawia sprzedający albo Ty według mojej listy.',
+        'Wynik omawiamy telefonicznie albo na wideorozmowie. Stanu technicznego budynku nie oceniam, to zadanie inżyniera na miejscu.',
+      ],
+    },
     h1Full: 'Audyt stanu prawnego nieruchomości: sprawdzenie działki, domu lub mieszkania przed zakupem',
     topic: 'Audyt nieruchomości',
     metaDesc: 'Przed zakupem działki, domu lub mieszkania w Lublinie i całej Polsce sprawdzam księgę wieczystą, ewidencję, plan i drogę. Dostajesz raport z ryzykami.',
@@ -202,7 +211,7 @@ const SERVICE_CONTENT = {
         'Działka w gminie pod Lublinem? Wypis z planu zamawiam w urzędzie tej gminy, a księgę sprawdzam w sądzie właściwym dla gminy, np. dla Bełżyc w Sądzie Rejonowym w Opolu Lubelskim.',
       ],
     },
-    updated: '2026-11-18',
+    updated: '2026-12-17',
   },
 
   /* ===== Sprawdzenie umowy deweloperskiej ===== */
@@ -370,6 +379,15 @@ const SERVICE_CONTENT = {
 
   /* ===== Odszkodowanie za słupy / służebność przesyłu ===== */
   'odszkodowanie-sluzebnosc-przesylu': {
+    remote: {
+      heading: 'Słupy albo gazociąg poza Lubelszczyzną: prowadzę takie sprawy w całej Polsce',
+      intro: 'Linię na działce pod Poznaniem czy Krakowem sprawdzam tak samo jak tę pod Lublinem: z map i dokumentów. Nie musisz przyjeżdżać do kancelarii.',
+      items: [
+        'Operatora i przebieg linii ustalam z geoportalu, księgi wieczystej i Twoich zdjęć, niezależnie od tego, czy to PGE, Tauron, Enea, Energa czy Gaz-System.',
+        'Wezwanie i rozmowy z firmą prowadzę w Twoim imieniu jako pełnomocnik.',
+        'Wniosek o służebność składam w sądzie rejonowym położenia działki (art. 606 k.p.c.). Jak wygląda mój udział w rozprawie i oględzinach w innym mieście, opisuję w ofercie.',
+      ],
+    },
     h1: 'Odszkodowanie za słupy i urządzenia przesyłowe na działce',
     h1Full: 'Odszkodowanie za słupy na działce: linie, gazociągi i służebność przesyłu',
     topic: 'Służebność przesyłu',
@@ -519,11 +537,20 @@ const SERVICE_CONTENT = {
         'W oględzinach działki przez sąd i biegłego biorę udział osobiście, także w gminach pod Lublinem.',
       ],
     },
-    updated: '2026-11-18',
+    updated: '2026-12-17',
   },
 
   /* ===== Warunki zabudowy (WZ) ===== */
   'warunki-zabudowy': {
+    remote: {
+      heading: 'Warunki zabudowy w innej gminie: sprawę prowadzę zdalnie w całej Polsce',
+      intro: 'Postępowanie o warunki zabudowy toczy się głównie na piśmie, więc odległość od Lublina rzadko ma znaczenie.',
+      items: [
+        'Plan ogólny, plan miejscowy i sąsiednią zabudowę sprawdzam w rejestrach i na mapach gminy, w której leży działka.',
+        'Odwołanie od odmowy wnoszę za pośrednictwem urzędu, który ją wydał (art. 129 § 1 k.p.a.), a rozpatruje je SKO właściwe dla tej gminy.',
+        'Skarga po decyzji SKO też zaczyna się od pisma: wnosisz ją przez SKO do sądu administracyjnego (art. 54 § 1 p.p.s.a.).',
+      ],
+    },
     h1: 'Warunki zabudowy (WZ)',
     h1Full: 'Warunki zabudowy (WZ): wniosek, odmowa i odwołanie po reformie',
     topic: 'Decyzja o warunkach zabudowy',
@@ -699,7 +726,7 @@ const SERVICE_CONTENT = {
         'Według BIP Urzędu Miasta Lublin (stan na 18.11.2026) Rada Miasta uchwaliła plan ogólny, a po rozstrzygnięciu nadzorczym Wojewody Lubelskiego trwa procedura części II planu. Zanim złożę wniosek o WZ, sprawdzam, co to znaczy dla Twojej działki.',
       ],
     },
-    updated: '2026-11-18',
+    updated: '2026-12-17',
   },
 
   /* ===== Umowa przedwstępna (Blok 1) ===== */
@@ -1559,6 +1586,15 @@ const SERVICE_CONTENT = {
 
   /* ===== Plan ogólny gminy (Blok 4) ===== */
   'plan-ogolny': {
+    remote: {
+      heading: 'Plan ogólny w Twojej gminie: uwagi i skargi przygotowuję dla właścicieli z całej Polski',
+      intro: 'Symbol strefy, projekt planu i raport z konsultacji gmina publikuje w internecie, więc Twoją działkę sprawdzę bez wizyty w urzędzie.',
+      items: [
+        'Wystarczą nazwa gminy i numer działki. Resztę ustalam w Rejestrze Urbanistycznym i w BIP gminy.',
+        'Skargę rozpoznaje wojewódzki sąd administracyjny, w którego okręgu leży gmina, a nie sąd w Lublinie (art. 13 § 2 p.p.s.a.).',
+        'Dokumentacji prac planistycznych, której gmina nie opublikowała, żądam pismem.',
+      ],
+    },
     h1: 'Plan ogólny gminy — sprawdź, co czeka Twoją działkę',
     h1Full: 'Plan ogólny gminy: uwagi i skarga – co oznacza strefa Twojej działki',
     topic: 'Plan ogólny gminy',
@@ -1725,12 +1761,21 @@ const SERVICE_CONTENT = {
       heading: 'Nie daj się zaskoczyć planem ogólnym.',
       lead: 'Podaj gminę, numer działki i symbol strefy, jeśli go znasz. W 24 h roboczych dostaniesz bezpłatną odpowiedź, co zrobić najpierw, i ofertę z ceną i terminem; do jej akceptacji nic nie płacisz.',
     },
-    updated: '2026-10-10',
+    updated: '2026-12-17',
     faqHeading: 'Strefa otwarta, uwagi, plan miejscowy i studium: pytania właścicieli działek',
   },
 
   /* ===== Skarga na plan miejscowy / MPZP (Blok 4) ===== */
   'skarga-na-plan-miejscowy': {
+    remote: {
+      heading: 'Skarga na plan miejscowy w dowolnej gminie w Polsce',
+      intro: 'Skargę na plan miejscowy przygotowuję z uchwały, rysunku planu i dokumentacji, a te dokumenty da się uzyskać na odległość.',
+      items: [
+        'Uchwałę i rysunek planu pobieram z dziennika urzędowego województwa albo z BIP gminy.',
+        'Sprawę rozpoznaje sąd administracyjny właściwy dla siedziby rady gminy (art. 13 § 2 p.p.s.a.), np. w Krakowie, Wrocławiu albo Gdańsku.',
+        'Z Tobą kontaktuję się mailowo: dostajesz projekt skargi do akceptacji, zanim ją złożę.',
+      ],
+    },
     h1: 'Skarga na plan miejscowy (MPZP)',
     h1Full: 'Skarga na plan miejscowy (MPZP): kto, kiedy i jak zaskarżyć uchwałę',
     topic: 'Miejscowy plan zagospodarowania przestrzennego',
@@ -1905,7 +1950,7 @@ const SERVICE_CONTENT = {
       heading: 'Plan miejscowy związał Ci ręce? Sprawdźmy, czy słusznie.',
       lead: 'Napisz, której gminy i działki dotyczy plan i co w nim Ci przeszkadza. W 24 h roboczych odpiszę, która droga wchodzi w grę (uwaga, skarga do WSA czy roszczenie do gminy), i dołączę ofertę: cenę i termin; dopóki jej nie przyjmiesz, nic nie płacisz.',
     },
-    updated: '2026-11-18',
+    updated: '2026-12-17',
   },
 
   /* ===== Opłaty i odszkodowania planistyczne (Blok 4) ===== */
@@ -4184,6 +4229,15 @@ const SERVICE_CONTENT = {
   },
 
   'analiza-umowy-najmu': {
+    remote: {
+      heading: 'Umowa najmu z dowolnego miasta: analiza bez wizyty w kancelarii',
+      intro: 'Projekt umowy sprawdzam na odległość, więc lokal może być w Warszawie, Trójmieście albo Katowicach.',
+      items: [
+        'Umowę przysyłasz jako PDF, Word albo czytelne zdjęcia.',
+        'Uwagi dostajesz na piśmie, z gotowym brzmieniem zapisów do wklejenia w projekt.',
+        'Jeżeli chcesz, rozmawiam z właścicielem albo jego pośrednikiem mailowo w Twoim imieniu.',
+      ],
+    },
     h1: 'Analiza umowy najmu (dla najemcy)',
     h1Full: 'Analiza umowy najmu (dla najemcy): zapisy do zmiany przed podpisem',
     topic: 'Umowa najmu',
@@ -4343,7 +4397,7 @@ const SERVICE_CONTENT = {
       heading: 'Zanim podpiszesz najem, sprawdźmy, na co się zgadzasz.',
       lead: 'Prześlij projekt umowy najmu i datę podpisu. W 24 h roboczych odpiszę, czy sprawdzić całą umowę, czy wybrane zapisy, i wyślę ofertę z ceną i terminem sprawdzenia; nic nie płacisz, dopóki jej nie przyjmiesz.',
     },
-    updated: '2026-10-10',
+    updated: '2026-12-17',
   },
 
   'eksmisja': {
@@ -4907,6 +4961,15 @@ const SERVICE_CONTENT = {
 
   /* ===== BLOK 12 — Roszczenia wobec dewelopera ===== */
   'kary-za-opoznienie-dewelopera': {
+    remote: {
+      heading: 'Deweloper z Warszawy, Krakowa albo Wrocławia: karę policzę zdalnie',
+      intro: 'Do policzenia kary i wysłania wezwania potrzebuję umowy, aneksów i korespondencji. Adres inwestycji nie ma znaczenia.',
+      items: [
+        'Skan umowy deweloperskiej i pisma o przesunięciu terminu wysyłasz mailem.',
+        'Wezwanie wysyłam deweloperowi na adres z umowy, w imieniu Twoim albo Twoim i współkupującego.',
+        'Przed pozwem wskazuję, który sąd jest właściwy i jak wygląda mój udział w rozprawach poza Lublinem.',
+      ],
+    },
     h1: 'Kary umowne za opóźnienie dewelopera',
     h1Full: 'Kary umowne za opóźnienie dewelopera: wyliczenie, odstąpienie, odszkodowanie',
     topic: 'Kara umowna',
@@ -5048,7 +5111,7 @@ const SERVICE_CONTENT = {
       heading: 'Opóźnienie dewelopera ma swoją cenę — i to on powinien ją zapłacić.',
       lead: 'Prześlij umowę z aneksami i datę, której deweloper nie dotrzymał. W 24 h roboczych odpiszę, jaki pierwszy krok wobec dewelopera proponuję, i wyślę ofertę z ceną i terminem; do jej akceptacji nic nie płacisz.',
     },
-    updated: '2026-11-07',
+    updated: '2026-12-17',
   },
 
   'rekojmia-wady-lokalu': {
@@ -6850,6 +6913,15 @@ const SERVICE_CONTENT = {
   },
 
   'status-rolnika': {
+    remote: {
+      heading: 'Ziemia rolna w innym województwie: dokumenty przygotuję zdalnie',
+      intro: 'Warunki dla rolnika indywidualnego są takie same w całym kraju, różni się tylko notariusz i oddział KOWR.',
+      items: [
+        'Skany dyplomu, zaświadczeń i dowodów stażu sprawdzam mailowo i piszę, czego brakuje.',
+        'Komplet oświadczeń ustalam bezpośrednio z notariuszem, który przygotowuje akt.',
+        'Gdy potrzebna jest zgoda KOWR, wskazuję oddział terenowy właściwy dla położenia gruntu.',
+      ],
+    },
     h1: 'Status rolnika indywidualnego',
     h1Full: 'Status rolnika indywidualnego: kwalifikacje, zamieszkanie i dokumenty',
     topic: 'Rolnik indywidualny',
@@ -6966,7 +7038,7 @@ const SERVICE_CONTENT = {
       heading: 'Status rolnika trzeba udowodnić — pomogę Ci to zrobić bez potknięć.',
       lead: 'Napisz, jakie masz wykształcenie i czy znasz już termin u notariusza. W 24 h roboczych odpiszę, jakie dokumenty i oświadczenia trzeba przygotować dla notariusza, i prześlę ofertę z ceną i terminem; do jej akceptacji nic nie płacisz.',
     },
-    updated: '2026-10-10',
+    updated: '2026-12-17',
   },
 
   'dzierzawa-rolna': {

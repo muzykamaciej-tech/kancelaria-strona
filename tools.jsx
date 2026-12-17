@@ -26,6 +26,22 @@ const CALC_LAND = [
 ];
 const CALC_RATE = 0.05; /* roczny udział w wartości pasa przy bezumownym korzystaniu */
 
+/* Przykłady pod kalkulatorem: liczy je calcCompute, więc zawsze zgadzają się z narzędziem */
+const CALC_EXAMPLES = [
+  { name: 'Linia niskiego napięcia, działka budowlana', device: 'slup-nn', land: 'budowlana', length: 30, price: 200 },
+  { name: 'Linia 15 kV, działka budowlana', device: 'slup-sn', land: 'budowlana', length: 40, price: 150 },
+  { name: 'Linia 15 kV, pole', device: 'slup-sn', land: 'rolna', length: 100, price: 8 },
+  { name: 'Linia 110 kV, pole', device: 'linia-wn', land: 'rolna', length: 150, price: 8 },
+  { name: 'Gazociąg, działka budowlana', device: 'gazociag', land: 'budowlana', length: 40, price: 200 },
+  { name: 'Wodociąg, działka budowlana', device: 'wodkan', land: 'budowlana', length: 25, price: 200 },
+];
+const CALC_FAQ = [
+  { q: 'Ile wynosi odszkodowanie za słup energetyczny na działce?', a: 'Nie ma jednej stawki za słup. Kwota zależy od powierzchni pasa, wartości 1 m² gruntu i współczynnika korzystania (do 0,5 przy linii nad działką). Ta sama linia daje kilkanaście lub kilkadziesiąt razy więcej na działce budowlanej niż na polu.' },
+  { q: 'Za ile lat wstecz mogę żądać zapłaty?', a: 'Co do zasady za 6 lat, a gdy roszczenie wiąże się z Twoją działalnością gospodarczą, za 3 lata (art. 118 k.c.). Termin kończy się 31 grudnia. Dotyczy to wynagrodzenia za korzystanie bez umowy, a nie zapłaty za ustanowienie służebności na przyszłość.' },
+  { q: 'Czy ten kalkulator liczy też gazociąg i wodociąg?', a: 'Tak. Wybierz gazociąg albo wodociąg, kanalizację i ciepłociąg. Dla urządzeń w ziemi współczynnik jest niższy, do 0,3, a szerokość pasa kalkulator przyjmuje typową: 6 m dla gazociągu i 4 m dla pozostałych rur.' },
+  { q: 'Czy mogę wpisać wynik z kalkulatora do wezwania?', a: 'Możesz potraktować go jako punkt wyjścia, ale podstaw prawdziwą długość, szerokość pasa i cenę gruntu z Twojej okolicy. Kwotę do umowy albo do sądu potwierdza operat rzeczoznawcy lub opinia biegłego.' },
+];
+
 function calcRound(v) { if (v < 1000) return Math.round(v / 50) * 50; if (v < 20000) return Math.round(v / 100) * 100; return Math.round(v / 500) * 500; }
 function calcFmt(v) { return calcRound(v).toLocaleString('pl-PL') + ' zł'; }
 function calcRange(a, b) { return calcRound(a) === calcRound(b) ? calcFmt(a) : calcFmt(a) + ' – ' + calcFmt(b); }
@@ -100,8 +116,8 @@ function KalkulatorSlupyPage({ setRoute }) {
           ]} />}
           <div className="mt-8 section-head--center" style={{ maxWidth: '46rem', marginInline: 'auto' }}>
             <span className="eyebrow">Kalkulator</span>
-            <h1 className="display mt-4">Ile należy Ci się za słupy, linie i rury na działce?</h1>
-            <p className="lead mt-6">Podaj kilka danych o urządzeniu i działce. W kilka sekund pokażę orientacyjny przedział wynagrodzenia — za służebność na przyszłość i za lata bez umowy. Bez podawania danych osobowych.</p>
+            <h1 className="display mt-4">Kalkulator odszkodowania za słupy, linie i rury na działce</h1>
+            <p className="lead mt-6">Podaj rodzaj urządzenia, jego długość i rodzaj działki. W kilka sekund zobaczysz orientacyjny przedział: ile za służebność przesyłu na przyszłość i ile za lata bez umowy. Bez podawania danych osobowych.</p>
           </div>
         </div>
       </section>
@@ -172,10 +188,40 @@ function KalkulatorSlupyPage({ setRoute }) {
             <h2 className="h2 mt-4">Trzy liczby, które decydują o kwocie.</h2>
           </div>
           <div className="calc-how mt-10">
-            <div className="card"><span className="kicker-num">1</span><h3 className="font-bold mt-3" style={{ color: 'var(--text-main)' }}>Pas i jego wartość</h3><p className="body mt-2">Powierzchnia pasa zajętego przez urządzenie i jego strefę ochronną razy wartość 1 m² Twojego gruntu. Działka budowlana to inna liga niż rolna.</p></div>
+            <div className="card"><span className="kicker-num">1</span><h3 className="font-bold mt-3" style={{ color: 'var(--text-main)' }}>Pas i jego wartość</h3><p className="body mt-2">Powierzchnia pasa potrzebnego firmie do korzystania z urządzenia razy wartość 1 m² Twojego gruntu. Działka budowlana to inna liga niż rolna.</p></div>
             <div className="card"><span className="kicker-num">2</span><h3 className="font-bold mt-3" style={{ color: 'var(--text-main)' }}>Współczynnik współkorzystania</h3><p className="body mt-2">Określa, jak bardzo urządzenie ogranicza Ciebie. Rozporządzenie o wycenie nieruchomości (§ 32 ust. 6) podaje: do 0,3 dla urządzeń podziemnych (np. gazociąg), do 0,5 dla nadziemnych (słupy, linie) i 1 dla naziemnych (np. stacja).</p></div>
             <div className="card"><span className="kicker-num">3</span><h3 className="font-bold mt-3" style={{ color: 'var(--text-main)' }}>Lata bez umowy</h3><p className="body mt-2">Za każdy rok bez tytułu prawnego należy się wynagrodzenie za bezumowne korzystanie, co do zasady do 6 lat wstecz (art. 118 k.c.). Firma, która twierdzi, że zasiedziała służebność, musi to udowodnić (art. 6 k.c.).</p></div>
           </div>
+        </div>
+      </section>
+
+      <section className="section-py">
+        <div className="wrap" style={{ maxWidth: '58rem' }}>
+          <div className="section-head--center">
+            <span className="eyebrow">Przykłady</span>
+            <h2 className="h2 mt-4">Ile wychodzi za słupy, linię i gazociąg? Przykładowe wyniki.</h2>
+            <p className="body mt-4">Przykłady są wymyślone i policzone tym samym kalkulatorem. Pokazują, jak mocno kwota zależy od rodzaju działki.</p>
+          </div>
+          <div className="prose prose-article mt-8" style={{ maxWidth: 'none' }}>
+            <div className="prose-table-wrap">
+              <table className="prose-table">
+                <thead><tr><th scope="col">Urządzenie i działka</th><th scope="col">Pas i cena 1 m²</th><th scope="col">Służebność, jednorazowo</th><th scope="col">6 lat bez umowy</th></tr></thead>
+                <tbody>{CALC_EXAMPLES.map((x) => { const r = calcCompute(Object.assign({ years: 6, hasTitle: false }, x)); return (
+                  <tr key={x.name}><th scope="row">{x.name}</th><td>{x.length} m × {r.device.width} m = {r.area.toLocaleString('pl-PL')} m², po {r.price} zł</td><td>{calcRange(r.serv[0], r.serv[1])}</td><td>{calcRange(r.back[0], r.back[1])}</td></tr>); })}</tbody>
+              </table>
+            </div>
+          </div>
+          <p className="body mt-6">Wzór, szerokości pasa i kolejne przykłady opisuję w poradniku <window.NavLink route="blogpost" slug="sluzebnosc-przesylu-jak-obliczyc-wynagrodzenie">o obliczaniu wynagrodzenia za służebność przesyłu</window.NavLink>. Gotowe pismo do firmy znajdziesz w tekście <window.NavLink route="blogpost" slug="wezwanie-operatora-do-zaplaty-za-slupy-wzor">ze wzorem wezwania za słupy</window.NavLink>.</p>
+        </div>
+      </section>
+
+      <section className="section-py bg-light">
+        <div className="wrap" style={{ maxWidth: '52rem' }}>
+          <div className="section-head--center">
+            <span className="eyebrow">Najczęstsze pytania</span>
+            <h2 className="h2 mt-4">Zanim wyślesz pismo do firmy.</h2>
+          </div>
+          <div className="mt-8">{window.FAQAccordion && <window.FAQAccordion items={CALC_FAQ} startOpen={0} />}</div>
         </div>
       </section>
 
@@ -452,4 +498,4 @@ function QuickContact() {
   );
 }
 
-Object.assign(window, { KalkulatorSlupyPage, KalkulatorTeaser, PlanAlertBand, QuickContact, WzWaznoscCalc, wzCompute });
+Object.assign(window, { CALC_FAQ, KalkulatorSlupyPage, KalkulatorTeaser, PlanAlertBand, QuickContact, WzWaznoscCalc, wzCompute });

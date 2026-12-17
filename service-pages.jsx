@@ -544,7 +544,19 @@ function buildServiceSections(c) {
       <React.Fragment>
         {c.local.intro && <p className="lead mt-6">{c.local.intro}</p>}
         {c.local.items && c.local.items.length > 0 && <ul className="check-list mt-8">{c.local.items.map((it, i) => svcItem(it, i, 'map-pin'))}</ul>}
-        <p className="body mt-6">{c.local.remote || 'Nieruchomość poza Lublinem? Sprawy z całej Polski prowadzę zdalnie.'}</p>
+        {!c.remote && <p className="body mt-6">{c.local.remote || 'Nieruchomość poza Lublinem? Sprawy z całej Polski prowadzę zdalnie.'}</p>}
+      </React.Fragment>
+    ),
+  });
+  /* „Zdalnie, cała Polska” (17.12.2026): osobna sekcja dla usług, które da się prowadzić na odległość; wyszukiwarki i asystenci AI
+     poza Lublinem polecają kancelarie, które mówią o tym wprost na stronie usługi. Treść własna dla każdej usługi (check.mjs, KT). */
+  if (c.remote) blocks.push({
+    eyebrow: 'Zdalnie, cała Polska',
+    title: c.remote.heading,
+    node: (
+      <React.Fragment>
+        <p className="lead mt-6">{c.remote.intro}</p>
+        <ul className="check-list mt-8">{c.remote.items.map((it, i) => svcItem(it, i, 'map'))}</ul>
       </React.Fragment>
     ),
   });

@@ -639,7 +639,16 @@ function blogTitleRe() {
   BLOG_TITLE_RE = titles.length ? new RegExp('(' + titles.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')') : false;
   return BLOG_TITLE_RE;
 }
+/* fraza „kalkulator odszkodowania za słupy” w treści wpisu → link do /kalkulator-slupy (17.12.2026; wcześniej sam adres bez linku) */
+const BLOG_CALC_RE = /(kalkulator odszkodowania za słupy)/i;
 function blogLinkify(text, key) {
+  const c = String(text).split(BLOG_CALC_RE);
+  if (c.length > 1) return c.map((s, i) => i % 2 === 1
+    ? <window.NavLink key={key + '-k' + i} route="kalkulator">{s}</window.NavLink>
+    : <React.Fragment key={key + '-k' + i}>{blogTitleLinks(s, key + 'k' + i)}</React.Fragment>);
+  return blogTitleLinks(text, key);
+}
+function blogTitleLinks(text, key) {
   const re = blogTitleRe();
   if (!re) return text;
   const parts = String(text).split(re);

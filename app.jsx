@@ -232,7 +232,7 @@ function localTitle(names) {
   return fitTitle([...n.map((t) => t + LOCAL_SUFFIX), ...n.map((t) => t + ' – Lublin'), ...n]);
 }
 const SEO_TITLE_SERVICE = {
-  'odszkodowanie-sluzebnosc-przesylu': 'Odszkodowanie za słupy na działce – adwokat, Lublin',
+  'odszkodowanie-sluzebnosc-przesylu': 'Odszkodowanie za słupy na działce – adwokat, cała Polska',
   'plan-ogolny': 'Plan ogólny gminy: uwagi i skarga – adwokat, Lublin',
   'eksmisja': 'Eksmisja lokatora: wypowiedzenie, pozew, komornik – Lublin',
   'zachowek': 'Zachowek: dochodzenie i obrona – adwokat, Lublin',
@@ -247,6 +247,8 @@ const SEO_TITLE_BLOCK = {
   'ksiegi-wieczyste-stan-prawny': 'Księgi wieczyste i stan prawny – adwokat, Lublin',
   'grunty-rolne-oze': 'Prawo rolne: grunty, dzierżawa, KOWR – adwokat, Lublin',
 };
+const CALC_TITLE = 'Kalkulator odszkodowania za słupy energetyczne na działce';
+const CALC_META = 'Policz, ile należy się za słupy, linię albo gazociąg: kalkulator służebności przesyłu i bezumownego korzystania, wzór i przykłady. Bez danych osobowych.';
 const SITE_ORIGIN = 'https://www.mecenasodnieruchomosci.pl';
 const DEFAULT_OG_IMAGE = SITE_ORIGIN + '/assets/og-image.png';
 const DEFAULT_OG_ALT = 'Kancelaria Nieruchomości adw. dr Maciej Muzyka';
@@ -293,7 +295,7 @@ function setMetaForView(route, ids) {
   } else if (route === 'notfound') {
     setMeta('Nie znaleziono strony | ' + SITE_NAME, 'Tej strony nie ma pod tym adresem. Przejdź do usług, poradników albo opisz swoją sprawę.');
   } else if (route === 'kalkulator') {
-    setMeta('Kalkulator: ile należy Ci się za słupy i rury na działce', 'Orientacyjny przedział wynagrodzenia za służebność przesyłu i bezumowne korzystanie z działki — słupy, linie, gazociąg, wodociąg. Bez danych osobowych.');
+    setMeta(CALC_TITLE, CALC_META);
   } else if (route === 'polityka-prywatnosci') {
     setMeta('Polityka prywatności | ' + SITE_NAME, 'Jak Kancelaria Nieruchomości przetwarza i chroni Twoje dane osobowe — administrator, cele i podstawy prawne, tajemnica adwokacka oraz Twoje prawa.');
   } else if (route === 'regulamin') {
@@ -447,6 +449,14 @@ function buildJsonLd(route, ids) {
         about: about.length ? about : undefined, citation: cites.length ? cites : undefined },
       postFaqLd(p),
       Object.assign(crumbs([{ name: 'Start', path: '/' }, { name: 'Skarbnica wiedzy', path: '/blog' }, { name: p.title, path: '/blog/' + p.slug }]), { '@id': url + '#okruszki' }) ].filter(Boolean) };
+  }
+  if (route === 'kalkulator') {
+    const url = SITE_BASE + '/kalkulator-slupy';
+    return { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'WebApplication', '@id': url + '#kalkulator', url, name: CALC_TITLE, description: CALC_META, inLanguage: 'pl',
+        applicationCategory: 'FinanceApplication', operatingSystem: 'Web', isAccessibleForFree: true, provider: { '@id': ORG_ID } },
+      { '@type': 'FAQPage', '@id': url + '#faq', inLanguage: 'pl', mainEntity: (window.CALC_FAQ || []).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+      crumbs([{ name: 'Start', path: '/' }, { name: 'Służebności i odszkodowania', path: '/uslugi/sluzebnosci-odszkodowania' }, { name: 'Kalkulator', path: '/kalkulator-slupy' }]) ] };
   }
   if (route === 'o-mnie') {
     return { '@context': 'https://schema.org', '@graph': [
