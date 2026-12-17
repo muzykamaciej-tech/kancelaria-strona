@@ -69,6 +69,10 @@ body {
   text-transform: uppercase;
   color: var(--text-main);
 }
+/* telefony: najdłuższe słowa tytułów (np. KRÓTKOTERMINOWEGO) muszą zmieścić się w marginesach */
+@media (max-width: 420px) {
+  .display { font-size: clamp(1.4rem, 7.5vw, 1.9rem); }
+}
 .display--xl {
   font-size: clamp(2.05rem, 1.3rem + 2.3vw, 3.35rem);
   line-height: 1.0;
