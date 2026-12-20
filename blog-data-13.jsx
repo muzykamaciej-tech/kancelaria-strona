@@ -441,7 +441,7 @@ window.BLOG.push(
     metaTitle: 'Eksmisja lokatora krok po kroku: pozew, wyrok, komornik',
     metaDesc: 'Sam lokatora nie usuniesz. Pozew o opróżnienie lokalu (200 zł), wyrok z decyzją o lokalu socjalnym, klauzula, komornik (1500 zł). Zima, dzieci, gmina.',
     excerpt: 'Sam lokatora nie usuniesz. Pozew o opróżnienie lokalu (200 zł), wyrok z decyzją o lokalu socjalnym, klauzula, komornik (1500 zł). Zima, dzieci, gmina.',
-    date: '6 listopada 2026', iso: '2026-11-06', updated: '18 listopada 2026', updatedIso: '2026-11-18', readTime: '13 min',
+    date: '6 listopada 2026', iso: '2026-11-06', updated: '20 grudnia 2026', updatedIso: '2026-12-20', readTime: '13 min',
     category: 'Najem', tags: ['Eksmisja', 'Lokal socjalny', 'Komornik', 'Najemca'],
     cover: '/assets/blog-eksmisja-lokatora-krok-po-kroku.jpg',
     coverAlt: 'Okładka wpisu: „Eksmisja lokatora krok po kroku. Pozew, lokal socjalny i komornik”, obok zamknięte drzwi mieszkania na klatce schodowej nocą',
@@ -455,7 +455,7 @@ window.BLOG.push(
     ],
     body: [
       ['lead', '**Krótka odpowiedź.** Eksmisja lokatora wymaga tytułu wykonawczego, co do zasady wyroku nakazującego opróżnienie lokalu z klauzulą wykonalności, a wykonuje ją komornik. Sam lokatora nie usuniesz. Opłata od pozwu o opróżnienie lokalu wynosi 200 zł (art. 27 pkt 11 ustawy o kosztach sądowych w sprawach cywilnych, dalej: u.k.s.c.), a od wniosku do komornika 1500 zł (art. 34 ust. 1 ustawy o kosztach komorniczych, dalej: u.k.k.). Od 1 listopada do 31 marca wyroku nie wykonuje się, jeżeli lokatorowi nie wskazano lokalu (art. 16 ustawy o ochronie praw lokatorów, dalej: u.o.p.l.). Przy najmie okazjonalnym zgłoszonym do urzędu skarbowego pozew nie jest potrzebny (art. 19d u.o.p.l.).'],
-      ['note', 'Stan prawny na 18.11.2026. Opisuję eksmisję z mieszkania. Ustawa o ochronie praw lokatorów (t.j. Dz.U. 2023 poz. 725) nie zmieniła się od tekstu jednolitego. Trwa okres ochronny, który skończy się 31.03.2027. Opłaty podaję według stawek na 2026 r. Wyroki sądów rejonowych to oceny konkretnych spraw, a nie linia orzecznicza. Wyrok z Człuchowa jest według Portalu Orzeczeń nieprawomocny, prawomocności wyroku z Gdyni nie ustaliłem.'],
+      ['note', 'Stan prawny na 18.11.2026. Opisuję eksmisję z mieszkania. Ustawa o ochronie praw lokatorów (t.j. Dz.U. 2023 poz. 725) nie zmieniła się od tekstu jednolitego. Trwa okres ochronny, który skończy się 31.03.2027. Opłaty podaję według stawek na 2026 r. Wyroki sądów rejonowych to oceny konkretnych spraw, a nie linia orzecznicza. Wyrok z Człuchowa jest według Portalu Orzeczeń nieprawomocny, prawomocności wyroku z Gdyni nie ustaliłem. Aktualizacja 20.12.2026: poprawiłem fragment o terminie wypowiedzenia użyczenia. Ustawa go nie wyznacza (art. 365¹ k.c.), a 3 miesiące z art. 688 k.c. dotyczą najmu.'],
       ['p', 'Najemca przestał płacić, umowa się skończyła albo w mieszkaniu został były partner czy były mąż. Droga zależy od tego, na jakiej podstawie ta osoba mieszka.'],
       ['h2', 'Eksmisja lokatora: która ścieżka dotyczy Ciebie?'],
       ['table', [
@@ -479,7 +479,7 @@ window.BLOG.push(
       ['p', 'Gdy umowa się skończyła, od razu napisz, że nie zgadzasz się na dalsze zajmowanie lokalu. Inaczej najem może się przedłużyć na czas nieoznaczony (art. 674 k.c.). Do dnia opróżnienia lokalu należy Ci się co miesiąc odszkodowanie w wysokości czynszu, jaki mógłbyś uzyskać z najmu (art. 18 ust. 1 i 2 u.o.p.l.).'],
       ['h2', 'Eksmisja lokatora bez tytułu prawnego i bez umowy najmu'],
       ['p', 'Bez umowy na piśmie też może istnieć najem: zawarty ustnie na dłużej niż rok uchodzi za zawarty na czas nieoznaczony (art. 660 k.c.). Jeżeli lokator płacił czynsz, wypowiadasz jak przy najmie (art. 11 u.o.p.l.).'],
-      ['p', 'Gdy partner albo krewny mieszka za darmo, to zwykle użyczenie (art. 710 k.c.), a art. 11 u.o.p.l. dotyczy tylko odpłatnego używania lokalu. Użyczenie na czas nieoznaczony kończy się, gdy biorący uczynił z lokalu umówiony użytek albo upłynął czas, w którym mógł to zrobić (art. 715 k.c.). Gdy ktoś mieszka „na stałe”, użyczenie trzeba co do zasady wypowiedzieć (art. 365¹ k.c.). Ustawa nie podaje terminu, wskazówką mogą być 3 miesiące jak przy najmie (art. 688 k.c.). Zwrotu możesz też żądać, gdy lokal stał się Ci potrzebny z powodów nieprzewidzianych przy umowie (art. 716 k.c.).'],
+      ['p', 'Gdy partner albo krewny mieszka za darmo, to zwykle użyczenie (art. 710 k.c.), a art. 11 u.o.p.l. dotyczy tylko odpłatnego używania lokalu. Użyczenie na czas nieoznaczony kończy się, gdy biorący uczynił z lokalu umówiony użytek albo upłynął czas, w którym mógł to zrobić (art. 715 k.c.). Gdy ktoś mieszka „na stałe”, użyczenie trzeba co do zasady wypowiedzieć. Ustawa nie podaje terminu wypowiedzenia: gdy nie wynika on z umowy ani ze zwyczaju, użyczenie wygasa niezwłocznie po wypowiedzeniu (art. 365¹ k.c.). Termin na wyprowadzkę, który wpiszesz w piśmie, np. miesiąc, to praktyka, a nie wymóg ustawy. Zwrotu możesz też żądać, gdy lokal stał się Ci potrzebny z powodów nieprzewidzianych przy umowie (art. 716 k.c.).'],
       ['p', 'Sąd Rejonowy w Człuchowie uznał, że przy bezpłatnym mieszkaniu wystarczyło pisemne wypowiedzenie użyczenia, wysłane listem i zdjęciem SMS-em. Rodzinie z małoletnim przyznał jednak najem socjalny, bo pozwana mieszkała w lokalu od urodzenia w 1981 r. (wyrok z 15.05.2026, I C 141/25).'],
       ['p', 'Po skutecznym wypowiedzeniu taka osoba zajmuje lokal bez tytułu prawnego. Pozywasz ją o wydanie lokalu jako właściciel (art. 222 § 1 k.c.).'],
       ['p', '„Dziki lokator”, który zajął lokal bez Twojej zgody, traci ochronę zimową i co do zasady najem socjalny, jeśli sąd wskaże ten powód w wyroku (art. 17 ust. 1, 1a i 2 u.o.p.l.).'],
@@ -551,7 +551,7 @@ window.BLOG.push(
       ['ul', [
         'Ustawa o ochronie praw lokatorów (t.j. [Dz.U. 2023 poz. 725](https://eli.gov.pl/eli/DU/2023/725/ogl)): art. 11, 13–18, 19a, 19b, 19d, 19e, 19i, 19j, 25d.',
         'Ustawa z 17.12.2004 o zmianie tej ustawy ([Dz.U. 2004 nr 281 poz. 2783](https://eli.gov.pl/eli/DU/2004/2783/ogl)): art. 4.',
-        'Kodeks cywilny (t.j. [Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795/ogl)): art. 222 § 1, 344 § 1, 365¹, 660, 673 § 3, 674, 675 § 1, 680¹ § 1, 688, 710, 715, 716.',
+        'Kodeks cywilny (t.j. [Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795/ogl)): art. 222 § 1, 344 § 1, 365¹, 660, 673 § 3, 674, 675 § 1, 680¹ § 1, 710, 715, 716.',
         'Kodeks postępowania cywilnego (t.j. [Dz.U. 2026 poz. 468](https://eli.gov.pl/eli/DU/2026/468/ogl) ze zm.): art. 37, 38 § 1, 98 § 1, 102, 187 § 1, 567 § 3, 624, 688, 770, 786 § 1, 1046.',
         'Kodeks rodzinny i opiekuńczy (t.j. [Dz.U. 2026 poz. 236](https://eli.gov.pl/eli/DU/2026/236/ogl)): art. 58 § 2.',
         'Kodeks karny (t.j. [Dz.U. 2026 poz. 1342](https://eli.gov.pl/eli/DU/2026/1342/ogl)): art. 191 § 1a.',
