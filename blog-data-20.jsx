@@ -15025,6 +15025,2846 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "skarga-kasacyjna-nsa-warunki-zabudowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrok WSA, datę jego ogłoszenia lub doręczenia oraz decyzje wójta i kolegium, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Termin 7 dni na wniosek o uzasadnienie liczy się od ogłoszenia wyroku albo doręczenia sentencji.",
+ "title": "Skarga kasacyjna do NSA w sprawie warunków zabudowy. Kiedy warto po wyroku WSA",
+ "metaTitle": "Skarga kasacyjna do NSA w sprawie WZ: kiedy warto",
+ "metaDesc": "WSA oddalił skargę na odmowę WZ? Masz 7 dni na wniosek o uzasadnienie i 30 dni na skargę kasacyjną. Pokazuję, kiedy NSA uchyla wyrok.",
+ "excerpt": "Skarga kasacyjna nie jest trzecim odwołaniem. NSA szuka błędu sądu, nie urzędu. Przy wniosku o WZ złożonym przed 1.09.2026 r. może też uratować stare postępowanie.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "skarga kasacyjna",
+  "NSA",
+  "warunki zabudowy",
+  "p.p.s.a.",
+  "WSA",
+  "odmowa warunków zabudowy"
+ ],
+ "cover": "/assets/blog-skarga-kasacyjna-nsa-warunki-zabudowy.jpg",
+ "coverAlt": "Okładka wpisu: „Kasacja do NSA – czy warto?”, obok podmokła łąka na skraju wsi z domem w tle",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na skargę kasacyjną do NSA w sprawie warunków zabudowy?",
+   "a": "30 dni od doręczenia wyroku WSA z uzasadnieniem. Wcześniej, w 7 dni od ogłoszenia wyroku albo doręczenia sentencji, musisz złożyć wniosek o uzasadnienie."
+  },
+  {
+   "q": "Czy mogę sam napisać skargę kasacyjną?",
+   "a": "Co do zasady nie. Skargę kasacyjną musi sporządzić adwokat albo radca prawny. Wyjątki z art. 175 § 2 p.p.s.a. obejmują wąską grupę osób, m.in. sędziów i profesorów nauk prawnych."
+  },
+  {
+   "q": "Ile kosztuje skarga kasacyjna w sprawie WZ?",
+   "a": "Opłaty sądowe to 100 zł za uzasadnienie wyroku i 250 zł wpisu od skargi kasacyjnej. Do tego dochodzi wynagrodzenie pełnomocnika i ryzyko zwrotu kosztów organu przy przegranej."
+  },
+  {
+   "q": "Czy NSA może sam uchylić odmowę warunków zabudowy?",
+   "a": "Tak. Jeżeli istota sprawy jest dostatecznie wyjaśniona, NSA uchyla wyrok WSA i sam rozpoznaje skargę, także uchylając decyzje wójta i kolegium (art. 188 p.p.s.a.). Sprawa wraca wtedy do organu."
+  },
+  {
+   "q": "Czy lepiej złożyć nowy wniosek o WZ niż iść do NSA?",
+   "a": "Zależy od daty starego wniosku i od gminy. Nowy wniosek złożony po 1.09.2026 r. da decyzję tylko w gminie z obowiązującym planem ogólnym i według nowych reguł, a od 1.01.2027 r. także z tytułem prawnym do działki."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wójt odmówił warunków zabudowy, kolegium utrzymało odmowę, a wojewódzki sąd administracyjny oddalił skargę. Trzy razy „nie”. Zostaje pytanie: iść do Naczelnego Sądu Administracyjnego czy dać spokój i złożyć nowy wniosek?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Na to pytanie nie odpowiada liczba przegranych instancji. Odpowiada uzasadnienie wyroku WSA i data Twojego wniosku o WZ. Pokażę to na przykładzie sprawy, w której NSA uchylił wszystko, co wydano wcześniej."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Pod koniec 2023 r. małżonkowie złożyli wniosek o warunki zabudowy dla dwóch domów jednorodzinnych. Działki wydzielali z rodzinnej łąki na skraju wsi, w obszarze chronionego krajobrazu. Kilkanaście metrów dalej stoi dom zamieszkany przez cały rok."
+  ],
+  [
+   "p",
+   "Regionalny dyrektor ochrony środowiska odmówił uzgodnienia projektu decyzji. Napisał, że na działce sąsiada jest podmokłe źródlisko, że teren jest silnie eksponowany w krajobrazie i że najbliższe domy stoją około 100 m dalej. Nikt z urzędu nie był na miejscu. W aktach nie było zdjęć, protokołu oględzin ani żadnej mapy siedlisk."
+  ],
+  [
+   "p",
+   "Wójt odmówił ustalenia warunków zabudowy, bo nie miał uzgodnienia. Samorządowe kolegium odwoławcze utrzymało decyzję. WSA oddalił skargę i uznał, że oględziny i opinia biegłego nie były potrzebne."
+  ],
+  [
+   "p",
+   "Inwestorzy złożyli skargę kasacyjną i zrzekli się rozprawy. NSA rozpoznał ją na posiedzeniu niejawnym. Uchylił wyrok WSA, decyzje kolegium i wójta oraz postanowienie dyrektora ochrony środowiska i zasądził od kolegium zwrot kosztów. Od wyroku WSA do wyroku NSA minęło około półtora roku."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Skarga kasacyjna nie jest trzecim odwołaniem. NSA nie ocenia od nowa, czy dom pasuje do okolicy. Sprawdza, czy wojewódzki sąd administracyjny naruszył prawo."
+  ],
+  [
+   "p",
+   "Dlatego pierwszy błąd w takich sprawach to przepisanie skargi do WSA i wysłanie jej jeszcze raz pod nowym tytułem. Zarzuty wobec wójta i kolegium trzeba przełożyć na zarzuty wobec sądu: sąd zaakceptował ustalenia, których nie potwierdza żaden dowód w aktach."
+  ],
+  [
+   "p",
+   "Drugi problem jest praktyczny. Inwestor, który przegrał w WSA, często myśli o nowym wniosku. Od 1.09.2026 r. to zupełnie inna droga niż jeszcze rok temu."
+  ],
+  [
+   "p",
+   "Kiedy oceniam, czy w takiej sprawie iść do NSA, zaczynam od trzech rzeczy: daty wniosku o WZ, uzasadnienia wyroku WSA i akt administracyjnych. Szukam miejsca, w którym sąd przyjął ustalenie organu bez dowodu albo źle odczytał przepis."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Skargę kasacyjną można oprzeć tylko na dwóch podstawach. Art. 174 ustawy Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.):"
+  ],
+  [
+   "quote",
+   "Skargę kasacyjną można oprzeć na następujących podstawach: 1) naruszeniu prawa materialnego przez błędną jego wykładnię lub niewłaściwe zastosowanie; 2) naruszeniu przepisów postępowania, jeżeli uchybienie to mogło mieć istotny wpływ na wynik sprawy."
+  ],
+  [
+   "p",
+   "Przy wyroku oddalającym skargę wszystko zaczyna się od uzasadnienia. Art. 141 § 2 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "W sprawach, w których skargę oddalono, uzasadnienie wyroku sporządza się na wniosek strony zgłoszony w terminie siedmiu dni od dnia ogłoszenia wyroku albo doręczenia odpisu sentencji wyroku."
+  ],
+  [
+   "p",
+   "Bez uzasadnienia nie ma skargi kasacyjnej. Art. 173 § 2 p.p.s.a. pozwala ją wnieść dopiero „po doręczeniu (…) odpisu orzeczenia z uzasadnieniem”. Termin liczy art. 177 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Skargę kasacyjną wnosi się do sądu, który wydał zaskarżony wyrok lub postanowienie, w terminie trzydziestu dni od dnia doręczenia stronie odpisu orzeczenia z uzasadnieniem."
+  ],
+  [
+   "p",
+   "NSA działa w granicach tego, co napiszesz. Art. 183 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Naczelny Sąd Administracyjny rozpoznaje sprawę w granicach skargi kasacyjnej, bierze jednak z urzędu pod rozwagę nieważność postępowania."
+  ],
+  [
+   "p",
+   "Skargę kasacyjną musi sporządzić adwokat albo radca prawny (art. 175 § 1 p.p.s.a.). Wyjątki z art. 175 § 2 dotyczą m.in. sędziego, prokuratora, notariusza oraz profesora lub doktora habilitowanego nauk prawnych, gdy sami są stroną albo pełnomocnikiem."
+  ],
+  [
+   "p",
+   "Ostatnia rzecz to przepisy przejściowe reformy planistycznej. Art. 59 ust. 2 ustawy z 7.07.2023 r. zmieniającej ustawę o planowaniu i zagospodarowaniu przestrzennym mówi, że do spraw o warunki zabudowy wszczętych od wejścia w życie tej ustawy do utraty mocy studium:"
+  ],
+  [
+   "quote",
+   "1) stosuje się przepisy art. 54 oraz art. 61 ust. 1 pkt 1, ust. 2, 3 i 5a ustawy zmienianej w art. 1 w brzmieniu dotychczasowym; 2) nie stosuje się przepisów art. 61 ust. 1 pkt 1a i ust. 1a (…)."
+  ],
+  [
+   "p",
+   "Art. 59 ust. 3 tej ustawy:"
+  ],
+  [
+   "quote",
+   "Wydanie decyzji o warunkach zabudowy na wniosek złożony od dnia 1 września 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy (…)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Kasacja wygrana, bo w aktach nie było dowodów.** W sprawie opisanej wyżej NSA w wyroku z 23.09.2026 r., sygn. [II OSK 2756/25](https://orzeczenia.nsa.gov.pl/doc/F76C991044), napisał: „Odwołanie się do ogólnych zasad ochrony środowiska, w tym zasady przezorności (art. 6 p.o.ś.), nie zwalnia organu uzgadniającego z obowiązku poczynienia ustaleń faktycznych opartych na konkretnych i weryfikowalnych dowodach.” I dalej: „W szczególności, brak jest jakichkolwiek zdjęć terenu inwestycji, protokołu oględzin lub specjalistycznych map lub innych opracowań eksperckich.” Skuteczny okazał się zarzut procesowy: sąd nie dostrzegł naruszenia art. 7, 77 § 1 i 80 k.p.a. W tym samym wyroku NSA odrzucił inny zarzut, bo „za pomocą zarzutu naruszenia art. 141 § 4 p.p.s.a. nie można kwestionować ocen prawnych zawartych w uzasadnieniu zaskarżonego wyroku”."
+  ],
+  [
+   "p",
+   "**Kasacja przegrana, bo była polemiką.** W wyroku z 16.06.2026 r., sygn. [II OSK 582/24](https://orzeczenia.nsa.gov.pl/doc/8BD368FF1F), NSA oddalił skargę kasacyjną sąsiadki przeciw warunkom zabudowy dla chlewni. Organy ustaliły fakty, a skarga kasacyjna z nimi dyskutowała. Zarzuty oparte na art. 145 i 151 p.p.s.a. NSA uznał za niewystarczające, bo naruszenie tych przepisów „jest zawsze następstwem uchybienia innym przepisom”. Sprawa leżała w NSA ponad dwa lata."
+  ],
+  [
+   "p",
+   "**Liczba zarzutów nie decyduje.** W wyroku z 9.06.2026 r., sygn. [II OSK 1885/25](https://orzeczenia.nsa.gov.pl/doc/BDC10A2C47), NSA oddalił skargę kasacyjną inwestora z dziesięcioma zarzutami. O przepisie, na którym oparto część z nich, napisał: „Jest to więc tak zwany przepis wynikowy, który charakteryzuje się tym, że jego naruszenie jest zawsze następstwem uchybienia innym przepisom i nie może być samoistną podstawą skargi kasacyjnej.”"
+  ],
+  [
+   "p",
+   "**Formalizm ma granice.** Uchwała pełnego składu NSA z 26.10.2009 r., sygn. [I OPS 10/09](https://orzeczenia.nsa.gov.pl/doc/D01B3F227B), łagodzi wymagania wobec niedoskonałych zarzutów. NSA ma obowiązek „odniesienia się do wszystkich zarzutów przytoczonych w podstawach kasacyjnych”. Jeżeli z uzasadnienia skargi kasacyjnej wynika, o jaki błąd sądu chodzi, NSA może taki zarzut rozpoznać mimo niepełnego wskazania przepisu. Nie dopisze jednak zarzutu, którego w skardze nie ma."
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków jest prosty. Ten sam zarzut z art. 7 i 77 k.p.a. raz wygrywa, a raz przegrywa. Wygrywa, gdy w aktach brakuje dowodu na kluczowe ustalenie. Przegrywa, gdy organ fakty ustalił, a strona ocenia je inaczej."
+  ],
+  [
+   "h2",
+   "5. Co zrobić po wyroku WSA"
+  ],
+  [
+   "ol",
+   [
+    "**W 7 dni złóż wniosek o uzasadnienie wyroku.** Termin biegnie od ogłoszenia wyroku na rozprawie albo od doręczenia odpisu sentencji, gdy wyrok zapadł na posiedzeniu niejawnym. Opłata kancelaryjna wynosi 100 zł i płacisz ją przy wniosku. To najczęstsza pułapka: kto przegapi 7 dni, traci skargę kasacyjną.",
+    "**Policz 30 dni od doręczenia uzasadnienia.** Skargę kasacyjną składasz do WSA, który wydał wyrok, nie bezpośrednio do NSA. Skargę spóźnioną albo z nieuzupełnionymi brakami WSA odrzuci (art. 178 p.p.s.a.).",
+    "**Sprawdź datę wniosku o WZ.** Jeżeli złożyłeś go przed 1.09.2026 r., po uchyleniu decyzji przez sąd sprawa z reguły wraca do organu w tym samym postępowaniu, według przepisów przejściowych. Nowy wniosek złożony dziś da decyzję tylko w gminie, w której obowiązuje plan ogólny. Od 1.01.2027 r. trzeba będzie dodatkowo mieć prawo do dysponowania nieruchomością na cele budowlane (art. 63 ust. 1a u.p.z.p.). Piszę o tym szerzej w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027.",
+    "**Czytaj uzasadnienie WSA pod kątem błędu sądu.** Zestaw każde kluczowe ustalenie z aktami: zdjęcia, protokół oględzin, mapy, analiza urbanistyczna. Jeżeli sąd przyjął coś, czego w aktach nie ma, masz zarzut procesowy.",
+    "**Opłać wpis.** Od skargi do WSA w sprawie zagospodarowania przestrzennego wpis wynosi 500 zł, od skargi kasacyjnej połowę, czyli 250 zł. Nieuiszczony wpis po wezwaniu kończy się odrzuceniem skargi kasacyjnej (art. 220 p.p.s.a.).",
+    "**Zdecyduj o rozprawie.** Skarga kasacyjna musi zawierać wniosek o rozprawę albo zrzeczenie się rozprawy (art. 176 § 2 p.p.s.a.). Jeżeli zrzekniesz się rozprawy, a pozostałe strony w 14 dni nie zażądają jej przeprowadzenia, NSA rozpozna sprawę na posiedzeniu niejawnym w składzie trzech sędziów. W badanych sprawach o WZ postępowanie przed NSA trwało od około 9,5 miesiąca na posiedzeniu niejawnym do ponad 2 lat po rozprawie. To obserwacja, nie reguła."
+   ]
+  ],
+  [
+   "p",
+   "Przy wyroku oddalającym skargę zwykle zaczynam od pierwszego punktu jeszcze tego samego dnia. Analiza szans przychodzi po uzasadnieniu, ale termin na wniosek o uzasadnienie nie czeka."
+  ],
+  [
+   "h2",
+   "6. Koszty, ryzyko i co może się zdarzyć w NSA"
+  ],
+  [
+   "p",
+   "NSA może skargę kasacyjną oddalić, także wtedy, gdy wyrok WSA ma błędne uzasadnienie, ale odpowiada prawu (art. 184 p.p.s.a.). Może uchylić wyrok i przekazać sprawę do ponownego rozpoznania WSA (art. 185 § 1). Może też, jak w opisanej sprawie, sam rozpoznać skargę i uchylić decyzje, jeżeli istota sprawy jest dostatecznie wyjaśniona (art. 188). Jeszcze przed przekazaniem akt WSA może sam uchylić swój wyrok, gdy podstawy skargi kasacyjnej są oczywiście usprawiedliwione (art. 179a)."
+  ],
+  [
+   "p",
+   "W p.p.s.a. nie ma etapu „przyjmowania” skargi kasacyjnej do rozpoznania. NSA rozpoznaje każdą dopuszczalną skargę kasacyjną. Szanse zależą więc od jakości zarzutów."
+  ],
+  [
+   "p",
+   "Jeżeli wygrasz, kolegium zwraca Ci niezbędne koszty postępowania kasacyjnego (art. 203 pkt 1 p.p.s.a.). Jeżeli przegrasz, Ty zwracasz niezbędne koszty, które poniósł organ (art. 204 pkt 1). Sąd może od tego odstąpić w przypadkach szczególnie uzasadnionych (art. 207 § 2)."
+  ],
+  [
+   "p",
+   "Jeżeli nie stać Cię na koszty, możesz złożyć wniosek o prawo pomocy. Obejmuje ono zwolnienie od kosztów albo ustanowienie pełnomocnika z urzędu, w całości lub w części (art. 246 § 1 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "Działa to także w drugą stronę. Wygrana przed WSA nie zamyka sprawy, bo skargę kasacyjną może wnieść również kolegium. Jeśli dopiero idziesz do sądu pierwszej instancji, przeczytaj tekst Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę kasacyjną do NSA w sprawie warunków zabudowy?"
+  ],
+  [
+   "p",
+   "30 dni od doręczenia wyroku WSA z uzasadnieniem. Wcześniej, w 7 dni od ogłoszenia wyroku albo doręczenia sentencji, musisz złożyć wniosek o uzasadnienie."
+  ],
+  [
+   "h3",
+   "Czy mogę sam napisać skargę kasacyjną?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Skargę kasacyjną musi sporządzić adwokat albo radca prawny. Wyjątki z art. 175 § 2 p.p.s.a. obejmują wąską grupę osób, m.in. sędziów i profesorów nauk prawnych."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga kasacyjna w sprawie WZ?"
+  ],
+  [
+   "p",
+   "Opłaty sądowe to 100 zł za uzasadnienie wyroku i 250 zł wpisu od skargi kasacyjnej. Do tego dochodzi wynagrodzenie pełnomocnika i ryzyko zwrotu kosztów organu przy przegranej."
+  ],
+  [
+   "h3",
+   "Czy NSA może sam uchylić odmowę warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Tak. Jeżeli istota sprawy jest dostatecznie wyjaśniona, NSA uchyla wyrok WSA i sam rozpoznaje skargę, także uchylając decyzje wójta i kolegium (art. 188 p.p.s.a.). Sprawa wraca wtedy do organu."
+  ],
+  [
+   "h3",
+   "Czy lepiej złożyć nowy wniosek o WZ niż iść do NSA?"
+  ],
+  [
+   "p",
+   "Zależy od daty starego wniosku i od gminy. Nowy wniosek złożony po 1.09.2026 r. da decyzję tylko w gminie z obowiązującym planem ogólnym i według nowych reguł, a od 1.01.2027 r. także z tytułem prawnym do działki."
+  ]
+ ]
+},
+{
+ "slug": "wstrzymanie-wykonania-pozwolenia-na-budowe-sasiada",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz pozwolenie na budowę, decyzję wojewody oraz zdjęcia swojego budynku, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wstrzymanie wykonania pozwolenia na budowę sąsiada: kiedy WSA zatrzyma budowę",
+ "metaTitle": "Wstrzymanie wykonania pozwolenia na budowę sąsiada",
+ "metaDesc": "Zaskarżyłeś pozwolenie na budowę sąsiada, a roboty ruszyły? Pokazuję, kiedy WSA wstrzymuje wykonanie decyzji, jakie dowody działają i ile masz czasu.",
+ "excerpt": "Skarga do WSA nie zatrzymuje budowy. Wniosek o wstrzymanie wykonania pozwolenia ma szansę tylko wtedy, gdy pokazuje konkretne zagrożenie dla Twojego domu, a nie wady decyzji.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "pozwolenie na budowę",
+  "wstrzymanie wykonania decyzji",
+  "skarga do WSA",
+  "budowa sąsiada"
+ ],
+ "cover": "/assets/blog-wstrzymanie-wykonania-pozwolenia-na-budowe-sasiada.jpg",
+ "coverAlt": "Okładka wpisu: „Budowa sąsiada – da się wstrzymać?”, obok wykop budowlany przy starszym domu jednorodzinnym",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Czy skarga do WSA zatrzymuje budowę sąsiada?",
+   "a": "Nie. Wniesienie skargi nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). Potrzebny jest osobny wniosek o wstrzymanie wykonania."
+  },
+  {
+   "q": "Czy mogę złożyć wniosek o wstrzymanie, jeżeli nie składałem skargi?",
+   "a": "Nie. Wniosek do sądu może złożyć wyłącznie skarżący. Uczestnik postępowania albo osoba spoza sprawy takiego uprawnienia nie ma."
+  },
+  {
+   "q": "Ile kosztuje wniosek o wstrzymanie wykonania pozwolenia na budowę?",
+   "a": "Sam wniosek nie podlega wpisowi. Wpis od skargi w sprawach budownictwa to 500 zł, a od zażalenia na postanowienie WSA 100 zł."
+  },
+  {
+   "q": "Co jeśli sąd zażąda kaucji, a ja przegram skargę?",
+   "a": "Kaucja zostanie przeznaczona na zaspokojenie roszczeń inwestora z powodu wstrzymania (art. 35a ust. 3 Prawa budowlanego). Jeżeli skarga zostanie uwzględniona, kaucja wraca."
+  },
+  {
+   "q": "Czy sąd może zmienić decyzję o wstrzymaniu w trakcie sprawy?",
+   "a": "Tak. Postanowienie w sprawie wstrzymania sąd może zmienić lub uchylić w każdym czasie w razie zmiany okoliczności (art. 61 § 4 p.p.s.a.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Sąsiad dostał pozwolenie na budowę. Odwołałeś się, wojewoda utrzymał decyzję, więc złożyłeś skargę do sądu administracyjnego. Tydzień później na działce obok stoi ogrodzenie budowy, a geodeta wytycza budynek. Boisz się, że blok stanie, zanim sąd w ogóle przeczyta Twoją skargę."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "To realne ryzyko. Skarga do WSA sama budowy nie zatrzymuje. Można złożyć wniosek o wstrzymanie wykonania pozwolenia na budowę, ale sądy uwzględniają go wyjątkowo. Pokażę na przykładzie, jak taka sprawa wygląda i co we wniosku ma znaczenie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie mieszkają w starszym domu jednorodzinnym w zwartej zabudowie miejskiej. Na działce obok inwestor uzyskał pozwolenie na budowę budynku wielorodzinnego z garażem podziemnym. Wykop ma sięgać kilka metrów poniżej poziomu wód gruntowych. Ściana nowego budynku ma stanąć bliżej niż 8 m od ich domu."
+  ],
+  [
+   "p",
+   "Ich nieruchomość leży w obszarze oddziaływania obiektu, więc byli stronami postępowania. Złożyli odwołanie, ale wojewoda utrzymał pozwolenie w mocy. Po doręczeniu decyzji wojewody inwestor wszedł na teren: postawił ogrodzenie i wytyczył budynek."
+  ],
+  [
+   "p",
+   "Sąsiedzi wnieśli skargę do WSA (wpis 500 zł), a w skardze wniosek o wstrzymanie wykonania decyzji. Dołączyli prywatną opinię rzeczoznawcy o ryzyku osiadania ich budynku."
+  ],
+  [
+   "p",
+   "WSA odmówił wstrzymania na posiedzeniu niejawnym. Uznał, że zagrożenie jest hipotetyczne, a opinia dotyczy w istocie legalności pozwolenia: odległości, przepisów przeciwpożarowych, posadowienia. To sąd oceni przy rozpoznaniu skargi, a nie przy wniosku. Wskazał też, że pozwolenie nakłada warunki zabezpieczenia robót, wymaga kierownika budowy, inspektora nadzoru i ekspertyzy stanu sąsiednich budynków. Naczelny Sąd Administracyjny oddalił zażalenie. Skarga główna toczy się dalej."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sąsiedzi przegrali wniosek nie dlatego, że nie mieli racji co do pozwolenia. Przegrali, bo wniosek powtarzał zarzuty ze skargi. Sąd na tym etapie nie ocenia, czy decyzja jest wadliwa. Ocenia, czy zanim wyda wyrok, stanie się coś, czego nie da się cofnąć."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek o wstrzymanie w takiej sprawie, zaczynam od rozdzielenia dwóch list. Pierwsza to wady pozwolenia (idą do skargi). Druga to fakty o domu i działce skarżącego: stan budynku, rodzaj gruntu, odległość od wykopu, granica. Tylko druga lista pracuje na wniosek."
+  ],
+  [
+   "p",
+   "Drugie pytanie, które zadaję na początku: na jakim etapie jest sprawa. Jeżeli trwa jeszcze odwołanie, a roboty ruszyły, to nie jest temat na wniosek do WSA."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zasada jest w art. 61 § 1 Prawa o postępowaniu przed sądami administracyjnymi (p.p.s.a.):"
+  ],
+  [
+   "quote",
+   "§ 1. Wniesienie skargi nie wstrzymuje wykonania aktu lub czynności."
+  ],
+  [
+   "p",
+   "Pozwolenie utrzymane w mocy przez wojewodę jest ostateczne (art. 16 § 1 k.p.a.), a roboty budowlane można rozpocząć na podstawie decyzji o pozwoleniu na budowę (art. 28 ust. 1 Prawa budowlanego). Skarga tego nie zmienia."
+  ],
+  [
+   "p",
+   "Przed przekazaniem akt do sądu wstrzymać wykonanie może organ, który wydał decyzję, czyli wojewoda: z urzędu lub na wniosek skarżącego (art. 61 § 2 pkt 1 p.p.s.a.). Po przekazaniu skargi decyduje sąd, zgodnie z art. 61 § 3 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Po przekazaniu sądowi skargi sąd może na wniosek skarżącego wydać postanowienie o wstrzymaniu wykonania w całości lub w części aktu lub czynności, o których mowa w § 1, jeżeli zachodzi niebezpieczeństwo wyrządzenia znacznej szkody lub spowodowania trudnych do odwrócenia skutków (...). Odmowa wstrzymania wykonania aktu lub czynności przez organ nie pozbawia skarżącego złożenia wniosku do sądu."
+  ],
+  [
+   "p",
+   "Przesłanki są dwie i alternatywne: znaczna szkoda albo trudne do odwrócenia skutki. Ciężar ich wykazania jest po stronie skarżącego."
+  ],
+  [
+   "p",
+   "Przy pozwoleniu na budowę dochodzi przepis szczególny, art. 35a ust. 1 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "1. W przypadku wniesienia skargi do sądu administracyjnego na decyzję o pozwoleniu na budowę wstrzymanie wykonania tej decyzji na wniosek skarżącego sąd może uzależnić od złożenia przez skarżącego kaucji na zabezpieczenie roszczeń inwestora z powodu wstrzymania wykonania decyzji."
+  ],
+  [
+   "p",
+   "Jeżeli sąd uzna skargę za słuszną, kaucja wraca. Jeżeli skargę oddali, kaucja idzie na zaspokojenie roszczeń inwestora (art. 35a ust. 2 i 3)."
+  ],
+  [
+   "p",
+   "Postanowienie w sprawie wstrzymania sąd może zmienić lub uchylić w każdym czasie w razie zmiany okoliczności (art. 61 § 4 p.p.s.a.). Wstrzymanie traci moc z dniem wydania orzeczenia uwzględniającego skargę albo z uprawomocnieniem się orzeczenia oddalającego skargę (art. 61 § 6 p.p.s.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Linia orzecznicza NSA z lat 2025–2026 jest jednolita: wstrzymanie wykonania pozwolenia na budowę to środek wyjątkowy. W postanowieniach, które przeczytałem, sądy odmawiały wstrzymania na wniosek sąsiada. Nie znalazłem postanowienia z tych lat, które takie pozwolenie wstrzymało. Nie znaczy to, że wniosek nigdy nie działa. Znaczy, że musi pokazać coś więcej niż wadliwą decyzję."
+  ],
+  [
+   "p",
+   "**Ryzyko budowy ponosi inwestor.** W sprawie, na której oparłem opis powyżej, NSA w [postanowieniu z 9.12.2025, II OZ 1898/25](https://orzeczenia.nsa.gov.pl/doc/E45D32C047) utrzymał odmowę wstrzymania pozwolenia na budynek wielorodzinny z garażem podziemnym. Sąd wskazał, że „(…) ryzyko prowadzenia robót przed rozpoznaniem skargi przez sąd administracyjny ponosi jedynie inwestor i to na nim spoczywać będzie obowiązek przywrócenia stanu poprzedniego w razie, gdyby okazało się, że w wyniku rozpoznania skargi decyzja zostanie uchylona.” Dodał też, że „(…) sąd administracyjny nie bada zasadności samej skargi na etapie rozpoznania wniosku (…)”."
+  ],
+  [
+   "p",
+   "**Budynek da się rozebrać.** W [postanowieniu z 19.03.2026, II OZ 249/26](https://orzeczenia.nsa.gov.pl/doc/4CF945DF25) NSA oddalił zażalenie sąsiada, który obawiał się nadbudowy domu obok i wkroczenia budynku na swoją działkę. Sprawa dotyczyła pozwolenia na wznowienie robót, ale mechanizm jest ten sam. NSA zaaprobował pogląd WSA, że „wykonanie obiektu budowlanego jest zdarzeniem faktycznym, które można odwrócić, bo jego odwrócenie zależy tylko od możliwości technicznych inwestora.” Podkreślił, że „na skarżącym spoczywa ciężar wykazania przesłanek”."
+  ],
+  [
+   "p",
+   "**Liczą się dowody, nie twierdzenia.** W [postanowieniu z 27.10.2026, II OZ 1095/26](https://orzeczenia.nsa.gov.pl/doc/E613AFD88E) NSA utrzymał odmowę wstrzymania pozwolenia na duże budynki hotelowe w otulinie parku narodowego. Wniosek opierał się na własnych twierdzeniach skarżącego. NSA napisał: „Skarżący wnioskując o wstrzymanie wykonania decyzji, powinien z odpowiednią starannością uprawdopodabniać swoje racje, nie poprzestając wyłącznie na własnych twierdzeniach i opiniach, ale także popierać je np. stosownymi dokumentami i obiektywnymi faktami.”"
+  ],
+  [
+   "p",
+   "**Wygrana w WSA zatrzymuje budowę bez wniosku.** W [postanowieniu z 18.11.2026, II OZ 1217/26](https://orzeczenia.nsa.gov.pl/doc/C392064EB1) sąsiad zaskarżył pozwolenie na sześć domów dwulokalowych i wygrał: WSA uchylił decyzję wojewody. Dopiero potem złożono wniosek o wstrzymanie decyzji starosty. NSA potwierdził, że wniosek był bezprzedmiotowy, bo po uchyleniu decyzji drugiej instancji pozwolenie znów jest nieostateczne i z mocy prawa nie podlega wykonaniu. Wskazał też, że „podstawy do wykonania nieostatecznej decyzji o pozwoleniu na budowę nie daje inwestorowi art. 28 ust. 1 Pr.bud.” oraz że wniosek o wstrzymanie może złożyć „wyłącznie skarżący”."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**1. Ustal etap sprawy.** Przed upływem terminu do wniesienia odwołania decyzja nie ulega wykonaniu, a odwołanie wniesione w terminie wstrzymuje jej wykonanie (art. 130 § 1 i 2 k.p.a.). Wyjątek to rygor natychmiastowej wykonalności albo natychmiastowa wykonalność z mocy ustawy (art. 130 § 3 k.p.a.). Jeżeli trwa odwołanie, a inwestor zaczął roboty, zgłoś to do nadzoru budowlanego. Rozpoczęciem budowy jest już podjęcie prac przygotowawczych na terenie budowy (art. 41 ust. 1 Prawa budowlanego). Piszę o tym szerzej w tekście Nadzór budowlany (PINB): kontrola, zgłoszenie rozpoczęcia budowy i Twoje prawa."
+  ],
+  [
+   "p",
+   "**2. Pilnuj terminu skargi.** Skargę do WSA wnosisz w 30 dni od doręczenia decyzji wojewody, za pośrednictwem wojewody (art. 53 § 1 i art. 54 § 1 p.p.s.a.). Wpis od skargi w sprawach budownictwa wynosi 500 zł. Sam wniosek o wstrzymanie wykonania nie jest objęty wpisem."
+  ],
+  [
+   "p",
+   "**3. Złóż wniosek od razu, w skardze.** Wojewoda ma 30 dni na przekazanie skargi z aktami do sądu (art. 54 § 2 p.p.s.a.). W tym czasie o wstrzymaniu może zdecydować on sam (art. 61 § 2 pkt 1). Jeżeli odmówi, wniosek rozpozna WSA (art. 61 § 3 zd. 2)."
+  ],
+  [
+   "p",
+   "**4. Oprzyj wniosek na faktach o swoim domu.** W takich sprawach najpierw zbieram:"
+  ],
+  [
+   "ol",
+   [
+    "dokumentację fotograficzną stanu budynku z datą, wykonaną przed robotami (rysy, pęknięcia, stan fundamentów);",
+    "opinię konstruktora o wpływie tego konkretnego wykopu na ten konkretny budynek, a nie ogólną ocenę projektu;",
+    "mapę z granicą działki, jeżeli budynek ma wkroczyć na Twój grunt;",
+    "informację, kiedy inwestor planuje roboty nieodwracalne (wykop, wycinkę, rozbiórkę wspólnej ściany)."
+   ]
+  ],
+  [
+   "p",
+   "Zarzuty co do odległości, przepisów przeciwpożarowych czy posadowienia zostaw w skardze. We wniosku sąd je pominie."
+  ],
+  [
+   "p",
+   "**5. Licz się z kaucją.** Sąd może uzależnić wstrzymanie od kaucji (art. 35a Prawa budowlanego). Jeżeli skarga zostanie oddalona, kaucja pokryje roszczenia inwestora."
+  ],
+  [
+   "p",
+   "**6. Odmowa to nie koniec.** Na postanowienie WSA przysługuje zażalenie do NSA w 7 dni od doręczenia (art. 194 § 1 pkt 2 i § 2 p.p.s.a.), wpis 100 zł. Jeżeli w trakcie robót okoliczności się zmienią, np. na ścianach Twojego domu pojawią się pęknięcia, możesz złożyć nowy wniosek (art. 61 § 4 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "Jeżeli jesteś jeszcze przed skargą, wróć do tekstu Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej. To odwołanie wyznacza, co później zbada sąd."
+  ],
+  [
+   "h2",
+   "6. Co się dzieje, gdy WSA uwzględni skargę"
+  ],
+  [
+   "p",
+   "W razie uwzględnienia skargi uchylona decyzja nie wywołuje skutków prawnych do uprawomocnienia się wyroku, chyba że sąd postanowi inaczej (art. 152 § 1 p.p.s.a.). Pozwolenie wydane w pierwszej instancji wraca do stanu nieostatecznego i nie podlega wykonaniu (art. 130 k.p.a.). Budowa musi stanąć bez osobnego wniosku, co potwierdził NSA w sprawie II OZ 1217/26."
+  ],
+  [
+   "p",
+   "Jeżeli pozwolenie zostanie ostatecznie uchylone, wznowienie budowy może nastąpić dopiero po wydaniu nowej decyzji o pozwoleniu na budowę (art. 37 ust. 2 Prawa budowlanego). Inwestor, który budował w trakcie sporu, robił to na własne ryzyko."
+  ],
+  [
+   "p",
+   "Jak wygląda samo uzyskiwanie pozwolenia i co musi zawierać projekt, opisuję w tekście Pozwolenie na budowę domu krok po kroku: wniosek, projekt, terminy i ważność decyzji."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy skarga do WSA zatrzymuje budowę sąsiada?"
+  ],
+  [
+   "p",
+   "Nie. Wniesienie skargi nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). Potrzebny jest osobny wniosek o wstrzymanie wykonania."
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć wniosek o wstrzymanie, jeżeli nie składałem skargi?"
+  ],
+  [
+   "p",
+   "Nie. Wniosek do sądu może złożyć wyłącznie skarżący. Uczestnik postępowania albo osoba spoza sprawy takiego uprawnienia nie ma."
+  ],
+  [
+   "h3",
+   "Ile kosztuje wniosek o wstrzymanie wykonania pozwolenia na budowę?"
+  ],
+  [
+   "p",
+   "Sam wniosek nie podlega wpisowi. Wpis od skargi w sprawach budownictwa to 500 zł, a od zażalenia na postanowienie WSA 100 zł."
+  ],
+  [
+   "h3",
+   "Co jeśli sąd zażąda kaucji, a ja przegram skargę?"
+  ],
+  [
+   "p",
+   "Kaucja zostanie przeznaczona na zaspokojenie roszczeń inwestora z powodu wstrzymania (art. 35a ust. 3 Prawa budowlanego). Jeżeli skarga zostanie uwzględniona, kaucja wraca."
+  ],
+  [
+   "h3",
+   "Czy sąd może zmienić decyzję o wstrzymaniu w trakcie sprawy?"
+  ],
+  [
+   "p",
+   "Tak. Postanowienie w sprawie wstrzymania sąd może zmienić lub uchylić w każdym czasie w razie zmiany okoliczności (art. 61 § 4 p.p.s.a.)."
+  ]
+ ]
+},
+{
+ "slug": "skarga-na-przewleklosc-postepowania-pozwolenie-na-budowe",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wniosek o pozwolenie na budowę oraz wszystkie postanowienia i pisma z urzędu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na przewlekłość postępowania administracyjnego. Kiedy sąd przyzna sumę pieniężną",
+ "metaTitle": "Skarga na przewlekłość postępowania: suma i grzywna",
+ "metaDesc": "Pozwolenie na budowę czeka 20 miesięcy, a urząd żąda kolejnych uzupełnień? Jak złożyć ponaglenie i skargę do WSA i kiedy sąd przyzna sumę pieniężną.",
+ "excerpt": "Skarga na przewlekłość daje wyrok stwierdzający zwłokę urzędu. Pieniądze sąd przyznaje rzadko i w niewielkiej kwocie. Pokazuję, od czego to zależy i co napisać w skardze.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "skarga na przewlekłość",
+  "skarga na bezczynność",
+  "ponaglenie",
+  "pozwolenie na budowę",
+  "art. 149 p.p.s.a.",
+  "suma pieniężna"
+ ],
+ "cover": "/assets/blog-skarga-na-przewleklosc-postepowania-pozwolenie-na-budowe.jpg",
+ "coverAlt": "Okładka wpisu: „Urząd zwleka – 20 miesięcy”, obok ogrodzona pusta działka budowlana z zarośniętą pryzmą żwiru",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Czym różni się przewlekłość od bezczynności?",
+   "a": "Bezczynność to niezałatwienie sprawy w terminie. Przewlekłość to prowadzenie sprawy dłużej, niż jest to niezbędne, np. przez czynności zbędne albo pozorne. Skargę na jedno i drugie składasz w tym samym trybie."
+  },
+  {
+   "q": "Czy mogę złożyć skargę do WSA bez ponaglenia?",
+   "a": "Nie. Skargę można wnieść dopiero po wniesieniu ponaglenia do właściwego organu (art. 53 § 2b p.p.s.a.). Na odpowiedź wojewody nie musisz czekać."
+  },
+  {
+   "q": "Ile kosztuje skarga na przewlekłość?",
+   "a": "Wpis sądowy wynosi 100 zł. W sprawach z Kielc i Krakowa sąd zasądził od urzędu zwrot kosztów."
+  },
+  {
+   "q": "Ile pieniędzy może przyznać sąd?",
+   "a": "W 2026 r. suma pieniężna dla strony to najwyżej 44 517,80 zł. W praktyce sądy przyznają ją rzadko, a w opisanych wyrokach były to 500 zł i 1000 zł."
+  },
+  {
+   "q": "Czy sąd może jednocześnie ukarać urząd grzywną i przyznać mi sumę?",
+   "a": "Przepis mówi o grzywnie „lub” sumie pieniężnej. We wniosku możesz żądać obu, a sąd rozpatrzy każde żądanie osobno."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Złożyłeś wniosek o pozwolenie na budowę ponad półtora roku temu. Decyzji nie ma. Co kilka tygodni przychodzi postanowienie o uzupełnieniu projektu, a po nim odmowa z tego samego powodu co poprzednio. Kredyt jest uruchomiony, wykonawca czeka, sezon budowlany mija."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Na taką zwłokę prawo daje dwa środki: ponaglenie i skargę do wojewódzkiego sądu administracyjnego. Sąd może przy okazji wymierzyć urzędowi grzywnę albo przyznać Ci sumę pieniężną. W praktyce pieniądze są wyjątkiem, nie regułą. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor składa wniosek o pozwolenie na budowę dwóch budynków mieszkalnych wielorodzinnych. Urząd kilka razy żąda uzupełnień. Wśród nich jest umowa z zarządcą drogi. Inwestor jej nie przedstawia, więc starosta odmawia pozwolenia, bo nie wykonano postanowienia o usunięciu nieprawidłowości. Po uchyleniu pierwszej odmowy urząd znowu żąda tego samego i znowu odmawia. Drugą odmowę uchyla sąd."
+  ],
+  [
+   "p",
+   "Akta wracają do urzędu. Przez ponad miesiąc nic się nie dzieje. Potem urząd wysyła dokumentację do zarządu dróg, bez żadnego terminu. Inwestor nie dostaje zawiadomienia o zwłoce. Od złożenia wniosku mija 20 miesięcy."
+  ],
+  [
+   "p",
+   "Inwestor składa ponaglenie. Wojewoda stwierdza bezczynność starosty, bez rażącego naruszenia prawa, i wyznacza termin na załatwienie sprawy. Inwestor składa skargę do WSA. Żąda 20 000 zł sumy pieniężnej dla siebie i 40 000 zł grzywny dla urzędu. W trakcie sprawy sądowej starosta wydaje decyzję. Znowu odmowną."
+  ],
+  [
+   "p",
+   "WSA umarza postępowanie w części dotyczącej zobowiązania urzędu do wydania decyzji, bo decyzja już jest. Stwierdza, że starosta dopuścił się bezczynności, ale bez rażącego naruszenia prawa. Oddala oba wnioski: o sumę pieniężną i o grzywnę. Zasądza od urzędu zwrot kosztów: wpis i wynagrodzenie pełnomocnika."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor wygrał co do zasady. Sąd potwierdził, że urząd zwlekał. Pieniędzy nie dostał, bo nie wykazał, jaką dolegliwość poniósł, a urząd zdążył wydać decyzję."
+  ],
+  [
+   "p",
+   "To typowy przebieg. Skarga na przewlekłość daje przede wszystkim wyrok, który stwierdza zwłokę, i nacisk na urząd. Suma pieniężna jest możliwa, ale sąd przyznaje ją przy długiej, powtarzalnej zwłoce i dobrze opisanej krzywdzie."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję skargę w takiej sprawie, zaczynam od chronologii: data wniosku, każde postanowienie, termin w nim wyznaczony, data odpowiedzi inwestora i dni, w których w aktach nie ma żadnej czynności. Z tej tabeli widać, czy to przewlekłość, czy bezczynność, i które okresy obciążają urząd, a które inwestora."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zacznij od k.p.a. Art. 35 § 1 i 3 k.p.a. mówią:"
+  ],
+  [
+   "quote",
+   "„Organy administracji publicznej obowiązane są załatwiać sprawy bez zbędnej zwłoki.”"
+  ],
+  [
+   "quote",
+   "„Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowanej – nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania (...)”"
+  ],
+  [
+   "p",
+   "Do tych terminów nie wlicza się m.in. okresów zawieszenia postępowania i opóźnień z winy strony (art. 35 § 5 k.p.a.). O każdym przypadku niezałatwienia sprawy w terminie urząd musi Cię zawiadomić, podać przyczyny zwłoki, nowy termin i pouczyć o ponagleniu (art. 36 § 1 k.p.a.)."
+  ],
+  [
+   "p",
+   "Art. 37 § 1 k.p.a. rozróżnia dwie sytuacje:"
+  ],
+  [
+   "quote",
+   "„1) nie załatwiono sprawy w terminie określonym w art. 35 lub przepisach szczególnych ani w terminie wskazanym zgodnie z art. 36 § 1 (bezczynność); 2) postępowanie jest prowadzone dłużej niż jest to niezbędne do załatwienia sprawy (przewlekłość).”"
+  ],
+  [
+   "p",
+   "Bezczynność to przekroczenie terminu. Przewlekłość to sytuacja, w której urząd coś robi, ale te czynności nie prowadzą do końca sprawy. Ponaglenie wymaga uzasadnienia. Wnosisz je do organu wyższego stopnia (przy pozwoleniu na budowę: do wojewody) za pośrednictwem urzędu, który prowadzi sprawę. Urząd ma 7 dni na przekazanie ponaglenia, wojewoda 7 dni na jego rozpatrzenie (art. 37 § 2–5 k.p.a.). Ponaglenie złożone przed upływem terminu urząd pozostawia bez rozpoznania (art. 37 § 3a k.p.a.)."
+  ],
+  [
+   "p",
+   "Prawo budowlane dodaje własny termin. Jeżeli urząd nie wyda decyzji w sprawie pozwolenia na budowę w 65 dni od złożenia wniosku, organ wyższego stopnia wymierza mu karę 500 zł za każdy dzień zwłoki (art. 35 ust. 6 pkt 1 p.b.). Do 65 dni nie wlicza się terminów na czynności, okresów zawieszenia i opóźnień z winy strony (art. 35 ust. 8 p.b.). Kara nie dotyczy przedsięwzięć z oceną oddziaływania na środowisko (art. 35 ust. 6a p.b.). I najważniejsze dla inwestora: wpływy z kar stanowią dochód budżetu państwa, nie Twój."
+  ],
+  [
+   "p",
+   "Skargę do sądu otwiera art. 53 § 2b p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "„Skargę na bezczynność lub przewlekłe prowadzenie postępowania można wnieść w każdym czasie po wniesieniu ponaglenia do właściwego organu.”"
+  ],
+  [
+   "p",
+   "Bez ponaglenia skarga nie przejdzie, bo ponaglenie to środek zaskarżenia, który trzeba wyczerpać (art. 52 § 1–2 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "Co może sąd, mówi art. 149 p.p.s.a. Zobowiązuje urząd do wydania aktu w określonym terminie, stwierdza bezczynność lub przewlekłość i ocenia, czy miały miejsce z rażącym naruszeniem prawa. Do tego § 2:"
+  ],
+  [
+   "quote",
+   "„Sąd, w przypadku, o którym mowa w § 1, może ponadto orzec z urzędu albo na wniosek strony o wymierzeniu organowi grzywny w wysokości określonej w art. 154 § 6 lub przyznać od organu na rzecz skarżącego sumę pieniężną do wysokości połowy kwoty określonej w art. 154 § 6.”"
+  ],
+  [
+   "p",
+   "Górna granica grzywny to dziesięciokrotność przeciętnego wynagrodzenia z poprzedniego roku (art. 154 § 6 p.p.s.a.). Za 2025 r. GUS ogłosił 8903,56 zł. W 2026 r. grzywna może więc wynieść do 89 035,60 zł, a suma pieniężna dla Ciebie do 44 517,80 zł. To maksimum, nie stawka."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**WSA w Kielcach, wyrok z 25.11.2026 r., [II SAB/Ke 209/26](https://orzeczenia.nsa.gov.pl/doc/6D2E4D4155)** (nieprawomocny). Na tym wyroku oparłem opis sprawy z części 1, z innymi liczbami. Sąd stwierdził bezczynność, ale uznał, że ok. 2 miesiące zwłoki po zwrocie akt to nie rażące naruszenie prawa:"
+  ],
+  [
+   "quote",
+   "„samo naruszenie terminów określonych w art. 35 k.p.a. nie przesądza jeszcze o tym, że bezczynność ma charakter rażący.”"
+  ],
+  [
+   "p",
+   "O sumie pieniężnej:"
+  ],
+  [
+   "quote",
+   "„suma pieniężna stanowi środek o charakterze kompensacyjnym w tym sensie, że ma zrekompensować stronie dolegliwości, niedogodności, negatywne przeżycia, na jakie została ona narażona wskutek bezczynności organu. Takich okoliczności strona nie wykazała.”"
+  ],
+  [
+   "p",
+   "Sąd uznał też, że kara 500 zł dziennie z Prawa budowlanego to odrębna regulacja i nie zmienia oceny bezczynności według k.p.a."
+  ],
+  [
+   "p",
+   "**WSA w Krakowie, wyrok z 10.04.2026 r., [II SAB/Kr 49/26](https://orzeczenia.nsa.gov.pl/doc/F45DCA2474)** (nieprawomocny). Wniosek o pozwolenie na budowę domu i pensjonatu z 2022 r. Urząd podjął zawieszone postępowanie 8 miesięcy po wniosku o podjęcie. Potem wydał postanowienie z 7 miesiącami na usunięcie braków i przedłużył termin o kolejne 4. Skargę złożył sąsiad, który był stroną. Sąd stwierdził bezczynność z rażącym naruszeniem prawa. Tłumaczenie urzędu zmianami kadrowymi odrzucił:"
+  ],
+  [
+   "quote",
+   "„trudności kadrowe i organizacyjne organu nie zwalniają go z obowiązku respektowania terminów, określonych przepisami k.p.a.”"
+  ],
+  [
+   "p",
+   "Sumy pieniężnej mimo to nie przyznał:"
+  ],
+  [
+   "quote",
+   "„ustawodawca nie wymaga, aby rażące naruszenie prawa pociągało za sobą automatycznie zasądzenie sumy pieniężnej.”"
+  ],
+  [
+   "p",
+   "W uzasadnieniu sąd zdefiniował przewlekłość: urząd podejmuje czynności, ale „mają one charakter czynności zbędnych, pozornych i nie zmierzają do szybkiego zakończenia sprawy bez ważnej i uzasadnionej przyczyny”. Odnotował też pogląd, że przedłużanie terminu na uzupełnienie braków na wniosek inwestora zwykle nie świadczy o bezczynności."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 13.03.2024 r., II OSK 1098/23** (LEX). Sprawa o wznowienie postępowania w sprawie pozwolenia na budowę osiedla. Urząd przez miesiąc analizował wniosek, zamiast od razu wezwać o brakujące pełnomocnictwo. WSA w Gliwicach stwierdził przewlekłość z rażącym naruszeniem prawa i przyznał 500 zł. NSA przewlekłość utrzymał, ale uchylił rażące naruszenie i sumę. Uznał, że przyznanie sumy pieniężnej:"
+  ],
+  [
+   "quote",
+   "„powinno być rezerwowane dla szczególnych sytuacji, gdy działania organu nosiłyby charakter celowego nierespektowania przepisów prawa.”"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 21.10.2026 r., [II OSK 1165/26](https://orzeczenia.nsa.gov.pl/doc/7AF698948E)** (prawomocny). To głos z drugiej strony. Sąsiadka pominięta w postępowaniu o pozwolenie na budowę budynku wielorodzinnego wniosła o wznowienie. Urząd odmówił wznowienia (odmowę uchylono), potem bezpodstawnie zawiesił postępowanie, a po zwrocie akt przez 10 miesięcy nic nie zrobił. Decyzję wydał prawie 2 lata po wniosku. NSA stwierdził bezczynność z rażącym naruszeniem prawa i przyznał sumę pieniężną. Napisał:"
+  ],
+  [
+   "quote",
+   "„Brak rażącego naruszenia prawa nie wyklucza sam w sobie przyznania sumy pieniężnej.”"
+  ],
+  [
+   "p",
+   "Suma ma według NSA funkcję kompensacyjną, a jednocześnie dyscyplinującą i prewencyjną wobec urzędu. Liczy się czas trwania zwłoki, powtarzalność uchybień i znaczenie sprawy dla strony. Skarżąca żądała maksimum. NSA przyznał 1000 zł."
+  ],
+  [
+   "p",
+   "Linia jest więc taka: stwierdzenie zwłoki jest realne, pieniądze wyjątkowe. Nowszy wyrok NSA otwiera drogę do sumy także bez rażącego naruszenia, ale kwota nadal była niewielka."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: ponaglenie i skarga krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Ułóż chronologię.** Data wniosku, każde postanowienie i wezwanie, termin w nim wyznaczony, data Twojej odpowiedzi, przerwy bez żadnej czynności urzędu. Oddziel okresy, o które sam prosiłeś (przedłużenie terminu, zawieszenie na Twój wniosek). Tych urzędowi nie przypiszesz (art. 35 § 5 k.p.a., art. 35 ust. 8 p.b.).",
+    "**Sprawdź, czy braki wskazano od razu.** Braki projektu urząd nakłada postanowieniem z terminem ich usunięcia (art. 35 ust. 3 p.b.), a ma działać szybko i najprostszymi środkami (art. 12 § 1 k.p.a.). Jeżeli każde kolejne postanowienie dotyczy czegoś, co urząd mógł wskazać za pierwszym razem, opisz to w ponagleniu jako przewlekłość. NSA w II OSK 1098/23 napisał w sprawie o brak pełnomocnictwa, że jego ustalenie powinno być „jedną z pierwszych czynności każdego organu”.",
+    "**Złóż ponaglenie z uzasadnieniem.** Adresujesz je do wojewody, a składasz w starostwie albo urzędzie miasta, które prowadzi sprawę. Bezpieczny moment: po 65 dniach od złożenia wniosku, liczonych bez okresów z art. 35 ust. 8 p.b. Jeżeli urząd zawiadomił Cię o nowym terminie, zarzut bezczynności liczysz od tego terminu (art. 37 § 1 pkt 1 k.p.a.).",
+    "**Skarga do WSA.** Możesz ją złożyć od razu po ponagleniu, nie czekając na wojewodę (art. 53 § 2b p.p.s.a.). Wnosisz ją za pośrednictwem urzędu, który prowadzi sprawę. Wpis wynosi 100 zł.",
+    "**Wniosek o sumę pieniężną opisz konkretnie.** Sąd wymaga wykazania dolegliwości. Wpisz liczby: odsetki od kredytu za miesiące zwłoki, wyższa cena w aneksie z wykonawcą, utracony sezon budowlany, koszty najmu mieszkania w tym czasie. Dołącz dokumenty. Bez tego wniosek prawdopodobnie zostanie oddalony, jak w Kielcach.",
+    "**Jeżeli w trakcie sprawy dostaniesz odmowę, zaskarż ją osobno.** Wyrok w sprawie zwłoki nie oceni treści decyzji. Na odmowę pozwolenia na budowę przysługuje odwołanie. Piszę o tym w tekście Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej."
+   ]
+  ],
+  [
+   "p",
+   "O tym, jak przygotować wniosek, żeby nie dawać urzędowi pretekstu do kolejnych postanowień, piszę w tekście Pozwolenie na budowę domu krok po kroku: wniosek, projekt, terminy i ważność decyzji."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i ograniczenia"
+  ],
+  [
+   "ol",
+   [
+    "**Suma pieniężna to wyjątek.** W opisanych sprawach pieniądze przyznano dwa razy: 500 zł w WSA w Gliwicach (NSA to uchylił) i 1000 zł w NSA po prawie 2 latach zwłoki. Nie licz na kwoty bliskie maksimum.",
+    "**Wydanie decyzji przed wyrokiem nie kończy sprawy.** Sąd umarza wtedy postępowanie co do zobowiązania urzędu, ale nadal orzeka o bezczynności, rażącym naruszeniu prawa i sumie pieniężnej. Tak było w Kielcach i w Krakowie.",
+    "**Kara 500 zł dziennie nie jest dla Ciebie.** Wymierza ją wojewoda, a pieniądze trafiają do budżetu państwa. Twoje pieniądze może przyznać tylko sąd.",
+    "**Twoje opóźnienia działają przeciwko Tobie.** Jeżeli dokumentów naprawdę brakowało albo sam prosiłeś o dłuższe terminy, ten czas może nie obciążać urzędu.",
+    "**Kwoty się zmienią.** Maksymalna grzywna i suma zależą od przeciętnego wynagrodzenia z poprzedniego roku. Nowy komunikat GUS ukaże się w lutym 2027 r."
+   ]
+  ],
+  [
+   "p",
+   "Ponaglenie w sprawie warunków zabudowy działa tak samo. Opisuję je w tekście Warunki zabudowy – ile się czeka? Kiedy złożyć ponaglenie do SKO."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czym różni się przewlekłość od bezczynności?"
+  ],
+  [
+   "p",
+   "Bezczynność to niezałatwienie sprawy w terminie. Przewlekłość to prowadzenie sprawy dłużej, niż jest to niezbędne, np. przez czynności zbędne albo pozorne. Skargę na jedno i drugie składasz w tym samym trybie."
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć skargę do WSA bez ponaglenia?"
+  ],
+  [
+   "p",
+   "Nie. Skargę można wnieść dopiero po wniesieniu ponaglenia do właściwego organu (art. 53 § 2b p.p.s.a.). Na odpowiedź wojewody nie musisz czekać."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga na przewlekłość?"
+  ],
+  [
+   "p",
+   "Wpis sądowy wynosi 100 zł. W sprawach z Kielc i Krakowa sąd zasądził od urzędu zwrot kosztów."
+  ],
+  [
+   "h3",
+   "Ile pieniędzy może przyznać sąd?"
+  ],
+  [
+   "p",
+   "W 2026 r. suma pieniężna dla strony to najwyżej 44 517,80 zł. W praktyce sądy przyznają ją rzadko, a w opisanych wyrokach były to 500 zł i 1000 zł."
+  ],
+  [
+   "h3",
+   "Czy sąd może jednocześnie ukarać urząd grzywną i przyznać mi sumę?"
+  ],
+  [
+   "p",
+   "Przepis mówi o grzywnie „lub” sumie pieniężnej. We wniosku możesz żądać obu, a sąd rozpatrzy każde żądanie osobno."
+  ]
+ ]
+},
+{
+ "slug": "pozwolenie-na-budowe-sasiada-pominieta-strona-wznowienie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o pozwoleniu na budowę, informację, kiedy ją dostałeś, oraz zdjęcia okien od strony budowy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na pozwolenie na budowę sąsiada. Kto jest stroną, gdy nikt Cię nie zawiadomił",
+ "metaTitle": "Pozwolenie na budowę sąsiada: kto jest stroną i co zrobić",
+ "metaDesc": "Sąsiad buduje 4 m od granicy, a Ciebie pominięto w postępowaniu. Pokazuję, kiedy jesteś stroną i jak w miesiąc złożyć wniosek o wznowienie.",
+ "excerpt": "Pominięty sąsiad co do zasady nie skarży pozwolenia na budowę wprost do WSA. Najpierw składa wniosek o wznowienie postępowania i wykazuje, że jego działka jest w obszarze oddziaływania obiektu.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "pozwolenie na budowę",
+  "obszar oddziaływania obiektu",
+  "wznowienie postępowania",
+  "strona postępowania",
+  "skarga do WSA",
+  "przesłanianie"
+ ],
+ "cover": "/assets/blog-pozwolenie-na-budowe-sasiada-pominieta-strona-wznowienie.jpg",
+ "coverAlt": "Okładka wpisu: „Budowa za płotem – a Ty nie jesteś stroną?”, obok fundamenty nowej budowy tuż za ogrodzeniem domu z oknami",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Czy właściciel działki granicznej zawsze jest stroną postępowania o pozwolenie na budowę?",
+   "a": "Nie. Stroną jest właściciel nieruchomości w obszarze oddziaływania obiektu (art. 28 ust. 2 Prawa budowlanego). Trzeba wskazać przepis, który z powodu tej budowy ogranicza zabudowę Twojej działki."
+  },
+  {
+   "q": "Od kiedy liczy się miesiąc na wniosek o wznowienie?",
+   "a": "Od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 2 k.p.a.). Sama informacja, że postępowanie się toczy, nie uruchamia tego terminu."
+  },
+  {
+   "q": "Czy hałas i większy ruch samochodów wystarczą, żebym był stroną?",
+   "a": "Nie. NSA w wyroku II OSK 1960/25 uznał, że zwykłe uciążliwości, takie jak ruch pojazdów, hałas czy zapachy, nie przesądzają o objęciu działki obszarem oddziaływania."
+  },
+  {
+   "q": "Czy wznowienie postępowania zatrzyma budowę?",
+   "a": "Nie samo z siebie. Organ może wstrzymać wykonanie pozwolenia, jeżeli okoliczności wskazują na prawdopodobieństwo jego uchylenia (art. 152 § 1 k.p.a.)."
+  },
+  {
+   "q": "Sąsiad buduje dom na zgłoszenie. Czy to coś zmienia?",
+   "a": "Zmienia. Dom jednorodzinny wolno stojący można zbudować na zgłoszenie tylko wtedy, gdy obszar oddziaływania mieści się w całości na działce inwestora (art. 29 ust. 1 pkt 1 Prawa budowlanego). Jeżeli wychodzi na Twoją działkę, inwestor potrzebuje pozwolenia na budowę."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Za płotem pojawia się ogrodzenie budowy, potem fundamenty. Nowy dom stanie 4 m od granicy, naprzeciw okien Twojego salonu. Nikt Cię nie zawiadomił, że toczy się postępowanie o pozwolenie na budowę. Pytasz w starostwie i słyszysz: pozwolenie jest wydane, a Pan nie był stroną."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsza myśl to skarga do sądu administracyjnego. Tylko że pominięty sąsiad zwykle nie może od razu skarżyć pozwolenia do WSA. Jego droga zaczyna się od wniosku o wznowienie postępowania, a termin na ten wniosek to jeden miesiąc. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel domu jednorodzinnego ma okna salonu i sypialni od strony działki sąsiedniej. Działkę kupuje spółka i stawia na niej dwa domy w zabudowie bliźniaczej. Nowy budynek stoi ok. 4 m od granicy, ok. 8 m od okien sąsiada i ma ponad 8 m wysokości do kalenicy. O postępowaniu nikt sąsiada nie zawiadomił."
+  ],
+  [
+   "p",
+   "Sąsiad pisze do starostwa wniosek o udostępnienie informacji publicznej. Najpierw dostaje tylko informację, że postępowanie się toczyło. Kopię decyzji o pozwoleniu na budowę dostaje kilka tygodni później. Trzy tygodnie po jej otrzymaniu składa wniosek o wznowienie postępowania."
+  ],
+  [
+   "p",
+   "Starosta umarza postępowanie. Uznaje, że wniosek jest spóźniony, bo liczy miesiąc od pierwszej informacji o postępowaniu. Wojewoda przyznaje, że termin był zachowany. Ale sam od razu odmawia uchylenia pozwolenia: oblicza, że przesłanianie jest mniejsze niż odległość od okien sąsiada."
+  ],
+  [
+   "p",
+   "Sąsiad składa skargę do WSA. Sąd uchyla decyzje obu organów. Spółka składa skargę kasacyjną, NSA ją oddala. Sprawa wraca do starosty, który musi zbadać, czy działka sąsiada jest w obszarze oddziaływania obiektu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Starosta przyjął, że obszar oddziaływania budynku kończy się na granicy działki inwestora. Dlatego nie zawiadomił sąsiada. To najczęstszy początek takich spraw."
+  ],
+  [
+   "p",
+   "Drugi problem jest po stronie sąsiada. Sama odległość 4 m od granicy nie daje mu statusu strony. To minimalna odległość dla ściany z oknami. Status strony trzeba wykazać konkretnym przepisem, który ogranicza zabudowę jego działki: o przesłanianiu, o nasłonecznieniu, o odległościach."
+  ],
+  [
+   "p",
+   "Kiedy dostaję taką sprawę, zaczynam od dwóch rzeczy. Pierwsza to data, w której sąsiad dowiedział się o decyzji, bo od niej liczy się miesiąc. Druga to projekt zagospodarowania działki w projekcie budowlanym: czy jest w nim informacja o obszarze oddziaływania obiektu i czy ktoś narysował przesłanianie okien sąsiada."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kto jest stroną postępowania o pozwolenie na budowę, mówi art. 28 ust. 2 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Stronami w postępowaniu w sprawie pozwolenia na budowę są: inwestor oraz właściciele, użytkownicy wieczyści lub zarządcy nieruchomości znajdujących się w obszarze oddziaływania obiektu.”"
+  ],
+  [
+   "p",
+   "Obszar oddziaływania obiektu definiuje art. 3 pkt 20 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„obszarze oddziaływania obiektu – należy przez to rozumieć teren wyznaczony w otoczeniu obiektu budowlanego na podstawie przepisów odrębnych, wprowadzających związane z tym obiektem ograniczenia w zabudowie tego terenu”"
+  ],
+  [
+   "p",
+   "Czyli: nie wystarczy, że działka graniczy z budową. Musi istnieć przepis, który z powodu tej budowy ogranicza zabudowę działki sąsiada. Informację o obszarze oddziaływania obiektu musi zawierać projekt zagospodarowania działki (art. 34 ust. 3 pkt 1 lit. e). Obiekt trzeba też projektować z poszanowaniem „uzasadnionych interesów osób trzecich” w obszarze oddziaływania (art. 5 ust. 1 pkt 9)."
+  ],
+  [
+   "p",
+   "Takimi przepisami są przede wszystkim warunki techniczne. Od 1.12.2026 obowiązuje nowe rozporządzenie (Dz.U. 2026 poz. 1579). Do pozwoleń wydanych albo wniosków złożonych przed tą datą stosuje się jednak stare rozporządzenie w brzmieniu z 20.09.2026 (§ 394 nowego rozporządzenia). W starym rozporządzeniu:"
+  ],
+  [
+   "ol",
+   [
+    "**Odległość od granicy (§ 12 ust. 1).** 4 m dla ściany z oknami lub drzwiami, 3 m dla ściany bez okien i drzwi. Dopiero sytuowanie budynku bliżej, w przypadkach, które rozporządzenie wyjątkowo dopuszcza, z mocy przepisu obejmuje sąsiednią działkę obszarem oddziaływania (§ 12 ust. 5). Budynek dokładnie 4 m od granicy tego skutku sam nie wywołuje.",
+    "**Przesłanianie (§ 13 ust. 1 pkt 1).** W kącie 60° od osi okna pomieszczenia przesłanianego nie może być obiektu przesłaniającego w odległości mniejszej niż jego wysokość (dla obiektów do 35 m).",
+    "**Nasłonecznienie (§ 60).** Co najmniej jeden pokój mieszkalny w mieszkaniu ma mieć co najmniej 3 godziny słońca w dniach równonocy, w godzinach 7:00–17:00 (§ 60 ust. 1–2)."
+   ]
+  ],
+  [
+   "p",
+   "W nowym rozporządzeniu te same zagadnienia regulują § 11 (odległość: 3 m do ściany i 4 m do krawędzi okna lub drzwi), § 12 (przesłanianie) i § 56 (nasłonecznienie)."
+  ],
+  [
+   "p",
+   "Podstawę wznowienia daje art. 145 § 1 pkt 4 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„W sprawie zakończonej decyzją ostateczną wznawia się postępowanie, jeżeli: (…) 4) strona bez własnej winy nie brała udziału w postępowaniu”"
+  ],
+  [
+   "p",
+   "Termin wyznacza art. 148 § 1 i § 2 k.p.a. Podanie o wznowienie wnosi się w terminie jednego miesiąca, a przy pominięciu strony termin „biegnie od dnia, w którym strona dowiedziała się o decyzji”. Z tej przyczyny postępowanie wznawia się tylko na żądanie strony (art. 147)."
+  ],
+  [
+   "p",
+   "Granice czasowe są dwie. Po 5 latach od doręczenia lub ogłoszenia decyzji organ nie uchyli jej z tej przyczyny (art. 146 § 1). Nie uchyli jej także, jeżeli nowa decyzja odpowiadałaby w swej istocie dotychczasowej (art. 146 § 2). W obu sytuacjach organ ogranicza się do stwierdzenia, że decyzję wydano z naruszeniem prawa (art. 151 § 2)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 24.03.2026 r., [II OSK 1099/25](https://orzeczenia.nsa.gov.pl/doc/3979524C2B)** (prawomocny). Na faktach tego wyroku oparłem opis sprawy z części 1, ze zmienionymi szczegółami. Bliźniak stał 4,05 m od granicy i 8,12 m od domu sąsiada, którego nie zawiadomiono. WSA uchylił decyzje obu organów, NSA oddalił skargę kasacyjną inwestora. O terminie NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Bieg terminu określonego w art. 148 § 1 K.p.a. należy wiązać z momentem, w którym strona dowiedziała się o okoliczności stanowiącej podstawę wznowienia, w tym przypadku konkretnie o wydaniu decyzji z pominięciem jej udziału w postępowaniu.”"
+  ],
+  [
+   "p",
+   "Wojewoda nie mógł też sam od razu rozstrzygnąć istoty sprawy zamiast starosty. NSA nie przesądził jednak, że sąsiad jest stroną. To ma ocenić starosta."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 24.07.2024 r., [II OSK 1425/23](https://orzeczenia.nsa.gov.pl/doc/403764F128)** (prawomocny). W projekcie budynku mieszkalnego obok domu sąsiada było tylko jedno zdanie, że budynek nie spowoduje przesłaniania okien. Bez rysunków. Starosta i wojewoda odmówili uchylenia pozwolenia, WSA uchylił obie decyzje, NSA oddalił skargę kasacyjną inwestora:"
+  ],
+  [
+   "quote",
+   "„Brak sporządzenia stosownej analizy graficznej powoduje, że nie ma możliwości bezspornego przyjęcia, że inwestycja nie narusza ww. przepisów.”"
+  ],
+  [
+   "p",
+   "Ten sam wyrok wyznacza granicę ochrony: „Przepis § 13 rozporządzenia może mieć zastosowanie tylko bowiem do istniejącej zabudowy, nie zaś do hipotetycznej.” Chroni okna domu, który już stoi, a nie domu, który sąsiad dopiero planuje."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Sądy nie zawsze przyznają sąsiadom status strony. **NSA, wyrok z 14.07.2026 r., [II OSK 1960/25](https://orzeczenia.nsa.gov.pl/doc/B905E54BAE)** (prawomocny) dotyczył rozbudowy budynku usługowego. Sąsiadka powoływała się na zacienienie, brak miejsc parkingowych i hałas. W aktach były analizy nasłonecznienia z dni równonocy, które nie wykazały ograniczeń. NSA oddalił jej skargę kasacyjną:"
+  ],
+  [
+   "quote",
+   "„sam wzrost ruchu pojazdów, hałas, zapachy albo inne zwykłe uciążliwości związane z korzystaniem z budynków mieszkalnych nie przesądzają jeszcze o objęciu nieruchomości obszarem oddziaływania obiektu w rozumieniu art. 3 pkt 20 Pr. bud.”"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 4.02.2026 r., [II OSK 2037/23](https://orzeczenia.nsa.gov.pl/doc/7B0F7F809B)** (prawomocny) dotyczył wieży telekomunikacyjnej 3,1 m od granicy. Kilkunastu sąsiadów żądało wznowienia. Organy wznowiły postępowanie, ale odmówiły uchylenia pozwolenia, a sądy obu instancji to utrzymały:"
+  ],
+  [
+   "quote",
+   "„Samo legitymowanie się prawem własności nieruchomości graniczącej z terenem inwestycji nie jest wystarczające do przyjęcia, że jej właściciel powinien być stroną postępowania w przedmiocie udzielenia pozwolenia na budowę”."
+  ],
+  [
+   "p",
+   "Obie linie stosują to samo kryterium z art. 3 pkt 20. Różni je materiał w aktach. Sąsiedzi przegrywali, gdy powoływali się na zwykłe uciążliwości albo nie wskazali przepisu ograniczającego ich zabudowę. Wygrywali, gdy mieli dom z oknami blisko budowy, a w projekcie brakowało analizy przesłaniania albo była wadliwa."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal dzień, w którym dowiedziałeś się o decyzji.** Nie o postępowaniu, tylko o decyzji. Od tego dnia masz miesiąc na podanie o wznowienie (art. 148 § 2 k.p.a.). Zachowaj pismo ze starostwa, kopertę albo maila z decyzją.",
+    "**Złóż podanie o wznowienie postępowania.** Wnosisz je do organu, który wydał pozwolenie w pierwszej instancji (zwykle starosta albo prezydent miasta). Powołaj art. 145 § 1 pkt 4 k.p.a. i wskaż, że nie brałeś udziału w postępowaniu bez własnej winy.",
+    "**Wykaż, że Twoja działka jest w obszarze oddziaływania.** Wskaż konkretny przepis: przesłanianie okien, nasłonecznienie pomieszczeń, odległości. Podaj liczby: odległość nowego budynku od Twoich okien, jego wysokość, strona świata. Najmocniejszym dowodem jest analiza przesłaniania i nasłonecznienia z rysunkiem, przygotowana przez projektanta.",
+    "**Sprawdź projekt inwestora.** Poproś o wgląd w akta. Zobacz, co projekt zagospodarowania działki mówi o obszarze oddziaływania i czy jest w nim analiza graficzna, czy tylko jedno zdanie.",
+    "**Wnieś o wstrzymanie wykonania pozwolenia.** Organ wstrzymuje wykonanie decyzji, jeżeli okoliczności sprawy wskazują na prawdopodobieństwo jej uchylenia (art. 152 § 1 k.p.a.). Budowa za płotem trwa, więc ten wniosek składaj od razu.",
+    "**Od decyzji we wznowieniu odwołaj się, potem skarż do WSA.** Skargę do WSA można wnieść dopiero po wyczerpaniu środków zaskarżenia (art. 52 § 1 p.p.s.a.). Masz na nią 30 dni od doręczenia decyzji organu drugiej instancji (art. 53 § 1). Wpis od skargi na decyzję wydaną we wznowieniu wynosi 200 zł. Na odmowę wznowienia postępowania przysługuje zażalenie (art. 149 § 4 k.p.a.)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o tym, kiedy sąsiad w ogóle ma wpływ na cudzą budowę, piszę w tekście Czy sąsiad może zablokować Twoją budowę? Prawo inwestora a interesy osób trzecich. Jeżeli decyzję Ci doręczono, przeczytaj tekst Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej. O samych odległościach piszę w tekście Odległość od granicy działki: dom 3 czy 4 metry, ściana bez okien i zgoda sąsiada."
+  ],
+  [
+   "h2",
+   "6. Skarga do WSA na pozwolenie na budowę sąsiada: kiedy wprost"
+  ],
+  [
+   "p",
+   "Wielu sąsiadów chce od razu złożyć skargę na pozwolenie na budowę sąsiada do sądu. Co do zasady się nie da. Skargę może wnieść każdy, kto ma interes prawny (art. 50 § 1 p.p.s.a.), ale dopiero po wyczerpaniu środków zaskarżenia (art. 52 § 1). Pominięty sąsiad nie złożył odwołania, więc z przepisu wynika, że jego droga do WSA prowadzi przez wznowienie postępowania."
+  ],
+  [
+   "p",
+   "Inaczej jest, gdy decyzję Ci doręczono. Wtedy masz 14 dni na odwołanie (art. 129 § 2 k.p.a.), a od decyzji wojewody skargę do WSA w 30 dni. Wpis od skargi w sprawie z zakresu budownictwa wynosi 500 zł."
+  ],
+  [
+   "p",
+   "Jeżeli sprawę pozwolenia już rozpoznaje WSA, bo skargę wniósł ktoś inny, możesz zgłosić udział jako uczestnik. Art. 33 § 2 p.p.s.a. pozwala na to osobie, która nie brała udziału w postępowaniu administracyjnym, jeżeli wynik dotyczy jej interesu prawnego."
+  ],
+  [
+   "p",
+   "Pamiętaj o trzech ograniczeniach:"
+  ],
+  [
+   "ol",
+   [
+    "**Skarga nie wstrzymuje budowy.** Wniesienie skargi nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). Sąd może to zrobić na wniosek, jeżeli grozi znaczna szkoda albo trudne do odwrócenia skutki (art. 61 § 3).",
+    "**Wygrana w WSA to zwykle powrót sprawy do organu.** Sąd uchyla decyzje, a organ bada sprawę od nowa. Pozwolenie zostanie, jeżeli projekt spełnia przepisy o przesłanianiu i nasłonecznieniu.",
+    "**5 lat.** Po 5 latach od doręczenia lub ogłoszenia decyzji organ nie uchyli pozwolenia w trybie wznowienia (art. 146 § 1 k.p.a.). Nieważności pozwolenia na budowę też nie stwierdza się po 5 latach (art. 37b Prawa budowlanego)."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy właściciel działki granicznej zawsze jest stroną postępowania o pozwolenie na budowę?"
+  ],
+  [
+   "p",
+   "Nie. Stroną jest właściciel nieruchomości w obszarze oddziaływania obiektu (art. 28 ust. 2 Prawa budowlanego). Trzeba wskazać przepis, który z powodu tej budowy ogranicza zabudowę Twojej działki."
+  ],
+  [
+   "h3",
+   "Od kiedy liczy się miesiąc na wniosek o wznowienie?"
+  ],
+  [
+   "p",
+   "Od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 2 k.p.a.). Sama informacja, że postępowanie się toczy, nie uruchamia tego terminu."
+  ],
+  [
+   "h3",
+   "Czy hałas i większy ruch samochodów wystarczą, żebym był stroną?"
+  ],
+  [
+   "p",
+   "Nie. NSA w wyroku II OSK 1960/25 uznał, że zwykłe uciążliwości, takie jak ruch pojazdów, hałas czy zapachy, nie przesądzają o objęciu działki obszarem oddziaływania."
+  ],
+  [
+   "h3",
+   "Czy wznowienie postępowania zatrzyma budowę?"
+  ],
+  [
+   "p",
+   "Nie samo z siebie. Organ może wstrzymać wykonanie pozwolenia, jeżeli okoliczności wskazują na prawdopodobieństwo jego uchylenia (art. 152 § 1 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Sąsiad buduje dom na zgłoszenie. Czy to coś zmienia?"
+  ],
+  [
+   "p",
+   "Zmienia. Dom jednorodzinny wolno stojący można zbudować na zgłoszenie tylko wtedy, gdy obszar oddziaływania mieści się w całości na działce inwestora (art. 29 ust. 1 pkt 1 Prawa budowlanego). Jeżeli wychodzi na Twoją działkę, inwestor potrzebuje pozwolenia na budowę."
+  ]
+ ]
+},
+{
+ "slug": "uchwala-krajobrazowa-baner-skarga-do-wsa",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz uchwałę krajobrazową, zdjęcie nośnika z wymiarami oraz zgłoszenie albo pozwolenie, jeżeli je masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Uchwała krajobrazowa kazała zdjąć baner z budynku. Kiedy skarga do WSA ma sens",
+ "metaTitle": "Uchwała krajobrazowa i baner na budynku: skarga do WSA",
+ "metaDesc": "Uchwała krajobrazowa każe zdjąć baner w 12 miesięcy, a potem grozi kara za każdy dzień. Pokazuję, kiedy skarga do WSA ma szanse i od czego zacząć.",
+ "excerpt": "Skarga na uchwałę krajobrazową rzadko wygrywa ogólnym zarzutem nieproporcjonalności. Najczęściej wygrywa w części: przy nośniku postawionym legalnie przed uchwałą.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "uchwała krajobrazowa",
+  "skarga do WSA",
+  "baner reklamowy",
+  "szyld",
+  "kara pieniężna",
+  "art. 37a u.p.z.p."
+ ],
+ "cover": "/assets/blog-uchwala-krajobrazowa-baner-skarga-do-wsa.jpg",
+ "coverAlt": "Okładka wpisu: „Baner do zdjęcia – skarga do WSA?”, obok parter kamienicy z witryną i dużym banerem nad nią",
+ "related": [
+  "skarga-na-plan-miejscowy"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na skargę na uchwałę krajobrazową?",
+   "a": "Terminu nie ma. Skargę można wnieść w każdym czasie (art. 53 § 2a p.p.s.a.), także po latach."
+  },
+  {
+   "q": "Czy rada może zakazać mi szyldu nad własnym sklepem?",
+   "a": "Nie. Art. 37a ust. 3 u.p.z.p. pozwala zakazać tablic reklamowych, ale z wyłączeniem szyldów. Rada może ograniczyć ich wielkość, liczbę i sposób umieszczenia."
+  },
+  {
+   "q": "Mój baner wisi od lat i był zgłoszony. Czy muszę go zdjąć?",
+   "a": "Po wyroku TK P 20/19 uchwała nie może objąć obowiązkiem dostosowania nośników wzniesionych legalnie przed jej wejściem w życie, dopóki ustawa nie przewidzi odszkodowania. Jeżeli Twoja uchwała tego nie uwzględnia, sąd może stwierdzić jej nieważność w tej części."
+  },
+  {
+   "q": "Ile wynosi kara za baner niezgodny z uchwałą?",
+   "a": "Zależy od powierzchni i stawek opłaty reklamowej w gminie. Przy maksymalnych stawkach na 2026 r. baner 5 m² to 227,60 zł za każdy dzień, liczone od wszczęcia postępowania."
+  },
+  {
+   "q": "Ile kosztuje skarga do WSA na uchwałę krajobrazową?",
+   "a": "Wpis sądowy wynosi 300 zł. Do tego dochodzą koszty pełnomocnika, jeżeli go ustanowisz."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Nad witryną Twojego lokalu od lat wisi baner. Montaż zgłosiłeś, nikt nie protestował. Teraz rada miasta uchwala uchwałę krajobrazową i słyszysz: masz rok na zdjęcie albo zmniejszenie, potem kara za każdy dzień."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsze pytanie brzmi zwykle: czy da się to zaskarżyć. Da się, i to bez terminu. Ale skarga do WSA wygrywa rzadko tym, że uchwała jest „przesadna”. Wygrywa wtedy, gdy trafia w konkretne przepisy uchwały i w konkretną nieruchomość. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka lokalu usługowego na parterze kamienicy w śródmieściu średniego miasta prowadzi w nim pracownię krawiecką. Nad witryną od kilku lat wisi baner z nazwą pracowni, 5 m². Montaż zgłosiła w starostwie, organ nie wniósł sprzeciwu."
+  ],
+  [
+   "p",
+   "Rada miasta przyjmuje uchwałę krajobrazową. W strefie śródmiejskiej szyld na elewacji może mieć najwyżej 1,5 m², a tablice reklamowe są zakazane. Istniejące tablice i urządzenia reklamowe trzeba dostosować do uchwały w 12 miesięcy od jej wejścia w życie. Uchwała nie przewiduje żadnych wyjątków ani odszkodowania."
+  ],
+  [
+   "p",
+   "Na tej samej kamienicy wisi duży baner obcej marki. Ktoś powiesił go dwa lata temu, bez żadnego zgłoszenia."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Po roku właścicielka ma wybór: zdjąć baner, za który zapłaciła i który zgłosiła zgodnie z prawem, albo czekać na karę. Kara nie jest jednorazowa. Liczy się za każdy dzień, od wszczęcia postępowania do dnia usunięcia."
+  ],
+  [
+   "p",
+   "Rada broni uchwały jednym argumentem: chroni ład przestrzenny. To argument mocny. Sądy co do zasady przyznają gminie prawo do stref, gabarytów i zakazów. Dlatego skarga oparta na zdaniu „uchwała jest nieproporcjonalna” ma małe szanse."
+  ],
+  [
+   "p",
+   "Kiedy ktoś przychodzi do mnie z taką uchwałą, najpierw sprawdzam dwie daty: wejścia uchwały w życie i montażu nośnika. Potem szukam zgłoszenia albo pozwolenia na budowę. Dopiero na końcu patrzę na mapę stref i parametry szyldu dla tej konkretnej elewacji. Od tych dokumentów zależy, czy skarga do WSA ma sens i których przepisów uchwały ma dotyczyć."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Uchwałę krajobrazową rada gminy podejmuje na podstawie art. 37a ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (u.p.z.p.):"
+  ],
+  [
+   "quote",
+   "„Rada gminy może ustalić w formie uchwały zasady i warunki sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych oraz ogrodzeń, ich gabaryty, standardy jakościowe oraz rodzaje materiałów budowlanych, z jakich mogą być wykonane.”"
+  ],
+  [
+   "p",
+   "Uchwała jest aktem prawa miejscowego (art. 37a ust. 4), czyli wiąże każdego na terenie gminy. Może przewidywać różne regulacje dla różnych obszarów gminy (art. 37a ust. 6)."
+  ],
+  [
+   "p",
+   "Baner to w ustawie „tablica reklamowa”. Definicja w art. 2 pkt 16b u.p.z.p. wymienia go wprost: tablicą jest przedmiot o płaskiej powierzchni służącej ekspozycji reklamy, „w szczególności baner reklamowy”. Jeżeli baner informuje o działalności prowadzonej na tej nieruchomości, jest „szyldem” (art. 2 pkt 16d)."
+  ],
+  [
+   "p",
+   "To rozróżnienie ma znaczenie. Art. 37a ust. 3 pozwala radzie ustalić „zakaz sytuowania ogrodzeń oraz tablic reklamowych i urządzeń reklamowych, z wyłączeniem szyldów”. Szyldu rada nie może zakazać. Może określić tylko zasady i warunki jego sytuowania, gabaryty i liczbę (art. 37a ust. 2)."
+  ],
+  [
+   "p",
+   "Termin na dostosowanie wyznacza art. 37a ust. 9:"
+  ],
+  [
+   "quote",
+   "„Uchwała, o której mowa w ust. 1, określa warunki i termin dostosowania istniejących w dniu jej wejścia w życie obiektów małej architektury, ogrodzeń oraz tablic reklamowych i urządzeń reklamowych do zakazów, zasad i warunków w niej określonych, niekrótszy niż 12 miesięcy od dnia wejścia w życie uchwały.”"
+  ],
+  [
+   "p",
+   "Trybunał Konstytucyjny w wyroku z 12.12.2023 r., P 20/19 (Dz.U. 2023 poz. 2739) uznał ten przepis za niezgodny z Konstytucją w zakresie, w jakim nakazuje dostosowanie tablic i urządzeń reklamowych wzniesionych na podstawie zgody budowlanej do zakazów określonych w uchwale „bez zapewnienia ustawowych podstaw i trybu dochodzenia odszkodowania przez podmioty, które są zobowiązane do ich usunięcia”. Do dziś (stan na 24.12.2026) ustawodawca nie dodał przepisu o odszkodowaniu. Zgodą budowlaną jest pozwolenie na budowę albo zgłoszenie. Instalowanie tablic i urządzeń reklamowych wymaga co do zasady zgłoszenia (art. 29 ust. 3 pkt 3 lit. c Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "Kara pieniężna wynika z art. 37d u.p.z.p. Płaci ją podmiot, który umieścił tablicę niezgodną z uchwałą. Jeżeli nie da się go ustalić, karę wymierza się właścicielowi, użytkownikowi wieczystemu albo posiadaczowi samoistnemu nieruchomości lub budynku (art. 37d ust. 2). Karę wymierza wójt, burmistrz albo prezydent miasta, w drodze decyzji. Wysokość ustala art. 37d ust. 8: powierzchnia reklamy w m² razy 40-krotność stawki zmiennej opłaty reklamowej, plus 40-krotność stawki stałej, „za każdy dzień niezgodności”."
+  ],
+  [
+   "p",
+   "Przykład. Jeżeli rada nie uchwaliła własnych stawek, liczy się maksymalne stawki ustawowe (art. 37d ust. 9). Na 2026 r. to 3,89 zł (część stała) i 0,36 zł za m² (część zmienna). Baner 5 m² kosztuje wtedy 40 × 0,36 × 5 + 40 × 3,89 = 227,60 zł za każdy dzień. Na 2027 r. stawki maksymalne rosną do 4,00 zł i 0,37 zł."
+  ],
+  [
+   "p",
+   "Skargę na uchwałę daje art. 101 ust. 1 ustawy o samorządzie gminnym (u.s.g.):"
+  ],
+  [
+   "quote",
+   "„Każdy, czyj interes prawny lub uprawnienie zostały naruszone uchwałą lub zarządzeniem, podjętymi przez organ gminy w sprawie z zakresu administracji publicznej, może zaskarżyć uchwałę lub zarządzenie do sądu administracyjnego.”"
+  ],
+  [
+   "p",
+   "Terminu na skargę nie ma. Art. 53 § 2a p.p.s.a. pozwala wnieść ją „w każdym czasie”. Roczny limit z art. 94 ust. 1 u.s.g. nie dotyczy aktów prawa miejscowego."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 24.04.2024 r., [II OSK 1951/19](https://orzeczenia.nsa.gov.pl/doc/1654E8B237)** (prawomocny). Na faktach tego wyroku oparłem opis sprawy z części 1, z innymi szczegółami. Uchwałę krajobrazową Gdańska z 2018 r. zaskarżyli m.in. wspólnota mieszkaniowa, właściciele nieruchomości z nośnikami i firmy reklamowe. Uchwała dawała 24 miesiące na dostosowanie, bez wyjątków i bez odszkodowania. WSA w 2019 r. oddalił skargi. NSA uchylił te wyroki i stwierdził nieważność uchwały w części dotyczącej tablic i urządzeń reklamowych istniejących w dniu jej wejścia w życie i wzniesionych na podstawie zgody budowlanej. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Dalszym skutkiem wyroku Trybunału Konstytucyjnego jest to, że do czasu wprowadzenia regulacji ustawowej dotyczących podstaw i trybu dochodzenia odszkodowania za dostosowanie względnie usunięcie tablic reklamowych lub urządzeń reklamowych do zasad i warunków ich sytuowania, wzniesionych legalnie przed wejściem w życie Uchwały krajobrazowej, nie jest dopuszczalne objęciem jej zakresem tych tablic i urządzeń (…).”"
+  ],
+  [
+   "p",
+   "W pozostałym zakresie, czyli co do gabarytów, odległości i stref, NSA zarzuty odrzucił."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 18.03.2026 r., [II OSK 934/24](https://orzeczenia.nsa.gov.pl/doc/87C67B6589)** (prawomocny). Właściciel istniejących nośników zaskarżył uchwałę krajobrazową Poznania z 2023 r. WSA w Poznaniu stwierdził nieważność przepisów o terminach, sposobach i warunkach dostosowania istniejących tablic. W pozostałej części skargę oddalił. NSA oddalił skargę kasacyjną. O strefach napisał:"
+  ],
+  [
+   "quote",
+   "„Wprowadzenie różnych zasad w odniesieniu do obszarów objętych ochroną konserwatorską, charakteryzujących się szczególnymi walorami przyrodniczymi, czy też terenów o wysokim stopniu zurbanizowania, świadczy o uwzględnieniu przez lokalnego prawodawcę konstytucyjnej zasady proporcjonalności (…)”"
+  ],
+  [
+   "p",
+   "To linia „za gminą”: różne strefy i ochrona krajobrazu to ważny interes publiczny."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 2.06.2026 r., [II OSK 64/26](https://orzeczenia.nsa.gov.pl/doc/94109CDCEC)** (prawomocny). Spółka prowadząca restauracje zaskarżyła limity liczby i wielkości szyldów, wskazując swoje konkretne lokalizacje. WSA w Gdańsku oddalił skargę, ogólnie aprobując władztwo gminy. NSA uchylił wyrok i przekazał sprawę do ponownego rozpoznania. O tym, kto może skarżyć:"
+  ],
+  [
+   "quote",
+   "„Przepis ten nie kreuje skargi powszechnej (actio popularis). Wykazanie naruszenia własnego, zindywidualizowanego interesu prawnego stanowi bezwzględny warunek dopuszczalności skargi.”"
+  ],
+  [
+   "p",
+   "NSA wytknął sądowi I instancji, że nie zbadał ingerencji na konkretnych nieruchomościach skarżącej. Nie przesądził jeszcze, czy limity są nieproporcjonalne. Tę ocenę zostawił WSA."
+  ],
+  [
+   "p",
+   "**NSA, postanowienie z 12.10.2026 r., [II OSK 3139/24](https://orzeczenia.nsa.gov.pl/doc/57E9D8DD0C)** (sprawa w toku). Chodziło o logo 53,78 m² na pawilonie oddanym w 2022 r., czyli już po uchwale. Kara za ok. miesiąc wyniosła 13 838,77 zł. NSA zwrócił się do Trybunału Sprawiedliwości UE z pytaniem, czy taki mechanizm kary jest zgodny z prawem Unii, i zawiesił postępowanie. NSA opisał go tak:"
+  ],
+  [
+   "quote",
+   "„Zastosowany w polskim prawie model odpowiedzialności charakteryzuje się bezwzględnym automatyzmem matematycznym, brakiem możliwości miarkowania kary oraz naliczaniem sankcji w trybie dziennym (per diem) (…).”"
+  ],
+  [
+   "p",
+   "Kolejne sprawy o kary NSA zawiesza do czasu odpowiedzi TSUE, np. postanowieniem z 10.11.2026 r., [II OSK 1636/24](https://orzeczenia.nsa.gov.pl/doc/BE8DD5B027). Wyniku nie da się dziś przewidzieć. W tej samej sprawie NSA wprost wskazał, że obiekt z 2022 r. nie korzysta z ochrony wynikającej z wyroku TK."
+  ],
+  [
+   "p",
+   "**Jak kończy się sprawa z części 1.** Sąd stwierdza nieważność uchwały w części dotyczącej tablic i urządzeń istniejących w dniu jej wejścia w życie i postawionych na podstawie zgody budowlanej. W pozostałej części, czyli co do stref, gabarytów szyldów na przyszłość i zakazu tablic reklamowych, skarga zostaje oddalona. Baner pracowni może zostać, dopóki ustawodawca nie wprowadzi odszkodowań. Każdy nowy albo wymieniony szyld musi już spełniać uchwałę. Baner obcej marki takiej ochrony nie ma, bo nikt go nie zgłosił. Po upływie 12 miesięcy grozi za niego kara za każdy dzień."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal daty.** Sprawdź, kiedy uchwała weszła w życie i ile daje na dostosowanie. Ustawa wymaga co najmniej 12 miesięcy. Potem ustal, kiedy zamontowano nośnik.",
+    "**Znajdź zgodę budowlaną.** Szukasz zgłoszenia z brakiem sprzeciwu albo pozwolenia na budowę. Jeżeli nośnik postawiono legalnie przed uchwałą, masz najmocniejszy zarzut. Jeżeli nie ma żadnej zgody albo nośnik powstał po uchwale, ten zarzut odpada.",
+    "**Określ, czym jest Twój nośnik.** Szyld (informuje o działalności na tej nieruchomości) czy tablica reklamowa (reklamuje kogoś innego). Szyldu rada nie może zakazać, może go tylko ograniczyć.",
+    "**Sprawdź strefę i parametry.** Mapa stref z uchwały, dopuszczalna powierzchnia i liczba szyldów dla Twojej elewacji. Zmierz nośnik i zrób zdjęcia z datą.",
+    "**Złóż skargę do WSA.** Wnosisz ją za pośrednictwem rady gminy, która przekazuje ją do sądu w 30 dni (art. 54 § 1–2 p.p.s.a.). Wpis wynosi 300 zł. Nie musisz wcześniej wzywać rady do usunięcia naruszenia prawa. W skardze wykaż własny interes prawny: tytuł do lokalu, zgłoszenie, zdjęcia i wymiary nośnika. Zaskarż konkretne przepisy uchwały, a nie całą uchwałę ogólnymi hasłami.",
+    "**Nie czekaj na wyrok z założeniem, że skarga wstrzymuje obowiązek.** Uchwała obowiązuje, dopóki sąd nie stwierdzi jej nieważności. Plan działania musi uwzględniać termin z uchwały.",
+    "**Jeżeli urząd wszczął postępowanie o karę,** pamiętaj, że kara biegnie od dnia wszczęcia do dnia dostosowania albo usunięcia (art. 37d ust. 4). Decyzja o karze jest natychmiast wykonalna w części o obowiązku dostosowania albo usunięcia (art. 37d ust. 6)."
+   ]
+  ],
+  [
+   "p",
+   "Procedurę skargi do WSA na uchwałę rady opisuję szerzej w tekście Skarga na plan miejscowy: uwagi do projektu, skarga do WSA i kiedy sąd stwierdzi nieważność. O skardze na inny akt planowania piszę w tekście Skarga na plan ogólny gminy: kto może ją złożyć, w jakim terminie i kiedy lepiej pisać do wojewody."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i granice skargi"
+  ],
+  [
+   "ol",
+   [
+    "**Ogólne zarzuty przegrywają.** W powołanych sprawach sądy oddalały zarzuty przeciw strefom, gabarytom i odległościom jako takim. Skarga ma szanse, gdy pokazuje, jak konkretny przepis uderza w Twoją nieruchomość.",
+    "**Wygrana jest zwykle częściowa.** Sąd stwierdza nieważność uchwały „w całości lub w części” (art. 147 § 1 p.p.s.a.). Najczęściej w części, a reszta uchwały nadal obowiązuje.",
+    "**Najemca lokalu.** Jeżeli nie jesteś właścicielem, a najemcą, Twoje prawo do skargi z art. 101 u.s.g. jest sporne. To trzeba ocenić osobno.",
+    "**Opłata reklamowa.** Gmina pobiera ją tylko tam, gdzie obowiązuje uchwała krajobrazowa (art. 17a ust. 2 u.p.o.l.). Szyld zgodny z uchwałą jest z niej zwolniony (art. 17a ust. 5 pkt 2).",
+    "**Projekt uchwały.** Uchwała krajobrazowa jest aktem planowania przestrzennego (art. 2 pkt 22 u.p.z.p.). Od 1.10.2026 projekt takiej uchwały udostępnia się w Rejestrze Urbanistycznym. Sprawdzaj go, zanim uchwała zapadnie."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę na uchwałę krajobrazową?"
+  ],
+  [
+   "p",
+   "Terminu nie ma. Skargę można wnieść w każdym czasie (art. 53 § 2a p.p.s.a.), także po latach."
+  ],
+  [
+   "h3",
+   "Czy rada może zakazać mi szyldu nad własnym sklepem?"
+  ],
+  [
+   "p",
+   "Nie. Art. 37a ust. 3 u.p.z.p. pozwala zakazać tablic reklamowych, ale z wyłączeniem szyldów. Rada może ograniczyć ich wielkość, liczbę i sposób umieszczenia."
+  ],
+  [
+   "h3",
+   "Mój baner wisi od lat i był zgłoszony. Czy muszę go zdjąć?"
+  ],
+  [
+   "p",
+   "Po wyroku TK P 20/19 uchwała nie może objąć obowiązkiem dostosowania nośników wzniesionych legalnie przed jej wejściem w życie, dopóki ustawa nie przewidzi odszkodowania. Jeżeli Twoja uchwała tego nie uwzględnia, sąd może stwierdzić jej nieważność w tej części."
+  ],
+  [
+   "h3",
+   "Ile wynosi kara za baner niezgodny z uchwałą?"
+  ],
+  [
+   "p",
+   "Zależy od powierzchni i stawek opłaty reklamowej w gminie. Przy maksymalnych stawkach na 2026 r. baner 5 m² to 227,60 zł za każdy dzień, liczone od wszczęcia postępowania."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga do WSA na uchwałę krajobrazową?"
+  ],
+  [
+   "p",
+   "Wpis sądowy wynosi 300 zł. Do tego dochodzą koszty pełnomocnika, jeżeli go ustanowisz."
+  ]
+ ]
+},
+{
+ "slug": "skarga-na-uchwale-o-przystapieniu-do-sporzadzenia-planu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz uchwałę o przystąpieniu z załącznikiem graficznym oraz postanowienie o zawieszeniu warunków zabudowy, jeżeli je dostałeś, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na uchwałę o przystąpieniu do sporządzenia planu. Czy sąd ją w ogóle rozpatrzy?",
+ "metaTitle": "Skarga na uchwałę o przystąpieniu do planu – czy ma sens?",
+ "metaDesc": "Gmina przystąpiła do planu, który może zablokować inwestycję? Wyjaśniam, dlaczego sąd odrzuca skargę na taką uchwałę i co zrobić zamiast niej.",
+ "excerpt": "Rada gminy przystąpiła do planu miejscowego dla Twojej działki, a wójt zawiesił warunki zabudowy. Pokazuję, jak sądy traktują skargę na uchwałę intencyjną i jakie kroki działają od razu.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "uchwała o przystąpieniu do planu",
+  "plan miejscowy",
+  "skarga do WSA",
+  "interes prawny",
+  "zawieszenie warunków zabudowy"
+ ],
+ "cover": "/assets/blog-skarga-na-uchwale-o-przystapieniu-do-sporzadzenia-planu.jpg",
+ "coverAlt": "Okładka wpisu: „Skarga na start planu – czy to możliwe?”, obok niezabudowana działka na obrzeżach miasteczka z drogą dojazdową",
+ "related": [
+  "skarga-na-plan-miejscowy",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę zaskarżyć uchwałę o przystąpieniu do sporządzenia planu?",
+   "a": "Formalnie tak, w każdym czasie. Sądy jednak konsekwentnie odrzucają takie skargi, bo uchwała intencyjna nie narusza interesu prawnego właściciela (NSA, II OSK 114/26)."
+  },
+  {
+   "q": "Czy to, że moja działka jest w granicach planu, coś zmienia?",
+   "a": "Nie. Sądy odrzucały skargi także wtedy, gdy gmina przyznawała, że działka skarżącego leży w obszarze uchwały (WSA w Opolu, I SA/Op 932/25; WSA w Szczecinie, II SA/Sz 308/25)."
+  },
+  {
+   "q": "Wójt zawiesił moje warunki zabudowy. Czy to daje mi prawo do skargi na uchwałę?",
+   "a": "Nie. Według NSA zawieszenie wynika z ustawy, a nie z uchwały, i dotyka tylko sytuacji procesowej. Na samo zawieszenie przysługuje zażalenie w 7 dni od doręczenia postanowienia."
+  },
+  {
+   "q": "Ile kosztuje skarga i czy odzyskam wpis?",
+   "a": "Wpis wynosi 300 zł. Gdy sąd skargę odrzuci, z urzędu zwraca cały wpis."
+  },
+  {
+   "q": "Kto może skutecznie podważyć wadliwą uchwałę o przystąpieniu?",
+   "a": "Wojewoda w ramach nadzoru, w 30 dni od doręczenia mu uchwały, a później przez skargę do sądu. Właściciel może mu przekazać informację o wadach uchwały."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz działkę i plan inwestycji. Złożyłeś wniosek o warunki zabudowy. Nagle rada gminy podejmuje uchwałę o przystąpieniu do sporządzenia planu miejscowego dla Twojego terenu, a na sesji radni mówią, że ma tu zostać zieleń. Chcesz zatrzymać plan, zanim powstanie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Skarga na uchwałę o przystąpieniu do sporządzenia planu wydaje się najszybszą drogą. W praktyce sąd prawie zawsze ją odrzuca, nawet nie czytając zarzutów. Pokażę na przykładzie, dlaczego tak jest i co działa w tym samym czasie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel 1,2 ha gruntu na obrzeżach miejscowości chce postawić halę magazynową z częścią biurową. W gminie obowiązuje już plan ogólny. Właściciel składa wniosek o warunki zabudowy."
+  ],
+  [
+   "p",
+   "Dwa miesiące później rada gminy podejmuje uchwałę o przystąpieniu do sporządzenia planu miejscowego dla kilku obrębów, w tym dla jego działki. Wójt zawiesza postępowanie o warunki zabudowy."
+  ],
+  [
+   "p",
+   "Inwestor chce „zatrzymać plan na starcie”. Wnosi skargę do wojewódzkiego sądu administracyjnego na uchwałę o przystąpieniu. Pisze, że uchwała blokuje mu warunki zabudowy, że gmina nie wykonała analiz zasadności przystąpienia do planu i że jeden z radnych miał interes w innym rozstrzygnięciu. Płaci 300 zł wpisu."
+  ],
+  [
+   "p",
+   "WSA na posiedzeniu niejawnym odrzuca skargę. Uznaje, że uchwała nie narusza interesu prawnego właściciela, choć jego działka leży w obszarze przyszłego planu. Zarzutów co do analiz i radnego nie bada. Zwraca 300 zł wpisu."
+  ],
+  [
+   "p",
+   "Inwestor wnosi skargę kasacyjną do Naczelnego Sądu Administracyjnego. NSA ją oddala. Zawieszenie warunków zabudowy wynika z ustawy, nie z uchwały, i dotyka tylko sytuacji procesowej."
+  ],
+  [
+   "p",
+   "W tym czasie minęły dwa inne terminy. Siedem dni na zażalenie na postanowienie o zawieszeniu. I co najmniej 21 dni na złożenie wniosku do projektu planu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor zaatakował dokument, który w świetle orzecznictwa nie zmienia jego praw. Uchwała o przystąpieniu do sporządzenia planu (sądy nazywają ją uchwałą intencyjną) to decyzja rady, że gmina zaczyna prace nad planem. Nie przesądza, co plan będzie zawierał."
+  ],
+  [
+   "p",
+   "Skargę mieszkańca na uchwałę gminy sąd rozpatruje tylko wtedy, gdy uchwała narusza jego interes prawny. Gdy go nie narusza, sąd skargę odrzuca. Nie dochodzi do oceny, czy gmina popełniła błąd."
+  ],
+  [
+   "p",
+   "Kiedy ktoś przychodzi z taką uchwałą, najpierw sprawdzam nie ją, tylko to, co dzieje się obok: czy jest postanowienie o zawieszeniu warunków zabudowy, kiedy je doręczono i kiedy wójt ogłosił przystąpienie do planu. Tam są terminy, które jeszcze biegną."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Czym jest uchwała o przystąpieniu.** Art. 14 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.):"
+  ],
+  [
+   "quote",
+   "W celu ustalenia przeznaczenia terenów, w tym dla inwestycji celu publicznego, oraz określenia sposobów ich zagospodarowania i zabudowy rada gminy podejmuje uchwałę o przystąpieniu do sporządzenia miejscowego planu zagospodarowania przestrzennego, zwanego dalej „planem miejscowym”, z zastrzeżeniem ust. 6."
+  ],
+  [
+   "p",
+   "Integralną częścią uchwały jest załącznik graficzny z granicami obszaru planu (art. 14 ust. 2). Przed podjęciem uchwały wójt wykonuje analizy dotyczące zasadności przystąpienia do sporządzenia planu (art. 14 ust. 5). Aktem prawa miejscowego jest plan miejscowy (art. 14 ust. 8). Uchwała o przystąpieniu nim nie jest."
+  ],
+  [
+   "p",
+   "**Kto może złożyć skargę.** Art. 101 ust. 1 ustawy o samorządzie gminnym (dalej: u.s.g.):"
+  ],
+  [
+   "quote",
+   "Każdy, czyj interes prawny lub uprawnienie zostały naruszone uchwałą lub zarządzeniem, podjętymi przez organ gminy w sprawie z zakresu administracji publicznej, może zaskarżyć uchwałę lub zarządzenie do sądu administracyjnego."
+  ],
+  [
+   "p",
+   "**Co, jeśli interes nie jest naruszony.** Art. 58 § 1 pkt 5a ustawy – Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.):"
+  ],
+  [
+   "quote",
+   "Sąd odrzuca skargę: (…) 5a) jeżeli interes prawny lub uprawnienie wnoszącego skargę na uchwałę lub akt, o którym mowa w art. 3 § 2 pkt 5 i 6, nie zostały naruszone stosownie do wymagań przepisu szczególnego;"
+  ],
+  [
+   "p",
+   "**Termin.** Skargę na taką uchwałę można wnieść w każdym czasie (art. 53 § 2a p.p.s.a.). Ale nieważność uchwały, która nie jest aktem prawa miejscowego, sąd stwierdzi tylko w ciągu roku od jej podjęcia (art. 94 ust. 1 w związku z art. 101 ust. 4 u.s.g.). Później może orzec jedynie, że uchwała jest niezgodna z prawem (art. 94 ust. 2 u.s.g.)."
+  ],
+  [
+   "p",
+   "**Skąd bierze się zawieszenie warunków zabudowy.** Art. 62 ust. 1 u.p.z.p.:"
+  ],
+  [
+   "quote",
+   "Postępowanie administracyjne w sprawie ustalenia warunków zabudowy można zawiesić na czas niedłuższy niż 18 miesięcy od dnia złożenia wniosku o ustalenie warunków zabudowy. Wójt, burmistrz albo prezydent miasta podejmuje postępowanie i wydaje decyzję w sprawie ustalenia warunków zabudowy, jeżeli: 1) w ciągu dwóch miesięcy od dnia zawieszenia postępowania rada gminy nie podjęła uchwały o przystąpieniu do sporządzania planu miejscowego albo 2) w okresie zawieszenia postępowania nie uchwalono miejscowego planu lub jego zmiany."
+  ],
+  [
+   "p",
+   "Od 1.07.2026 r. zawieszenie można przedłużyć najwyżej o 6 miesięcy, jeżeli w okresie zawieszenia rozpoczęto konsultacje społeczne projektu planu (art. 62 ust. 3 u.p.z.p.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Linii przeciwnej w orzecznictwie sądów administracyjnych z lat 2020–2026 nie znalazłem."
+  ],
+  [
+   "p",
+   "**NSA: zawieszenie warunków zabudowy nie daje prawa do skargi.** Naczelny Sąd Administracyjny w postanowieniu z 26.03.2026 r., II OSK 114/26, oddalił skargę kasacyjną od postanowienia WSA w Gdańsku o odrzuceniu skargi na uchwałę o przystąpieniu do planu. Skarżący twierdził, że uchwała ma skutki zewnętrzne, bo pozwala zawiesić postępowanie o warunki zabudowy. NSA odpowiedział, że organ zawiesza postępowanie na podstawie ustawy, a nie uchwały:"
+  ],
+  [
+   "quote",
+   "Nawet takie zawieszenie nie narusza zatem interesu prawnego skarżącego, gdyż nie wpływa to na jego sytuację materialnoprawną, lecz wyłącznie na sytuację procesową (…)."
+  ],
+  [
+   "p",
+   "Odniósł się też do obaw o treść przyszłego planu:"
+  ],
+  [
+   "quote",
+   "Stąd nawet subiektywne przewidywania skarżącego kasacyjnie co do ustaleń projektowanego planu miejscowego nie mogą być uznane za źródło jego legitymacji skargowej do zaskarżenia uchwały w sprawie przystąpienia do sporządzenia planu miejscowego."
+  ],
+  [
+   "p",
+   "NSA odmówił przedstawienia sprawy składowi 7 sędziów. Wskazał, że w tej kwestii istnieje jednolita linia orzecznicza."
+  ],
+  [
+   "p",
+   "**WSA w Opolu: działka w obszarze planu to za mało.** W postanowieniu z 30.03.2026 r., I SA/Op 932/25, sąd odrzucił skargę mieszkańca na uchwałę o przystąpieniu do planu pod elektrownie wiatrowe. Skarżący pisał, że ustalenia są już przesądzone, a wiatraki będą oddziaływać na jego własność. Gmina nie kwestionowała, że jego działka leży w obszarze. Sąd:"
+  ],
+  [
+   "quote",
+   "Oceny tej nie zmienia to, że wśród terenów objętych zaskarżoną uchwałą znajduje się nieruchomość skarżącego, czego Gmina Kluczbork nie kwestionuje."
+  ],
+  [
+   "p",
+   "Sąd wskazał też, kiedy przyjdzie właściwy moment:"
+  ],
+  [
+   "quote",
+   "Wówczas też właściciele nieruchomości, których dotyczą postanowienia planu miejscowego, będą mogli kwestionować jego ustalenia oraz zasady zagospodarowania terenu, co do którego przysługuje im prawo własności."
+  ],
+  [
+   "p",
+   "**WSA w Szczecinie: uchwała wyraża tylko wolę rady.** W postanowieniu z 25.06.2025 r., II SA/Sz 308/25, sąd odrzucił skargę współwłaścicielki działki położonej w obszarze przyszłego planu i zwrócił jej 300 zł wpisu:"
+  ],
+  [
+   "quote",
+   "Konsekwencją powyższego stanowiska jest uznanie, że zaskarżona uchwała nie narusza interesu prawnego Skarżącej, ponieważ uchwała intencyjna, co do zasady nie wywołuje skutków prawnych dla osób trzecich. Jedynym skutkiem uchwały w sprawie przystąpienia do sporządzenia miejscowego planu zagospodarowania przestrzennego jest wyrażenie woli organu stanowiącego gminy."
+  ],
+  [
+   "p",
+   "**WSA w Gdańsku: interes musi być realny, nie przyszły.** W postanowieniu z 11.06.2026 r., II SA/Gd 455/26, sąd z urzędu zbadał dopuszczalność skargi mieszkańca i ją odrzucił:"
+  ],
+  [
+   "quote",
+   "Naruszenie interesu prawnego powinno mieć charakter bezpośredni i realny, a nie przyszły i niepewny, oparty na przewidywaniach i przypuszczeniach (por. wyrok NSA z 14 marca 2002 r. sygn. akt II SA 2503/01)."
+  ],
+  [
+   "p",
+   "We wszystkich tych sprawach wynik był ten sam: odrzucenie skargi postanowieniem, bez oceny zarzutów. Tak samo kończy się sprawa z kazusu."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "Uchwały o przystąpieniu właściciel skutecznie nie zaskarży. Może jednak działać od razu na kilku innych polach."
+  ],
+  [
+   "ol",
+   [
+    "**Zażalenie na zawieszenie warunków zabudowy w 7 dni.** Na postanowienie o zawieszeniu postępowania służy zażalenie (art. 101 § 3 k.p.a.). Wnosisz je w 7 dni od doręczenia (art. 141 § 2 k.p.a.). Zawieszenie z art. 62 ust. 1 u.p.z.p. jest fakultatywne („można zawiesić”), więc wójt musi je uzasadnić.",
+    "**Pilnowanie limitu zawieszenia.** Zawieszenie trwa najwyżej 18 miesięcy od złożenia wniosku o warunki zabudowy, z możliwym przedłużeniem o 6 miesięcy. Jeżeli w 2 miesiące od zawieszenia rada nie podjęła uchwały albo w okresie zawieszenia nie uchwalono planu, wójt podejmuje postępowanie i wydaje decyzję (art. 62 ust. 1 u.p.z.p.). Zapisz te daty w kalendarzu.",
+    "**Wniosek do projektu planu.** Po podjęciu uchwały wójt ogłasza termin składania wniosków do projektu planu, nie krótszy niż 21 dni od ogłoszenia (art. 17 pkt 1 u.p.z.p.). Złóż wniosek z konkretną propozycją przeznaczenia działki i mapą.",
+    "**Sygnał do wojewody w 30 dni.** Wójt przedkłada uchwałę wojewodzie w 7 dni od jej podjęcia (art. 90 ust. 1 u.s.g.). Wojewoda orzeka o nieważności w 30 dni od doręczenia (art. 91 ust. 1 u.s.g.), bez wykazywania interesu prawnego. Później może zaskarżyć uchwałę do sądu (art. 93 ust. 1 u.s.g.). Taki sygnał ma sens, gdy uchwała zawiera treści, których mieć nie powinna. Przykład: Wojewoda Mazowiecki rozstrzygnięciem nadzorczym z 10.06.2026 r. (WP-I.4131.141.2026) stwierdził nieważność paragrafu uchwały o przystąpieniu do zmiany planu, który przewidywał uchylenie planu dla konkretnej działki.",
+    "**Uwagi w konsultacjach projektu.** Gdy gmina ogłosi konsultacje społeczne projektu planu, złóż uwagi do projektu z uzasadnieniem dla swojej działki.",
+    "**Skarga dopiero na uchwalony plan.** Gdy plan zostanie uchwalony, możesz zaskarżyć go z art. 101 ust. 1 u.s.g. Wtedy sąd zbada także zarzuty co do trybu, który zaczyna się od uchwały o przystąpieniu. Piszę o tym w tekście Skarga na plan miejscowy: uwagi do projektu, skarga do WSA i kiedy sąd stwierdzi nieważność.",
+    "**Jeżeli masz już warunki zabudowy – wniosek o pozwolenie na budowę.** Po uchwaleniu planu o innych ustaleniach organ stwierdza wygaśnięcie warunków zabudowy (art. 65 ust. 1 pkt 2 u.p.z.p.). Nie robi tego, jeżeli wydano już ostateczną decyzję o pozwoleniu na budowę albo upłynął termin na sprzeciw wobec zgłoszenia budowy (art. 65 ust. 2 u.p.z.p.)."
+   ]
+  ],
+  [
+   "p",
+   "Gdy plan zmniejszy wartość działki albo uniemożliwi dotychczasowe korzystanie z niej, roszczenia o odszkodowanie lub wykup powstają dopiero po jego uchwaleniu (art. 36 ust. 1 u.p.z.p.). Opisuję je w tekście Odszkodowanie za plan miejscowy: kiedy gmina zapłaci za spadek wartości działki lub ją wykupi."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i zmiany od 2026 r."
+  ],
+  [
+   "p",
+   "**Skarga nie jest zakazana, tylko nieskuteczna.** Wnieść ją może każdy i w każdym czasie. Sąd ją jednak odrzuci bez badania zarzutów, a Ty stracisz czas, który mógł pójść na zażalenie i wniosek do projektu planu."
+  ],
+  [
+   "p",
+   "**Koszt jest niewielki, ale czas nie.** Wpis od skargi na uchwałę, która nie jest aktem prawa miejscowego, wynosi 300 zł (§ 2 ust. 1 pkt 4 rozporządzenia w sprawie wpisu). Przy odrzuceniu sąd z urzędu zwraca cały wpis (art. 232 § 1 pkt 1 p.p.s.a.). Na skargę kasacyjną masz 30 dni od doręczenia odpisu postanowienia z uzasadnieniem (art. 177 § 1 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "**Odrzucenie nie zamyka drogi do skargi na plan.** Art. 101 ust. 2 u.s.g. wyłącza ponowną skargę tylko wtedy, gdy sąd skargę oddalił. Odrzucenie to inna sytuacja."
+  ],
+  [
+   "p",
+   "**Bez planu ogólnego plan miejscowy nie powstanie.** Studium utraciło moc najpóźniej 31.08.2026 r. Od utraty mocy studium plan miejscowy można uchwalić tylko wtedy, gdy w gminie wszedł w życie plan ogólny, poza wyjątkami z art. 67 ust. 4 ustawy z 7.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym. Warunki zabudowy na wniosek złożony od 1.09.2026 r. też wydaje się tylko w gminie z planem ogólnym (art. 59 ust. 3 tej ustawy). Jeżeli Twoja gmina nie ma planu ogólnego, realnym zagrożeniem jest raczej plan ogólny niż sama uchwała o przystąpieniu do planu miejscowego. Jak czytać plan miejscowy, gdy już powstanie, opisuję w tekście Miejscowy plan zagospodarowania przestrzennego: jak go sprawdzić, co oznaczają symbole i jak go zmienić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę zaskarżyć uchwałę o przystąpieniu do sporządzenia planu?"
+  ],
+  [
+   "p",
+   "Formalnie tak, w każdym czasie. Sądy jednak konsekwentnie odrzucają takie skargi, bo uchwała intencyjna nie narusza interesu prawnego właściciela (NSA, II OSK 114/26)."
+  ],
+  [
+   "h3",
+   "Czy to, że moja działka jest w granicach planu, coś zmienia?"
+  ],
+  [
+   "p",
+   "Nie. Sądy odrzucały skargi także wtedy, gdy gmina przyznawała, że działka skarżącego leży w obszarze uchwały (WSA w Opolu, I SA/Op 932/25; WSA w Szczecinie, II SA/Sz 308/25)."
+  ],
+  [
+   "h3",
+   "Wójt zawiesił moje warunki zabudowy. Czy to daje mi prawo do skargi na uchwałę?"
+  ],
+  [
+   "p",
+   "Nie. Według NSA zawieszenie wynika z ustawy, a nie z uchwały, i dotyka tylko sytuacji procesowej. Na samo zawieszenie przysługuje zażalenie w 7 dni od doręczenia postanowienia."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga i czy odzyskam wpis?"
+  ],
+  [
+   "p",
+   "Wpis wynosi 300 zł. Gdy sąd skargę odrzuci, z urzędu zwraca cały wpis."
+  ],
+  [
+   "h3",
+   "Kto może skutecznie podważyć wadliwą uchwałę o przystąpieniu?"
+  ],
+  [
+   "p",
+   "Wojewoda w ramach nadzoru, w 30 dni od doręczenia mu uchwały, a później przez skargę do sądu. Właściciel może mu przekazać informację o wadach uchwały."
+  ]
+ ]
+},
+{
+ "slug": "koszty-postepowania-przed-wsa",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję wójta, decyzję kolegium z datą doręczenia, a jeżeli sprawa jest już w sądzie, także wyrok, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Koszty postępowania przed WSA. Kto płaci, gdy wygrasz, a kto, gdy przegrasz",
+ "metaTitle": "Koszty postępowania przed WSA: kto płaci i ile wraca",
+ "metaDesc": "Wygrałeś w WSA sprawę o WZ? Organ zwróci wpis, 17 zł i co do zasady 480 zł na adwokata. Pokazuję, kiedy sąd przyzna więcej i ile ryzykujesz w NSA.",
+ "excerpt": "Wygrana w WSA nie oznacza zwrotu całego honorarium. Zasadą jest stawka minimalna 480 zł. Po przegranej w WSA nie płacisz kosztów organu, ale w NSA już tak.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "koszty postępowania",
+  "WSA",
+  "p.p.s.a.",
+  "skarga do WSA",
+  "warunki zabudowy",
+  "wynagrodzenie pełnomocnika"
+ ],
+ "cover": "/assets/blog-koszty-postepowania-przed-wsa.jpg",
+ "coverAlt": "Okładka wpisu: „Koszty w WSA – kto płaci?”, obok wiejska ulica z pustymi działkami i nowym domem po drugiej stronie",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy po wygranej w WSA odzyskam całe wynagrodzenie adwokata?",
+   "a": "Co do zasady nie. Sąd zwraca wynagrodzenie do wysokości stawek z rozporządzenia, w sprawie warunków zabudowy zwykle 480 zł. Różnica między tą kwotą a umówionym honorarium zostaje po Twojej stronie."
+  },
+  {
+   "q": "Czy po przegranej w WSA zapłacę koszty gminy albo kolegium?",
+   "a": "Nie. W pierwszej instancji zwrot kosztów przysługuje tylko skarżącemu od organu (art. 200 p.p.s.a.). Po przegranej każdy ponosi swoje koszty (art. 199)."
+  },
+  {
+   "q": "Czy sąd może przyznać więcej niż 480 zł na pełnomocnika?",
+   "a": "Tak, do sześciokrotności stawki minimalnej, czyli 2880 zł. Musi to jednak uzasadniać nakład pracy, wartość lub zawiłość sprawy. Przy skardze i dwóch krótkich pismach NSA odmówił podwyżki."
+  },
+  {
+   "q": "Co, jeżeli zapomnę wnieść o zwrot kosztów?",
+   "a": "Jeżeli wniosek nie padnie przed zamknięciem rozprawy, tracisz prawo do zwrotu (art. 210 § 1 p.p.s.a.). Wyjątek: działasz bez profesjonalnego pełnomocnika, a sąd orzeka na posiedzeniu niejawnym. Wtedy sąd orzeka o kosztach z urzędu."
+  },
+  {
+   "q": "Ile wraca, gdy wygram bez adwokata?",
+   "a": "Koszty sądowe, czyli przede wszystkim wpis, a także koszty przejazdu do sądu i utracony zarobek z powodu stawiennictwa (art. 205 § 1 p.p.s.a.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wójt odmówił Ci warunków zabudowy, kolegium utrzymało odmowę, a Ty myślisz o skardze do sądu. Pierwsze pytanie zwykle nie dotyczy szans, tylko pieniędzy: ile to kosztuje i czy po wygranej gmina odda Ci to, co zapłaciłeś adwokatowi."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Odpowiedź jest krótsza, niż się wydaje. Po wygranej organ zwraca Ci koszty, ale wynagrodzenie pełnomocnika co do zasady tylko w stawce minimalnej. Po przegranej w WSA nie płacisz kosztów organu. W NSA ta reguła już nie działa. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor chce postawić dom na słabej działce rolnej. Działka leży w szeregu działek wydzielonych pod zabudowę. Wójt odmawia warunków zabudowy, bo w obszarze analizowanym nie ma żadnego budynku. Samorządowe kolegium odwoławcze utrzymuje odmowę."
+  ],
+  [
+   "p",
+   "Kilka miesięcy wcześniej ten sam wójt wydał warunki zabudowy dla domu po drugiej stronie ulicy. W tamtej sprawie poszerzył obszar analizowany. W sprawie inwestora tego nie zrobił."
+  ],
+  [
+   "p",
+   "Inwestor z adwokatem wnosi skargę do wojewódzkiego sądu administracyjnego. Płaci 500 zł wpisu i 17 zł opłaty skarbowej od pełnomocnictwa. W skardze adwokat wnosi o zasądzenie zwrotu kosztów postępowania według norm przepisanych."
+  ],
+  [
+   "p",
+   "WSA uchyla decyzje wójta i kolegium. Każe poszerzyć obszar analizowany. Od kolegium zasądza na rzecz inwestora 997 zł: 500 zł wpisu, 480 zł wynagrodzenia pełnomocnika i 17 zł opłaty od pełnomocnictwa. Wyrok jest nieprawomocny."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor zapłacił adwokatowi więcej niż 480 zł. Pyta, czy odzyska resztę. Nie odzyska. Sąd zwraca wynagrodzenie pełnomocnika tylko do wysokości stawek z rozporządzenia, a zasadą jest stawka minimalna."
+  ],
+  [
+   "p",
+   "Drugie pytanie: co, jeżeli kolegium złoży skargę kasacyjną i wygra w NSA. Wtedy inwestor traci zasądzone 997 zł i dodatkowo zwraca kolegium koszty postępowania kasacyjnego."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję skargę do WSA, wniosek o koszty piszę już w skardze. Od razu liczę też z klientem, ile wróci po wygranej i ile może kosztować przegrana w drugiej instancji. To nie jest formalność. Od tego zależy, czy klient wie, na co się decyduje."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Punktem wyjścia jest art. 199 ustawy Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.):"
+  ],
+  [
+   "quote",
+   "Strony ponoszą koszty postępowania związane ze swym udziałem w sprawie, chyba że przepis szczególny stanowi inaczej."
+  ],
+  [
+   "p",
+   "Przepisem szczególnym dla wygranej jest art. 200 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "W razie uwzględnienia skargi przez sąd pierwszej instancji przysługuje skarżącemu od organu, który wydał zaskarżony akt lub podjął zaskarżoną czynność albo dopuścił się bezczynności lub przewlekłego prowadzenia postępowania, zwrot kosztów postępowania niezbędnych do celowego dochodzenia praw."
+  ],
+  [
+   "p",
+   "Zwrot działa więc w jedną stronę: skarżący od organu. Organ nie dostaje zwrotu kosztów, gdy WSA oddala skargę. Zwrot od organu przysługuje też, gdy postępowanie umorzono, bo organ sam uwzględnił skargę w ramach autokontroli (art. 201 § 1 w związku z art. 54 § 3 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "Co wchodzi do zwrotu, mówi art. 205 § 2 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Do niezbędnych kosztów postępowania strony reprezentowanej przez adwokata lub radcę prawnego zalicza się ich wynagrodzenie, jednak niewyższe niż stawki opłat określone w odrębnych przepisach i wydatki jednego adwokata lub radcy prawnego, koszty sądowe oraz koszty nakazanego przez sąd osobistego stawiennictwa strony."
+  ],
+  [
+   "p",
+   "Jeżeli działasz sam, art. 205 § 1 zalicza do kosztów koszty sądowe, koszty przejazdów do sądu i równowartość zarobku utraconego wskutek stawiennictwa w sądzie."
+  ],
+  [
+   "p",
+   "Stawki określają rozporządzenia o opłatach za czynności adwokackie i za czynności radców prawnych. W pierwszej instancji przed sądem administracyjnym w sprawie, która nie dotyczy należności pieniężnej, stawka minimalna wynosi:"
+  ],
+  [
+   "quote",
+   "c) w innej sprawie – 480 zł;"
+  ],
+  [
+   "p",
+   "Sąd może przyznać więcej, ale nie bez powodu. § 15 ust. 3 rozporządzenia:"
+  ],
+  [
+   "quote",
+   "Opłatę ustala się w wysokości przewyższającej stawkę minimalną, która nie może przekroczyć sześciokrotności tej stawki ani wartości przedmiotu sprawy, jeśli uzasadnia to: 1) niezbędny nakład pracy adwokata (…); 2) wartość przedmiotu sprawy; 3) wkład pracy adwokata w przyczynienie się do wyjaśnienia okoliczności faktycznych (…); 4) rodzaj i zawiłość sprawy (…)."
+  ],
+  [
+   "p",
+   "Sześciokrotność 480 zł to 2880 zł. To górna granica, nie typowa kwota."
+  ],
+  [
+   "p",
+   "Najważniejszy termin jest w art. 210 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Strona traci uprawnienie do żądania zwrotu kosztów, jeżeli najpóźniej przed zamknięciem rozprawy bezpośrednio poprzedzającej wydanie orzeczenia nie zgłosi wniosku o przyznanie należnych kosztów."
+  ],
+  [
+   "p",
+   "Wyjątek z art. 210 § 2 dotyczy posiedzenia niejawnego, gdy strona nie ma adwokata, radcy prawnego, doradcy podatkowego ani rzecznika patentowego. Wtedy sąd orzeka o kosztach z urzędu."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Typowe rozliczenie po wygranej.** W sprawie opisanej wyżej WSA w Warszawie w wyroku z 6.11.2026 r., sygn. [VII SA/Wa 28/26](https://orzeczenia.nsa.gov.pl/doc/8EB8EBAD0A), napisał: „O kosztach w wysokości 997 zł (na które składają się: 500 zł wpisu od skargi, 480 zł tytułem wynagrodzenia pełnomocnika oraz 17 zł opłaty od pełnomocnictwa) Sąd orzekł na podstawie art. 200 oraz art. 205 § 2 i art. 206 p.p.s.a.” Wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Podwyżka ponad stawkę minimalną to wyjątek.** W sprawie warunków zabudowy dla magazynów energii sąsiadka inwestycji wygrała w WSA w Poznaniu (wyrok z 15.04.2026 r., sygn. [II SA/Po 813/25](https://orzeczenia.nsa.gov.pl/doc/8EE71412B9)). Sąd zasądził jej 597 zł: 100 zł wpisu od sprzeciwu, 480 zł za czynności adwokackie i 17 zł opłaty od pełnomocnictwa. W zażaleniu domagała się dodatkowo 1440 zł. NSA w postanowieniu z 16.06.2026 r., sygn. [II OZ 625/26](https://orzeczenia.nsa.gov.pl/doc/31E672A182), oddalił zażalenie. Napisał: „Oznacza to, że możliwość przyznania stronie wielokrotnej stawki minimalnej jest odstępstwem od zasady, a rozstrzygnięcie w tym zakresie nie może mieć charakteru dowolnego i wymaga przekonującego uzasadnienia przesłanek wskazanych w przepisach prawa.” Zdecydowało to, że pełnomocnik złożył skargę i dwa krótkie pisma procesowe."
+  ],
+  [
+   "p",
+   "**Ponadprzeciętny nakład pracy daje więcej.** WSA w Bydgoszczy w wyroku z 30.09.2026 r., sygn. [II SA/Bd 220/26](https://orzeczenia.nsa.gov.pl/doc/625E8348C9), w sprawie sąsiada pominiętego w postępowaniu o pozwolenie na budowę bloku, przyznał 1000 zł wynagrodzenia radcy prawnego. Uzasadnił to tak: „Przyznanie wynagrodzenia w podwyższonej wysokości Sąd uznał za uzasadnione w świetle kryteriów określonych w § 15 ust. 3 tego rozporządzenia, mając na uwadze ponadprzeciętny nakład pracy pełnomocnika, stopień zawiłości sprawy i aktywny udział w rozprawie”. Wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "To nie są dwie sprzeczne linie orzecznicze. To ta sama reguła zastosowana do różnych spraw. Skarga i dwa krótkie pisma to przeciętny nakład pracy. Rozprawa, obszerne akta i zawiła sprawa mogą uzasadnić podwyżkę."
+  ],
+  [
+   "p",
+   "**W NSA płaci przegrany.** W wyroku z 8.08.2024 r., sygn. [II OSK 1787/23](https://orzeczenia.nsa.gov.pl/doc/43698FF5FD), NSA uwzględnił skargę kasacyjną kolegium. Uchylił wyrok WSA, który wcześniej uchylił odmowę warunków zabudowy, i sam oddalił skargę inwestora. Zasądził od inwestora na rzecz kolegium 490 zł tytułem zwrotu kosztów postępowania kasacyjnego. Podstawą był art. 203 pkt 2 p.p.s.a."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Wniosek o koszty wpisz już w skardze.** Wystarczy żądanie zasądzenia zwrotu kosztów postępowania według norm przepisanych. Jeżeli wniosek nie padnie przed zamknięciem rozprawy, tracisz prawo do zwrotu (art. 210 § 1 p.p.s.a.).",
+    "**Jeżeli chcesz więcej niż 480 zł, wykaż to.** Rozporządzenie o opłatach za czynności adwokackie pozwala dołączyć do wniosku oświadczenie o wysokości kosztów wynagrodzenia (§ 16). Bez takiego oświadczenia sąd przyjmuje stawkę minimalną, chyba że przemawiają przeciw temu okoliczności z § 15 ust. 3. Opisz nakład pracy: liczbę pism, rozprawę, obszerność akt, zawiłość sprawy.",
+    "**Policz koszty przed skargą.** W sprawie z zakresu zagospodarowania przestrzennego wpis od skargi wynosi 500 zł. Wpis od sprzeciwu od decyzji kasacyjnej kolegium wynosi 100 zł. Opłata skarbowa od pełnomocnictwa to 17 zł, z wyjątkiem m.in. pełnomocnictwa dla małżonka, rodzica, dziecka lub rodzeństwa. Więcej o opłatach na etapie urzędu piszę w tekście Warunki zabudowy – koszt: kto płaci 598 zł, a za co nie płacisz.",
+    "**Sprawdź rozstrzygnięcie o kosztach w wyroku.** Jeżeli sąd przyznał mniej, niż wnosiłeś, a nie składasz skargi kasacyjnej, masz 7 dni od doręczenia na zażalenie do NSA (art. 194 § 1 pkt 9 i § 2 p.p.s.a.). Kosztów samego zażalenia sąd nie zwraca.",
+    "**Licz się z kasacją organu.** Kolegium ma 30 dni od doręczenia wyroku z uzasadnieniem na skargę kasacyjną (art. 177 § 1 p.p.s.a.). Do tego czasu zasądzone koszty nie są ostateczne."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach po wyroku najpierw porównuję kwotę zasądzoną z wnioskiem i z nakładem pracy w aktach. Dopiero potem oceniam, czy zażalenie ma sens. Przy stawce minimalnej i przeciętnej sprawie zwykle go nie ma."
+  ],
+  [
+   "h2",
+   "6. Kiedy nie dostaniesz zwrotu i ile ryzykujesz w NSA"
+  ],
+  [
+   "p",
+   "**Przegrana w WSA.** Jeżeli sąd oddali skargę, nie płacisz kolegium ani wójtowi nic. Tracisz własne koszty: wpis, opłatę od pełnomocnictwa i wynagrodzenie pełnomocnika. Jeżeli chcesz iść do NSA, płacisz jeszcze 100 zł opłaty kancelaryjnej za uzasadnienie wyroku."
+  ],
+  [
+   "p",
+   "**Inwestor jako uczestnik.** Jeżeli to sąsiad zaskarżył Twoje warunki zabudowy, Ty nie jesteś skarżącym, tylko uczestnikiem postępowania na prawach strony (art. 33 § 1 i art. 12 p.p.s.a.). Art. 200 przyznaje zwrot tylko skarżącemu. W pierwszej instancji nikt nie zwróci Ci kosztów adwokata, nawet gdy skarga sąsiada przepadnie. Gdy sąsiad wygra, to jemu organ zwraca koszty, jak w sprawie II SA/Po 813/25."
+  ],
+  [
+   "p",
+   "**NSA.** Tu obowiązuje odpowiedzialność za wynik. Jeżeli wygrałeś w WSA, a NSA uwzględni skargę kasacyjną kolegium, zwracasz kolegium niezbędne koszty postępowania kasacyjnego (art. 203 pkt 2 p.p.s.a.). Jeżeli przegrałeś w WSA i Twoja skarga kasacyjna zostanie oddalona, też zwracasz koszty organowi (art. 204 pkt 1). Stawka pełnomocnika w NSA jest niższa niż w WSA. Za sporządzenie i wniesienie skargi kasacyjnej oraz udział w rozprawie przez tego samego adwokata to 75% stawki z pierwszej instancji, czyli 360 zł. Wpis od skargi kasacyjnej w sprawie warunków zabudowy wynosi 250 zł."
+  ],
+  [
+   "p",
+   "**Odstąpienie od zasądzenia.** Sąd może w uzasadnionych przypadkach odstąpić od zasądzenia zwrotu kosztów w całości lub w części (art. 206 p.p.s.a.). W NSA może to zrobić w przypadkach szczególnie uzasadnionych (art. 207 § 2)."
+  ],
+  [
+   "p",
+   "Po uchyleniu decyzji sprawa wraca do wójta. Jeżeli wniosek o warunki zabudowy złożyłeś przed 1.09.2026 r., co do zasady stosuje się do niego przepisy przejściowe reformy planistycznej. Piszę o tym w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "p",
+   "Jeśli jeszcze nie złożyłeś skargi, bo sprawa jest na etapie urzędu, przeczytaj tekst Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po wygranej w WSA odzyskam całe wynagrodzenie adwokata?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd zwraca wynagrodzenie do wysokości stawek z rozporządzenia, w sprawie warunków zabudowy zwykle 480 zł. Różnica między tą kwotą a umówionym honorarium zostaje po Twojej stronie."
+  ],
+  [
+   "h3",
+   "Czy po przegranej w WSA zapłacę koszty gminy albo kolegium?"
+  ],
+  [
+   "p",
+   "Nie. W pierwszej instancji zwrot kosztów przysługuje tylko skarżącemu od organu (art. 200 p.p.s.a.). Po przegranej każdy ponosi swoje koszty (art. 199)."
+  ],
+  [
+   "h3",
+   "Czy sąd może przyznać więcej niż 480 zł na pełnomocnika?"
+  ],
+  [
+   "p",
+   "Tak, do sześciokrotności stawki minimalnej, czyli 2880 zł. Musi to jednak uzasadniać nakład pracy, wartość lub zawiłość sprawy. Przy skardze i dwóch krótkich pismach NSA odmówił podwyżki."
+  ],
+  [
+   "h3",
+   "Co, jeżeli zapomnę wnieść o zwrot kosztów?"
+  ],
+  [
+   "p",
+   "Jeżeli wniosek nie padnie przed zamknięciem rozprawy, tracisz prawo do zwrotu (art. 210 § 1 p.p.s.a.). Wyjątek: działasz bez profesjonalnego pełnomocnika, a sąd orzeka na posiedzeniu niejawnym. Wtedy sąd orzeka o kosztach z urzędu."
+  ],
+  [
+   "h3",
+   "Ile wraca, gdy wygram bez adwokata?"
+  ],
+  [
+   "p",
+   "Koszty sądowe, czyli przede wszystkim wpis, a także koszty przejazdu do sądu i utracony zarobek z powodu stawiennictwa (art. 205 § 1 p.p.s.a.)."
+  ]
+ ]
+},
+{
+ "slug": "prawo-pomocy-wsa-zwolnienie-od-kosztow",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję kolegium z datą doręczenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Przy skardze do WSA liczy się każdy z 30 dni.",
+ "title": "Prawo pomocy w WSA: zwolnienie od kosztów i adwokat z urzędu, gdy nie stać Cię na wpis",
+ "metaTitle": "Prawo pomocy w WSA: zwolnienie od kosztów i adwokat z urzędu",
+ "metaDesc": "Nie stać Cię na wpis 500 zł od skargi do WSA? Pokazuję, jak złożyć wniosek PPF, kiedy sąd zwalnia od kosztów i jak nie stracić 30 dni na skargę.",
+ "excerpt": "Wniosek o prawo pomocy jest wolny od opłat, ale nie wstrzymuje 30 dni na skargę. Sama niska emerytura nie wystarczy. Liczy się udokumentowany bilans dochodów i wydatków.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "prawo pomocy",
+  "WSA",
+  "zwolnienie od kosztów sądowych",
+  "adwokat z urzędu",
+  "formularz PPF",
+  "warunki zabudowy"
+ ],
+ "cover": "/assets/blog-prawo-pomocy-wsa-zwolnienie-od-kosztow.jpg",
+ "coverAlt": "Okładka wpisu: „Prawo pomocy – bez wpisu?”, obok skromny wiejski dom z ogrodem i pustą działką obok",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy sama niska emerytura wystarczy do zwolnienia od wpisu?",
+   "a": "Nie. Musisz wykazać, że nie jesteś w stanie ponieść kosztów bez uszczerbku utrzymania koniecznego dla siebie i rodziny (art. 246 § 1 p.p.s.a.). Liczy się udokumentowany bilans dochodów, wydatków, oszczędności i majątku."
+  },
+  {
+   "q": "Czy wniosek o prawo pomocy wstrzymuje termin na skargę?",
+   "a": "Nie. Termin 30 dni biegnie dalej. Jeżeli jednak złożysz wniosek przed jego upływem, sąd może potem przywrócić termin do wniesienia skargi."
+  },
+  {
+   "q": "Ile wynosi wpis od skargi do WSA?",
+   "a": "W sprawach z zakresu zagospodarowania przestrzennego, w tym warunków zabudowy, oraz budownictwa 500 zł. W sprawach z zakresu nieruchomości 200 zł, od skargi na postanowienie 100 zł. Wpis od skargi kasacyjnej to połowa wpisu od skargi, nie mniej niż 100 zł, czyli przy warunkach zabudowy 250 zł."
+  },
+  {
+   "q": "Kto płaci adwokatowi z urzędu?",
+   "a": "Wynagrodzenie wyznaczony adwokat otrzymuje według przepisów o kosztach nieopłaconej pomocy prawnej, a wypłaca je sąd (art. 250 § 1 p.p.s.a.). Ty nie płacisz mu honorarium."
+  },
+  {
+   "q": "Co zrobić, gdy referendarz odmówi?",
+   "a": "Wnieść sprzeciw do WSA w 7 dni od doręczenia postanowienia (art. 259 § 1). Sprzeciw jest wolny od opłat. Dołącz dokumenty, których zabrakło we wniosku."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kolegium utrzymało odmowę warunków zabudowy. Chcesz iść do sądu, ale masz emeryturę, z której ledwo starcza na leki i opał. Wpis od skargi to 500 zł. Do tego adwokat. Myślisz, że sąd jest nie dla Ciebie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Jest na to instytucja, która nazywa się prawo pomocy. Sąd może zwolnić Cię od kosztów i ustanowić adwokata z urzędu. Nie dostaje się go jednak za sam status emeryta, a jeden błąd w terminie albo w formularzu może zamknąć drogę do sądu. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie po siedemdziesiątce mieszkają we własnym domu na wsi. Mąż ma jeszcze około 2 ha ziemi, którą od lat oddaje sąsiadowi do koszenia. Ziemia nie przynosi dochodu. Razem mają około 2900 zł emerytur."
+  ],
+  [
+   "p",
+   "Wydatki zjadają całą kwotę: leki około 450 zł, ogrzewanie gazem około 400 zł, żywność około 1000 zł. Do tego prąd, woda, wywóz śmieci, podatek od nieruchomości, telefon i rata starej pożyczki."
+  ],
+  [
+   "p",
+   "Chcą, żeby córka postawiła dom na wydzielonej części ich działki. Wójt odmówił warunków zabudowy. Samorządowe kolegium odwoławcze utrzymało odmowę. Od doręczenia decyzji kolegium biegnie 30 dni na skargę do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "p",
+   "W 12. dniu terminu żona składa w WSA wniosek o prawo pomocy na urzędowym formularzu PPF. Prosi o zwolnienie od kosztów sądowych i o ustanowienie adwokata. Każdą rubrykę wypełnia albo przekreśla. Dołącza decyzje emerytalne, wyciąg z konta za kilka miesięcy i rachunki za leki."
+  ],
+  [
+   "p",
+   "Po kilku tygodniach referendarz sądowy ustanawia adwokata z urzędu, ale odmawia zwolnienia od kosztów. Powód: w dwóch miesiącach na koncie była nadwyżka, a małżonkowie mają dom i ziemię. W tym czasie 30 dni na skargę już minęło."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Problem jest podwójny. Po pierwsze, nadal trzeba zapłacić 500 zł wpisu, choć emerytury tego nie udźwigną. Po drugie, termin na skargę upłynął, zanim ktokolwiek mógł ją napisać."
+  ],
+  [
+   "p",
+   "Wniosek o prawo pomocy nie wstrzymuje biegu terminu na skargę. Wiele osób o tym nie wie. Ratuje ich dopiero to, że wniosek złożyli przed upływem 30 dni."
+  ],
+  [
+   "p",
+   "Kiedy pomagam przygotować wniosek o prawo pomocy, zaczynam od prostej tabeli. Po lewej stronie dochody, po prawej stałe wydatki, a przy każdej pozycji dokument: decyzja, rachunek, wyciąg. Sąd ocenia liczby, nie deklaracje."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Prawo pomocy reguluje ustawa Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.). Art. 243 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Prawo pomocy może być przyznane stronie na jej wniosek złożony przed wszczęciem postępowania lub w toku postępowania. Wniosek ten wolny jest od opłat sądowych."
+  ],
+  [
+   "p",
+   "Co obejmuje, mówi art. 244 § 1:"
+  ],
+  [
+   "quote",
+   "Prawo pomocy obejmuje zwolnienie od kosztów sądowych oraz ustanowienie adwokata, radcy prawnego, doradcy podatkowego lub rzecznika patentowego."
+  ],
+  [
+   "p",
+   "Prawo pomocy może być całkowite albo częściowe (art. 245). Częściowe może objąć tylko zwolnienie od opłat sądowych w całości lub w części, tylko zwolnienie od wydatków albo tylko ustanowienie adwokata lub radcy prawnego. Częściowe zwolnienie może polegać na zwolnieniu od ułamkowej części opłaty albo od określonej kwoty."
+  ],
+  [
+   "p",
+   "Kryterium dla osoby fizycznej jest w art. 246 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Przyznanie prawa pomocy osobie fizycznej następuje: 1) w zakresie całkowitym – gdy osoba ta wykaże, że nie jest w stanie ponieść jakichkolwiek kosztów postępowania; 2) w zakresie częściowym – gdy wykaże, że nie jest w stanie ponieść pełnych kosztów postępowania, bez uszczerbku utrzymania koniecznego dla siebie i rodziny."
+  ],
+  [
+   "p",
+   "Słowo „wykaże” jest najważniejsze. To Ty musisz udowodnić, że nie stać Cię na koszty."
+  ],
+  [
+   "p",
+   "Jest jedna przesłanka negatywna. Art. 247 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Prawo pomocy nie przysługuje stronie w razie oczywistej bezzasadności jej skargi."
+  ],
+  [
+   "p",
+   "Wniosek składa się na urzędowym formularzu (art. 252 § 2). Musi zawierać dokładne dane o majątku, dochodach i stanie rodzinnym. Oświadczenia składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia (art. 252 § 1a). Wniosek bez formularza albo z brakami, których nie uzupełniono w terminie, sąd pozostawia bez rozpoznania (art. 257)."
+  ],
+  [
+   "p",
+   "Wniosek rozpoznaje referendarz sądowy na posiedzeniu niejawnym (art. 258). Na jego postanowienie przysługuje sprzeciw do WSA w terminie siedmiu dni od doręczenia (art. 259 § 1). Sąd zmienia albo utrzymuje w mocy postanowienie referendarza (art. 260 § 1). Od sprzeciwu nie pobiera się opłat sądowych (art. 261)."
+  ],
+  [
+   "p",
+   "Termin na samą skargę wynika z art. 53 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie (…)."
+  ],
+  [
+   "p",
+   "Jeżeli strona nie dokonała czynności w terminie bez swojej winy, sąd na jej wniosek przywraca termin (art. 86 § 1). Wniosek składa się w ciągu siedmiu dni od ustania przyczyny uchybienia, a razem z nim trzeba dokonać spóźnionej czynności, czyli złożyć skargę (art. 87 § 1 i 4). Przy skardze do WSA wniosek idzie za pośrednictwem organu."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Choroba i wydatki, które zjadają cały dochód.** WSA w Warszawie w postanowieniu z 29.05.2018 r., sygn. [IV SA/Wa 2194/17](https://orzeczenia.nsa.gov.pl/doc/0130DA10DE), rozpoznał sprzeciw pary emerytów w sprawie warunków zabudowy. Referendarz ustanowił im adwokata, ale odmówił zwolnienia od kosztów. Wskazał na nadwyżki na koncie i grunt rolny. W sprzeciwie małżonkowie dołączyli karty leczenia szpitalnego żony. Sąd zmienił postanowienie i zwolnił ich od kosztów sądowych. Napisał, że „w sytuacji nagłego pogorszenia stanu zdrowia Skarżącej (…) i konieczność wygospodarowania dodatkowych kosztów na leki, dietę, czy środki czystości zasadnym wydaje się przyjęcie, że poniesienie kosztów choćby wpisu sądowego w niniejszej sprawie (500 zł) przekracza ich możliwości finansowe.”"
+  ],
+  [
+   "p",
+   "Z tej sprawy wynikają trzy rzeczy. Adwokat z urzędu i zwolnienie od kosztów to dwa odrębne elementy. Dom i ziemia nie przekreślają wniosku, gdy dochód w całości idzie na utrzymanie. Sprzeciw z nowymi dokumentami może zmienić wynik."
+  ],
+  [
+   "p",
+   "**Wniosek przed upływem terminu ratuje skargę.** WSA w Warszawie w postanowieniu z 14.06.2022 r., sygn. [II SO/Wa 58/21](https://orzeczenia.nsa.gov.pl/doc/55AB50FCF6), przywrócił termin do wniesienia skargi. Strona złożyła wniosek o adwokata z urzędu w 14. dniu terminu. Adwokat, zawiadomiony o wyznaczeniu po prawie trzech miesiącach od doręczenia decyzji, złożył wniosek o przywrócenie terminu razem ze skargą. Sąd napisał: „Wprawdzie złożenie wniosku o przyznanie prawa pomocy nie wstrzymuje biegu terminu do wniesienia skargi, to niewątpliwie trudno postawić skarżącemu zarzut winy w uchybieniu terminu do wniesienia skargi czy też niedbalstwa o własne sprawy, skoro przed upływem terminu do wniesienia skargi zainicjował przed sądem postępowanie o przyznanie prawa pomocy i oczekiwał na jego zakończenie.” Sprawa dotyczyła renty rolniczej, ale reguła procesowa jest ta sama w sprawie warunków zabudowy."
+  ],
+  [
+   "p",
+   "**Formularz trzeba odesłać, a zażalenie go nie zastąpi.** NSA w postanowieniu z 18.09.2024 r., sygn. [II OZ 467/24](https://orzeczenia.nsa.gov.pl/doc/2297A1B952), rozpoznał sprawę emeryta, który zaskarżył warunki zabudowy. Wezwany do wpisu 500 zł, zamiast zapłacić złożył zażalenie i powołał się na niską emeryturę. Sąd przesłał mu formularz PPF. Skarżący nie odesłał go w terminie, więc wniosek pozostawiono bez rozpoznania. NSA oddalił zażalenie. Wskazał, że skarżący może w każdym momencie wystąpić z wnioskiem o prawo pomocy, „przy czym powinien dopełnić wszelkich wymogów rozpatrzenia tego wniosku (np. złożenie do Sądu wypełnionego formularza PPF w terminie do tego wskazanym, przedstawienie we wniosku oraz na żądanie Sądu swojej sytuacji majątkowej i osobistej poprzez stosowne jej udokumentowanie).”"
+  ],
+  [
+   "p",
+   "**Linia ostrzegawcza: nadwyżka idzie na koszty.** Sądy nie przyznają prawa pomocy automatycznie. WSA w Rzeszowie w postanowieniu z 11.06.2018 r., sygn. [II SA/Rz 775/16](https://orzeczenia.nsa.gov.pl/doc/AFEF03E0F2), rozpoznał wniosek pary emerytów w sprawie warunków zabudowy. Mieli łącznie 3476,74 zł emerytur i około 3000 zł wydatków. Referendarz zwolnił ich tylko z połowy wpisu, a sąd to utrzymał. Uzasadnił: „Jeśli wnioskodawca posiada jakąkolwiek kwotę wolną od obciążeń jest obowiązany przeznaczyć ją na koszty związane z prowadzeniem własnej sprawy przed sądem (…)”. Dodał też, że nie ma przepisów, które nakazywałyby spłacać pożyczki przed należnościami publicznoprawnymi."
+  ],
+  [
+   "p",
+   "To nie są sprzeczne linie. To ta sama reguła z art. 246 § 1 zastosowana do różnych liczb. Gdy po opłaceniu utrzymania zostaje około 500 zł miesięcznie, realny wynik może być taki jak w Rzeszowie: zwolnienie częściowe. Gdy wydatki pochłaniają cały dochód i są udokumentowane, sąd może zwolnić od kosztów w całości."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź datę doręczenia decyzji kolegium.** Od niej liczysz 30 dni na skargę (art. 53 § 1 p.p.s.a.). W takich sprawach najpierw ustalam tę datę, bo od niej zależy wszystko inne.",
+    "**Złóż wniosek o prawo pomocy przed upływem 30 dni.** Składasz go do właściwego wojewódzkiego sądu administracyjnego (art. 254 § 1). Wniosek jest wolny od opłat. Jeżeli możesz, złóż od razu skargę za pośrednictwem kolegium (art. 54 § 1), a wniosek obok.",
+    "**Użyj formularza PPF.** To formularz dla osoby fizycznej. Jest bezpłatny, dostępny w budynkach sądów administracyjnych i w Biuletynie Informacji Publicznej (§ 2 rozporządzenia z 19.08.2015 r.). Każdą niezacieniowaną rubrykę wypełnij albo przekreśl.",
+    "**Zaznacz, o co prosisz.** Zwolnienie od kosztów sądowych, ustanowienie adwokata albo jedno i drugie. Możesz wskazać konkretnego adwokata. Rada adwokacka wyznaczy go „w miarę możliwości i w porozumieniu” z nim (art. 244 § 3).",
+    "**Dołącz dokumenty od razu.** Sąd może wezwać do dokumentów źródłowych (art. 255). Rozporządzenie wymienia m.in. zeznania podatkowe za dwa lata, wyciągi z rachunków bankowych za sześć miesięcy, zaświadczenia o dochodach i świadczeniach za dwa lata oraz zaświadczenie z ośrodka pomocy społecznej (§ 4). Dołącz też rachunki za leki, ogrzewanie i media.",
+    "**Pilnuj 7 dni.** Na wezwanie do uzupełnienia braków masz termin wskazany przez sąd. Na sprzeciw od postanowienia referendarza masz 7 dni od doręczenia (art. 259 § 1). W sprzeciwie dołącz to, czego zabrakło: karty leczenia, nowe rachunki.",
+    "**Po wyznaczeniu adwokata działaj szybko.** Rada wyznacza pełnomocnika w 14 dni od doręczenia postanowienia (art. 253 § 2). Jeżeli termin na skargę minął, adwokat składa za pośrednictwem kolegium wniosek o przywrócenie terminu razem ze skargą, w 7 dni od dnia, w którym realnie mógł ją przygotować."
+   ]
+  ],
+  [
+   "p",
+   "W opisanej sprawie żona wniosła sprzeciw z kartami leczenia szpitalnego męża z ostatniego miesiąca. WSA zmienił postanowienie referendarza i zwolnił małżonków od kosztów sądowych. Adwokat z urzędu złożył wniosek o przywrócenie terminu wraz ze skargą. Sąd przywrócił termin, bo wniosek o prawo pomocy złożono przed upływem 30 dni. Skarga na odmowę warunków zabudowy trafiła do rozpoznania. Jej wynik to już osobna sprawa."
+  ],
+  [
+   "p",
+   "Jeżeli spór jest jeszcze na etapie urzędu, przeczytaj tekst Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i pułapki"
+  ],
+  [
+   "p",
+   "**Zażalenie na wezwanie do wpisu to nie wniosek o prawo pomocy.** Wpis trzeba uiścić w 7 dni od doręczenia wezwania. Skargę, od której pomimo wezwania nie uiszczono wpisu, sąd odrzuca (art. 220 § 1 i 3 p.p.s.a.). Drogą do zwolnienia jest formularz PPF, nie zażalenie."
+  ],
+  [
+   "p",
+   "**W sprawach warunków zabudowy nie ma zwolnienia z mocy ustawy.** Strona z przyznanym prawem pomocy nie płaci kosztów sądowych tylko w zakresie określonym w prawomocnym postanowieniu (art. 239 § 1 pkt 4). Bez takiego postanowienia wpis trzeba zapłacić."
+  ],
+  [
+   "p",
+   "**Pełnomocnik z wyboru a adwokat z urzędu.** Adwokata z urzędu sąd ustanawia tylko dla strony, która nie ma umowy z adwokatem lub radcą prawnym (art. 246 § 3). Jeżeli masz już pełnomocnika z wyboru, możesz prosić tylko o zwolnienie od kosztów sądowych. Skorzystanie wcześniej z nieodpłatnej pomocy prawnej nie jest podstawą odmowy ustanowienia adwokata (art. 246 § 1a)."
+  ],
+  [
+   "p",
+   "**Koszty przeciwnika.** Prawo pomocy nie zwalnia od zwrotu kosztów postępowania, jeżeli obowiązek wynika z innych przepisów (art. 248). W praktyce dotyczy to przegranej skargi kasacyjnej w NSA. Termin na skargę kasacyjną przy pełnomocniku z urzędu ustanowionym po wyroku biegnie od zawiadomienia pełnomocnika o wyznaczeniu (art. 177 § 3)."
+  ],
+  [
+   "p",
+   "**Cofnięcie.** Prawo pomocy może być cofnięte, jeżeli okoliczności, na podstawie których je przyznano, nie istniały lub przestały istnieć (art. 249)."
+  ],
+  [
+   "p",
+   "**Odrzucenie skargi a reforma planistyczna.** Odrzucenie skargi z powodu braku wpisu kończy sprawę. Nowy wniosek o warunki zabudowy złożony od 1.09.2026 co do zasady wymaga planu ogólnego, a od 1.01.2027 także tytułu prawnego do działki. Piszę o tym w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sama niska emerytura wystarczy do zwolnienia od wpisu?"
+  ],
+  [
+   "p",
+   "Nie. Musisz wykazać, że nie jesteś w stanie ponieść kosztów bez uszczerbku utrzymania koniecznego dla siebie i rodziny (art. 246 § 1 p.p.s.a.). Liczy się udokumentowany bilans dochodów, wydatków, oszczędności i majątku."
+  ],
+  [
+   "h3",
+   "Czy wniosek o prawo pomocy wstrzymuje termin na skargę?"
+  ],
+  [
+   "p",
+   "Nie. Termin 30 dni biegnie dalej. Jeżeli jednak złożysz wniosek przed jego upływem, sąd może potem przywrócić termin do wniesienia skargi."
+  ],
+  [
+   "h3",
+   "Ile wynosi wpis od skargi do WSA?"
+  ],
+  [
+   "p",
+   "W sprawach z zakresu zagospodarowania przestrzennego, w tym warunków zabudowy, oraz budownictwa 500 zł. W sprawach z zakresu nieruchomości 200 zł, od skargi na postanowienie 100 zł. Wpis od skargi kasacyjnej to połowa wpisu od skargi, nie mniej niż 100 zł, czyli przy warunkach zabudowy 250 zł."
+  ],
+  [
+   "h3",
+   "Kto płaci adwokatowi z urzędu?"
+  ],
+  [
+   "p",
+   "Wynagrodzenie wyznaczony adwokat otrzymuje według przepisów o kosztach nieopłaconej pomocy prawnej, a wypłaca je sąd (art. 250 § 1 p.p.s.a.). Ty nie płacisz mu honorarium."
+  ],
+  [
+   "h3",
+   "Co zrobić, gdy referendarz odmówi?"
+  ],
+  [
+   "p",
+   "Wnieść sprzeciw do WSA w 7 dni od doręczenia postanowienia (art. 259 § 1). Sprzeciw jest wolny od opłat. Dołącz dokumenty, których zabrakło we wniosku."
+  ]
+ ]
+},
+{
+ "slug": "organ-nie-wykonal-wyroku-wsa-druga-odmowa-warunkow-zabudowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrok WSA z uzasadnieniem oraz nową decyzję z datą doręczenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Organ nie wykonał wyroku WSA i znów odmówił warunków zabudowy. Co dalej",
+ "metaTitle": "Organ nie wykonał wyroku WSA: druga odmowa WZ, co dalej",
+ "metaDesc": "WSA uchylił odmowę warunków zabudowy, a urząd znów odmówił z tych samych powodów? Dlaczego nie grzywna, tylko odwołanie w 14 dni i zarzut art. 153.",
+ "excerpt": "Sąd uchylił odmowę warunków zabudowy, a wójt wydał drugą, taką samą. Pokazuję, dlaczego skarga na niewykonanie wyroku tu nie działa i co zrobić w 14 dni.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "wyrok WSA",
+  "art. 153 p.p.s.a.",
+  "skarga na niewykonanie wyroku",
+  "odmowa warunków zabudowy"
+ ],
+ "cover": "/assets/blog-organ-nie-wykonal-wyroku-wsa-druga-odmowa-warunkow-zabudowy.jpg",
+ "coverAlt": "Okładka wpisu: „Wyrok WSA – a druga odmowa”, obok pusta działka przy wiejskiej drodze, dalej przy tej samej drodze rząd domów",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę złożyć skargę na niewykonanie wyroku, jeżeli urząd wydał drugą taką samą odmowę?",
+   "a": "Nie, jeżeli wyrok uchylał decyzję. Skarga z art. 154 § 1 p.p.s.a. przysługuje tylko po wyroku na bezczynność albo przewlekłość. Drugą odmowę zaskarżasz odwołaniem w 14 dni."
+  },
+  {
+   "q": "Czy urząd może zignorować wyrok, bo zmieniły się przepisy?",
+   "a": "Tylko jeżeli zmiana dotyczy tej sprawy. Wniosek o warunki zabudowy złożony przed utratą mocy studium rozpatruje się według dawnych przepisów (art. 59 ust. 2 ustawy z 7.07.2023 r.)."
+  },
+  {
+   "q": "Czy po drugim wygranym wyroku dostanę warunki zabudowy?",
+   "a": "Nie automatycznie. Sąd uchyla decyzje i wiąże organ swoją oceną. Jeżeli organ wykona wskazania, a warunki z art. 61 ust. 1 u.p.z.p. nadal nie będą spełnione, odmowa będzie zgodna z prawem."
+  },
+  {
+   "q": "Ile organ ma czasu po wyroku?",
+   "a": "Termin liczy się od doręczenia organowi akt albo odpisu wyroku (art. 286 § 2 p.p.s.a.). Sprawa wymagająca postępowania wyjaśniającego to co do zasady miesiąc, szczególnie skomplikowana dwa miesiące (art. 35 § 3 k.p.a.)."
+  },
+  {
+   "q": "Czy wójt dostanie grzywnę za drugą odmowę?",
+   "a": "Nie w tym trybie. Sankcją jest uchylenie decyzji i zwrot kosztów od organu. Grzywna wchodzi w grę przy bezczynności albo po niewykonaniu wyroku z art. 145a § 1 p.p.s.a."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wygrałeś w WSA. Sąd uchylił odmowę warunków zabudowy i w uzasadnieniu napisał, co urząd zrobił źle. Akta wróciły do gminy. Po kilku miesiącach przychodzi druga odmowa: ta sama analiza, te same argumenty, do tego jedno nowe zdanie o planie ogólnym."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: organ nie wykonał wyroku WSA, więc trzeba złożyć skargę na niewykonanie wyroku i zażądać grzywny. Od 2015 r. po wyroku uchylającym decyzję ta droga jest zamknięta. Właściwa droga jest inna i zaczyna się od terminu 14 dni. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel działki o powierzchni ok. 1800 m² na skraju wsi złożył w 2025 r. wniosek o warunki zabudowy dla domu jednorodzinnego. Gmina miała wtedy studium, nie miała planu ogólnego. Front działki, czyli część granicy przy drodze, ma 50 m."
+  ],
+  [
+   "p",
+   "Wójt wyznaczył obszar analizowany dokładnie na 150 m, czyli trzykrotność frontu. W tym obszarze nie znalazł zabudowy i odmówił. W analizie napisał, że poszerzenia obszaru „nie przewidują przepisy”. Tymczasem przy tej samej drodze, ok. 250–300 m dalej, stoją domy. Dla sąsiednich działek ta sama gmina wyznaczała obszar szerszy. SKO utrzymało odmowę."
+  ],
+  [
+   "p",
+   "WSA uchylił obie decyzje. Ocenił, że art. 61 ust. 5a ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.), w brzmieniu stosowanym w tej sprawie, określa tylko minimalny obszar i nie zakazuje jego poszerzenia. Polecił sporządzić nową analizę i sprawdzić, czy zabudowa przy drodze tworzy z działką całość urbanistyczną. Dopiero potem organ miał ocenić dobre sąsiedztwo. Wyrok się uprawomocnił, akta wróciły do gminy."
+  ],
+  [
+   "p",
+   "Po 1.09.2026 r. wójt wydał drugą odmowę. Dołączył tę samą analizę z obszarem 150 m. Dopisał, że od 1 września 2026 r. w gminie bez planu ogólnego warunków zabudowy wydać nie można."
+  ],
+  [
+   "p",
+   "Właściciel złożył do WSA pismo nazwane „skarga na niewykonanie wyroku” i zażądał grzywny dla wójta. Sąd skargę odrzucił. Równolegle, w terminie 14 dni, właściciel złożył odwołanie do SKO. Kolegium utrzymało decyzję, więc sprawa trafiła do WSA ze zwykłą skargą na decyzję. Sąd po raz drugi uchylił decyzje obu instancji. Grzywny nie wymierzył. Zasądził od SKO zwrot 500 zł wpisu, a sprawa wróciła do wójta po raz trzeci, z jeszcze dokładniejszymi wskazaniami."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W tej sprawie są dwa problemy."
+  ],
+  [
+   "p",
+   "Pierwszy: organ zignorował ocenę prawną sądu. Sąd przesądził, że obszar wolno i trzeba poszerzyć, jeżeli uzasadnia to zabudowa przy drodze. Wójt nie zrobił nowej analizy, tylko dołączył starą."
+  ],
+  [
+   "p",
+   "Drugi: potoczne „organ nie wykonał wyroku WSA” znaczy co innego niż w ustawie. Skarga na niewykonanie wyroku z art. 154 § 1 Prawa o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.) przysługuje tylko po wyroku na bezczynność albo przewlekłość (czyli gdy sąd wcześniej nakazał organowi w ogóle wydać decyzję). Tu sąd uchylił decyzję. Organ wydał nową decyzję, złą, ale wydał. Taką decyzję zaskarża się w zwykłym trybie: odwołanie, potem skarga do WSA."
+  ],
+  [
+   "p",
+   "Do tego dochodzi argument o planie ogólnym. Organ próbował skorzystać z wyjątku z art. 153 p.p.s.a.: ocena sądu nie wiąże, jeżeli „przepisy prawa uległy zmianie”. Wniosek złożono jednak w 2025 r. Przepisy przejściowe każą do niego stosować dawne przepisy. Ta zmiana prawa tej sprawy nie dotyczy."
+  ],
+  [
+   "p",
+   "Kiedy dostaję do analizy drugą odmowę po wyroku, kładę obok siebie uzasadnienie wyroku i uzasadnienie nowej decyzji. Wypisuję każde wskazanie sądu i sprawdzam, co organ z nim zrobił. Odwołanie buduję z tej listy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 153 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Ocena prawna i wskazania co do dalszego postępowania wyrażone w orzeczeniu sądu wiążą w sprawie organy, których działanie, bezczynność lub przewlekłe prowadzenie postępowania było przedmiotem zaskarżenia, a także sądy, chyba że przepisy prawa uległy zmianie."
+  ],
+  [
+   "p",
+   "Uzupełnia go art. 170 p.p.s.a.: prawomocne orzeczenie wiąże strony, sąd, który je wydał, a także inne sądy i inne organy państwowe."
+  ],
+  [
+   "p",
+   "Skarga na niewykonanie wyroku jest w art. 154 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "W razie niewykonania wyroku uwzględniającego skargę na bezczynność lub przewlekłe prowadzenie postępowania strona, po uprzednim pisemnym wezwaniu właściwego organu do wykonania wyroku lub załatwienia sprawy, może wnieść skargę w tym przedmiocie, żądając wymierzenia temu organowi grzywny."
+  ],
+  [
+   "p",
+   "To brzmienie obowiązuje od 15.08.2015 r. (ustawa z 9.04.2015 r., Dz.U. 2015 poz. 658). Przepis nie obejmuje wyroku, który uchyla decyzję na podstawie art. 145 § 1 pkt 1 p.p.s.a."
+  ],
+  [
+   "p",
+   "Przy zmianie przepisów liczy się data wniosku. Art. 59 ust. 3 ustawy z 7.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw stanowi:"
+  ],
+  [
+   "quote",
+   "Wydanie decyzji o warunkach zabudowy na wniosek złożony od dnia 1 września 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy […]"
+  ],
+  [
+   "p",
+   "Do spraw wszczętych od 24.09.2023 r. do utraty mocy studium art. 59 ust. 2 tej ustawy każe stosować dawne art. 61 ust. 1 pkt 1 i ust. 5a u.p.z.p., bez wymogu obszaru uzupełnienia zabudowy. Studium traciło moc najpóźniej 31.08.2026 r. (art. 65 ust. 1)."
+  ],
+  [
+   "p",
+   "Termin dla organu po wyroku liczy się od doręczenia mu akt, a przy aktach elektronicznych od doręczenia odpisu wyroku (art. 286 § 2 p.p.s.a.). Sprawę wymagającą postępowania wyjaśniającego organ powinien załatwić w miesiąc, a szczególnie skomplikowaną w dwa miesiące (art. 35 § 3 k.p.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Druga decyzja wbrew wyrokowi jest wadliwa.** WSA w Gdańsku w wyroku z 5.11.2025 r., [II SA/Gd 554/25](https://orzeczenia.nsa.gov.pl/doc/8909CA86D6) (prawomocny), rozpoznawał sprawę warunków zabudowy, w której sąd już raz uchylił decyzję i wskazał organowi, od czego ma zacząć. Wójt tych wskazań nie wykonał i wydał merytoryczną odmowę, a SKO ją utrzymało. Sąd po raz drugi uchylił obie decyzje i ponownie wskazał kolejność działań. Napisał:"
+  ],
+  [
+   "quote",
+   "Niezastosowanie się przez organ administracji publicznej przy ponownym wydaniu decyzji (bądź innego aktu czy czynności) do oceny prawnej wyrażonej przez sąd w wyroku narusza zasadę związania organu oceną prawną i oznacza, że podjęty akt lub czynność są wadliwe."
+  ],
+  [
+   "p",
+   "Sankcją było uchylenie i zwrot 500 zł wpisu, nie grzywna."
+  ],
+  [
+   "p",
+   "**Skarga na niewykonanie zwykłego wyroku jest niedopuszczalna.** WSA w Gdańsku w postanowieniu z 22.05.2026 r., [II SA/Gd 299/26](https://orzeczenia.nsa.gov.pl/doc/A5EB2BB46B) (prawomocne), odrzucił skargę na niewykonanie wyroku, w której strona żądała grzywny. Wcześniejszy wyrok uchylał postanowienia organów, nie dotyczył bezczynności. Sąd wyjaśnił, że „możliwość wniesienia skargi na niewykonanie przez organ wyroku została ograniczona jedynie do przypadku niewykonania wyroku uwzględniającego skargę na bezczynność lub przewlekłe prowadzenie postępowania.” Nie mógł też potraktować pisma jako skargi z art. 145a § 3 p.p.s.a., bo poprzedni wyrok nie zobowiązywał organu do wydania aktu w terminie."
+  ],
+  [
+   "p",
+   "**Plan ogólny nie zmienia reguł dla starego wniosku.** WSA w Warszawie w wyroku z 19.11.2026 r., [VIII SA/Wa 464/26](https://orzeczenia.nsa.gov.pl/doc/F78B159E19) (nieprawomocny), rozpoznawał odmowę warunków zabudowy na wniosek z 1.09.2025 r. Plan ogólny gminy pochodził z 28.08.2026 r. Sąd stosował dawny art. 61 ust. 5a u.p.z.p., bo sprawę wszczęto przed utratą mocy studium. Uchylił obie decyzje i zapowiedział: „Przy ponownym rozpoznaniu sprawy organy obu instancji są związane wytycznymi Sądu zgodnie z art. 153 p.p.s.a.”"
+  ],
+  [
+   "p",
+   "**Związanie działa w obie strony.** NSA w wyroku z 13.10.2026 r., [II OSK 45/26](https://orzeczenia.nsa.gov.pl/doc/7830773009), oddalił skargę kasacyjną sąsiadki inwestora. Wcześniejszy wyrok WSA uchylił warunki zabudowy tylko z jednego powodu: linia zabudowy wchodziła w strefę ochronną odwiertu gazowego. Jednocześnie sąd przesądził, że dobre sąsiedztwo i parametry są prawidłowe. Organ poprawił linię zabudowy i ponownie wydał decyzję. Sąsiadka znów kwestionowała dobre sąsiedztwo. NSA uznał, że to, co sąd przesądził, „w kolejnym postępowaniu, w którym pojawia się dana kwestia, nie może być ona ponownie weryfikowana, a tym bardziej odmiennie rozważona.”"
+  ],
+  [
+   "p",
+   "Bilans: wyrok zamyka kwestie, które rozstrzygnął, dla obu stron. Organ może poprawić tylko to, co sąd kazał poprawić. Związanie dotyczy oceny i wskazań, nie wyniku. Jeżeli organ wykona wskazania, a nowa analiza nadal nie da podstaw do warunków zabudowy, odmowa będzie zgodna z prawem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić po drugiej odmowie"
+  ],
+  [
+   "ol",
+   [
+    "**Porównaj wyrok z nową decyzją.** Wypisz każde wskazanie z uzasadnienia wyroku i obok to, co zrobił organ. W opisanej sprawie wystarczyło zestawić datę i zasięg starej oraz nowej analizy.",
+    "**Złóż odwołanie w 14 dni od doręczenia decyzji** (art. 129 § 2 k.p.a.). Pierwszy zarzut: naruszenie art. 153 p.p.s.a. Kolejne: przepisy, które sąd wskazał w wyroku, np. art. 61 ust. 1 pkt 1 i ust. 5a u.p.z.p. Do odwołania dołącz odpis wyroku. Na sam wyrok nie składaj skargi na niewykonanie, bo sąd ją odrzuci.",
+    "**Sprawdź, czy od wyroku zmieniły się przepisy albo istotne fakty.** Porównaj datę wniosku z datą 1.09.2026 r. Zobacz, czy w okolicy powstały nowe budynki albo czy w aktach jest nowe uzgodnienie. Nowe fakty mogą realnie zmienić ocenę. Zmiana przepisów, które sprawy nie obejmują, nie zmienia nic.",
+    "**Jeżeli SKO utrzyma decyzję, złóż skargę do WSA w 30 dni** od doręczenia decyzji, za pośrednictwem SKO (art. 53 § 1, art. 54 § 1 p.p.s.a.). Wpis wynosi 500 zł. W skardze możesz wnosić o zobowiązanie organu do wydania decyzji w określonym terminie, ze wskazaniem sposobu załatwienia sprawy (art. 145a § 1 p.p.s.a.). Sąd robi to tylko wtedy, gdy uzasadniają to okoliczności sprawy.",
+    "**Nie składaj nowego wniosku.** Wniosek sprzed 1.09.2026 r. jest rozpatrywany według dawnych przepisów. Nowy wniosek zaczynałby sprawę od zera, według nowych."
+   ]
+  ],
+  [
+   "p",
+   "Jak napisać samo odwołanie, opisuję w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad. Przepisy przejściowe omawiam w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "h2",
+   "6. Kiedy grzywna jest możliwa"
+  ],
+  [
+   "p",
+   "Grzywna za niewykonanie wyroku nie jest zamknięta całkiem. Pojawia się w dwóch sytuacjach."
+  ],
+  [
+   "ol",
+   [
+    "**Organ po wyroku w ogóle nie wydaje decyzji.** To bezczynność. Najpierw składasz ponaglenie (art. 37 § 1 k.p.a.), potem skargę na bezczynność (wpis 100 zł). Sąd zobowiązuje organ do wydania aktu w terminie i może od razu wymierzyć grzywnę albo przyznać Ci sumę pieniężną (art. 149 § 1 i 2 p.p.s.a.). Dopiero jeżeli organ nie wykona takiego wyroku, otwiera się skarga z art. 154 § 1, poprzedzona pisemnym wezwaniem organu. O ponagleniu piszę w tekście Warunki zabudowy – ile się czeka? Kiedy złożyć ponaglenie do SKO.",
+    "**Sąd zobowiązał organ do wydania decyzji w terminie (art. 145a § 1 p.p.s.a.), a organ terminu nie dotrzymał.** Wtedy przysługuje skarga z art. 145a § 3 p.p.s.a. Sąd może stwierdzić istnienie uprawnienia, wymierzyć organowi grzywnę albo przyznać skarżącemu sumę pieniężną."
+   ]
+  ],
+  [
+   "p",
+   "Grzywna w 2026 r. może wynieść do 89 035,60 zł (dziesięciokrotność przeciętnego wynagrodzenia z roku poprzedniego, art. 154 § 6 p.p.s.a.). Skarżący może dostać od organu sumę pieniężną do połowy tej kwoty, czyli do 44 517,80 zł."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć skargę na niewykonanie wyroku, jeżeli urząd wydał drugą taką samą odmowę?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli wyrok uchylał decyzję. Skarga z art. 154 § 1 p.p.s.a. przysługuje tylko po wyroku na bezczynność albo przewlekłość. Drugą odmowę zaskarżasz odwołaniem w 14 dni."
+  ],
+  [
+   "h3",
+   "Czy urząd może zignorować wyrok, bo zmieniły się przepisy?"
+  ],
+  [
+   "p",
+   "Tylko jeżeli zmiana dotyczy tej sprawy. Wniosek o warunki zabudowy złożony przed utratą mocy studium rozpatruje się według dawnych przepisów (art. 59 ust. 2 ustawy z 7.07.2023 r.)."
+  ],
+  [
+   "h3",
+   "Czy po drugim wygranym wyroku dostanę warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Nie automatycznie. Sąd uchyla decyzje i wiąże organ swoją oceną. Jeżeli organ wykona wskazania, a warunki z art. 61 ust. 1 u.p.z.p. nadal nie będą spełnione, odmowa będzie zgodna z prawem."
+  ],
+  [
+   "h3",
+   "Ile organ ma czasu po wyroku?"
+  ],
+  [
+   "p",
+   "Termin liczy się od doręczenia organowi akt albo odpisu wyroku (art. 286 § 2 p.p.s.a.). Sprawa wymagająca postępowania wyjaśniającego to co do zasady miesiąc, szczególnie skomplikowana dwa miesiące (art. 35 § 3 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy wójt dostanie grzywnę za drugą odmowę?"
+  ],
+  [
+   "p",
+   "Nie w tym trybie. Sankcją jest uchylenie decyzji i zwrot kosztów od organu. Grzywna wchodzi w grę przy bezczynności albo po niewykonaniu wyroku z art. 145a § 1 p.p.s.a."
+  ]
+ ]
+},
+{
+ "slug": "wsa-rozstrzygniecie-co-do-istoty-sprawy-warunki-zabudowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wszystkie decyzje wójta i kolegium oraz wyroki z datami doręczenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Urząd trzeci raz odmawia warunków zabudowy. Czy WSA rozstrzygnie co do istoty sprawy?",
+ "metaTitle": "WSA a rozstrzygnięcie co do istoty sprawy WZ: co realnie",
+ "metaDesc": "Sprawa o warunki zabudowy trwa 4 lata, a urząd odmawia po raz trzeci? Pokazuję, czego WSA nie zrobi, a co może: sprzeciw, wiążące wskazania, grzywna.",
+ "excerpt": "Wójt trzy razy odmówił warunków zabudowy, SKO trzy razy odesłało sprawę. Pokazuję, czy WSA może sam rozstrzygnąć sprawę i jak przerwać ten ping-pong.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "WSA",
+  "art. 145a p.p.s.a.",
+  "grzywna dla organu",
+  "sprzeciw od decyzji kasacyjnej",
+  "bezczynność organu"
+ ],
+ "cover": "/assets/blog-wsa-rozstrzygniecie-co-do-istoty-sprawy-warunki-zabudowy.jpg",
+ "coverAlt": "Okładka wpisu: „Trzecia odmowa WZ – a sąd?”, obok płaskie pole przy wiejskiej drodze przygotowane pod małą farmę fotowoltaiczną",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy WSA może sam wydać mi warunki zabudowy?",
+   "a": "Nie. Sąd administracyjny nie wydaje decyzji za organ. Może uchylić decyzję, zobowiązać organ do jej wydania w terminie, a w wąskich sytuacjach orzec o istnieniu uprawnienia."
+  },
+  {
+   "q": "Kiedy sąd wskazuje organowi, jak ma rozstrzygnąć sprawę?",
+   "a": "Gdy uchyla decyzję za naruszenie prawa materialnego albo stwierdza jej nieważność, a rozstrzygnięcie nie zależy od uznania organu. Okoliczności sprawy muszą to uzasadniać (art. 145a § 1 p.p.s.a.). Przy uchyleniu za wady postępowania ten przepis nie działa."
+  },
+  {
+   "q": "Czy mogę żądać grzywny dla wójta za trzecią odmowę?",
+   "a": "Nie w trybie art. 154 p.p.s.a. Ta skarga przysługuje po niewykonaniu wyroku na bezczynność albo przewlekłość. Na kolejną odmowę składasz odwołanie, a potem skargę na decyzję."
+  },
+  {
+   "q": "Ile może wynieść grzywna dla organu?",
+   "a": "W 2026 r. do 89 035,60 zł. Strona może dostać od organu sumę pieniężną do 44 517,80 zł. W znanych sprawach sądy przyznają kwoty znacznie niższe, np. 1000 zł, a potem 5000 zł grzywny."
+  },
+  {
+   "q": "Co zrobić, gdy kolegium po raz kolejny odsyła sprawę do wójta?",
+   "a": "Wnieść sprzeciw do WSA w 14 dni od doręczenia decyzji kasacyjnej. Wpis wynosi 100 zł, a sąd ma 30 dni na rozpoznanie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wniosek o warunki zabudowy leży w urzędzie od czterech lat. Wójt odmówił trzy razy, zawsze z tego samego powodu. Kolegium trzy razy uchyliło odmowę i odesłało sprawę. Masz dość i pytasz o jedno: czy sąd może wreszcie sam wydać decyzję."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Krótka odpowiedź: nie. Wojewódzki sąd administracyjny nie wyda warunków zabudowy za urząd. Ma jednak narzędzia, które przerywają ten ping-pong: sprzeciw, wiążące wskazania, terminy, grzywnę dla organu i sumę pieniężną dla Ciebie. Pokażę je na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestorka dzierżawi działkę rolną słabej klasy. Na początku 2021 r. składa wniosek o warunki zabudowy dla małej farmy fotowoltaicznej o mocy do 1 MW."
+  ],
+  [
+   "p",
+   "Wójt odmawia. Uznaje, że farma przekształca grunt rolny i wymaga oceny oddziaływania na środowisko. Kolegium uchyla odmowę i przekazuje sprawę do ponownego rozpatrzenia. Wójt odmawia drugi raz, z tym samym uzasadnieniem. Kolegium znów uchyla. Trzecia odmowa, trzecie odwołanie. W odwołaniu inwestorka wprost prosi kolegium o decyzję merytoryczną. Kolegium po raz trzeci uchyla i odsyła sprawę do wójta. Mijają prawie 4 lata."
+  ],
+  [
+   "p",
+   "Inwestorka wnosi sprzeciw do WSA. Sąd uchyla decyzję kolegium: kolejna kasacja jest wadliwa, kolegium ma samo rozpoznać sprawę co do istoty i samo uzupełnić dowody. Warunków zabudowy sąd nie wydaje."
+  ],
+  [
+   "p",
+   "Kolegium przez blisko rok nic nie robi. Inwestorka składa ponaglenie, potem skargę na bezczynność. WSA zobowiązuje kolegium do załatwienia odwołania w 14 dni od doręczenia akt, stwierdza rażącą bezczynność i wymierza niewielką grzywnę."
+  ],
+  [
+   "p",
+   "Termin mija, decyzji nadal nie ma. Kolegium wydaje tylko postanowienie w sprawie kosztów postępowania i tłumaczy się kosztami projektu decyzji przygotowanego przez urbanistę. Inwestorka pisemnie wzywa kolegium do wykonania wyroku, a potem wnosi skargę na niewykonanie wyroku. WSA wymierza kolegium grzywnę kilku tysięcy złotych, przyznaje inwestorce taką samą sumę pieniężną i stwierdza rażące naruszenie prawa. O warunkach zabudowy znów nie orzeka. Wyrok jest nieprawomocny."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Hasło „organ odmawia wbrew wyrokom” kryje dwie różne rzeczy. Wiążą wyroki sądu (art. 153 p.p.s.a.). Wiążą też wskazania kolegium w decyzji, która uchyla odmowę i przekazuje sprawę wójtowi (art. 138 § 2 k.p.a.). W opisanej sprawie przez pierwsze lata wyroku nie było wcale. Był tylko ping-pong między wójtem a kolegium."
+  ],
+  [
+   "p",
+   "Drugi problem to oczekiwania. Wiele osób sądzi, że po kilku latach sąd „rozstrzygnie co do istoty sprawy”, czyli sam przyzna warunki zabudowy. Przepisy pozwalają sądowi najwyżej orzec o istnieniu uprawnienia albo obowiązku, i to w wąskich sytuacjach. W sprawach o warunki zabudowy z wniosku inwestora sądy z tego nie korzystają. Nie trafiłem na wyrok, w którym WSA sam orzekłby o prawie do warunków zabudowy."
+  ],
+  [
+   "p",
+   "Dlatego w takich sprawach najpierw układam chronologię: każda decyzja, data doręczenia, organ, powód odmowy, powód kasacji. Z tej tabeli od razu widać, który z trybów opisanych niżej pasuje do obecnego etapu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Wszystkie przepisy niżej pochodzą z ustawy Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a., t.j. Dz.U. 2026 poz. 143). Art. 145a i art. 154 § 1 i § 7 mają obecne brzmienie od 15.08.2015 r."
+  ],
+  [
+   "p",
+   "**Wiążąca ocena sądu.** Art. 153 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "Ocena prawna i wskazania co do dalszego postępowania wyrażone w orzeczeniu sądu wiążą w sprawie organy, których działanie, bezczynność lub przewlekłe prowadzenie postępowania było przedmiotem zaskarżenia, a także sądy, chyba że przepisy prawa uległy zmianie."
+  ],
+  [
+   "p",
+   "**Zobowiązanie organu z treścią.** Art. 145a § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "W przypadku, o którym mowa w art. 145 § 1 pkt 1 lit. a lub pkt 2, jeżeli jest to uzasadnione okolicznościami sprawy, sąd zobowiązuje organ do wydania w określonym terminie decyzji lub postanowienia wskazując sposób załatwienia sprawy lub jej rozstrzygnięcie, chyba że rozstrzygnięcie pozostawiono uznaniu organu."
+  ],
+  [
+   "p",
+   "Odesłanie jest ważne. Art. 145 § 1 pkt 1 lit. a to naruszenie prawa materialnego, które miało wpływ na wynik sprawy. Pkt 2 to nieważność decyzji. Jeżeli sąd uchyla odmowę tylko za wady postępowania (lit. c), art. 145a § 1 w ogóle nie wchodzi w grę."
+  ],
+  [
+   "p",
+   "Jeżeli organ nie wyda decyzji w terminie wyznaczonym przez sąd, art. 145a § 3 p.p.s.a. pozwala wnieść kolejną skargę. Sąd wyda orzeczenie stwierdzające istnienie albo nieistnienie uprawnienia lub obowiązku, „jeżeli pozwalają na to okoliczności sprawy”. Może też wymierzyć grzywnę albo przyznać skarżącemu sumę pieniężną."
+  ],
+  [
+   "p",
+   "**Niewykonanie wyroku na bezczynność.** Art. 154 § 1 i § 2 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "W razie niewykonania wyroku uwzględniającego skargę na bezczynność lub przewlekłe prowadzenie postępowania strona, po uprzednim pisemnym wezwaniu właściwego organu do wykonania wyroku lub załatwienia sprawy, może wnieść skargę w tym przedmiocie, żądając wymierzenia temu organowi grzywny."
+  ],
+  [
+   "quote",
+   "Sąd, w przypadku, o którym mowa w § 1, może ponadto orzec o istnieniu lub nieistnieniu uprawnienia lub obowiązku, jeżeli pozwala na to charakter sprawy oraz niebudzące uzasadnionych wątpliwości okoliczności jej stanu faktycznego i prawnego."
+  ],
+  [
+   "p",
+   "To ten przepis mówi o „charakterze sprawy”. Działa jednak tylko po wyroku na bezczynność albo przewlekłość. Nie dotyczy sytuacji, w której organ wydaje kolejne złe decyzje."
+  ],
+  [
+   "p",
+   "**Kwoty.** Grzywna może wynieść do dziesięciokrotności przeciętnego wynagrodzenia z roku poprzedniego (art. 154 § 6 p.p.s.a.). W 2026 r. to 89 035,60 zł. Suma pieniężna dla strony to najwyżej połowa tej kwoty, czyli 44 517,80 zł (art. 154 § 7, art. 149 § 2, art. 145a § 3 p.p.s.a.). Kwoty na 2027 r. zmienią się po komunikacie GUS w lutym 2027 r."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Trzecia kasacja kolegium jest wadliwa.** WSA w Poznaniu w wyroku z 10.10.2024 r., [II SA/Po 573/24](https://orzeczenia.nsa.gov.pl/doc/E2693421B5) (prawomocny), rozpoznawał sprzeciw w sprawie warunków zabudowy dla farmy fotowoltaicznej. Burmistrz odmówił trzy razy, kolegium trzeci raz odesłało sprawę. Sąd uznał, że kolegium w istocie spiera się z burmistrzem o prawo materialne i mogło samo uzupełnić dowody, także sporządzić analizę urbanistyczną. Napisał:"
+  ],
+  [
+   "quote",
+   "W ocenie Sądu wobec już kilkukrotnego uchylania decyzji Burmistrza przez organ odwoławczy dalsze stosowanie przepisu art. 138 § 2 K.p.a. w realiach kontrolowanej sprawy jawi się jako nieskuteczne."
+  ],
+  [
+   "p",
+   "Sąd uchylił decyzję kolegium. Warunków zabudowy nie ustalił."
+  ],
+  [
+   "p",
+   "**Grzywna i suma pieniężna za lekceważenie wyroku.** W tej samej sprawie kolegium nie wydało decyzji. WSA w Poznaniu wyrokiem z 11.02.2026 r., [II SAB/Po 260/25](https://orzeczenia.nsa.gov.pl/doc/845EEFC4A4) (prawomocny), zobowiązał je do załatwienia odwołania w 14 dni, stwierdził rażącą bezczynność i wymierzył 1000 zł grzywny. Kolegium i tego wyroku nie wykonało. WSA w Poznaniu w wyroku z 4.11.2026 r., [II SA/Po 677/26](https://orzeczenia.nsa.gov.pl/doc/29A65DB163) (nieprawomocny), wymierzył mu 5000 zł grzywny i przyznał spółce-inwestorowi 5000 zł sumy pieniężnej. Spółka żądała maksymalnych kwot. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "Nie może bowiem być tak, że w demokratycznym państwie prawnym organ administracji publicznej całkowicie lekceważy prawomocny wyrok sądu administracyjnego, de facto pozbawiając strony prowadzonego postępowania administracyjnego prawa do załatwienia sprawy administracyjnej w rozsądnym terminie."
+  ],
+  [
+   "p",
+   "Sąd dodał, że postanowienie o kosztach postępowania nie jest załatwieniem sprawy. O istnieniu uprawnienia do warunków zabudowy nie orzekł."
+  ],
+  [
+   "p",
+   "**Trzecia odmowa wójta czy prezydenta: uchylenie, nie wyrok co do istoty.** WSA w Poznaniu w wyroku z 19.08.2026 r., [III SA/Po 434/26](https://orzeczenia.nsa.gov.pl/doc/68503E2BAF) (prawomocny), rozpoznawał sprawę warunków zabudowy dla sześciu domów w zabudowie bliźniaczej. Prezydent miasta odmówił trzy razy, za każdym razem z powodu braku uzgodnienia zjazdów z drogi. Inwestor pisał o „trzeciej już decyzji odmownej”. Sąd uchylił obie decyzje za wady postępowania i zaznaczył:"
+  ],
+  [
+   "quote",
+   "Sąd nie przesądza, iż proponowane rozwiązanie komunikacyjne stwarza albo nie stwarza zagrożenia dla bezpieczeństwa ruchu drogowego uzasadniające odmowę ustalenia warunków zabudowy."
+  ],
+  [
+   "p",
+   "Przypomniał też, że warunki zabudowy to decyzja związana: „Jeżeli zaś wszystkie w/w przesłanki są spełnione organ nie może odmówić wydania decyzji o warunkach zabudowy.” Sprawę rozpoznawano według przepisów sprzed reformy planistycznej."
+  ],
+  [
+   "p",
+   "**Kiedy sąd wskazuje rozstrzygnięcie.** NSA w wyroku z 22.11.2023 r., [II OSK 315/20](https://orzeczenia.nsa.gov.pl/doc/6EA658C5FE), zastosował art. 145a § 1 p.p.s.a. Zobowiązał kolegium do stwierdzenia w 21 dni nieważności decyzji o warunkach zabudowy dla zespołu hotelowego. Uznał, że decyzja rażąco naruszała art. 61 ust. 1 pkt 1 i 5 u.p.z.p., a dalsze ustalenia nie były potrzebne:"
+  ],
+  [
+   "quote",
+   "W sprawie nie zachodziła zatem okoliczność wyłączająca możliwość zobowiązania organu do wydania w określonym terminie decyzji, przewidziana w art. 145a § 1 in fine p.p.s.a."
+  ],
+  [
+   "p",
+   "Ten wyrok dotyczy trybu stwierdzenia nieważności, wszczętego przez sąsiada, a nie wniosku inwestora o warunki zabudowy. Pokazuje warunki: naruszenie prawa materialnego albo nieważność, decyzja związana, brak potrzeby dalszych ustaleń."
+  ],
+  [
+   "p",
+   "Bilans: w sprawach o warunki zabudowy z wniosku inwestora sąd uchyla decyzje, wiąże organy swoją oceną, wymusza decyzję merytoryczną kolegium i karze za zwłokę. Sam warunków nie ustala."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy sprawa krąży latami"
+  ],
+  [
+   "ol",
+   [
+    "**Ułóż chronologię.** Każda decyzja wójta i kolegium, data doręczenia, powód odmowy i powód kasacji. Bez tego nie wybierzesz właściwego trybu.",
+    "**Przy kolejnej odmowie złóż odwołanie w 14 dni** od doręczenia (art. 129 § 2 k.p.a.). Wnieś o rozpoznanie sprawy co do istoty przez kolegium. Kolegium może samo uzupełnić dowody (art. 136 § 1 k.p.a.). Na wniosek strony zgłoszony w odwołaniu, przy zgodzie stron, musi przeprowadzić to postępowanie samo i nie odsyła wtedy sprawy (art. 136 § 2–3, art. 138 § 2b k.p.a.). Jak napisać samo odwołanie, opisuję w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad.",
+    "**Na kolejną kasację kolegium wnieś sprzeciw do WSA w 14 dni** od doręczenia, za pośrednictwem kolegium (art. 64c § 1–2 p.p.s.a.). Wpis wynosi 100 zł. Sąd rozpoznaje sprzeciw w 30 dni od wpływu, co do zasady na posiedzeniu niejawnym (art. 64d p.p.s.a.). Bada tylko, czy kolegium mogło odesłać sprawę (art. 64e p.p.s.a.), a nie, czy należą Ci się warunki zabudowy.",
+    "**Na decyzję kolegium utrzymującą odmowę złóż skargę do WSA w 30 dni** (art. 53 § 1 p.p.s.a.). Wpis wynosi 500 zł. Jeżeli zarzucasz naruszenie prawa materialnego, a fakty są ustalone, w skardze wnieś o zastosowanie art. 145a § 1 p.p.s.a.",
+    "**Gdy po wyroku organ milczy, złóż ponaglenie, a potem skargę na bezczynność.** Skargę wnosisz w każdym czasie po ponagleniu (art. 53 § 2b p.p.s.a.), wpis wynosi 100 zł. Termin dla organu po wyroku liczy się od doręczenia mu akt (art. 286 § 2 p.p.s.a.). O ponagleniu piszę w tekście Warunki zabudowy – ile się czeka? Kiedy złożyć ponaglenie do SKO.",
+    "**Gdy organ nie wykona wyroku na bezczynność, wyślij pisemne wezwanie do wykonania wyroku.** Dopiero potem wnieś skargę z art. 154 § 1 p.p.s.a. Żądaj grzywny i sumy pieniężnej. Przepis wymaga wezwania przed skargą, więc zachowaj jego kopię z datą.",
+    "**Zachowaj dokumenty szkody.** Za szkodę wynikłą z niewykonania wyroku przysługuje odszkodowanie od organu. Jeżeli organ nie wypłaci go w 3 miesiące od wniosku, możesz pozwać go do sądu powszechnego (art. 154 § 4–5 p.p.s.a.)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Nie wycofuj starego wniosku"
+  ],
+  [
+   "p",
+   "Po kilku latach kusi, żeby zacząć od nowa. W sprawach o warunki zabudowy po reformie planistycznej to zwykle zły pomysł."
+  ],
+  [
+   "p",
+   "Sprawa wszczęta przed 24.09.2023 r. toczy się według dawnych przepisów (art. 59 ust. 1 ustawy z 7.07.2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw). Każde kolejne uchylenie kontynuuje tę samą sprawę, na starym wniosku. Nowy wniosek złożony od 1.09.2026 r. da warunki zabudowy tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 tej ustawy). Jeżeli Twoja gmina go nie ma, nowy wniosek może skończyć się odmową bez względu na sąsiedztwo. Szerzej piszę o tym w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "p",
+   "Ryzyko jest też po drugiej stronie. Związanie oceną sądu dotyczy oceny i wskazań, nie wyniku. Jeżeli organ wykona wskazania, a przesłanki warunków zabudowy nadal nie będą spełnione, odmowa będzie zgodna z prawem."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy WSA może sam wydać mi warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Nie. Sąd administracyjny nie wydaje decyzji za organ. Może uchylić decyzję, zobowiązać organ do jej wydania w terminie, a w wąskich sytuacjach orzec o istnieniu uprawnienia."
+  ],
+  [
+   "h3",
+   "Kiedy sąd wskazuje organowi, jak ma rozstrzygnąć sprawę?"
+  ],
+  [
+   "p",
+   "Gdy uchyla decyzję za naruszenie prawa materialnego albo stwierdza jej nieważność, a rozstrzygnięcie nie zależy od uznania organu. Okoliczności sprawy muszą to uzasadniać (art. 145a § 1 p.p.s.a.). Przy uchyleniu za wady postępowania ten przepis nie działa."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać grzywny dla wójta za trzecią odmowę?"
+  ],
+  [
+   "p",
+   "Nie w trybie art. 154 p.p.s.a. Ta skarga przysługuje po niewykonaniu wyroku na bezczynność albo przewlekłość. Na kolejną odmowę składasz odwołanie, a potem skargę na decyzję."
+  ],
+  [
+   "h3",
+   "Ile może wynieść grzywna dla organu?"
+  ],
+  [
+   "p",
+   "W 2026 r. do 89 035,60 zł. Strona może dostać od organu sumę pieniężną do 44 517,80 zł. W znanych sprawach sądy przyznają kwoty znacznie niższe, np. 1000 zł, a potem 5000 zł grzywny."
+  ],
+  [
+   "h3",
+   "Co zrobić, gdy kolegium po raz kolejny odsyła sprawę do wójta?"
+  ],
+  [
+   "p",
+   "Wnieść sprzeciw do WSA w 14 dni od doręczenia decyzji kasacyjnej. Wpis wynosi 100 zł, a sąd ma 30 dni na rozpoznanie."
+  ]
+ ]
+},
+{
  "slug": "opoznienie-dewelopera-rok-kara-umowna-ile",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską oraz korespondencję z deweloperem o terminie, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
  "title": "Opóźnienie dewelopera o rok: ile wynosi kara umowna 0,01% dziennie i odsetki",
@@ -15264,6 +18104,11162 @@ window.BLOG.push(
   [
    "p",
    "Co do zasady sześć lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.). Odsetki biegną jednak dopiero od dnia po terminie z wezwania, więc z wezwaniem nie czekaj."
+  ]
+ ]
+},
+{
+ "slug": "odszkodowanie-od-dewelopera-za-wynajem-mieszkania",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, umowę najmu oraz korespondencję z deweloperem o terminie, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odszkodowanie od dewelopera za wynajem mieszkania: kiedy sąd zwraca czynsz za najem",
+ "metaTitle": "Odszkodowanie od dewelopera za wynajem mieszkania",
+ "metaDesc": "Deweloper spóźnił się z wydaniem mieszkania, a Ty płacisz czynsz. Pokazuję, jak sąd liczy szkodę z najmu, co odlicza i jakie dowody zebrać.",
+ "excerpt": "10 miesięcy najmu po 2 800 zł, bo deweloper spóźnił się z wydaniem lokalu. Liczę, ile realnie da się odzyskać, co sąd odliczy i kiedy czynsz przepada.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "opóźnienie dewelopera",
+  "najem zastępczy",
+  "odszkodowanie",
+  "kara umowna",
+  "umowa deweloperska"
+ ],
+ "cover": "/assets/blog-odszkodowanie-od-dewelopera-za-wynajem-mieszkania.jpg",
+ "coverAlt": "Okładka wpisu: „Czynsz za najem – kto zapłaci?”, obok nowy blok mieszkalny przed oddaniem i kartony w wynajmowanym mieszkaniu",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper odda mi cały czynsz za najem?",
+   "a": "Zwykle nie. Sąd liczy różnicę między czynszem a kosztami, które ponosiłbyś we własnym mieszkaniu, i odlicza karę umowną za ten sam okres."
+  },
+  {
+   "q": "Czy deweloper zwolni się, powołując się na siłę wyższą?",
+   "a": "Musi wykazać okoliczności, za które nie odpowiada, a ocenia się go jak profesjonalistę. Podwykonawcy, pogoda, ceny i braki kadrowe zwykle go nie zwalniają. Przy pandemii i wojnie orzecznictwo jest niejednolite."
+  },
+  {
+   "q": "Od kiedy liczy się szkodę z najmu?",
+   "a": "Od dnia, w którym po terminowym wydaniu i wykończeniu dałoby się zamieszkać. Sądy przyjmowały 3–4 miesiące na wykończenie."
+  },
+  {
+   "q": "Czy wystarczy umowa najmu?",
+   "a": "Potrzebne są też przelewy czynszu. Bez nich deweloper podważy, że najem był rzeczywiście płacony."
+  },
+  {
+   "q": "Ile mam czasu na pozew?",
+   "a": "Co do zasady sześć lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.). Odsetki biegną od dnia po terminie z wezwania, więc z wezwaniem nie czekaj."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkanie od dewelopera miało być gotowe wiosną. Wypowiedziałeś najem, zamówiłeś ekipę do wykończenia, a deweloper przesuwa wydanie o kolejne miesiące. Płacisz 2 800 zł czynszu za mieszkanie, w którym miałeś już nie mieszkać. Deweloper pisze, że opóźnienie to „siła wyższa”, a najem to Twój wybór."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czy deweloper odda Ci ten czynsz? Często tak, ale prawie nigdy w całości. Sąd odlicza koszty, które i tak ponosiłbyś we własnym mieszkaniu, i karę umowną za to samo opóźnienie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje od dewelopera mieszkanie do zamieszkania za 560 000 zł. Umowa deweloperska z 2023 r. przewiduje wydanie lokalu w stanie deweloperskim do 31.03.2025 i akt notarialny przenoszący własność do 30.06.2025."
+  ],
+  [
+   "p",
+   "Za opóźnienie w wydaniu lokalu umowa zastrzega karę umowną: 1,5% ceny w skali roku za każdy dzień. Osobny paragraf mówi, że strona może żądać odszkodowania przenoszącego wysokość kar umownych na zasadach ogólnych."
+  ],
+  [
+   "p",
+   "Para wynajmuje mieszkanie za 2 800 zł miesięcznie. Plan był prosty: odbiór 31.03.2025, trzy miesiące wykończenia, przeprowadzka 1.07.2025. Umowa z ekipą jest podpisana, materiały kupione. W marcu 2025 r. deweloper proponuje aneks z nowym terminem. Para go nie podpisuje."
+  ],
+  [
+   "p",
+   "Lokal zostaje wydany 31.01.2026, po 306 dniach opóźnienia. Para kończy wykończenie i wprowadza się 1.05.2026. Za lipiec 2025 – kwiecień 2026 zapłaciła 10 × 2 800 zł = 28 000 zł czynszu. Ma umowę najmu i potwierdzenia przelewów. We własnym mieszkaniu płaciłaby ok. 600 zł miesięcznie zaliczek do wspólnoty i za media."
+  ],
+  [
+   "p",
+   "Para wysyła wezwanie do zapłaty. Deweloper płaci karę umowną: 560 000 zł × 1,5% × 306/365 = 7 042,19 zł. Reszty odmawia. Twierdzi, że podwykonawca od instalacji zszedł z budowy, zmienił się kierownik projektu, a ceny materiałów wzrosły. To jego zdaniem „siła wyższa”."
+  ],
+  [
+   "p",
+   "W sprawie o bardzo podobnych faktach (opisuję ją w punkcie 4) sąd zasądził odszkodowanie ponad karę. Tu byłoby to 14 957,81 zł z odsetkami."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper mówi o „sile wyższej”, ale przy niewykonaniu umowy nie o to toczy się spór. Wystarczy, że deweloper wykaże okoliczności, za które nie odpowiada. Ciężar dowodu jest jednak na nim. Nabywca musi z kolei wykazać szkodę i jej wysokość."
+  ],
+  [
+   "p",
+   "Kiedy liczę roszczenie w takiej sprawie, zaczynam od umowy deweloperskiej, a nie od czynszu. Sprawdzam po kolei:"
+  ],
+  [
+   "ol",
+   [
+    "**Czy kara dotyczy wydania lokalu, czy aktu.** Ustawa wymienia osobno termin przeniesienia praw na nabywcę (art. 35 ust. 1 pkt 7 u.d.) i termin odbioru lokalu (art. 35 ust. 1 pkt 17 u.d.). Najem zastępczy wynika zwykle ze spóźnionego wydania.",
+    "**Czy umowa pozwala żądać odszkodowania ponad karę.** Bez tego co do zasady kończy się na karze. Tu umowa na to pozwala.",
+    "**Za jaki okres naprawdę nie dało się zamieszkać.** Nie od dnia z umowy, tylko od dnia, w którym po odbiorze i wykończeniu dałoby się wprowadzić.",
+    "**Ile wynosi różnica.** Czynsz minus to, co nabywca płaciłby we własnym lokalu."
+   ]
+  ],
+  [
+   "p",
+   "Sam rachunek w tym kazusie wygląda tak: 10 × (2 800 − 600) = 22 000 zł szkody. Kara 7 042,19 zł pokrywa jej część. Do zapłaty zostaje 14 957,81 zł. Para żąda tylko tej nadwyżki, czyli odlicza całą zapłaconą karę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 471 kodeksu cywilnego (dalej: k.c.):"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Miarą jest należyta staranność (art. 472 k.c.), a u przedsiębiorcy ocenia się ją „przy uwzględnieniu zawodowego charakteru tej działalności” (art. 355 § 2 k.c.). Za podwykonawców deweloper odpowiada jak za siebie. Art. 474 zd. 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik odpowiedzialny jest jak za własne działanie lub zaniechanie za działania i zaniechania osób, z których pomocą zobowiązanie wykonywa, jak również osób, którym wykonanie zobowiązania powierza.”"
+  ],
+  [
+   "p",
+   "Zakres odszkodowania wyznacza art. 361 k.c. Zobowiązany odpowiada „tylko za normalne następstwa działania lub zaniechania, z którego szkoda wynikła” (§ 1), a naprawienie szkody obejmuje „straty, które poszkodowany poniósł, oraz korzyści, które mógłby osiągnąć, gdyby mu szkody nie wyrządzono” (§ 2). Czynsz za najem zastępczy to strata."
+  ],
+  [
+   "p",
+   "Gdy umowa zastrzega karę, decyduje art. 484 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„W razie niewykonania lub nienależytego wykonania zobowiązania kara umowna należy się wierzycielowi w zastrzeżonej na ten wypadek wysokości bez względu na wysokość poniesionej szkody. Żądanie odszkodowania przenoszącego wysokość zastrzeżonej kary nie jest dopuszczalne, chyba że strony inaczej postanowiły.”"
+  ],
+  [
+   "p",
+   "Czyli: karę dostajesz bez dowodu szkody. Więcej niż karę tylko wtedy, gdy umowa na to pozwala, i tylko nadwyżkę."
+  ],
+  [
+   "p",
+   "Szkodę udowadnia nabywca. Art. 6 k.c.: „Ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Czynsz to szkoda, ale minus kara za ten sam okres.** Sąd Okręgowy w Olsztynie w [wyroku z 14.02.2025, I C 763/22](https://orzeczenia.ms.gov.pl/details/$N/150515000000503_I_C_000763_2022_Uz_2025-02-14_002), rozpoznawał sprawę nabywców dużego lokalu. Wydanie miało nastąpić do 30.09.2020, umowa przewidywała karę 1,5% ceny w skali roku za dzień opóźnienia i prawo do odszkodowania ponad karę. Lokalu nie wydano do wniesienia pozwu. Sąd uznał, że niemożność zamieszkania lub wynajęcia lokalu daje roszczenie równe czynszowi, który trzeba zapłacić gdzie indziej, albo czynszowi możliwemu do uzyskania z najmu. Okres liczył od terminu wydania powiększonego o 3 miesiące na wykończenie. Wyliczył szkodę po stawkach rynkowych (10 522 zł miesięcznie) na 96 168,20 zł i stwierdził, że „należało za przyjęty do odszkodowania w tej sprawie okres odjąć karę umowną za tenże sam okres zaliczalny”. Zasądził 72 318,66 zł. Przedwstępną umowę najmu bez zeznań najemcy uznał za zbyt słaby dowód wysokości czynszu. Pandemię, wojnę, podwykonawców i zmianę projektanta odrzucił jako usprawiedliwienie: „Nie sposób bowiem uznać, iż wojna poza granicami kraju, czy pandemia same przez się mogły odpowiedzialność pozwanej spółki uchylać.” Wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Pogoda, ceny i brak ekip to ryzyko dewelopera.** Sąd Rejonowy Gdańsk-Północ w Gdańsku w [wyroku z 5.01.2023, I C 2125/21](https://www.saos.org.pl/judgments/484666), zasądził od dewelopera 4 131 zł za trzy miesiące utraconego najmu. Lokal wydano z opóźnieniem, choć akt zawarto w terminie. Deweloper zasłaniał się wiatrem, wzrostem cen i brakiem ekip. Sąd odpowiedział: „Pozwana jako profesjonalistka na rynku nieruchomości powinna planować terminy zakończenia inwestycji z uwzględnieniem niekorzystnych warunków atmosferycznych (...)”. Cztery miesiące uznał za czas wystarczający na wykończenie. Odsetki zasądził od dnia po 7-dniowym terminie z wezwania. Żądanie odsetek od kredytu oddalił jako nieudowodnione co do wysokości. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Czynsz przepada, gdy nie wykażesz różnicy kosztów.** Sąd Okręgowy w Warszawie w [wyroku z 27.08.2024, I C 150/24](https://orzeczenia.ms.gov.pl/details/$N/154505000000303_I_C_000150_2024_Uz_2024-09-20_001), zasądził karę umowną, ale oddalił żądanie zwrotu 27 500 zł czynszu. Umowa pozwalała żądać odszkodowania ponad karę. Wynajmowany lokal służył jednak także działalności gospodarczej, a część czynszu szła w koszty firmy. Sąd stwierdził: „Powodowie nie wykazali, jakie ponosili koszty wyłącznie z tytułu najmu lokalu (...)”, czyli różnicy między wydatkami na mieszkanie w czasie opóźnienia a wydatkami we własnym lokalu. Wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: pandemia, wojna i brak związku przyczynowego.** Ten sam Sąd Okręgowy w Olsztynie, w innym składzie, w [wyroku z 29.11.2024, I C 1818/23](https://orzeczenia.ms.gov.pl/details/$N/150515000000503_I_C_001818_2023_Uz_2024-11-29_002), zasądził tylko karę umowną. Żądanie 165 258,26 zł czynszu oddalił. Uznał pandemię, wojnę i zalanie garażu przez osobę trzecią za okoliczności, za które deweloper nie odpowiada. Nabywca mieszkał w Holandii i po odbiorze się nie wprowadził, a sąd uznał, że „nie wykazał, że poniesiony przez niego koszt związany z wynajęciem domu w Holandii był bezpośrednio związany z opóźnieniem w wydaniu lokalu mieszkalnego”. Wyrok jest nieprawomocny. Umowę w tej sprawie zawarto w 2018 r., zanim ryzyka pandemii i wojny były znane."
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków: sądy przyznają czynsz jako odszkodowanie, ale liczą tylko różnicę kosztów, tylko za czas, gdy realnie nie dało się zamieszkać, i odliczają karę. Wszystkie cztery to wyroki pierwszej instancji."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj paragraf o karach.** Ustal, czy kara dotyczy wydania lokalu, czy aktu, i czy umowa pozwala żądać odszkodowania ponad karę.",
+    "**Nie podpisuj aneksu z nowym terminem bez zastrzeżenia roszczeń.** Aneks wymaga formy aktu notarialnego (art. 77 § 1 k.c. w zw. z art. 40 ust. 1 u.d.). Podpisany przesuwa termin i skraca okres, za który liczy się szkodę. W sprawie I C 763/22 sąd liczył ją od terminu z aneksu.",
+    "**Zbieraj dowody najmu.** Umowa najmu i potwierdzenia przelewów czynszu za każdy miesiąc. Sama przedwstępna umowa najmu bywa za słaba.",
+    "**Wykaż, że plan przeprowadzki był realny.** Umowa z ekipą, faktury za materiały, wypowiedzenie najmu z datą. To odpowiada na zarzut, że najem to Twój wybór.",
+    "**Policz różnicę, nie cały czynsz.** Od czynszu odejmij zaliczki do wspólnoty i media, które płaciłbyś u siebie. Okres licz od terminu wydania powiększonego o rozsądny czas wykończenia (sądy przyjmowały 3–4 miesiące) do dnia, w którym dało się zamieszkać po faktycznym wydaniu.",
+    "**Odlicz karę umowną za to samo opóźnienie.** Żądaj nadwyżki. Tu 22 000 zł − 7 042,19 zł = 14 957,81 zł.",
+    "**Wyślij wezwanie do zapłaty z kwotą i terminem.** Termin zapłaty odszkodowania nie jest oznaczony, więc deweloper powinien zapłacić „niezwłocznie po wezwaniu” (art. 455 k.c.). Po upływie terminu z wezwania należą się odsetki za opóźnienie (art. 481 § 1 k.c.). Zachowaj dowód doręczenia.",
+    "**Jeżeli deweloper nie płaci, pozew.** Opłata od pozwu o 14 957,81 zł wynosi 750 zł (art. 13 ust. 1 pkt 6 u.k.s.c.). Ponad 20 000 zł opłata wynosi 5% wartości sporu (art. 13 ust. 2 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Karę umowną, odsetki i odstąpienie od umowy opisuję w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+  ],
+  [
+   "h2",
+   "6. Kiedy jest trudniej"
+  ],
+  [
+   "p",
+   "**Umowa nie pozwala na odszkodowanie ponad karę.** Wtedy spór dotyczy tego, czy ten zapis wiąże konsumenta. Sąd Najwyższy w [uchwale z 31.10.2025, III CZP 22/25](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=3-7WYZoBI1fBOG9XY9dE), przyjął, że taki zapis przy karze za zwłokę w zawarciu umowy przeniesienia własności lokalu „w razie wątpliwości (...) uważa się za niedozwolone postanowienie umowne”. Uchwała dotyczy kary za akt, nie za wydanie lokalu, i formalnie wiąże tylko w tamtej sprawie. Piszę o niej w tekście Kara umowna za opóźnienie dewelopera to nie wszystko. Przełomowa uchwała Sądu Najwyższego."
+  ],
+  [
+   "p",
+   "**Umowa nie przewiduje ani kary, ani odsetek.** Wtedy deweloper musi wypłacić rekompensatę w wysokości odsetek ustawowych, jakie należałyby się jemu od nabywcy za opóźnienie (art. 39 ust. 2 u.d.)."
+  ],
+  [
+   "p",
+   "**Kara dotyczy tylko aktu, a lokal wydano z opóźnieniem.** Kara należy się „na ten wypadek”, na który ją zastrzeżono. Dlatego w takiej umowie sprawdzam, czy spóźnione wydanie nie jest osobnym naruszeniem, za które odpowiada się wprost z art. 471 k.c. Orzeczenia rozstrzygającego to wprost nie znalazłem."
+  ],
+  [
+   "p",
+   "**Najem łączy się z firmą albo nie zamierzasz się wprowadzić.** Część czynszu w kosztach działalności albo życie w innym kraju podważają związek między najmem a opóźnieniem. Tak przepadło żądanie czynszu w sprawach I C 150/24 i I C 1818/23."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper odda mi cały czynsz za najem?"
+  ],
+  [
+   "p",
+   "Zwykle nie. Sąd liczy różnicę między czynszem a kosztami, które ponosiłbyś we własnym mieszkaniu, i odlicza karę umowną za ten sam okres."
+  ],
+  [
+   "h3",
+   "Czy deweloper zwolni się, powołując się na siłę wyższą?"
+  ],
+  [
+   "p",
+   "Musi wykazać okoliczności, za które nie odpowiada, a ocenia się go jak profesjonalistę. Podwykonawcy, pogoda, ceny i braki kadrowe zwykle go nie zwalniają. Przy pandemii i wojnie orzecznictwo jest niejednolite."
+  ],
+  [
+   "h3",
+   "Od kiedy liczy się szkodę z najmu?"
+  ],
+  [
+   "p",
+   "Od dnia, w którym po terminowym wydaniu i wykończeniu dałoby się zamieszkać. Sądy przyjmowały 3–4 miesiące na wykończenie."
+  ],
+  [
+   "h3",
+   "Czy wystarczy umowa najmu?"
+  ],
+  [
+   "p",
+   "Potrzebne są też przelewy czynszu. Bez nich deweloper podważy, że najem był rzeczywiście płacony."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na pozew?"
+  ],
+  [
+   "p",
+   "Co do zasady sześć lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.). Odsetki biegną od dnia po terminie z wezwania, więc z wezwaniem nie czekaj."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-sila-wyzsza-opoznienie-aneks",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, projekt albo podpisany aneks oraz pisma dewelopera o przyczynach opóźnienia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Opóźnienie dewelopera i siła wyższa: pandemia, wojna i aneks podpisany pod presją",
+ "metaTitle": "Deweloper i siła wyższa: opóźnienie, pandemia, wojna",
+ "metaDesc": "Deweloper przesuwa termin o 9 miesięcy i pisze o sile wyższej? Pokazuję, jak sądy oceniają pandemię i wojnę oraz co zrobić z aneksem.",
+ "excerpt": "Deweloper pisze o sile wyższej i przysyła aneks z nowym terminem. Jedna rodzina odmawia, druga podpisuje pod presją. Pokazuję, jak skończyły się takie sprawy w sądzie.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "siła wyższa",
+  "opóźnienie dewelopera",
+  "aneks do umowy deweloperskiej",
+  "kara umowna",
+  "klauzule niedozwolone"
+ ],
+ "cover": "/assets/blog-deweloper-sila-wyzsza-opoznienie-aneks.jpg",
+ "coverAlt": "Okładka wpisu: „Siła wyższa – czy aneks?”, obok nieukończone domy w zabudowie bliźniaczej",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy pandemia to siła wyższa w umowie deweloperskiej?",
+   "a": "Zależy od daty umowy. Przy umowie sprzed marca 2020 r. i dowodzie realnego spowolnienia sąd może obniżyć karę za część okresu. Przy umowie zawartej w trakcie pandemii sądy w znanych mi wyrokach tego argumentu nie przyjmowały."
+  },
+  {
+   "q": "Czy deweloper może przesunąć termin z powodu wojny w Ukrainie?",
+   "a": "Sam nie. W znanym mi orzecznictwie sąd odrzucił wojnę jako przyczynę, bo wybuchła na kilka miesięcy przed planowanym końcem budowy. Zmiana terminu wymaga aneksu w formie aktu notarialnego."
+  },
+  {
+   "q": "Podpisałem aneks pod presją. Czy mogę się od niego uchylić?",
+   "a": "Sam stres nie wystarczy. Większe szanse daje wykazanie, że zrzeczenie się roszczeń narzucono bez realnej możliwości zmiany, albo że deweloper podał nieprawdziwą przyczynę opóźnienia."
+  },
+  {
+   "q": "Ile mam czasu na uchylenie się od aneksu?",
+   "a": "Rok od wykrycia błędu albo rok od ustania stanu obawy przy groźbie (art. 88 § 2 k.c.). Oświadczenie składasz deweloperowi na piśmie."
+  },
+  {
+   "q": "Kto musi udowodnić siłę wyższą?",
+   "a": "Deweloper. To on musi wykazać, że opóźnienie wynika z okoliczności, za które nie odpowiada, i że to one wydłużyły opóźnienie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na miesiąc przed terminem dostajesz list od dewelopera. Termin przesuwa się o 9 miesięcy z powodu „siły wyższej”: skutki pandemii, wojna w Ukrainie, brak pracowników, ceny materiałów i opóźnione przyłącze prądu. W załączniku projekt aneksu z nowym terminem i zdaniem, że nie zgłaszasz roszczeń, w tym o kary umowne."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Stare mieszkanie jest już sprzedane, bank nalicza opłaty, a deweloper mówi, że bez aneksu nie wyznaczy terminu aktu. Podpisujesz albo odmawiasz. Pokażę na przykładzie, co z tego wynika w sądzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Dwie rodziny kupują od tego samego dewelopera domy w zabudowie bliźniaczej. Umowy deweloperskie podpisują w marcu 2022 r., czyli po wybuchu wojny w Ukrainie i w trakcie stanu epidemii. Cena to ok. 1,1 mln zł, płacona w transzach. Termin przeniesienia własności: 31.12.2023. Kara: odsetki ustawowe za opóźnienie od ceny za każdy dzień."
+  ],
+  [
+   "p",
+   "W umowie jest paragraf „Siła wyższa”. Deweloper może przesunąć terminy przy przeszkodach od niego niezależnych, „w szczególności” sile wyższej, opóźnieniach dostawców mediów i zwłoce urzędów. Może też wystąpić do nabywcy o podpisanie zmiany umowy."
+  ],
+  [
+   "p",
+   "W listopadzie 2023 r. deweloper pisze, że z powodu siły wyższej termin przesuwa się o 9 miesięcy, do 30.09.2024. Przesyła projekt aneksu w formie aktu notarialnego. W aneksie nabywca oświadcza, że z tytułu zmiany terminu nie zgłasza roszczeń, w tym o kary umowne."
+  ],
+  [
+   "p",
+   "Rodzina A odmawia. Rodzina B podpisuje, bo sprzedała mieszkanie i nie chce ryzykować dalszego przesunięcia. Akty przenoszące własność obie rodziny podpisują w sierpniu 2024 r., ok. 7–8 miesięcy po terminie."
+  ],
+  [
+   "p",
+   "Wynik, taki jak w sprawach opisanych w punkcie 4:"
+  ],
+  [
+   "ul",
+   [
+    "**Rodzina A** dostaje całą karę z odsetkami od dnia po terminie z wezwania. Paragraf „Siła wyższa” z otwartym katalogiem jest niedozwolony. Pandemia i wojna były znane w dniu podpisania umowy. Przyłącze to ryzyko dewelopera.",
+    "**Rodzina B** kary nie dostaje. Uchyla się od aneksu z powodu groźby, ale sąd uznaje to za bezskuteczne."
+   ]
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "To dwa osobne problemy. Pierwszy: czy deweloper w ogóle może zasłonić się pandemią i wojną. Drugi: czy podpis pod aneksem zamyka drogę do kary."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech dat: dnia podpisania umowy deweloperskiej, pierwotnego terminu i dnia, od którego deweloper liczy swoją „siłę wyższą”. Jeżeli umowę podpisano już w trakcie pandemii albo po 24.02.2022, argument dewelopera słabnie. Jeżeli opóźnienie istniało, zanim wydarzyło się to, na co się powołuje, słabnie jeszcze bardziej."
+  ],
+  [
+   "p",
+   "Przy aneksie sprawdzam najpierw formę, a potem treść zdania o zrzeczeniu się roszczeń i to, czy nabywca mógł je zmienić. Sama presja nie unieważnia podpisu. To jest najważniejsza informacja w tym tekście."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Deweloper odpowiada za opóźnienie na zasadach ogólnych. Art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Miarą jest staranność (art. 472 k.c.). Deweloper odpowiada też za podwykonawców jak za siebie (art. 474 k.c.). To on musi wykazać, że opóźnienie nie wynika z jego winy."
+  ],
+  [
+   "p",
+   "Ustawa deweloperska mówi o sile wyższej tylko w dwóch miejscach: w art. 43 ust. 7 i 8. Oba chronią nabywcę. Deweloper nie może odstąpić od umowy, jeżeli nabywca nie zapłacił w terminie albo nie stawił się do odbioru lub aktu z powodu siły wyższej. Przepisu, który zwalnia z terminu dewelopera, ustawa nie zawiera."
+  ],
+  [
+   "p",
+   "Aneks musi mieć formę umowy. Art. 77 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Uzupełnienie lub zmiana umowy wymaga zachowania takiej formy, jaką ustawa lub strony przewidziały w celu jej zawarcia.”"
+  ],
+  [
+   "p",
+   "Umowę deweloperską zawiera się w formie aktu notarialnego (art. 40 ust. 1 u.d.). Czynność bez wymaganej formy szczególnej jest nieważna (art. 73 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Zapisy narzucone konsumentowi ocenia art. 385¹ § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy zawieranej z konsumentem nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne).”"
+  ],
+  [
+   "p",
+   "Według art. 385¹ § 4 k.c. „ciężar dowodu, że postanowienie zostało uzgodnione indywidualnie, spoczywa na tym, kto się na to powołuje”. Art. 385³ pkt 2 k.c. wymienia wśród niedozwolonych zapisy, które „wyłączają lub istotnie ograniczają odpowiedzialność względem konsumenta za niewykonanie lub nienależyte wykonanie zobowiązania”."
+  ],
+  [
+   "p",
+   "Od aneksu można się uchylić z powodu błędu (art. 84 k.c.), podstępu (art. 86 k.c.) albo groźby. Art. 87 k.c.:"
+  ],
+  [
+   "quote",
+   "„Kto złożył oświadczenie woli pod wpływem bezprawnej groźby drugiej strony lub osoby trzeciej, ten może uchylić się od skutków prawnych swego oświadczenia, jeżeli z okoliczności wynika, że mógł się obawiać, iż jemu samemu lub innej osobie grozi poważne niebezpieczeństwo osobiste lub majątkowe.”"
+  ],
+  [
+   "p",
+   "Robi się to oświadczeniem na piśmie do dewelopera (art. 88 § 1 k.c.). Termin: rok od wykrycia błędu albo rok od ustania stanu obawy (art. 88 § 2 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wojna i pandemia znane w dniu umowy nie zwalniają dewelopera.** Sąd Rejonowy w Ciechanowie w [wyroku z 4.08.2026, I C 353/25](https://www.saos.org.pl/judgments/551202), zasądził całą karę i odmówił jej zmniejszenia. Umowę zawarto w lipcu 2020 r., w trakcie pandemii, a akt podpisano 439 dni po terminie. Deweloper wskazywał kwarantanny u podwykonawców, braki materiałów, wyjazd pracowników z Ukrainy i mrozy. Sąd napisał: „wojna w Ukrainie nie może być rozpatrywana jako zasadnicza przeszkoda w realizacji tej inwestycji, gdyż wybuchła w okresie około czterech miesięcy przed planowanym zakończeniem prac budowlanych”. I dalej: „Żadna z nich nie może być też traktowana jako siła wyższa.” Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Paragraf „siła wyższa, media, urzędy” może nie wiązać.** Sąd Okręgowy w Warszawie w [wyroku z 8.10.2026, XXV C 294/25](https://www.saos.org.pl/judgments/556506), rozpoznał sprawę kilkunastu par, które kupiły domy w zabudowie bliźniaczej. Umowy pozwalały przesunąć termin przy przeszkodach niezależnych od dewelopera, „w tym w szczególności” sile wyższej, zmianie przepisów, braku mediów i zwłoce organów. Sąd uznał ten zapis za niedozwolony (art. 385³ pkt 2 k.c.), bo dzięki niemu deweloper „może powoływać się na niemal każdą okoliczność usprawiedliwiającą opóźnienie”. Kary zasądził. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Stres przy podpisaniu to nie groźba.** W tej samej sprawie jedna para przegrała co do kar. Deweloper wypowiedział jej umowę z powodu zaległości w cenie. Potem strony zawarły nową umowę deweloperską z nowym terminem i oświadczeniem o braku roszczeń z pierwszej umowy. Para uchyliła się od tego oświadczenia, bo deweloper zagroził, że bez zrzeczenia nowej umowy nie podpisze. Sąd uznał uchylenie za bezskuteczne: zapowiedź niezawarcia umowy nie jest groźbą bezprawną, a strony negocjowały. Napisał, że nie można uznać oświadczeń za wadliwe „z uwagi na subiektywne odczucia przez powodów stresu czy przymusu psychicznego”. To nie był typowy aneks, ale mechanizm jest ten sam."
+  ],
+  [
+   "p",
+   "**Zrzeczenie się roszczeń narzucone bez negocjacji nie wiąże.** Sąd Okręgowy w Warszawie w [wyroku z 10.07.2025, I C 2041/21](https://orzeczenia.ms.gov.pl/details/$N/154505000000303_I_C_002041_2021_Uz_2025-12-02_001), uznał, że zdanie z aktu końcowego o rezygnacji z roszczeń, w tym z kar, nie wiąże nabywcy. Projekt aktu przyszedł mailem kilka dni przed podpisaniem, „co wskazuje na iluzoryczną możność realnych negocjacji istotnych postanowień umowy”. Wyrok jest nieprawomocny. Inne sądy uznawały zrzeczenie za wiążące, gdy nabywca znał zapis i mógł go zmienić."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: umowa sprzed pandemii.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w [wyroku z 13.09.2022, I C 252/21](https://www.saos.org.pl/judgments/476840), rozpoznał umowę z 2017 r. Pandemii nie dało się wtedy przewidzieć. Świadkowie zeznali, że połowa pracowników była na kwarantannach, a nabywca tego nie podważył. Za ok. 5 miesięcy od kwietnia do września 2020 r. sąd orzekł: „Za ten czas opóźnienia zasadnym jest więc, w ocenie Sądu, obniżenie kary - o połowę.” Za resztę okresu kara należała się w całości. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "Wyroku sądu apelacyjnego ani Sądu Najwyższego o pandemii lub wojnie jako sile wyższej w umowie deweloperskiej nie znalazłem. Linię tworzą sądy rejonowe i okręgowe."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Zanim podpiszesz aneks:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zapytaj na piśmie o przyczyny i daty.** Od kiedy działa przeszkoda, jak wpłynęła na budowę, czy opóźnienie istniało wcześniej. Odpowiedź będzie dowodem.",
+    "**Sprawdź datę swojej umowy.** Jeżeli podpisałeś ją w trakcie pandemii albo po 24.02.2022, deweloper znał te okoliczności.",
+    "**Przeczytaj paragraf o przesunięciu terminu.** Otwarty katalog („w szczególności”) to argument, że zapis Cię nie wiąże. Szerzej piszę o tym w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić.",
+    "**Nie podpisuj zrzeczenia się kar.** Nowy termin to jedno. Zdanie o braku roszczeń to drugie. Poproś na piśmie o jego usunięcie i zachowaj tę korespondencję. Pokazuje, czy zapis był do negocjacji."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli aneks już podpisałeś:**"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź formę.** Aneks bez aktu notarialnego nie zmienia terminu z umowy.",
+    "**Sprawdź, co dokładnie zrzekłeś się dochodzić.** Jeżeli aneks zmienia tylko termin, a podpisano go po upływie starego, można argumentować, że kara za okres sprzed aneksu zostaje. Orzeczenia na ten temat nie znalazłem.",
+    "**Zbierz dowody braku negocjacji.** Kiedy dostałeś projekt, czy prosiłeś o zmiany, co odpowiedział deweloper. To deweloper musi wykazać, że zapis uzgodniono indywidualnie.",
+    "**Sprawdź, czy przyczyna z aneksu była prawdziwa.** Jeżeli deweloper podał fałszywy powód, wchodzi w grę błąd albo podstęp. Masz rok od wykrycia na oświadczenie na piśmie.",
+    "**Groźba to droga najtrudniejsza.** W sprawie z punktu 4 sąd uznał zapowiedź niezawarcia umowy za dopuszczalną, a nie za groźbę bezprawną."
+   ]
+  ],
+  [
+   "p",
+   "Gdy aktu nadal nie ma, rozważ odstąpienie. Przy nieprzeniesieniu praw w terminie nabywca „wyznacza deweloperowi 120-dniowy termin na przeniesienie praw (...)” i „zachowuje roszczenie z tytułu kary umownej za okres opóźnienia” (art. 43 ust. 3 u.d.). Opisuję to w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi."
+  ],
+  [
+   "h2",
+   "6. Ustawa z 2011 r. i aneks jako ugoda"
+  ],
+  [
+   "p",
+   "Nowa ustawa deweloperska obowiązuje od 1.07.2022. Do części starszych inwestycji nadal stosuje się ustawę z 2011 r. (art. 76 u.d.). Ona też wymaga aktu notarialnego (art. 26 ust. 1), więc zasada co do formy aneksu jest ta sama."
+  ],
+  [
+   "p",
+   "Jeżeli aneks ma postać ugody, czyli strony robią sobie wzajemne ustępstwa, uchylenie się z powodu błędu jest węższe (art. 918 § 1 k.c.). Trzeba to ocenić na konkretnym tekście aneksu."
+  ],
+  [
+   "p",
+   "Jak policzyć samą karę i kiedy należy się coś więcej, opisuję w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy pandemia to siła wyższa w umowie deweloperskiej?"
+  ],
+  [
+   "p",
+   "Zależy od daty umowy. Przy umowie sprzed marca 2020 r. i dowodzie realnego spowolnienia sąd może obniżyć karę za część okresu. Przy umowie zawartej w trakcie pandemii sądy w znanych mi wyrokach tego argumentu nie przyjmowały."
+  ],
+  [
+   "h3",
+   "Czy deweloper może przesunąć termin z powodu wojny w Ukrainie?"
+  ],
+  [
+   "p",
+   "Sam nie. W znanym mi orzecznictwie sąd odrzucił wojnę jako przyczynę, bo wybuchła na kilka miesięcy przed planowanym końcem budowy. Zmiana terminu wymaga aneksu w formie aktu notarialnego."
+  ],
+  [
+   "h3",
+   "Podpisałem aneks pod presją. Czy mogę się od niego uchylić?"
+  ],
+  [
+   "p",
+   "Sam stres nie wystarczy. Większe szanse daje wykazanie, że zrzeczenie się roszczeń narzucono bez realnej możliwości zmiany, albo że deweloper podał nieprawdziwą przyczynę opóźnienia."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na uchylenie się od aneksu?"
+  ],
+  [
+   "p",
+   "Rok od wykrycia błędu albo rok od ustania stanu obawy przy groźbie (art. 88 § 2 k.c.). Oświadczenie składasz deweloperowi na piśmie."
+  ],
+  [
+   "h3",
+   "Kto musi udowodnić siłę wyższą?"
+  ],
+  [
+   "p",
+   "Deweloper. To on musi wykazać, że opóźnienie wynika z okoliczności, za które nie odpowiada, i że to one wydłużyły opóźnienie."
+  ]
+ ]
+},
+{
+ "slug": "odstapienie-od-umowy-deweloperskiej-zwrot-pieniedzy-120-dni",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską z aneksami, harmonogram wpłat i korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odstąpienie od umowy deweloperskiej przez opóźnienie: 120 dni i zwrot pieniędzy",
+ "metaTitle": "Odstąpienie od umowy deweloperskiej: zwrot pieniędzy",
+ "metaDesc": "Deweloper spóźnia się z aktem? Pokazuję, kiedy możesz odstąpić od umowy po 120 dniach i kto oddaje wpłaty: bank, deweloper czy fundusz gwarancyjny.",
+ "excerpt": "Akt notarialny się nie odbywa, a na rachunku powierniczym jest 480 000 zł. Pokazuję drogę od wezwania ze 120 dniami do zwrotu pieniędzy przez bank, dewelopera albo DFG.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "odstąpienie od umowy deweloperskiej",
+  "opóźnienie dewelopera",
+  "rachunek powierniczy",
+  "Deweloperski Fundusz Gwarancyjny",
+  "kara umowna"
+ ],
+ "cover": "/assets/blog-odstapienie-od-umowy-deweloperskiej-zwrot-pieniedzy-120-dni.jpg",
+ "coverAlt": "Okładka wpisu: „Odstąpienie od umowy – a pieniądze?”, obok nieukończone domy w zabudowie szeregowej",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę odstąpić od umowy deweloperskiej od razu po terminie aktu?",
+   "a": "Nie. Najpierw wyznaczasz deweloperowi 120 dni na przeniesienie własności. Odstąpić możesz dopiero po ich bezskutecznym upływie."
+  },
+  {
+   "q": "Czy wystarczy oświadczenie wysłane mailem albo listem?",
+   "a": "Nie. Oświadczenie musi mieć podpisy notarialnie poświadczone i zgodę na wykreślenie roszczenia z księgi wieczystej. Inaczej jest nieskuteczne."
+  },
+  {
+   "q": "Ile deweloper ma czasu na zwrot pieniędzy?",
+   "a": "Najpóźniej 30 dni od otrzymania oświadczenia o odstąpieniu. Bank zwraca środki, które zostały na rachunku, niezwłocznie po otrzymaniu oświadczenia."
+  },
+  {
+   "q": "Co, jeśli deweloper nie odda pieniędzy?",
+   "a": "Składasz wniosek do Ubezpieczeniowego Funduszu Gwarancyjnego. Fundusz wypłaca wpłaty z otwartego rachunku powierniczego w 30 dni, a po przedłużeniu najpóźniej w 90 dni od wniosku."
+  },
+  {
+   "q": "Czy po odstąpieniu tracę prawo do kary za opóźnienie?",
+   "a": "Nie. Ustawa wprost mówi, że nabywca zachowuje roszczenie z tytułu kary umownej za okres opóźnienia. Wysokość i warunki kary zależą od umowy."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Termin aktu notarialnego minął cztery miesiące temu. Deweloper nie podaje nowej daty, a Ty wpłaciłeś już 480 000 zł, w tym pieniądze z kredytu. Chcesz odstąpić od umowy i odzyskać wpłaty."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Odstąpienie od umowy deweloperskiej jest możliwe, ale nie od razu i nie zwykłym mailem. Ustawa wymaga dodatkowego terminu, formy z podpisem poświadczonym przez notariusza i ustala, kto oddaje pieniądze: bank, deweloper albo fundusz gwarancyjny. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od małego dewelopera dom w zabudowie szeregowej za 600 000 zł. Umowa deweloperska z 2023 r. przewiduje otwarty mieszkaniowy rachunek powierniczy. Do końca 2025 r. nabywcy wpłacają 480 000 zł: 120 000 zł z oszczędności i 360 000 zł z kredytu. Termin przeniesienia własności, raz już przesunięty aneksem, to 31.03.2026."
+  ],
+  [
+   "p",
+   "Termin mija. Deweloper pisze, że opóźnienie wynika z braku ostatniej wpłaty nabywców i z problemu z podziałem działki pod szeregówki. Daty nie podaje. Nabywcy nie wpłacili ostatniej raty, bo deweloper nie zakończył etapu budowy, do którego była przypisana."
+  ],
+  [
+   "p",
+   "15.04.2026 nabywcy wysyłają wezwanie: 120 dni na przeniesienie własności, z zastrzeżeniem odstąpienia. Deweloper odbiera je 17.04.2026, więc termin mija 15.08.2026. Deweloper milczy, podziału działki nadal nie ma."
+  ],
+  [
+   "p",
+   "20.08.2026 nabywcy podpisują oświadczenie o odstąpieniu z podpisami poświadczonymi przez notariusza i zgodą na wykreślenie roszczenia z księgi wieczystej. Deweloper odbiera je 24.08.2026. Bank prowadzący rachunek powierniczy zwraca od razu 30 000 zł, które zostały na rachunku. Pozostałe 450 000 zł bank wypłacił deweloperowi już wcześniej, po kolejnych etapach. Deweloper do 23.09.2026 nic nie oddaje i twierdzi, że odstąpienie jest nieskuteczne, bo „to nabywcy zawinili”."
+  ],
+  [
+   "p",
+   "1.10.2026 nabywcy składają wniosek do Ubezpieczeniowego Funduszu Gwarancyjnego o wypłatę z Deweloperskiego Funduszu Gwarancyjnego (DFG). Osobno żądają kary umownej, którą umowa przewiduje na wypadek odstąpienia z przyczyn leżących po stronie dewelopera: 10% ceny, czyli 60 000 zł, i kosztów kredytu oraz notariusza."
+  ],
+  [
+   "p",
+   "W sprawie o bardzo podobnych faktach (opisuję ją w punkcie 4) sąd apelacyjny uznał odstąpienie za skuteczne i zasądził zwrot wpłat oraz karę umowną za odstąpienie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Problemy są trzy. Pierwszy: samo opóźnienie nie daje jeszcze prawa odstąpienia. Najpierw trzeba wyznaczyć deweloperowi 120 dni. Kto wysyła wezwanie dopiero po czterech miesiącach opóźnienia, odstąpi realnie po około ośmiu miesiącach od terminu z umowy. Wezwanie można wysłać już dzień po terminie."
+  ],
+  [
+   "p",
+   "Drugi: deweloper zawsze ma swoją wersję przyczyn opóźnienia. Trzeci: pieniądze wracają różnymi drogami i w różnych terminach."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję odstąpienie w takiej sprawie, zaczynam od trzech dokumentów: umowy deweloperskiej z aneksami, harmonogramu wpłat i potwierdzeń przelewów na rachunek powierniczy. Z nich wynika, jaki był termin, ile wpłacono na rachunek i jaka część trafiła już do dewelopera."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Prawo odstąpienia daje art. 43 ust. 1 pkt 6 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.). Nabywca może odstąpić od umowy:"
+  ],
+  [
+   "quote",
+   "„w przypadku nieprzeniesienia na nabywcę praw wynikających z umowy deweloperskiej (...) w terminie wynikającym z tych umów;”"
+  ],
+  [
+   "p",
+   "Warunek wstępny jest w art. 43 ust. 3 u.d.:"
+  ],
+  [
+   "quote",
+   "„W przypadku, o którym mowa w ust. 1 pkt 6, przed skorzystaniem z prawa do odstąpienia od umowy nabywca wyznacza deweloperowi 120-dniowy termin na przeniesienie praw (...), a w razie bezskutecznego upływu wyznaczonego terminu jest uprawniony do odstąpienia od tej umowy. Nabywca zachowuje roszczenie z tytułu kary umownej za okres opóźnienia.”"
+  ],
+  [
+   "p",
+   "Forma jest warunkiem skuteczności. Art. 45 ust. 1 u.d.:"
+  ],
+  [
+   "quote",
+   "„Oświadczenie woli nabywcy o odstąpieniu od umowy deweloperskiej (...) jest skuteczne, jeżeli zawiera zgodę na wykreślenie z księgi wieczystej odpowiednich roszczeń, o których mowa w art. 38 ust. 2, i jest złożone w formie pisemnej z podpisami notarialnie poświadczonymi.”"
+  ],
+  [
+   "p",
+   "Skutek: „umowa uważana jest za niezawartą, a nabywca nie ponosi żadnych kosztów związanych z odstąpieniem od umowy” (art. 44 ust. 2 u.d.). Umowa nie może też uzależnić odstąpienia od zapłaty przez Ciebie „oznaczonej sumy” (art. 44 ust. 1 u.d.)."
+  ],
+  [
+   "p",
+   "**Kto oddaje pieniądze.** Są trzy źródła, po kolei:"
+  ],
+  [
+   "ol",
+   [
+    "**Bank z rachunku powierniczego** wypłaca środki pozostałe na rachunku „w nominalnej wysokości niezwłocznie po otrzymaniu oświadczenia o odstąpieniu” (art. 18 ust. 1 u.d.).",
+    "**Deweloper** ma obowiązek „niezwłocznie, jednak nie później niż w terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy, zwrócić nabywcy środki wypłacone deweloperowi przez bank” z otwartego rachunku powierniczego (art. 44 ust. 3 u.d.).",
+    "**DFG** wchodzi, gdy nabywca odstąpił na podstawie art. 43 ust. 1 i nie otrzymał zwrotu w terminie z art. 44 ust. 3 (art. 48 ust. 1 pkt 6 u.d.). Fundusz zwraca wpłaty dokonane na otwarty rachunek powierniczy. Składasz wniosek i oświadczenie o wysokości środków zwróconych przez dewelopera (art. 55 ust. 6 u.d.). Fundusz wypłaca je „nie później niż w terminie 30 dni od dnia złożenia wniosku przez nabywcę” (art. 55 ust. 10 u.d.), a w razie przedłużenia „nie więcej niż do 90 dni” (art. 55 ust. 11 u.d.)."
+   ]
+  ],
+  [
+   "p",
+   "Otwarty rachunek to taki, z którego bank wypłaca pieniądze deweloperowi według harmonogramu, etapami (art. 5 pkt 9 u.d.). Przy zamkniętym rachunku deweloper dostaje pieniądze jednorazowo, dopiero po przeniesieniu praw na nabywców (art. 5 pkt 10 u.d.). Wtedy całość jest nadal na rachunku i zwraca ją bank."
+  ],
+  [
+   "p",
+   "**W kazusie:** bank oddaje 30 000 zł od razu. Deweloper ma czas do 23.09.2026 na zwrot 450 000 zł. Przy wniosku z 1.10.2026 fundusz powinien wypłacić te pieniądze do 31.10.2026, a po przedłużeniu najpóźniej do 30.12.2026."
+  ],
+  [
+   "p",
+   "Po wypłacie roszczenie wobec dewelopera przechodzi z mocy prawa na Ubezpieczeniowy Fundusz Gwarancyjny, „także po ogłoszeniu upadłości dewelopera” (art. 48 ust. 8 u.d.). Nie musisz już sam ścigać dewelopera o zwrot wpłat."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Przyczyna opóźnienia nie ma znaczenia dla prawa odstąpienia.** Sąd Apelacyjny w Katowicach w [wyroku z 19.11.2021, V ACa 67/20](https://www.saos.org.pl/judgments/462504), rozpoznał sprawę nabywców szeregówki za 491 000 zł. Termin przesuwano dwa razy aneksami. Nabywcy wyznaczyli 120 dni i odstąpili. Deweloper bronił się tym, że nabywcy nie zapłacili kilku rat. Sąd uznał, że „jedynym warunkiem skutecznego odstąpienia od umowy jest bezskuteczny upływ wyznaczonego deweloperowi przez nabywcę 120-dniowego terminu na spełnienie tego świadczenia.” Zmienił wyrok sądu okręgowego i zasądził 133 650 zł: zwrot wpłat i karę umowną za odstąpienie. Deweloper nie wykazał, że to brak rat spowodował opóźnienie. Podziału geodezyjnego dokonano dopiero po terminie, więc i tak nie mógł przenieść własności na czas. Wyrok jest prawomocny. Dotyczył ustawy z 2011 r., ale obecny art. 43 ust. 3 u.d. brzmi w tym zakresie praktycznie tak samo."
+  ],
+  [
+   "p",
+   "W tej samej sprawie deweloper zwrócił część wpłat (135 000 zł) bankowi kredytującemu, na który nabywcy przelali wierzytelność. Jeżeli część ceny pochodzi z kredytu, zwrot tej części może więc trafić do banku, a nie na Twoje konto."
+  ],
+  [
+   "p",
+   "**Fundusz płaci, a potem sam ściga dewelopera.** Sąd Okręgowy w Warszawie w [wyroku z 16.07.2026, I C 829/25](https://www.saos.org.pl/judgments/551124), uwzględnił w całości powództwo Ubezpieczeniowego Funduszu Gwarancyjnego przeciwko deweloperowi o 1 197 039,14 zł. Kilkunastu nabywców odstąpiło od umów, deweloper nie zwrócił wpłat w 30 dni, więc nabywcy złożyli wnioski do funduszu. Sąd opisał to tak: „Wobec faktu, iż pozwana spółka nie wywiązała się ze swojego ustawowego obowiązku, nabywcy wystąpili do Ubezpieczeniowego Funduszu Gwarancyjnego, by ten w trybie art. 55 ustawy deweloperskiej wypłacił należne im środki z Deweloperskiego Funduszu Gwarancyjnego.” Odstąpienie miało tam inną podstawę (brak nowego rachunku powierniczego), ale mechanizm zwrotu jest ten sam. Od odstąpienia do wypłaty minęło około dwóch–trzech miesięcy. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Koszty kredytu i notariusza to osobne roszczenie.** Sąd Rejonowy w Toruniu w [wyroku z 12.11.2020, X C 2169/19](https://www.saos.org.pl/judgments/472849), zasądził nabywcom po odstąpieniu 4 357,12 zł: połowę taksy notarialnej, prowizję i odsetki kredytu, ubezpieczenie i opłaty za inspekcje banku. Deweloper zawarł umowę, choć pozwolenie na budowę było zaskarżone. Sąd uznał, że ryzyko niewykonania umowy zawartej w takiej niepewności obciąża dewelopera. Podstawą jest art. 494 § 1 k.c.: strona, która odstępuje, może żądać zwrotu świadczenia i „naprawienia szkody wynikłej z niewykonania zobowiązania”. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Granice: kara według umowy i wstrzymane wpłaty.** Sąd Okręgowy w Warszawie w [wyroku z 8.10.2026, XXV C 294/25](https://www.saos.org.pl/judgments/556506), uznał, że przepisy ustawy z 2011 r. „nie wprowadzają generalnej zasady, według której deweloper obowiązany jest do zapłaty na rzecz nabywców kar umownych w przypadku każdego opóźnienia”. Kara należy się więc według umowy. Jeżeli umowa mówi o zwłoce, deweloper może się bronić brakiem winy. W tej sprawie część nabywców wstrzymała ostatnią ratę z powodu usterek. Deweloper wezwał ich do zapłaty, a potem sam skutecznie odstąpił od umowy. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "Do tego dochodzi typowa obrona dewelopera. W sprawie V ACa 67/20 sąd pierwszej instancji odmówił kary, bo obie strony nie wykonały obowiązków. Dodał, że gdy opóźnienie wynika z przyczyn po stronie nabywcy, odstąpienie można oceniać „wyłącznie jako nadużycie prawa (art. 5 k.c.)”. Sąd apelacyjny to zmienił, ale tylko dlatego, że deweloper nie udowodnił związku między brakiem rat a opóźnieniem."
+  ],
+  [
+   "p",
+   "Orzeczenia Sądu Najwyższego wprost o odstąpieniu po 120 dniach nie znalazłem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź termin w umowie i we wszystkich aneksach.** Liczy się termin przeniesienia praw na nabywcę, nie termin odbioru.",
+    "**Wyślij wezwanie ze 120 dniami.** Wezwij dewelopera do przeniesienia własności w 120 dni i zastrzeż, że po bezskutecznym upływie terminu odstąpisz od umowy. Wyślij listem poleconym za potwierdzeniem odbioru. 120 dni licz bezpiecznie od doręczenia, bo ustawa nie mówi wprost, od kiedy biegnie.",
+    "**Nie wstrzymuj wpłat bez podstawy w umowie.** Wstrzymana rata daje deweloperowi argument o przyczynie opóźnienia i może dać mu prawo odstąpienia po wezwaniu do zapłaty.",
+    "**Zbieraj dowody przyczyny opóźnienia.** Harmonogram, zawiadomienia o etapach, korespondencja, stan budowy, dokumenty podziału działki. To odpowiedź na zarzut „to wy zawiniliście”.",
+    "**Po 120 dniach podpisz oświadczenie u notariusza.** Forma pisemna z podpisami notarialnie poświadczonymi i zgoda na wykreślenie roszczenia z księgi wieczystej. Bez tego odstąpienie jest nieskuteczne. Taksa za poświadczenie podpisu to maksymalnie 60 zł albo, na dokumencie z przedmiotem oznaczonym sumą, 1/10 stawki za akt, nie więcej niż 500 zł (plus VAT). Którą stawkę zastosuje, powie notariusz.",
+    "**Doręcz oświadczenie deweloperowi i bankowi prowadzącemu rachunek.** Od otrzymania oświadczenia biegnie 30 dni na zwrot przez dewelopera. Bank zwraca to, co zostało na rachunku.",
+    "**Po 30 dniach złóż wniosek do UFG.** Dołącz oświadczenie o kwocie zwróconej przez dewelopera i potwierdzenia wpłat na otwarty rachunek powierniczy.",
+    "**Osobno dochodź kary umownej i kosztów.** Fundusz zwraca tylko wpłaty. Kary umownej, odsetek i kosztów kredytu żądasz od dewelopera wezwaniem, a potem pozwem. Gdy deweloper spóźnia się ze zwrotem pieniędzy, należą się też odsetki za opóźnienie, „chociażby nie poniósł żadnej szkody” (art. 481 § 1 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o samym prawie odstąpienia piszę w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi. O karze za opóźnienie bez odstępowania od umowy piszę w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+  ],
+  [
+   "h2",
+   "6. Czego fundusz nie pokryje"
+  ],
+  [
+   "p",
+   "DFG zwraca wpłaty dokonane na otwarty rachunek powierniczy. Nie obejmuje kary umownej, odszkodowania ani pieniędzy zapłaconych poza rachunkiem, np. za zmiany lokatorskie czy opłaty rezerwacyjnej."
+  ],
+  [
+   "p",
+   "Fundusz nie działa też przy starych inwestycjach. Nowa ustawa obowiązuje od 1.07.2022. Do inwestycji, w których przed tym dniem ruszyła sprzedaż i zawarto choć jedną umowę, stosowano przez 2 lata przepisy dotychczasowe (art. 76 ust. 1 u.d.). Stosuje się je nadal do umów z tego okresu, przy których do 1.07.2024 nie przeniesiono własności (art. 76 ust. 2 u.d.). Ustawa z 2011 r. też przewiduje 120 dni przed odstąpieniem, ale nie przewiduje zwrotu z DFG."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy deweloperskiej od razu po terminie aktu?"
+  ],
+  [
+   "p",
+   "Nie. Najpierw wyznaczasz deweloperowi 120 dni na przeniesienie własności. Odstąpić możesz dopiero po ich bezskutecznym upływie."
+  ],
+  [
+   "h3",
+   "Czy wystarczy oświadczenie wysłane mailem albo listem?"
+  ],
+  [
+   "p",
+   "Nie. Oświadczenie musi mieć podpisy notarialnie poświadczone i zgodę na wykreślenie roszczenia z księgi wieczystej. Inaczej jest nieskuteczne."
+  ],
+  [
+   "h3",
+   "Ile deweloper ma czasu na zwrot pieniędzy?"
+  ],
+  [
+   "p",
+   "Najpóźniej 30 dni od otrzymania oświadczenia o odstąpieniu. Bank zwraca środki, które zostały na rachunku, niezwłocznie po otrzymaniu oświadczenia."
+  ],
+  [
+   "h3",
+   "Co, jeśli deweloper nie odda pieniędzy?"
+  ],
+  [
+   "p",
+   "Składasz wniosek do Ubezpieczeniowego Funduszu Gwarancyjnego. Fundusz wypłaca wpłaty z otwartego rachunku powierniczego w 30 dni, a po przedłużeniu najpóźniej w 90 dni od wniosku."
+  ],
+  [
+   "h3",
+   "Czy po odstąpieniu tracę prawo do kary za opóźnienie?"
+  ],
+  [
+   "p",
+   "Nie. Ustawa wprost mówi, że nabywca zachowuje roszczenie z tytułu kary umownej za okres opóźnienia. Wysokość i warunki kary zależą od umowy."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-nie-chce-podpisac-aktu-przeniesienia-wlasnosci",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, protokół odbioru oraz korespondencję z deweloperem o dopłacie, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper nie chce podpisać aktu przeniesienia własności. Pozew o oświadczenie woli",
+ "metaTitle": "Deweloper nie chce podpisać aktu: pozew o oświadczenie woli",
+ "metaDesc": "Odebrałeś mieszkanie, zapłaciłeś cenę, a deweloper wstrzymuje akt przez dopłatę za metraż? Pokazuję, kiedy wyrok sądu zastępuje jego podpis.",
+ "excerpt": "Mieszkanie odebrane, cena zapłacona, a deweloper żąda dopłaty za strych i „odstępuje” od umowy. Pokazuję, jak działa pozew o złożenie oświadczenia woli i co sprawdzić przed nim.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "umowa deweloperska",
+  "akt przeniesienia własności",
+  "oświadczenie woli",
+  "dopłata za metraż",
+  "odstąpienie dewelopera",
+  "księga wieczysta"
+ ],
+ "cover": "/assets/blog-deweloper-nie-chce-podpisac-aktu-przeniesienia-wlasnosci.jpg",
+ "coverAlt": "Okładka wpisu: „Brak aktu – po odbiorze?”, obok nowy dom dwulokalowy z poddaszem",
+ "related": [
+  "kary-za-opoznienie-dewelopera",
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy wyrok sądu zastąpi akt notarialny?",
+   "a": "Tak. Prawomocny wyrok zobowiązujący dewelopera do złożenia oświadczenia woli zastępuje to oświadczenie (art. 64 k.c., art. 1047 § 1 k.p.c.). Z wyrokiem występujesz do sądu wieczystoksięgowego o wpis własności."
+  },
+  {
+   "q": "Czy deweloper może odstąpić od umowy, bo nie dopłaciłem za metraż?",
+   "a": "Tylko wtedy, gdy dopłata była należna według umowy i deweloper wezwał Cię na piśmie do zapłaty w terminie 30 dni od doręczenia wezwania (art. 43 ust. 7 u.d.). W opisanych wyrokach sądy uznawały „odstąpienie” za nieskuteczne, gdy żądana kwota nie była należna."
+  },
+  {
+   "q": "Co, jeżeli deweloper sprzeda albo podaruje mieszkanie w trakcie procesu?",
+   "a": "Po doręczeniu pozwu zbycie rzeczy objętej sporem nie ma wpływu na dalszy bieg sprawy (art. 192 pkt 3 k.p.c.). Roszczenie wpisane w księdze wieczystej jest skuteczne wobec praw nabytych później przez czynność prawną (art. 17 u.k.w.h.)."
+  },
+  {
+   "q": "Czy muszę zapłacić sporną dopłatę, żeby wygrać?",
+   "a": "Nie, jeżeli dopłata nie jest należna według umowy. Jeżeli jest należna, sąd może uzależnić skutek wyroku od jej zapłaty (art. 1047 § 2 k.p.c.)."
+  },
+  {
+   "q": "Ile kosztuje wniesienie pozwu?",
+   "a": "Opłata wynosi 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 ust. 2 u.k.s.c.). W sprawie ze Słupska była to równowartość 5% ceny lokalu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Odebrałeś mieszkanie, zapłaciłeś całą cenę i mieszkasz u siebie od miesięcy. Brakuje tylko aktu notarialnego. Deweloper nie chce go podpisać, dopóki nie dopłacisz za metraż. Kwota z jego wyliczenia to prawie połowa ceny."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Potem przychodzi pismo, że deweloper odstępuje od umowy. Pytania są dwa. Czy dopłata jest należna? Co zrobić, jeżeli deweloper nie chce podpisać aktu przeniesienia własności? Pokażę to na przykładzie sprawy, która skończyła się w sądzie apelacyjnym."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od lokalnego dewelopera mieszkanie w domu dwulokalowym. W umowie deweloperskiej jest 92 m² powierzchni użytkowej i „poddasze nieużytkowe”. Cena to 570 400 zł, liczona stawką 6 200 zł za m², z rozliczeniem różnicy powierzchni po budowie."
+  ],
+  [
+   "p",
+   "Nabywcy płacą całą cenę, odbierają lokal i się wprowadzają. Po inwentaryzacji deweloper dolicza do powierzchni strych o powierzchni 41 m² i żąda 254 200 zł dopłaty, czyli ok. 45% ceny. Nabywcy dopłacają tylko za rzeczywistą różnicę w pomieszczeniach mieszkalnych: 3 m², czyli 18 600 zł."
+  ],
+  [
+   "p",
+   "Deweloper wyznacza termin aktu u notariusza, ale sam się nie stawia. Potem wysyła pismo o odstąpieniu od umowy z powodu niezapłaconej dopłaty. Nabywcy wnoszą pozew o zobowiązanie dewelopera do złożenia oświadczenia woli o przeniesieniu własności lokalu."
+  ],
+  [
+   "p",
+   "Sąd okręgowy ustala, że strych od początku był w umowie jako pomieszczenie nieużytkowe i nie wlicza się do powierzchni, od której liczono cenę. Odstąpienie jest nieskuteczne. W toku apelacji deweloper darowuje lokal członkowi rodziny. Sąd apelacyjny uznaje, że po doręczeniu pozwu takie zbycie nie ma wpływu na sprawę, i oddala apelację dewelopera. Koszty apelacji ponosi deweloper. Od pozwu do prawomocnego wyroku mijają ok. 3 lata."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper połączył dwie rzeczy: spór o pieniądze i obowiązek przeniesienia własności. Wstrzymał akt, żeby wymusić dopłatę. Gdy to nie zadziałało, ogłosił, że odstępuje od umowy."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew w takiej sprawie, zaczynam od trzech dokumentów: klauzuli umowy o powierzchni i sposobie jej pomiaru, protokołu odbioru i rzutów z projektu. Dopłatę przeliczam sam. Odpowiedź, czy deweloper ma rację, zwykle jest w różnicy między nimi."
+  ],
+  [
+   "p",
+   "Drugi wariant jest jeszcze prostszy. Jeżeli umowa każe rozliczyć metraż w dniu odbioru, a protokół odbioru podaje powierzchnię z umowy, deweloper nie może po odbiorze „odkryć” większego metrażu i uzależniać aktu od dopłaty."
+  ],
+  [
+   "p",
+   "Potocznie mówi się o pozwie „o zawarcie umowy przyrzeczonej”. Sądy nazywają to inaczej: żądanie zobowiązania do złożenia oświadczenia woli. Umowa deweloperska nie jest umową przedwstępną. Jest umową zobowiązującą do przeniesienia własności (art. 156 i 158 k.c.)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą pozwu jest art. 64 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Prawomocne orzeczenie sądu stwierdzające obowiązek danej osoby do złożenia oznaczonego oświadczenia woli, zastępuje to oświadczenie.”"
+  ],
+  [
+   "p",
+   "Art. 1047 § 1 k.p.c. mówi to samo od strony procesu. Wyrok zastępuje podpis dewelopera u notariusza. Jest jednak zastrzeżenie w art. 1047 § 2 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli złożenie oświadczenia woli jest uzależnione od świadczenia wzajemnego wierzyciela, skutek wymieniony w paragrafie poprzedzającym powstaje dopiero z chwilą prawomocnego nadania orzeczeniu klauzuli wykonalności.”"
+  ],
+  [
+   "p",
+   "To ma znaczenie, gdy część ceny lub dopłaty jest jeszcze należna. Umowa deweloperska jest umową wzajemną, a art. 488 § 2 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Jeżeli świadczenia wzajemne powinny być spełnione jednocześnie, każda ze stron może powstrzymać się ze spełnieniem świadczenia, dopóki druga strona nie zaofiaruje świadczenia wzajemnego.”"
+  ],
+  [
+   "p",
+   "Odstąpienie dewelopera z powodu niezapłaconej kwoty ma ściśle określone warunki. Art. 43 ust. 7 ustawy deweloperskiej przyznaje mu to prawo:"
+  ],
+  [
+   "quote",
+   "„w przypadku niespełnienia przez nabywcę świadczenia pieniężnego w terminie lub wysokości określonych w umowie, mimo wezwania nabywcy w formie pisemnej do uiszczenia zaległych kwot w terminie 30 dni od dnia doręczenia wezwania (...)”"
+  ],
+  [
+   "p",
+   "Jeżeli dopłata nie była należna, nie ma „zaległej kwoty”. Jeżeli nie było pisemnego wezwania z 30-dniowym terminem, odstąpienie też nie spełnia warunków ustawy."
+  ],
+  [
+   "p",
+   "Dwa przepisy dotyczą metrażu. Umowa deweloperska musi zawierać „wskazanie sposobu pomiaru powierzchni użytkowej” lokalu (art. 35 ust. 1 pkt 15 u.d.). W umowach zawartych od 13.02.2026 cenę określa się jako iloczyn metrów kwadratowych powierzchni użytkowej i ceny za 1 m², a powierzchnię ustala się według Polskiej Normy (art. 5a u.d.)."
+  ],
+  [
+   "p",
+   "Ostatni element to księga wieczysta. Umowa deweloperska jest podstawą wpisu roszczenia nabywcy o ustanowienie odrębnej własności lokalu i przeniesienie jego własności (art. 38 ust. 1 i 2 u.d.). Przez ujawnienie w księdze wieczystej roszczenie „uzyskuje skuteczność względem praw nabytych przez czynność prawną po jego ujawnieniu” (art. 17 u.k.w.h.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Strych nie jest powierzchnią użytkową, a odstąpienie jest nieskuteczne.** Sąd Apelacyjny w Krakowie w [wyroku z 4.12.2024, I ACa 2125/23](https://www.saos.org.pl/judgments/534420), oddalił apelację dewelopera. Utrzymał wyrok zobowiązujący go do złożenia oświadczenia woli o przeniesieniu własności lokalu ze strychem jako pomieszczeniem przynależnym, za zapłaconą już ceną z dopłatą za rzeczywistą różnicę metrażu. Deweloper żądał dopłaty za strych w wysokości ok. 44% ceny, nie stawił się na wyznaczony przez siebie akt i „odstąpił” od umowy. Sąd okręgowy napisał, a sąd apelacyjny przyjął to za własne: „W rezultacie należało dojść do wniosku, że pozwana nieskutecznie odstąpiła od umowy i spoczywa na niej obowiązek zawarcia z powodami umowy przeniesienia własności lokalu opisanego w żądaniu pozwu.” Darowizna lokalu w toku apelacji nie zmieniła wyniku (art. 192 pkt 3 k.p.c.)."
+  ],
+  [
+   "p",
+   "**Po odbiorze deweloper nie może podważać metrażu z protokołu.** Sąd Okręgowy w Słupsku w [wyroku z 19.11.2018, I C 378/17](https://www.saos.org.pl/judgments/363859), zobowiązał dewelopera do złożenia oświadczenia woli o ustanowieniu odrębnej własności lokalu i przeniesieniu jej na nabywców. Umowa przewidywała rozliczenie różnicy powierzchni w dniu odbioru. Sąd uznał, że deweloper „nie może jednostronnie podważać, po odbiorze mieszkania przez powodów wskazanej w protokole odbioru mieszkania powierzchni lokalu i uzależniać sfinalizowania umowy od dopłaty ceny za większy metraż”. Wynik zależał od tej konkretnej klauzuli. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Umowa deweloperska to nie umowa przedwstępna.** Sąd Apelacyjny w Warszawie w [wyroku z 13.01.2021, V ACa 226/19](https://www.saos.org.pl/judgments/434551), oddalił apelację dewelopera, który uzależnił akt od ostatniej raty 50 000 zł. Nabywczyni potrąciła ją z karami umownymi za zwłokę, a sąd uznał potrącenie za skuteczne. Sąd sprostował też oznaczenie sprawy na „o zobowiązanie do złożenia oświadczenia woli” i wyjaśnił: „Strony zawarły natomiast tylko jedną umowę i nie mogła być to jednocześnie umowa deweloperska i umowa przedwstępna, gdyż są to dwie różne umowy o innej konstrukcji prawnej i innym celu gospodarczym.”"
+  ],
+  [
+   "p",
+   "**Podpisanie aktu „pod presją” może zamknąć drogę.** Sąd Okręgowy w Warszawie w [wyroku z 9.10.2024, I C 275/24](https://www.saos.org.pl/judgments/522271), oddalił pozew nabywcy o obniżenie ceny z rękojmi. Nabywca przed aktem zarzucał deweloperowi niezgodność z umową, ale podpisał akt w brzmieniu dewelopera. Sąd uznał, że wiedział o wadzie w chwili zawarcia umowy (art. 557 § 1 k.c.), i wskazał, że mógł „nie przystępować do zawarcia umowy przyrzeczonej w kształcie zaproponowanym przez pozwanego, a wystąpić z powództwem o zobowiązanie do złożenia oświadczenia woli o treści zgodnej ze zobowiązaniem wynikającym z umowy deweloperskiej (art. 64 k.c.)”. Ta sprawa dotyczyła rękojmi, nie dopłaty. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Nie znalazłem wyroku, w którym sąd oddalił pozew nabywcy o oświadczenie woli dlatego, że nie zapłacił należnej dopłaty za metraż. Ryzyko wynika jednak wprost z ustawy. Jeżeli umowa ważnie przewiduje dopłatę, a powierzchnia mierzona sposobem z umowy rzeczywiście wzrosła, deweloper może powstrzymać się z aktem (art. 488 § 2 k.c.). Wtedy wyrok zostanie uzależniony od zapłaty. Po pisemnym wezwaniu z 30-dniowym terminem deweloper może też skutecznie odstąpić (art. 43 ust. 7 u.d.)."
+  ],
+  [
+   "p",
+   "Wszystkie cztery wyroki dotyczyły umów, do których stosowano ustawę z 2011 r. Mechanizm pozwu jest ten sam przy umowach z obecnej ustawy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj klauzulę o powierzchni.** Sprawdź sposób pomiaru z umowy, termin rozliczenia różnicy (przed odbiorem, w dniu odbioru, po budowie) i to, jak umowa opisuje strych, poddasze czy komórkę. Porównaj to z protokołem odbioru i rzutami z projektu. Więcej o liczeniu metrażu piszę w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię.",
+    "**Sprawdź dział III księgi wieczystej.** Przy umowie deweloperskiej roszczenie nabywcy zwykle już tam jest. Przy umowach z ustawy z 2021 r. deweloper nie może go wykreślić po roku, bo art. 19 u.k.w.h. nie stosuje się (art. 38 ust. 3 u.d.). Przy starszych umowach roczny termin do wykreślenia liczy się od dnia, w którym roszczenie stało się wymagalne (art. 19 ust. 3 u.k.w.h.).",
+    "**Zapłać bezsporną część i zawiadom dewelopera na piśmie.** Wylicz, ile wynosi dopłata według umowy, i zapłać tę kwotę. W piśmie podaj wyliczenie i powód, dla którego reszty nie uznajesz.",
+    "**Wyznacz termin u notariusza.** Zawiadom dewelopera na piśmie i zachowaj dowód doręczenia. Jeżeli się nie stawi, poproś notariusza o udokumentowanie niestawiennictwa.",
+    "**Sprawdź „odstąpienie” dewelopera.** Czy przed nim było pisemne wezwanie do zapłaty z 30-dniowym terminem (art. 43 ust. 7 u.d.)? Czy kwota z wezwania była rzeczywiście należna? Jeżeli deweloper powołuje się na Twoje niestawiennictwo, ustawa wymaga dwukrotnego doręczenia wezwania w odstępie co najmniej 60 dni (art. 43 ust. 8 u.d.).",
+    "**Nie podpisuj aktu w brzmieniu dewelopera, jeżeli go kwestionujesz.** W sprawie I C 275/24 podpis zamknął nabywcy drogę do rękojmi. Przy spornej dopłacie podpis też może utrudnić jej późniejsze odzyskanie.",
+    "**Wnieś pozew o zobowiązanie do złożenia oświadczenia woli.** Żądanie musi zawierać pełną treść oświadczenia: lokal, pomieszczenia przynależne, udział w nieruchomości wspólnej i informację, że cena została zapłacona. W sprawie V ACa 226/19 sąd apelacyjny musiał doprecyzowywać udział w nieruchomości wspólnej.",
+    "**Rozważ zabezpieczenie.** Sąd może ustanowić zakaz zbywania lokalu albo nakazać wpisanie ostrzeżenia w księdze wieczystej (art. 755 § 1 pkt 2 i 5 k.p.c.). Musisz uprawdopodobnić roszczenie i interes prawny (art. 730¹ k.p.c.). Ma to znaczenie, gdy roszczenia nie ma w księdze, umowa jest starsza albo deweloper realnie może sprzedać lokal."
+   ]
+  ],
+  [
+   "p",
+   "Opłata od pozwu w sprawie o prawa majątkowe ponad 20 000 zł wynosi 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). W sprawie ze Słupska opłata od pozwu wynosiła 5% ceny lokalu."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i alternatywa"
+  ],
+  [
+   "p",
+   "**Dopłata bywa należna.** Wygrane nabywców w opisanych wyrokach wynikały z konkretnych klauzul: rozliczenia w dniu odbioru, strychu poza powierzchnią użytkową, skutecznego potrącenia. Jeżeli umowa przewiduje dopłatę, a pomiar zgodny z umową pokazuje większą powierzchnię, wyrok może zobowiązać dewelopera do złożenia oświadczenia „za zapłatą” dopłaty. Wtedy skutek wyroku powstaje dopiero z prawomocną klauzulą wykonalności (art. 1047 § 2 k.p.c.)."
+  ],
+  [
+   "p",
+   "**Czas.** W sprawie krakowskiej pozew wniesiono w 2021 r., wyrok sądu okręgowego zapadł 13.04.2023, a sądu apelacyjnego 4.12.2024. To kilka lat. Przez ten czas mieszkasz w lokalu, ale nie jesteś jego właścicielem."
+  ],
+  [
+   "p",
+   "**Odstąpienie przez nabywcę.** Jeżeli deweloper nie przenosi praw w terminie z umowy, możesz wyznaczyć mu 120-dniowy termin, a po jego bezskutecznym upływie odstąpić od umowy. Zachowujesz roszczenie o karę umowną za okres opóźnienia (art. 43 ust. 1 pkt 6 i ust. 3 u.d.). Tracisz jednak mieszkanie. Przy odebranym i zamieszkanym lokalu to zwykle gorsza opcja niż pozew. Zasady opisuję w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi."
+  ],
+  [
+   "p",
+   "Jeżeli jesteś przed odbiorem, wszystkie zastrzeżenia do powierzchni wpisz do protokołu. Piszę o tym w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wyrok sądu zastąpi akt notarialny?"
+  ],
+  [
+   "p",
+   "Tak. Prawomocny wyrok zobowiązujący dewelopera do złożenia oświadczenia woli zastępuje to oświadczenie (art. 64 k.c., art. 1047 § 1 k.p.c.). Z wyrokiem występujesz do sądu wieczystoksięgowego o wpis własności."
+  ],
+  [
+   "h3",
+   "Czy deweloper może odstąpić od umowy, bo nie dopłaciłem za metraż?"
+  ],
+  [
+   "p",
+   "Tylko wtedy, gdy dopłata była należna według umowy i deweloper wezwał Cię na piśmie do zapłaty w terminie 30 dni od doręczenia wezwania (art. 43 ust. 7 u.d.). W opisanych wyrokach sądy uznawały „odstąpienie” za nieskuteczne, gdy żądana kwota nie była należna."
+  ],
+  [
+   "h3",
+   "Co, jeżeli deweloper sprzeda albo podaruje mieszkanie w trakcie procesu?"
+  ],
+  [
+   "p",
+   "Po doręczeniu pozwu zbycie rzeczy objętej sporem nie ma wpływu na dalszy bieg sprawy (art. 192 pkt 3 k.p.c.). Roszczenie wpisane w księdze wieczystej jest skuteczne wobec praw nabytych później przez czynność prawną (art. 17 u.k.w.h.)."
+  ],
+  [
+   "h3",
+   "Czy muszę zapłacić sporną dopłatę, żeby wygrać?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli dopłata nie jest należna według umowy. Jeżeli jest należna, sąd może uzależnić skutek wyroku od jej zapłaty (art. 1047 § 2 k.p.c.)."
+  ],
+  [
+   "h3",
+   "Ile kosztuje wniesienie pozwu?"
+  ],
+  [
+   "p",
+   "Opłata wynosi 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 ust. 2 u.k.s.c.). W sprawie ze Słupska była to równowartość 5% ceny lokalu."
+  ]
+ ]
+},
+{
+ "slug": "metraz-mieszkania-mniejszy-niz-w-umowie-zwrot",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, obmiar powykonawczy i protokół odbioru, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Metraż mieszkania mniejszy niż w umowie: zwrot za każdy metr czy tylko ponad 2%?",
+ "metaTitle": "Metraż mniejszy niż w umowie: zwrot ponad 2%?",
+ "metaDesc": "Deweloper chce zwrócić tylko różnicę metrażu ponad 2% tolerancji? Pokazuję, jak sądy oceniają takie klauzule i jak policzyć zwrot za brakujące metry.",
+ "excerpt": "Mieszkanie ma 1,50 m² mniej niż w umowie, a deweloper chce oddać pieniądze tylko za część ponad 2%. Pokazuję, co mówią przepisy i sądy o klauzulach tolerancji metrażu.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "metraż mieszkania",
+  "klauzula tolerancji",
+  "obmiar powykonawczy",
+  "umowa deweloperska",
+  "klauzule niedozwolone",
+  "rękojmia"
+ ],
+ "cover": "/assets/blog-metraz-mieszkania-mniejszy-niz-w-umowie-zwrot.jpg",
+ "coverAlt": "Okładka wpisu: „Mniejszy metraż – a tolerancja 2%?”, obok puste nowe mieszkanie z miarką na podłodze",
+ "related": [
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może zatrzymać pieniądze za brakujące metry, jeżeli różnica mieści się w 2%?",
+   "a": "Wzorcem uczciwego zapisu jest rozliczenie każdego metra według ceny za 1 m² (SN, I CSK 624/13). Klauzula, która pozwala zatrzymać cenę za metry, których nie ma, może nie wiązać konsumenta na podstawie art. 385¹ § 1 k.c."
+  },
+  {
+   "q": "Do czego w takim razie służy tolerancja 2%?",
+   "a": "Według orzecznictwa tolerancja ogranicza prawo odstąpienia od umowy. Do 2% lokal uznaje się za zgodny z umową, ale rozliczenie ceny następuje według powierzchni rzeczywistej."
+  },
+  {
+   "q": "Co, jeżeli mam cenę ryczałtową, a nie za metr?",
+   "a": "Mniejsza powierzchnia i tak może być wadą, która uzasadnia obniżenie ceny (SN, II CSKP 109/22). Obniżenie liczy się proporcją wartości, zwykle z pomocą biegłego."
+  },
+  {
+   "q": "Czy art. 5a ustawy deweloperskiej dotyczy mojej umowy?",
+   "a": "Tylko jeżeli umowę zawarto od 13.02.2026. Do wcześniejszych umów stosuje się ich treść i Kodeks cywilny."
+  },
+  {
+   "q": "Ile mam czasu na upomnienie się o zwrot?",
+   "a": "Wadę nieruchomości trzeba stwierdzić w ciągu pięciu lat od wydania lokalu. Roszczenie o zwrot nadpłaty przedawnia się po sześciu latach, z końcem roku kalendarzowego."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dwa tygodnie przed odbiorem dostajesz obmiar powykonawczy. Mieszkanie ma 1,50 m² mniej, niż zapisano w umowie. Deweloper pisze, że zwróci pieniądze, ale tylko za część powyżej 2%, bo „taka jest tolerancja”. Z 14 700 zł zostaje 3 253,60 zł."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Klauzula tolerancji metrażu to częsty zapis w umowach deweloperskich. Deweloperzy czytają ją szeroko: do 2% nic nie oddają. Sądy czytają ją inaczej. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni podpisuje w 2024 r. umowę deweloperską na mieszkanie o powierzchni użytkowej 58,40 m². Cena: 9 800 zł za 1 m², razem 572 320 zł. W umowie jest zapis: powierzchnia może różnić się o ±2% z przyczyn wykonawczych; różnica w tych granicach nie stanowi niezgodności z umową; przy zmniejszeniu powierzchni o więcej niż 2% deweloper zwróci różnicę ceny."
+  ],
+  [
+   "p",
+   "Na 14 dni przed odbiorem przychodzi obmiar powykonawczy: 56,90 m². Brakuje 1,50 m², czyli 2,57%."
+  ],
+  [
+   "p",
+   "Deweloper liczy tak. 2% z 58,40 m² to 1,168 m². Zwrot należy się tylko za 0,332 m² „ponad próg”, czyli 3 253,60 zł. Do tego proponuje aneks do aktu przenoszącego własność."
+  ],
+  [
+   "p",
+   "Nabywczyni liczy inaczej. Brakuje 1,50 m², a za każdy metr zapłaciła 9 800 zł. Żąda 14 700 zł. Spór dotyczy więc 11 446,40 zł."
+  ],
+  [
+   "p",
+   "Nabywczyni nie podpisuje aneksu. Do protokołu odbioru wpisuje zastrzeżenie co do metrażu. Akt przenoszący własność podpisuje z zastrzeżeniem i wzywa dewelopera do zwrotu 14 700 zł. Deweloper odpowiada, że 2% to tolerancja techniczna, którą zaakceptował Sąd Najwyższy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Główne pytanie: czy klauzula „zwrot dopiero ponad 2%” wiąże nabywcę, który jest konsumentem. Od odpowiedzi zależy, czy rozliczenie obejmuje 0,332 m², czy 1,50 m²."
+  ],
+  [
+   "p",
+   "Pod spodem są dwa pytania wstępne:"
+  ],
+  [
+   "ol",
+   [
+    "Czy obmiar powykonawczy liczy powierzchnię tą samą metodą co umowa.",
+    "Jak umowa określa cenę: jako stawkę za 1 m² czy jako ryczałt."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam metodę pomiaru, a dopiero potem klauzulę. Porównuję, co umowa wlicza do powierzchni użytkowej (np. powierzchnię pod ściankami działowymi) i według jakiej normy, z tym, jak policzono 56,90 m². Jeżeli metody są różne, spór o 2% schodzi na drugi plan. W tym kazusie metoda jest ta sama, więc zostaje sama klauzula."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Umowa musi podać powierzchnię i sposób pomiaru.** Art. 35 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) wymaga, aby umowa deweloperska zawierała w szczególności:"
+  ],
+  [
+   "quote",
+   "„6) określenie powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego, powierzchni i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper; (…) 15) wskazanie sposobu pomiaru powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego;”"
+  ],
+  [
+   "p",
+   "**Klauzula tolerancji podlega kontroli jak każdy wzorzec.** Art. 385¹ § 1 Kodeksu cywilnego (dalej: k.c.):"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy zawieranej z konsumentem nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne).”"
+  ],
+  [
+   "p",
+   "Jeżeli klauzula nie wiąże, „strony są związane umową w pozostałym zakresie” (art. 385¹ § 2 k.c.). Zostaje reszta umowy, w tym cena za 1 m²."
+  ],
+  [
+   "p",
+   "**Zapłata za metry, których nie ma.** Kto zapłacił za 1,50 m², a dostał lokal bez nich, może żądać zwrotu jako świadczenia nienależnego. Art. 410 § 2 k.c. mówi, że świadczenie jest nienależne m.in. wtedy, gdy „podstawa świadczenia odpadła”."
+  ],
+  [
+   "p",
+   "**Mniejszy metraż to także wada.** Według art. 556¹ § 1 k.c. „wada polega na niezgodności rzeczy sprzedanej z umową”. Kupujący może złożyć oświadczenie o obniżeniu ceny (art. 560 § 1 k.c.). Obniżona cena „powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady” (art. 560 § 3 k.c.). Przy nieruchomości wada musi zostać stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Umowy od 13.02.2026: cena liczona od metra.** Art. 5a u.d. obowiązuje od 13.02.2026:"
+  ],
+  [
+   "quote",
+   "„W umowach, o których mowa w art. 2–4, i w umowie rezerwacyjnej, o której mowa w art. 29 ust. 2, cenę lokalu lub domu jednorodzinnego określa się jako iloczyn m² ich powierzchni użytkowej oraz ceny za 1 m² powierzchni użytkowej.”"
+  ],
+  [
+   "p",
+   "Powierzchnię użytkową ustala się według Polskiej Normy dotyczącej określania i obliczania wskaźników powierzchniowych i kubaturowych w budownictwie, obowiązującej w dniu złożenia wniosku o pozwolenie na budowę albo zgłoszenia budowy. Art. 5a stosuje się do umów zawartych od 13.02.2026 (art. 2 ustawy z 4.12.2025). Umowa z kazusu jest z 2024 r., więc decyduje jej treść i Kodeks cywilny."
+  ],
+  [
+   "p",
+   "Przy nowych umowach art. 5a daje dodatkowy argument. Jeżeli cena ma być iloczynem metrów i ceny za metr, trudno uzasadnić zatrzymanie ceny za metry, których nie ma. To moja interpretacja: przepis nie mówi wprost o rozliczeniu po obmiarze."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Na początek uczciwie: w publicznych bazach orzeczeń z lat 2020–2026 nie znalazłem wyroku w sprawie indywidualnej, który rozstrzygałby wprost klauzulę „zwrot dopiero ponad 2%”. Jest jednak kilka orzeczeń, które wyznaczają kierunek."
+  ],
+  [
+   "p",
+   "**Rozliczenie według rzeczywistej powierzchni jest uczciwe.** Sąd Najwyższy w [wyroku z 12.09.2014, I CSK 624/13](https://www.sn.pl/pl/wyszukiwarka-orzeczen), ocenił wzorzec umowy dewelopera, według którego cena zmieniała się o różnicę między powierzchnią z umowy a powierzchnią z dokumentacji powykonawczej, według ceny za 1 m². Sądy niższych instancji uznały ten zapis za niedozwolony. Sąd Najwyższy uchylił wyrok i stwierdził: „Postanowienie wzorca umowy, które przewiduje określenie ostatecznej ceny lokalu zgodnie z jego rzeczywistą powierzchnią, ustaloną po zakończeniu inwestycji (wskazaną w dokumentacji powykonawczej), nie może być uznane za rażąco naruszające interesy konsumenta.” Wzorcem uczciwej klauzuli jest więc rozliczenie każdego metra, w obie strony. Klauzula „zwrot tylko ponad 2%” od tego wzorca odbiega na niekorzyść nabywcy."
+  ],
+  [
+   "p",
+   "**Tolerancja bez obniżenia ceny obciąża konsumenta.** Sąd Okręgowy w Warszawie – Sąd Ochrony Konkurencji i Konsumentów w [wyroku z 30.12.2013, XVII AmA 142/11](https://orzeczenia.ms.gov.pl/details/$N/154505000005127_XVII_AmA_000142_2011_Uz_2013-12-30_002), oddalił odwołanie dewelopera od decyzji Prezesa UOKiK. Wzorzec dewelopera dopuszczał różnicę powierzchni „+/- 2%” bez uznania jej za niezgodność z umową. Sąd uznał, że: „Odstępstwo od projektowanej powierzchni, w skali 2% czy 3% należy zakwalifikować analogicznie, jako nienależyte wykonanie zobowiązania, które nie znajduje uzasadnienia w świetle aktualnej wiedzy technicznej i dostępnych technologii budowlanych.” Wskazał też, kiedy konsument traci najwięcej: „Ewidentnie takie obciążenie będzie miało miejsce w wypadku, gdy odstępstwo od projektowanej powierzchni będzie in minus, a cena nie zostanie obniżona.” Sąd przypomniał wcześniejszy wyrok z 2007 r., który uznał za niedozwoloną klauzulę, według której przy różnicy do 3% cena się nie zmienia. To linia sprzed kilkunastu lat, ale art. 385¹ k.c. brzmi tak samo."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: tolerancja 2% jest dopuszczalna, ale dla odstąpienia.** Na tę linię powoła się deweloper. Sąd Najwyższy w [wyroku z 9.04.2015, III SK 47/14](https://www.sn.pl/pl/wyszukiwarka-orzeczen), rozpoznawał sprawę katalogu dobrych praktyk organizacji deweloperów, w którym różnica do 2% oznaczała lokal zgodny z umową, bez prawa odstąpienia. Sąd stwierdził, że „ze względów technologicznych konieczne jest zapewnienie pewnego marginesu tolerancji dla powierzchni oddawanego lokalu”. Po ponownym rozpoznaniu Sąd Apelacyjny w Warszawie w [wyroku z 8.07.2015, VI ACa 831/15](https://orzeczenia.ms.gov.pl/details/$N/154500000003003_VI_ACa_000831_2015_Uz_2015-07-08_002), uchylił decyzję UOKiK. Uznał, że „Oczekiwanie przez pozwanego, że deweloper winien wykonać zobowiązanie w całości i w 100 % zgodnie z projektem jest twierdzeniem nieuprawnionym.”"
+  ],
+  [
+   "p",
+   "Te wyroki nie pomagają jednak deweloperowi, który chce zatrzymać pieniądze za brakujące metry. Sąd apelacyjny opisał sens klauzuli tak: do 2% umowa jest wykonana prawidłowo, „zaś rozliczenie stron następuje według powierzchni rzeczywistej”. Tolerancja ogranicza więc prawo odstąpienia, a nie obowiązek rozliczenia ceny."
+  ],
+  [
+   "p",
+   "**Gdy cena jest ryczałtowa.** Sąd Najwyższy w [wyroku z 25.02.2022, II CSKP 109/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen), rozpoznał sprawę lokalu kupionego za cenę ryczałtową 700 000 zł. W umowie i w księdze wieczystej było 87,80 m², a pomiar wykazał około 64,90 m². Sądy dwóch instancji oddaliły powództwo, bo cena nie była liczona za metr. Sąd Najwyższy uchylił wyrok: „Tymczasem mniejsza niż umówiona powierzchnia lokalu obniża jego wartość handlową, co wypełnia kryterium wady fizycznej rzeczy (art. 556 § 1 k.c.) i upoważnia kupującego do skorzystania z uprawnień z rękojmi (art. 560 k.c.).” Po ponownym rozpoznaniu Sąd Apelacyjny w Warszawie w [wyroku z 14.07.2022, V ACa 543/22](https://www.saos.org.pl/judgments/472146), zasądził 182 573,91 zł obniżenia ceny z odsetkami. Była to sprzedaż lokalu użytkowego między przedsiębiorcami, nie umowa deweloperska. Wyrok dotyczył dawnego brzmienia przepisu o wadzie, ale obecny art. 556¹ k.c. (wada jako niezgodność z umową) jest dla kupującego korzystniejszy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Porównaj metodę pomiaru.** Weź z umowy zapis o sposobie pomiaru (art. 35 ust. 1 pkt 15 u.d.) i zestaw go z obmiarem powykonawczym. Sprawdź zwłaszcza, czy obie liczby tak samo traktują powierzchnię pod ściankami działowymi.",
+    "**Policz dwie kwoty.** Brakujące metry razy cena za 1 m² oraz kwota, którą proponuje deweloper. Różnica to wartość sporu. W kazusie: 14 700 zł i 3 253,60 zł, spór o 11 446,40 zł.",
+    "**Nie podpisuj aneksu, z którym się nie zgadzasz.** W kazusie nabywczyni aneksu nie podpisała, a akt przenoszący własność podpisała z zastrzeżeniem co do metrażu.",
+    "**Wpisz różnicę metrażu do protokołu odbioru.** Do protokołu nabywca może zgłosić wady lokalu (art. 41 ust. 3 u.d.). Deweloper ma 14 dni od podpisania protokołu na uznanie wad albo odmowę z podaniem przyczyn. Jeżeli milczy, „uważa się, że uznał wady” (art. 41 ust. 4–5 u.d.).",
+    "**Wyślij wezwanie do zapłaty.** Podaj kwotę, wyliczenie (metry, stawka, wynik), zapis umowy i powód, dla którego klauzula nie wiąże (art. 385¹ § 1 k.c.). Wskaż wyroki z punktu 4. Wyznacz konkretny termin zapłaty i wyślij pismo listem poleconym za potwierdzeniem odbioru.",
+    "**Pilnuj terminów.** Wada nieruchomości musi zostać stwierdzona w ciągu pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Roszczenie o zwrot nadpłaty jako świadczenia nienależnego przedawnia się po sześciu latach, z końcem roku kalendarzowego (art. 118 k.c.).",
+    "**Gdy deweloper nie zapłaci, przygotuj pozew.** Dołącz umowę, prospekt informacyjny, obmiar powykonawczy, protokół odbioru, akt notarialny i korespondencję z deweloperem."
+   ]
+  ],
+  [
+   "p",
+   "O samym pomiarze powierzchni i o dopłacie, gdy mieszkanie jest większe, piszę w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię. Inne zapisy, które mogą nie wiązać nabywcy, opisuję w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić. Jak przygotować się do samego odbioru, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "h2",
+   "6. Ryzyka: pomiar, ryczałt i odstąpienie"
+  ],
+  [
+   "p",
+   "**Spór o metodę pomiaru często wygrywa deweloper.** Sąd Rejonowy w Gdyni w [wyroku z 9.01.2026, I C 537/25](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000537_2025_Uz_2026-02-16_001), oddalił powództwo nabywcy o 22 848,84 zł. Nabywca żądał zwrotu za 2,72 m² pod ściankami działowymi. Umowa jasno wliczała je do powierzchni (według normy PN-ISO 9836:1997), więc sąd uznał, że nadpłaty nie ma: „Najistotniejsze w umowie z konsumentem jest to, aby jej zapisy sformułowane zostały w sposób jasny.” Ta sama umowa pokazuje przy okazji uczciwą konstrukcję: przy zmniejszeniu powierzchni deweloper zwracał różnicę według stawki za metr, a tolerancja ±2% dotyczyła tylko prawa odstąpienia. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Cena ryczałtowa wymaga innego rachunku.** Jeżeli umowa nie podaje ceny za 1 m², obniżenie ceny liczy się proporcją wartości lokalu z wadą do wartości lokalu bez wady (art. 560 § 3 k.c.). Wtedy zwykle potrzebny jest biegły od wartości, a nie prosty rachunek „metr razy stawka”."
+  ],
+  [
+   "p",
+   "**Odstąpienie od umowy raczej nie wchodzi w grę.** Ustawa deweloperska nie przewiduje odrębnej podstawy odstąpienia z powodu różnicy metrażu (art. 43 ust. 1 u.d.). Z rękojmi kupujący nie może odstąpić, „jeżeli wada jest nieistotna” (art. 560 § 4 k.c.). Przy 2,57% różnicy realne jest rozliczenie pieniędzy, nie zwrot mieszkania."
+  ],
+  [
+   "p",
+   "**Argument biegłego.** W sprawie III SK 47/14 i VI ACa 831/15 biegły ocenił dopuszczalne różnice między powierzchnią projektowaną a rzeczywistą na 4,3% dla lokali do 25 m², 2,8% dla lokali do 50 m² i 2,1% dla lokali powyżej 100 m². Deweloper może przywołać te liczby. Opinia pochodzi jednak z jednego postępowania sprzed lat i nie jest normą. Dotyczyła też odstąpienia, a nie ceny."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może zatrzymać pieniądze za brakujące metry, jeżeli różnica mieści się w 2%?"
+  ],
+  [
+   "p",
+   "Wzorcem uczciwego zapisu jest rozliczenie każdego metra według ceny za 1 m² (SN, I CSK 624/13). Klauzula, która pozwala zatrzymać cenę za metry, których nie ma, może nie wiązać konsumenta na podstawie art. 385¹ § 1 k.c."
+  ],
+  [
+   "h3",
+   "Do czego w takim razie służy tolerancja 2%?"
+  ],
+  [
+   "p",
+   "Według orzecznictwa tolerancja ogranicza prawo odstąpienia od umowy. Do 2% lokal uznaje się za zgodny z umową, ale rozliczenie ceny następuje według powierzchni rzeczywistej."
+  ],
+  [
+   "h3",
+   "Co, jeżeli mam cenę ryczałtową, a nie za metr?"
+  ],
+  [
+   "p",
+   "Mniejsza powierzchnia i tak może być wadą, która uzasadnia obniżenie ceny (SN, II CSKP 109/22). Obniżenie liczy się proporcją wartości, zwykle z pomocą biegłego."
+  ],
+  [
+   "h3",
+   "Czy art. 5a ustawy deweloperskiej dotyczy mojej umowy?"
+  ],
+  [
+   "p",
+   "Tylko jeżeli umowę zawarto od 13.02.2026. Do wcześniejszych umów stosuje się ich treść i Kodeks cywilny."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na upomnienie się o zwrot?"
+  ],
+  [
+   "p",
+   "Wadę nieruchomości trzeba stwierdzić w ciągu pięciu lat od wydania lokalu. Roszczenie o zwrot nadpłaty przedawnia się po sześciu latach, z końcem roku kalendarzowego."
+  ]
+ ]
+},
+{
+ "slug": "doplata-za-wiekszy-metraz-deweloper-klauzula-obmiar",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, protokół odbioru i rozliczenie od dewelopera, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Dopłata za większy metraż: czy deweloper może jej żądać i kiedy klauzula Cię nie wiąże",
+ "metaTitle": "Dopłata za większy metraż: czy deweloper może żądać?",
+ "metaDesc": "Deweloper żąda dopłaty, bo mieszkanie wyszło większe? Pokazuję, kiedy klauzula o korekcie ceny nie wiąże i dlaczego trzeba sprawdzić obmiar.",
+ "excerpt": "Mieszkanie wyszło większe o 1,30 m², a deweloper żąda 14 300 zł dopłaty. Pokazuję, jak sądy oceniają takie klauzule i dlaczego obmiar dewelopera nie przesądza sprawy.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "dopłata za metraż",
+  "umowa deweloperska",
+  "klauzule niedozwolone",
+  "obmiar powykonawczy",
+  "powierzchnia użytkowa"
+ ],
+ "cover": "/assets/blog-doplata-za-wiekszy-metraz-deweloper-klauzula-obmiar.jpg",
+ "coverAlt": "Okładka wpisu: „Dopłata za metraż – czy zapłacić?”, obok puste nowe mieszkanie z miarką na podłodze",
+ "related": [
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może żądać dopłaty za większy metraż?",
+   "a": "Tak, jeżeli umowa to przewiduje, a lokal jest rzeczywiście większy. Klauzula korekty ceny z prawem odstąpienia od umowy powyżej progu bywa uznawana za uczciwą."
+  },
+  {
+   "q": "Czy klauzula o dopłacie bez limitu jest ważna?",
+   "a": "Jeżeli nie daje Ci prawa odstąpienia od umowy, są mocne argumenty, że Cię nie wiąże (art. 385³ pkt 20 k.c.). Nie znalazłem jednak wyroku, który oddaliłby żądanie dopłaty wyłącznie z tego powodu."
+  },
+  {
+   "q": "Czy muszę wierzyć pomiarowi dewelopera?",
+   "a": "Nie. Obmiar zlecony przez dewelopera nie wiąże sądu. W sporze sąd może powołać biegłego, który zmierzy lokal według normy wskazanej w umowie."
+  },
+  {
+   "q": "Czy powierzchnia pod ściankami działowymi wlicza się do metrażu?",
+   "a": "To zależy od definicji w umowie. Sąd Okręgowy w Warszawie uznał za niedozwolone postanowienie, które doliczało ją do powierzchni, od której liczono cenę."
+  },
+  {
+   "q": "Zapłaciłem dopłatę, żeby dostać akt. Czy mogę ją odzyskać?",
+   "a": "Jeżeli zapłaciłeś z zastrzeżeniem zwrotu, możesz żądać zwrotu nienależnego świadczenia. Roszczenie konsumenta przedawnia się po 6 latach, z końcem roku kalendarzowego."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Zapłaciłeś całą cenę mieszkania, odebrałeś klucze, a kilka miesięcy później deweloper przysyła „rozliczenie końcowe”. Według jego pomiaru lokal ma 1,30 m² więcej, więc masz dopłacić 14 300 zł. Bez dopłaty nie będzie aktu notarialnego."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Deweloper może żądać dopłaty za większy metraż, ale nie zawsze i nie w każdej wysokości. O wyniku decydują trzy rzeczy: treść klauzuli w umowie, prawo odstąpienia od umowy i to, czy obmiar dewelopera jest prawidłowy. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera mieszkanie dwupoziomowe. W umowie deweloperskiej projektowana powierzchnia użytkowa to 96,40 m², a cena to 1 060 400 zł, czyli 11 000 zł za 1 m²."
+  ],
+  [
+   "p",
+   "Umowa zawiera klauzulę o korekcie ceny. Cena zmienia się automatycznie, proporcjonalnie do obmiaru powykonawczego, bez aneksu. Przy różnicy powierzchni do 2% nabywcy nie mogą odstąpić od umowy. Powyżej 2% takie prawo mają."
+  ],
+  [
+   "p",
+   "Nabywcy płacą całą cenę w terminach. Przy odbiorze w protokole wpisano 96,40 m². Nikt nie mówi o zmianie powierzchni."
+  ],
+  [
+   "p",
+   "Kilka miesięcy później deweloper przysyła mailem rozliczenie. Według obmiaru, który sam zlecił, lokal ma 97,70 m². Różnica to 1,30 m², czyli 1,35%. Dopłata: 14 300 zł. Nabywcy odmawiają, bo nie byli przy pomiarze i nikt im go nie pokazał. Deweloper wnosi pozew o 14 300 zł."
+  ],
+  [
+   "p",
+   "Sąd powołuje biegłego. Biegły mierzy lokal według normy wskazanej w umowie i ustala 96,60 m². Różnica to nie 1,30 m², tylko 0,20 m²."
+  ],
+  [
+   "p",
+   "Sąd uznaje, że klauzula o korekcie ceny wiąże nabywców, ale obmiar dewelopera nie. Zasądza 2 200 zł (0,20 m² × 11 000 zł), a w pozostałej części oddala powództwo. Deweloper przegrywa w ok. 85%, więc ponosi koszty procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W sporze o dopłatę za metraż są zawsze dwa pytania. Pierwsze: czy klauzula o korekcie ceny w ogóle wiąże nabywcę. Drugie: czy lokal rzeczywiście jest większy i o ile."
+  ],
+  [
+   "p",
+   "Nabywcy zwykle skupiają się na pierwszym pytaniu. Szukają argumentu, że klauzula jest niedozwolona. Tymczasem w wielu sprawach wynik rozstrzyga drugie pytanie: kto i jak mierzył."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw proszę o operat obmiaru. Sprawdzam, kto go wykonał, według jakiej normy i czy do powierzchni nie doliczono czegoś, czego umowa nie obejmuje, np. powierzchni pod ściankami działowymi. Potem porównuję cztery liczby: z umowy, z prospektu informacyjnego, z protokołu odbioru i z obmiaru."
+  ],
+  [
+   "p",
+   "Inaczej wygląda sytuacja, gdy umowa przewiduje dopłatę bez żadnego limitu i bez prawa odstąpienia. Wtedy nabywca nie ma wyjścia: musi zapłacić każdą kwotę, którą wyliczy deweloper. Taka klauzula jest znacznie słabsza i do niej wrócę niżej."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Od 13.02.2026 ustawa deweloperska sama określa, jak liczy się cenę. Art. 5a ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym stanowi:"
+  ],
+  [
+   "quote",
+   "„W umowach, o których mowa w art. 2–4, i w umowie rezerwacyjnej, o której mowa w art. 29 ust. 2, cenę lokalu lub domu jednorodzinnego określa się jako iloczyn m² ich powierzchni użytkowej oraz ceny za 1 m² powierzchni użytkowej.”"
+  ],
+  [
+   "p",
+   "Powierzchnię użytkową ustala się według Polskiej Normy obowiązującej w dniu złożenia wniosku o pozwolenie na budowę albo dokonania zgłoszenia budowy. Przepis stosuje się do umów zawartych od 13.02.2026. Przy starszych umowach decyduje sama umowa: cena ryczałtowa albo cena za 1 m²."
+  ],
+  [
+   "p",
+   "Art. 5a nie wprowadza ani limitu dopłaty, ani tolerancji. Nie daje też odrębnego prawa odstąpienia z powodu różnicy metrażu. Art. 43 ust. 1 ustawy wymienia podstawy odstąpienia nabywcy i nie ma wśród nich zmiany powierzchni ani ceny. Takie prawo może więc wynikać tylko z umowy. Umowa deweloperska musi natomiast wskazywać sposób pomiaru powierzchni użytkowej (art. 35 ust. 1 pkt 15)."
+  ],
+  [
+   "p",
+   "Granice klauzuli o dopłacie wyznacza Kodeks cywilny. Art. 385¹ § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy zawieranej z konsumentem nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne). Nie dotyczy to postanowień określających główne świadczenia stron, w tym cenę lub wynagrodzenie, jeżeli zostały sformułowane w sposób jednoznaczny.”"
+  ],
+  [
+   "p",
+   "Najważniejszy dla dopłaty jest art. 385³ pkt 20 k.c. Według niego w razie wątpliwości niedozwolone są postanowienia, które:"
+  ],
+  [
+   "quote",
+   "„przewidują uprawnienie kontrahenta konsumenta do określenia lub podwyższenia ceny lub wynagrodzenia po zawarciu umowy bez przyznania konsumentowi prawa odstąpienia od umowy;”"
+  ],
+  [
+   "p",
+   "Ciężar dowodu, że klauzulę uzgodniono indywidualnie, spoczywa na deweloperze (art. 385¹ § 4 k.c.). Postanowienie przejęte z wzorca umowy uważa się za nieuzgodnione indywidualnie (art. 385¹ § 3 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Sądy nie traktują każdej dopłaty jako nadużycia. Spór toczy się o to, czy nabywca ma wyjście z umowy i czy powierzchnię policzono uczciwie."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy: korekta do rzeczywistej powierzchni jest dopuszczalna, ale z bezpiecznikiem.** W [wyroku z 12.09.2014, I CSK 624/13](https://www.saos.org.pl/judgments/166655), SN ocenił wzorzec umowy dewelopera, który pozwalał zmienić cenę po obmiarze powykonawczym. SN uznał:"
+  ],
+  [
+   "quote",
+   "„Postanowienie wzorca umowy, które przewiduje określenie ostatecznej ceny lokalu zgodnie z jego rzeczywistą powierzchnią, ustaloną po zakończeniu inwestycji (wskazaną w dokumentacji powykonawczej), nie może być uznane za rażąco naruszające interesy konsumenta.”"
+  ],
+  [
+   "p",
+   "SN podkreślił jednak, że wzorzec dawał konsumentowi prawo odstąpienia przy wzroście ceny o ponad 5%. To chroniło nabywcę przed ryzykiem braku pieniędzy na większą dopłatę. Wynika z tego także wniosek odwrotny: klauzula bez limitu i bez prawa odstąpienia tego bezpiecznika nie ma."
+  ],
+  [
+   "p",
+   "**Sąd rejonowy: klauzula wiąże, ale obmiar dewelopera nie.** Na tej sprawie opiera się opisany wyżej kazus. W [wyroku z 9.02.2024, VI C 556/21](https://www.saos.org.pl/judgments/544791), Sąd Rejonowy dla Warszawy-Śródmieścia w Warszawie ocenił klauzulę z progiem 2%:"
+  ],
+  [
+   "quote",
+   "„W ocenie Sądu treść powyższego postanowienia w równym stopniu zabezpieczała interesy obu stron umowy.”"
+  ],
+  [
+   "p",
+   "Deweloper żądał ponad 23 400 zł dopłaty, bo według jego obmiaru lokal był większy o ponad 5 m². Biegła sądowa ustaliła różnicę 0,21 m². Sąd zasądził 932,40 zł, a w pozostałej części oddalił powództwo i obciążył dewelopera kosztami procesu."
+  ],
+  [
+   "p",
+   "**Linia surowsza: próg bez prawa odstąpienia też bywa niedozwolony.** W [wyroku z 21.06.2023, XVII AmA 78/21](https://www.saos.org.pl/judgments/518555), Sąd Okręgowy w Warszawie – Sąd Ochrony Konkurencji i Konsumentów utrzymał decyzję Prezesa UOKiK w zasadniczej części. Chodziło o klauzulę, według której przy różnicy powierzchni do 2% nabywca nie może odstąpić od umowy. Sąd uznał ją za niedozwoloną:"
+  ],
+  [
+   "quote",
+   "„Ponadto dana klauzula rażąco narusza interes konsumenta, na którego przerzucone zostają skutki wybudowania przez dewelopera lokalu o innej powierzchni.”"
+  ],
+  [
+   "p",
+   "Sąd wskazał, że gdy lokal jest większy, a nabywca ponosi dodatkowe wydatki, klauzula wypełnia przesłanki art. 385³ pkt 20 k.c. To ten sam typ klauzuli, który sąd rejonowy w sprawie VI C 556/21 uznał za wyważony. Orzecznictwo nie jest więc jednolite co do progu bez prawa odstąpienia. Przy dopłacie bez żadnego limitu argumenty nabywcy są wyraźnie mocniejsze."
+  ],
+  [
+   "p",
+   "**Sztucznie powiększona powierzchnia.** W [wyroku z 8.10.2026, XXV C 294/25](https://www.saos.org.pl/judgments/556506), Sąd Okręgowy w Warszawie ocenił umowy, w których cenę liczono od „powierzchni rozliczeniowej”. Obejmowała ona także powierzchnię pod ściankami działowymi i schody, przez co była o ok. 16–19 m² większa od użytkowej. Sąd uznał to postanowienie za niedozwolone, bo:"
+  ],
+  [
+   "quote",
+   "„(…) przyznaje Deweloperowi prawo do zawyżenia ceny lokalu za skutek sztucznego zawyżenia jego powierzchni, co niewątpliwie narusza dobre obyczaje (…)”"
+  ],
+  [
+   "p",
+   "Nabywcy odzyskali część ceny pobraną za powierzchnię pod ściankami, np. 46 102 zł za 3,65 m². Ten wyrok pokazuje, że „większy metraż” bywa efektem samej definicji powierzchni w umowie, a nie budowy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy deweloper żąda dopłaty"
+  ],
+  [
+   "ol",
+   [
+    "**Nie płać od razu i odpowiedz na piśmie.** Napisz, że kwestionujesz wyliczenie i prosisz o dokumenty. Krótko, bez emocji.",
+    "**Zażądaj operatu obmiaru.** Potrzebujesz informacji, kto mierzył, kiedy, według jakiej normy i jakie pomieszczenia policzono. Zaproponuj wspólny pomiar z Twoim udziałem.",
+    "**Sprawdź w umowie definicję powierzchni.** Czy to powierzchnia użytkowa według Polskiej Normy, czy „powierzchnia rozliczeniowa” z dodatkami, np. ściankami działowymi albo schodami. Sprawdź też, jaki sposób pomiaru umowa wskazuje.",
+    "**Porównaj cztery liczby.** Powierzchnia z umowy, z prospektu informacyjnego, z protokołu odbioru i z obmiaru dewelopera. Każda rozbieżność to argument.",
+    "**Przeczytaj klauzulę o korekcie ceny.** Sprawdź, czy działa w obie strony (dopłata i zwrot), czy ma limit i czy daje Ci prawo odstąpienia od umowy przy wzroście ceny. Brak prawa odstąpienia to najmocniejszy zarzut z art. 385³ pkt 20 k.c.",
+    "**Ustal, czy klauzulę negocjowałeś.** Jeżeli pochodzi z wzorca dewelopera, to on musi udowodnić, że uzgodniono ją indywidualnie.",
+    "**Jeżeli deweloper wstrzymuje akt, rozważ zapłatę z zastrzeżeniem zwrotu.** Zapłata z zastrzeżeniem zwrotu nie wyłącza późniejszego żądania zwrotu nienależnego świadczenia (art. 411 pkt 1 k.c.). Roszczenie konsumenta o zwrot przedawnia się z upływem 6 lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.).",
+    "**Jeżeli dostaniesz pozew, wnioskuj o biegłego.** Obmiar zlecony przez dewelopera nie wiąże sądu. W sprawie VI C 556/21 to opinia biegłej zmniejszyła żądanie z ponad 23 400 zł do 932,40 zł."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję odpowiedź na żądanie dopłaty, zaczynam od punktów 2–4. Spór o klauzulę ma sens dopiero wtedy, gdy wiadomo, o ile metrów naprawdę chodzi."
+  ],
+  [
+   "p",
+   "Szerzej o samym pomiarze i zwrocie ceny przy mniejszym lokalu piszę w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię. Inne zapisy, które mogą Cię nie wiązać, opisuję w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić."
+  ],
+  [
+   "h2",
+   "6. Rejestr klauzul niedozwolonych i umowy od 2026 r."
+  ],
+  [
+   "p",
+   "**Rejestr klauzul niedozwolonych nie działa już jak dawniej.** Od kwietnia 2026 r. wpisy do rejestru UOKiK nie mają rozszerzonego skutku wobec osób trzecich. Wynika to z art. 9 i 12 ustawy z 5.08.2015 o zmianie ustawy o ochronie konkurencji i konsumentów. Dawne wpisy są tylko wskazówką, jak sądy oceniały podobne postanowienia."
+  ],
+  [
+   "p",
+   "Dziś kontrolę prowadzi sąd w Twojej sprawie (art. 385¹ k.c.) albo Prezes UOKiK. Prawomocna decyzja o uznaniu postanowienia wzorca za niedozwolone ma skutek wobec dewelopera i wszystkich konsumentów, którzy zawarli z nim umowę na podstawie tego wzorca (art. 23d ustawy o ochronie konkurencji i konsumentów). Jeżeli Twój deweloper ma taką decyzję co do klauzuli metrażowej, możesz się na nią powołać."
+  ],
+  [
+   "p",
+   "**Umowy zawarte od 13.02.2026.** Art. 5a ustawy deweloperskiej przesądza, że cena to iloczyn powierzchni użytkowej i ceny za 1 m². Nie ma jeszcze orzecznictwa, czy deweloper może oprzeć dopłatę wprost na tym przepisie, gdy sama klauzula o korekcie ceny okaże się niedozwolona. Przy takich umowach jeszcze większe znaczenie ma pomiar: art. 5a wymaga liczenia powierzchni użytkowej według Polskiej Normy, a nie „powierzchni rozliczeniowej”."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może żądać dopłaty za większy metraż?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli umowa to przewiduje, a lokal jest rzeczywiście większy. Klauzula korekty ceny z prawem odstąpienia od umowy powyżej progu bywa uznawana za uczciwą."
+  ],
+  [
+   "h3",
+   "Czy klauzula o dopłacie bez limitu jest ważna?"
+  ],
+  [
+   "p",
+   "Jeżeli nie daje Ci prawa odstąpienia od umowy, są mocne argumenty, że Cię nie wiąże (art. 385³ pkt 20 k.c.). Nie znalazłem jednak wyroku, który oddaliłby żądanie dopłaty wyłącznie z tego powodu."
+  ],
+  [
+   "h3",
+   "Czy muszę wierzyć pomiarowi dewelopera?"
+  ],
+  [
+   "p",
+   "Nie. Obmiar zlecony przez dewelopera nie wiąże sądu. W sporze sąd może powołać biegłego, który zmierzy lokal według normy wskazanej w umowie."
+  ],
+  [
+   "h3",
+   "Czy powierzchnia pod ściankami działowymi wlicza się do metrażu?"
+  ],
+  [
+   "p",
+   "To zależy od definicji w umowie. Sąd Okręgowy w Warszawie uznał za niedozwolone postanowienie, które doliczało ją do powierzchni, od której liczono cenę."
+  ],
+  [
+   "h3",
+   "Zapłaciłem dopłatę, żeby dostać akt. Czy mogę ją odzyskać?"
+  ],
+  [
+   "p",
+   "Jeżeli zapłaciłeś z zastrzeżeniem zwrotu, możesz żądać zwrotu nienależnego świadczenia. Roszczenie konsumenta przedawnia się po 6 latach, z końcem roku kalendarzowego."
+  ]
+ ]
+},
+{
+ "slug": "powierzchnia-uzytkowa-mieszkania-skosy-norma-pomiaru",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, prospekt informacyjny, rzut lokalu i protokół odbioru, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Powierzchnia użytkowa mieszkania pod skosami: która norma pomiaru decyduje o cenie",
+ "metaTitle": "Powierzchnia pod skosami: która norma decyduje o cenie?",
+ "metaDesc": "Deweloper policzył poddasze pod skosami w 100%, a słyszysz o 50%? Pokazuję, skąd ta zasada, co mówią sądy i co sprawdzić w umowie przed odbiorem.",
+ "excerpt": "Mieszkanie na poddaszu, w umowie 58 m², a według zasady 2,20/1,40 m tylko 51 m². Pokazuję, kiedy decyduje norma z umowy, a kiedy klauzula o pomiarze nie wiąże nabywcy.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "powierzchnia użytkowa",
+  "skosy",
+  "PN-ISO 9836",
+  "umowa deweloperska",
+  "ściany działowe",
+  "metraż mieszkania"
+ ],
+ "cover": "/assets/blog-powierzchnia-uzytkowa-mieszkania-skosy-norma-pomiaru.jpg",
+ "coverAlt": "Okładka wpisu: „Skosy w metrażu – 100% czy 50%?”, obok puste mieszkanie na poddaszu ze skośnym sufitem",
+ "related": [
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper musi liczyć powierzchnię pod skosami w 50%?",
+   "a": "Zasada 100/50/0 obowiązuje w zestawieniu powierzchni w projekcie budowlanym. O cenie decyduje sposób pomiaru z umowy, a w umowach od 13.02.2026 Polska Norma z dnia wniosku o pozwolenie na budowę."
+  },
+  {
+   "q": "Skąd znam zasadę 2,20 m i 1,40 m?",
+   "a": "Najczęściej z podatku od nieruchomości (art. 4 ust. 2 ustawy o podatkach i opłatach lokalnych) albo z projektu budowlanego. Ta zasada nie pochodzi z samej normy PN-ISO 9836."
+  },
+  {
+   "q": "Która wersja normy dotyczy mojego mieszkania?",
+   "a": "Zależy od daty wniosku o pozwolenie na budowę. Sądy wskazują wersje z 1997, 2015 i 2022 r."
+  },
+  {
+   "q": "Czy podpisanie aktu notarialnego zamyka sprawę?",
+   "a": "Nie zawsze. W sprawie IV Ca 1735/23 sąd uznał, że podpisanie aktu nie usuwa skutków klauzuli niedozwolonej, jeżeli konsument świadomie się na nią nie zgodził. Zastrzeżenie zgłoszone przed aktem bardzo pomaga."
+  },
+  {
+   "q": "Ile mam czasu na roszczenie?",
+   "a": "Wadę nieruchomości trzeba stwierdzić przed upływem pięciu lat od wydania lokalu. Zwrot nienależnego świadczenia przedawnia się po sześciu latach, z końcem roku kalendarzowego."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz mieszkanie na poddaszu. W umowie stoi 58 m² i cena za metr. Po kilku latach sąsiad mówi Ci, że powierzchnię pod skosami „liczy się w połowie”. Przeliczasz i wychodzi 51 m². Za 7 m² zapłaciłeś 63 000 zł."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Zasada „poniżej 2,20 m w połowie, poniżej 1,40 m wcale” naprawdę istnieje. Nie zawsze jednak decyduje o cenie mieszkania. O cenie decyduje sposób pomiaru zapisany w umowie i data wniosku o pozwolenie na budowę. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od lokalnej firmy budowlanej mieszkanie dwupoziomowe: piętro i poddasze ze skosami. W umowie rezerwacyjnej i w umowie sprzedaży jest 58 m² i cena 9 000 zł za 1 m², mierzona „według normy PN-ISO 9836”. Razem 522 000 zł. Wniosek o pozwolenie na budowę złożono przed 2012 r."
+  ],
+  [
+   "p",
+   "Trzy lata po zakupie, na zebraniu wspólnoty mieszkaniowej, słyszą o zasadzie 2,20/1,40 m. Zamawiają pomiar u rzeczoznawcy. Rzeczoznawca stosuje tę zasadę: część poddasza o wysokości od 1,40 m do 2,20 m liczy w 50%. Wychodzi 51 m²."
+  ],
+  [
+   "p",
+   "Nabywcy żądają obniżenia ceny o 63 000 zł (7 m² razy 9 000 zł). Firma odmawia. Sprawa trafia do sądu."
+  ],
+  [
+   "p",
+   "Biegły sądowy mierzy mieszkanie według normy wskazanej w umowie, w wersji z 1997 r., bez redukcji pod skosami. Wychodzi 63 m², czyli więcej, niż zapisano w umowie. Sąd oddala powództwo. Nabywcy płacą koszty procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Nabywcy i ich rzeczoznawca policzyli metraż poprawnie, ale inną metodą niż ta z umowy. Zasada 2,20/1,40 m nie pochodzi z samej normy PN-ISO 9836. Pochodzi z przepisów: z rozporządzenia o projekcie budowlanym i z ustawy o podatkach i opłatach lokalnych. W tej inwestycji rozporządzenie z tą zasadą jeszcze nie obowiązywało, bo wniosek o pozwolenie złożono przed 2012 r."
+  ],
+  [
+   "p",
+   "W sprawach o metraż pod skosami najpierw ustalam trzy rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "Jaki sposób pomiaru wskazuje umowa, prospekt i rzut lokalu.",
+    "Kiedy złożono wniosek o pozwolenie na budowę (od tego zależy wersja normy i rozporządzenia).",
+    "Jak policzono powierzchnię w zestawieniu powierzchni w projekcie budowlanym."
+   ]
+  ],
+  [
+   "p",
+   "Dopiero gdy te trzy dokumenty mówią co innego, jest o czym rozmawiać z deweloperem. Jeżeli umowa jasno wskazuje metodę, a pomiar się z nią zgadza, nabywca zwykle przegrywa."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Umowa deweloperska musi wskazać sposób pomiaru.** Art. 35 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) wymaga, aby umowa zawierała w szczególności:"
+  ],
+  [
+   "quote",
+   "„6) określenie powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego, powierzchni i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper; (…) 15) wskazanie sposobu pomiaru powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego;”"
+  ],
+  [
+   "p",
+   "**Skąd się bierze 100%, 50% i 0%.** Rozporządzenie Ministra Rozwoju z 11.09.2020 w sprawie szczegółowego zakresu i formy projektu budowlanego, w § 20 ust. 1 pkt 4 lit. b, mówi o zestawieniu powierzchni w projekcie:"
+  ],
+  [
+   "quote",
+   "„przy określaniu powierzchni użytkowej powierzchnię pomieszczeń lub ich części o wysokości w świetle równej lub większej od 2,20 m zalicza się do obliczeń w 100%, o wysokości równej lub większej od 1,40 m, lecz mniejszej od 2,20 m – w 50%, natomiast o wysokości mniejszej od 1,40 m pomija się całkowicie”"
+  ],
+  [
+   "p",
+   "Ta sama zasada była w rozporządzeniu z 25.04.2012 (§ 11 ust. 2 pkt 2 lit. b), które obowiązywało od 29.04.2012 do 18.09.2020. Rozporządzenie dotyczy projektu budowlanego. Nie mówi wprost, jak liczyć cenę w umowie."
+  ],
+  [
+   "p",
+   "Podobną zasadę zna podatek od nieruchomości. Art. 4 ust. 2 ustawy o podatkach i opłatach lokalnych:"
+  ],
+  [
+   "quote",
+   "„Powierzchnię pomieszczeń lub ich części oraz część kondygnacji o wysokości w świetle od 1,40 m do 2,20 m zalicza się do powierzchni użytkowej budynku w 50 %, a jeżeli wysokość jest mniejsza niż 1,40 m, powierzchnię tę pomija się.”"
+  ],
+  [
+   "p",
+   "Ten przepis dotyczy tylko podatku. Nie rządzi ceną w umowie z deweloperem."
+  ],
+  [
+   "p",
+   "**Umowy od 13.02.2026.** Art. 5a u.d. obowiązuje od 13.02.2026 i mówi, że cenę określa się jako iloczyn metrów powierzchni użytkowej i ceny za 1 m². Dalej:"
+  ],
+  [
+   "quote",
+   "„Powierzchnię użytkową ustala się zgodnie z zasadami zawartymi w Polskiej Normie dotyczącej określania i obliczania wskaźników powierzchniowych i kubaturowych w budownictwie, obowiązującej w dniu złożenia wniosku o pozwolenie na budowę lub dokonania zgłoszenia budowy (…)”"
+  ],
+  [
+   "p",
+   "Art. 5a stosuje się do umów zawartych od 13.02.2026 (art. 2 ustawy z 4.12.2025). Odsyła do Polskiej Normy, a nie do rozporządzenia o projekcie. Do wcześniejszych umów decyduje sposób pomiaru zapisany w umowie."
+  ],
+  [
+   "p",
+   "**Przykład rachunku.** 14 m² podłogi pod skosem o wysokości od 1,40 m do 2,20 m daje w zestawieniu powierzchni z projektu 7 m². Jeżeli cena liczona jest od całych 14 m², różnica wynosi 7 m²."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Na początek wprost: w publicznych bazach nie ma orzeczenia Sądu Najwyższego o skosach w mieszkaniu od dewelopera. Jest jeden wyrok sądu rejonowego o skosach i kilka nowszych wyroków o podobnym sporze: powierzchni pod ścianami działowymi. Ta linia jest rozbieżna."
+  ],
+  [
+   "p",
+   "**Skosy: decyduje norma z umowy.** Sąd Rejonowy w Ostródzie w [wyroku z 22.11.2017, I C 33/17](https://orzeczenia.ms.gov.pl/details/$N/151010200000503_I_C_000033_2017_Uz_2017-12-01_001), oddalił powództwo nabywców mieszkania z poddaszem. Umowa wskazywała cenę za metr mierzony według normy PN-ISO 9836/97. Według biegłego ta norma liczy powierzchnię ze skośnym sufitem w całości, a część poniżej 1,90 m zalicza tylko do powierzchni pomocniczej. Sąd podkreślił: „Nie można również tracić z pola widzenia, że określenie sposobu obliczenie powierzchni lokalu mieszkalnego jest elementem cenotwórczym, skoro od ilości metrów będzie zależała cena mieszkania.” Wyrok jest prawomocny. Dotyczy dawnego stanu prawnego, sprzed ustawy deweloperskiej."
+  ],
+  [
+   "p",
+   "**Ściany działowe: jasna umowa wygrywa.** Sąd Okręgowy w Warszawie w [wyroku z 10.06.2025, XXVII Ca 2347/24](https://orzeczenia.ms.gov.pl/details/$N/154505000008103_XXVII_Ca_002347_2024_Uz_2025-06-24_001), oddalił apelację nabywców. Umowa i prospekt wskazywały normę PN-ISO 9836:1997 i wliczały do powierzchni ścianki działowe nadające się do demontażu, a rzut je zaznaczał. Nabywcy żądali zwrotu za 1,27 m². Sąd przyjął, że: „Skoro same zapisy łączącej strony umowy określały zasady obliczenia powierzchni lokalu, winny być one stosowane w tym konkretnym stosunku prawnym.” Wskazał też, że o wersji normy decydowała data pozwolenia na budowę. To ta sama logika co w obecnym art. 5a u.d."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: klauzula sprzeczna z normą nie wiąże.** Sąd Okręgowy Warszawa-Praga w Warszawie w [wyroku z 24.04.2024, IV Ca 1735/23](https://orzeczenia.ms.gov.pl/details/$N/154510000002003_IV_Ca_001735_2023_Uz_2024-06-05_001), zmienił wyrok i zasądził na rzecz nabywców 21 779,34 zł. Umowa odsyłała do normy i rozporządzenia, a jednocześnie wliczała do powierzchni ściany działowe, które według prospektu były murowane. Sąd uznał klauzulę za niejednoznaczną i niedozwoloną: „Poczynione wyżej rozważania prowadzą do wniosku, że powierzchnia zajęta przez murowane ściany wewnętrze w lokalu mieszkalnym, których nie da się zdemontować i ponownie zamontować, nie może być wliczana do powierzchni użytkowej tego lokalu.” Nabywcy zgłosili zastrzeżenie już przy odbiorze."
+  ],
+  [
+   "p",
+   "**Dwie różne powierzchnie w dokumentach.** Sąd Rejonowy dla Warszawy-Śródmieścia w [wyroku z 16.01.2026, VI C 1350/25](https://www.saos.org.pl/judgments/544645), zasądził 32 662,54 zł. W akcie lokal wyodrębniono jako 68,49 m², a cenę liczono od 71,31 m². Sąd ocenił: „Sprzeczne z dobrymi obyczajami jest opis polegający na tym, aby ustanawiać odrębną własność Lokalu i sprzedawać Lokal o powierzchni 68,49m2 i z udziałem wynikającym z tej mniejszej powierzchni, ale zobowiązanie wzajemne konsumenta cenę za tenże przedmiot liczyć wedle większej powierzchni z UD.” Nie ustaliłem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "Co z tego wynika. Sądy oddalają powództwa, gdy umowa, prospekt i rzut jasno pokazują metodę pomiaru. Zasądzają zwrot, gdy klauzula przeczy normie albo rozporządzeniu, do których sama odsyła, albo gdy dokumenty podają dwie różne powierzchnie. Znaczenie ma też to, czy nabywca zgłosił zastrzeżenie przy odbiorze i przed aktem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Przed podpisaniem umowy:**"
+  ],
+  [
+   "ol",
+   [
+    "**Znajdź w umowie sposób pomiaru.** Sprawdź, jaką normę wskazuje umowa i czy coś do niej dopisuje (np. ścianki działowe, powierzchnię pod skosami).",
+    "**Ustal datę wniosku o pozwolenie na budowę.** Od niej zależy wersja normy (1997, 2015 albo 2022) i to, które rozporządzenie o projekcie obowiązywało.",
+    "**Poproś o zestawienie powierzchni z projektu budowlanego.** Tam skosy są liczone według zasady 100/50/0. Porównaj tę liczbę z metrażem w umowie.",
+    "**Poproś, żeby umowa podawała powierzchnię pod skosami osobno.** Najlepiej z podziałem na wysokości: od 2,20 m, od 1,40 m do 2,20 m, poniżej 1,40 m. Wtedy wiesz, za co płacisz."
+   ]
+  ],
+  [
+   "p",
+   "Co sprawdzić w dokumentach od dewelopera, opisuję w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę."
+  ],
+  [
+   "p",
+   "**Przy odbiorze i przed aktem:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zmierz lokal tą samą metodą co umowa.** Pomiar inną metodą niczego nie dowodzi. W sprawie z punktu 1 rzeczoznawca policzył dobrze, ale nie tą metodą, którą strony uzgodniły.",
+    "**Zgłoś zastrzeżenie w protokole odbioru i przed aktem.** W obu wyrokach korzystnych dla nabywców zastrzeżenie zgłoszono przed przeniesieniem własności. Jak przygotować odbiór, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy.",
+    "**Porównaj powierzchnię w akcie z powierzchnią, od której liczono cenę.** Jeżeli są różne, zapisz to i nie podpisuj bez zastrzeżenia."
+   ]
+  ],
+  [
+   "p",
+   "**Po akcie:**"
+  ],
+  [
+   "ol",
+   [
+    "**Wyślij wezwanie do zapłaty.** Podaj kwotę, wyliczenie (metry razy cena za 1 m²), zapis umowy i powód, dla którego klauzula nie wiąże (art. 385¹ k.c.).",
+    "**Pilnuj terminów.** Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Roszczenie o zwrot świadczenia nienależnego (art. 410 § 2 k.c.) przedawnia się po sześciu latach, z końcem roku kalendarzowego (art. 118 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "O pomiarze powierzchni w ogóle i o dopłacie za większy metraż piszę w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię."
+  ],
+  [
+   "h2",
+   "6. Ryzyka: norma, rozporządzenie i koszty procesu"
+  ],
+  [
+   "p",
+   "**Polska Norma nie jest przepisem.** Polskie Normy są co do zasady dobrowolne. Wiążą wtedy, gdy odsyła do nich umowa albo przepis. Dla umów od 13.02.2026 odsyła do niej art. 5a u.d."
+  ],
+  [
+   "p",
+   "**Norma i rozporządzenie to dwie różne rzeczy.** Zasada 2,20/1,40 m wynika z rozporządzenia o projekcie budowlanym. Art. 5a u.d. odsyła do zasad z Polskiej Normy. Treść obecnych wersji normy co do niskich części pomieszczeń trzeba sprawdzić w samej normie, przy konkretnej inwestycji."
+  ],
+  [
+   "p",
+   "**Spór o metodę może kosztować.** Jeżeli umowa jasno wskazała normę, a biegły zmierzy lokal według niej, powództwo może zostać oddalone. Wtedy nabywca płaci koszty procesu, jak w sprawie z punktu 1. Przed pozwem warto zlecić pomiar metodą z umowy, a nie metodą, która daje najmniejszy wynik."
+  ],
+  [
+   "p",
+   "**Podatek to inna sprawa.** To, że w deklaracji na podatek od nieruchomości poddasze liczy się w 50%, nie przesądza o cenie z umowy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper musi liczyć powierzchnię pod skosami w 50%?"
+  ],
+  [
+   "p",
+   "Zasada 100/50/0 obowiązuje w zestawieniu powierzchni w projekcie budowlanym. O cenie decyduje sposób pomiaru z umowy, a w umowach od 13.02.2026 Polska Norma z dnia wniosku o pozwolenie na budowę."
+  ],
+  [
+   "h3",
+   "Skąd znam zasadę 2,20 m i 1,40 m?"
+  ],
+  [
+   "p",
+   "Najczęściej z podatku od nieruchomości (art. 4 ust. 2 ustawy o podatkach i opłatach lokalnych) albo z projektu budowlanego. Ta zasada nie pochodzi z samej normy PN-ISO 9836."
+  ],
+  [
+   "h3",
+   "Która wersja normy dotyczy mojego mieszkania?"
+  ],
+  [
+   "p",
+   "Zależy od daty wniosku o pozwolenie na budowę. Sądy wskazują wersje z 1997, 2015 i 2022 r."
+  ],
+  [
+   "h3",
+   "Czy podpisanie aktu notarialnego zamyka sprawę?"
+  ],
+  [
+   "p",
+   "Nie zawsze. W sprawie IV Ca 1735/23 sąd uznał, że podpisanie aktu nie usuwa skutków klauzuli niedozwolonej, jeżeli konsument świadomie się na nią nie zgodził. Zastrzeżenie zgłoszone przed aktem bardzo pomaga."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na roszczenie?"
+  ],
+  [
+   "p",
+   "Wadę nieruchomości trzeba stwierdzić przed upływem pięciu lat od wydania lokalu. Zwrot nienależnego świadczenia przedawnia się po sześciu latach, z końcem roku kalendarzowego."
+  ]
+ ]
+},
+{
+ "slug": "klauzule-niedozwolone-umowa-deweloperska-nierowne-kary-umowne",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską oraz korespondencję z deweloperem o karze, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Klauzule niedozwolone w umowie deweloperskiej: kara 10% dla nabywcy, 0,01% dla dewelopera",
+ "metaTitle": "Nierówne kary umowne: klauzule niedozwolone u dewelopera",
+ "metaDesc": "Kara 10% ceny dla nabywcy, a dla dewelopera 0,01% dziennie i tylko za zwłokę z jego winy. Pokazuję, kiedy sąd uznał nierówne kary za niedozwolone.",
+ "excerpt": "Nabywca płaci odsetki za każdy dzień opóźnienia i 10% ceny przy odstąpieniu, deweloper 0,01% dziennie tylko za zwłokę z winy. Pokazuję, jak sądy oceniają taką asymetrię kar.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "klauzule niedozwolone",
+  "umowa deweloperska",
+  "kara umowna",
+  "asymetria kar",
+  "opóźnienie dewelopera"
+ ],
+ "cover": "/assets/blog-klauzule-niedozwolone-umowa-deweloperska-nierowne-kary-umowne.jpg",
+ "coverAlt": "Okładka wpisu: „Kara 10% dla Ciebie – 0,01% dla niego?”, obok nowy budynek mieszkalny z balkonami",
+ "related": [
+  "klauzule-abuzywne-deweloper"
+ ],
+ "faq": [
+  {
+   "q": "Czy kara umowna dla nabywcy w umowie deweloperskiej jest zawsze niedozwolona?",
+   "a": "Nie. Ustawa przewiduje kary dla obu stron, a Sąd Najwyższy uznał karę 5% zastrzeżoną dla obu stron za ważną. Niedozwolona bywa kara rażąco wygórowana albo nałożona wyłącznie na nabywcę."
+  },
+  {
+   "q": "Deweloper twierdzi, że kara należy się tylko za zawinione opóźnienie. Czy ma rację?",
+   "a": "Nie zawsze. Jeżeli Ty płacisz odsetki za każde opóźnienie, a deweloper karę tylko za zawinione, sąd może uznać, że zapis istotnie ogranicza jego odpowiedzialność. W sprawie XXVII Ca 1429/24 ryzyko przyłączy, znane przy podpisaniu umowy, obciążyło dewelopera."
+  },
+  {
+   "q": "Czy symetryczny limit kar ratuje zapis?",
+   "a": "Nie musi. Sąd Apelacyjny w Warszawie uznał limit 4% za niedozwolony, choć dotyczył obu stron, bo pozwalał deweloperowi opóźniać się dowolnie długo za niską karę."
+  },
+  {
+   "q": "Co się dzieje z umową, gdy zapis jest niedozwolony?",
+   "a": "Zapis Cię nie wiąże, a reszta umowy obowiązuje (art. 385¹ § 2 k.c.). Jeżeli odpada limit kary, kara dzienna liczy się bez limitu."
+  },
+  {
+   "q": "Czy sprawę mogę zgłosić do UOKiK?",
+   "a": "Tak, Prezes UOKiK może uznać postanowienie wzorca za niedozwolone i taka decyzja działa wobec wszystkich nabywców z tego wzorca. Kary od dewelopera dochodzisz jednak sam w sądzie cywilnym."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Czytasz umowę deweloperską i widzisz dwa paragrafy. Jeżeli spóźnisz się z ratą, płacisz odsetki ustawowe za każdy dzień, a gdy deweloper odstąpi od umowy z Twojej winy, płacisz 10% ceny. Jeżeli deweloper spóźni się z aktem, płaci 0,01% dziennie, i to tylko za „zwłokę z winy dewelopera”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Mieszkanie odbierasz z dziewięciomiesięcznym opóźnieniem, a deweloper pisze, że kary nie zapłaci, bo opóźnienie nie było jego winą. Pytanie brzmi: czy taki zapis w ogóle Cię wiąże? Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo podpisuje umowę deweloperską pod koniec 2021 r. Mieszkanie jest w drugim etapie osiedla. Cena wynosi 1 500 000 zł i nabywcy wpłacają ją w całości. Termin zawarcia umowy przenoszącej własność to 30.09.2022."
+  ],
+  [
+   "p",
+   "Umowa przewiduje:"
+  ],
+  [
+   "ol",
+   [
+    "**Dla nabywców:** odsetki ustawowe za każde opóźnienie w racie, a gdy deweloper odstąpi od umowy z ich winy, karę 10% ceny.",
+    "**Dla dewelopera:** karę 0,01% wpłaconej kwoty za każdy dzień „zwłoki z winy dewelopera” w zawarciu umowy przenoszącej własność."
+   ]
+  ],
+  [
+   "p",
+   "Akt notarialny zostaje podpisany 27.06.2023. Od dnia po terminie z umowy do dnia aktu mija 270 dni. Nabywcy liczą: 1 500 000 zł × 0,01% × 270 dni = 40 500 zł. Wysyłają wezwanie do zapłaty z 7-dniowym terminem."
+  ],
+  [
+   "p",
+   "Deweloper odmawia. Pisze, że przyłącza opóźnił zakład energetyczny i wodociągi, że była pandemia i wzrosły ceny. Kara jest „za zwłokę”, a zwłoka wymaga winy. Z dokumentów wynika jednak, że o problemach z przyłączami deweloper wiedział przed podpisaniem umowy, bo poprzedni etap osiedla też był opóźniony."
+  ],
+  [
+   "p",
+   "Nabywcy wnoszą pozew. W sprawie o bardzo podobnych faktach (opisuję ją w punkcie 4) sądy obu instancji zasądziły całą karę z odsetkami od dnia po terminie z wezwania."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Na pierwszy rzut oka problem to liczby: 10% kontra 0,01%. To jednak kary za różne zdarzenia. 10% dotyczy odstąpienia od umowy, 0,01% dziennie dotyczy opóźnienia. Sama różnica liczb nie przesądza, że zapis jest niedozwolony."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką umowę, porównuję, ile każda strona płaci za porównywalne naruszenie. Tu jest nim opóźnienie:"
+  ],
+  [
+   "ol",
+   [
+    "**Nabywca spóźnia się z ratą.** Płaci odsetki ustawowe za opóźnienie. Należą się one za każdy dzień, także gdy opóźnienie nie wynika z jego winy (art. 481 § 1 k.c.).",
+    "**Deweloper spóźnia się z aktem.** Płaci 0,01% dziennie, czyli 3,65% rocznie, i tylko wtedy, gdy opóźnienie wynika z jego winy."
+   ]
+  ],
+  [
+   "p",
+   "Asymetria jest więc podwójna. Stawka jest niższa, a przesłanki węższe. To drugie jest ważniejsze, bo pozwala deweloperowi uchylić się od kary każdym tłumaczeniem o przyłączach czy pandemii."
+  ],
+  [
+   "p",
+   "Druga oś to kara 10%. W tej sprawie deweloper jej nie naliczył. Gdyby to zrobił, trzeba by ją ocenić osobno (punkt 5)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 385¹ § 1 kodeksu cywilnego (k.c.):"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy zawieranej z konsumentem nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne).”"
+  ],
+  [
+   "p",
+   "Skutek określa art. 385¹ § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli postanowienie umowy zgodnie z § 1 nie wiąże konsumenta, strony są związane umową w pozostałym zakresie.”"
+  ],
+  [
+   "p",
+   "Sąd nie przepisuje więc umowy na „sprawiedliwą”. Niedozwolony zapis odpada, a reszta umowy obowiązuje."
+  ],
+  [
+   "p",
+   "Art. 385³ k.c. zaczyna się od słów: „W razie wątpliwości uważa się, że niedozwolonymi postanowieniami umownymi są te, które w szczególności: (...)”. Dla nierównych kar ważne są trzy punkty. Pkt 2 dotyczy postanowień, które:"
+  ],
+  [
+   "quote",
+   "„wyłączają lub istotnie ograniczają odpowiedzialność względem konsumenta za niewykonanie lub nienależyte wykonanie zobowiązania;”"
+  ],
+  [
+   "p",
+   "Pkt 16 dotyczy postanowień, które:"
+  ],
+  [
+   "quote",
+   "„nakładają wyłącznie na konsumenta obowiązek zapłaty ustalonej sumy na wypadek rezygnacji z zawarcia lub wykonania umowy;”"
+  ],
+  [
+   "p",
+   "Pkt 17 dotyczy postanowień, które:"
+  ],
+  [
+   "quote",
+   "„nakładają na konsumenta, który nie wykonał zobowiązania lub odstąpił od umowy, obowiązek zapłaty rażąco wygórowanej kary umownej lub odstępnego;”"
+  ],
+  [
+   "p",
+   "Do tej umowy stosuje się ustawę deweloperską z 2011 r. (art. 76 obecnej ustawy deweloperskiej). Art. 25 ustawy z 2011 r. stanowi:"
+  ],
+  [
+   "quote",
+   "„Wysokość odsetek zastrzeżonych na rzecz dewelopera, nie może przewyższać kar umownych zastrzeżonych na rzecz nabywcy.”"
+  ],
+  [
+   "p",
+   "Odsetki ustawowe za opóźnienie to suma stopy referencyjnej NBP i 5,5 punktu procentowego (art. 481 § 2 k.c.). Już sama ta marża jest wyższa niż 3,65% rocznie."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Kara tylko „za zwłokę z winy” nie chroni dewelopera.** Sąd Okręgowy w Warszawie w [wyroku z 1.04.2025, XXVII Ca 1429/24](https://www.saos.org.pl/judgments/527498), oddalił apelację dewelopera i utrzymał wyrok zasądzający 45 696 zł kary z odsetkami. Umowa przewidywała 0,01% dziennie tylko za zwłokę z winy dewelopera, a od nabywców odsetki za każde opóźnienie. Opóźnienie wyniosło 272 dni. Deweloper powoływał się na przyłącza i pandemię, ale sądy uznały, że to ryzyko było przewidywalne przy zawieraniu umowy. Sąd rejonowy, którego ocenę podzielił sąd okręgowy, napisał o art. 25 ustawy z 2011 r.: „Wyprowadzić z niego można zasadę równości sankcji ustanowioną na rzecz nabywcy i gwarantującą mu co najmniej tak samo skuteczną ochronę jego praw jak deweloperowi.” Kary nie zmniejszono. O jej wysokości sąd napisał: „Została ona ustalona na poziomie 0,01% ceny dziennie, a więc zaledwie 3,65% rocznie.” Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Limit kary dla dewelopera jest niedozwolony, nawet gdy obowiązuje obie strony.** Sąd Apelacyjny w Warszawie w [wyroku z 30.07.2021, V ACa 331/21](https://www.saos.org.pl/judgments/449124), ocenił karę 0,1% ceny dziennie z limitem 4% ceny. Ten sam limit 4% dotyczył kar i odsetek obu stron. Sąd pierwszej instancji uznał, że symetria limitu wyklucza niedozwolony charakter zapisu. Sąd apelacyjny się z tym nie zgodził: „Takie rozwiązanie w istocie dawało deweloperowi możliwość opóźnienia realizacji umowy o dowolny okres czasu, przy zastosowaniu niskiej kary umownej, niewspółmiernej do czasookresu opóźnienia.” Limit odpadł, a kara dzienna wiązała dewelopera bez limitu. Sąd zasądził na rzecz nabywców dalsze 85 482,35 zł."
+  ],
+  [
+   "p",
+   "**Odstępne 4% i zrzeczenie się kar w akcie notarialnym.** Sąd Apelacyjny w Warszawie w [wyroku z 3.04.2019, VII AGa 1959/18](https://www.saos.org.pl/judgments/397503), utrzymał uznanie za niedozwolone dwóch zapisów ze wzorca umowy deweloperskiej. Pierwszy: nabywca mógł odstąpić od umowy bez podania przyczyny tylko za zapłatą 4% wpłaconej ceny. Sąd uznał, że sama zasada odstępnego jest dopuszczalna, ale 4% to „rażąco wygórowane odstępne”. Drugi: w akcie przeniesienia własności strony zrzekały się wszystkich kar i odsetek. Sąd napisał: „Zwolnienie pozwanego z odpowiedzialności za niewykonanie umowy jest nieuzasadnione i sprzeczne z dobrymi obyczajami.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna: kara dla nabywcy sama w sobie nie jest niedozwolona.** Sąd Najwyższy w [wyroku z 15.05.2014, IV CSK 508/13](https://www.saos.org.pl/judgments/105104), oddalił skargę kasacyjną nabywców. Inwestor odstąpił od umów i potrącił z ich wpłat karę 5% ceny. Kara była zastrzeżona na wypadek odstąpienia którejkolwiek ze stron z przyczyn leżących po drugiej stronie. Sąd uznał, że kary w tej wysokości nie można uznać za rażąco wygórowaną, „co w konsekwencji sprzeciwia się uznaniu tego postanowienia umownego za niedozwolone na podstawie art. 385³ pkt 17 k.c.” Nabywcy podnosili tylko nieważność kary, a nie żądali jej zmniejszenia, więc sąd miarkowania nie badał. Umowy zawarto w 2010 r., przed ustawą deweloperską."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Gdy deweloper nie płaci kary za opóźnienie:**"
+  ],
+  [
+   "ol",
+   [
+    "**Policz karę według umowy.** Wpłacona kwota × stawka × liczba dni od dnia po terminie do dnia aktu.",
+    "**Wyślij wezwanie do zapłaty z konkretną kwotą i terminem.** Odsetki biegną od dnia po terminie z wezwania. Zachowaj dowód doręczenia.",
+    "**Zestaw paragrafy o sankcjach obu stron.** Wypisz w jednej tabeli: za co płaci nabywca, za co deweloper, ile i pod jakim warunkiem (każde opóźnienie czy tylko zawinione, z limitem czy bez).",
+    "**Sprawdź, co deweloper wiedział przed umową.** Opóźnione poprzednie etapy, korespondencja z gestorami sieci, daty wniosków o przyłącza. Ryzyko znane przy podpisaniu umowy trudno potem nazwać okolicznością niezależną od dewelopera.",
+    "**Przygotuj się na argument „negocjowaliście umowę”.** Ciężar dowodu, że postanowienie uzgodniono indywidualnie, spoczywa na tym, kto się na to powołuje (art. 385¹ § 4 k.c.). Sąd w sprawie V ACa 331/21 napisał, że chodzi o „rzeczywiste negocjacje, a nie jedynie potencjalną możliwość ich prowadzenia”. Projekt umowy przesłany mailem to za mało.",
+    "**Pozew.** Przy roszczeniu powyżej 20 000 zł opłata od pozwu wynosi 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy 40 500 zł to 2 025 zł."
+   ]
+  ],
+  [
+   "p",
+   "**Gdy deweloper żąda od Ciebie kary 10%:**"
+  ],
+  [
+   "ol",
+   [
+    "**Za co ją naliczył.** Kara umowna może dotyczyć tylko zobowiązania niepieniężnego (art. 483 § 1 k.c.). Zapłata raty to zobowiązanie pieniężne, za które należą się odsetki. Kara za odstąpienie, którego jedyną podstawą jest niezapłacona rata, może być nieważna. Inaczej jest, gdy podstawą odstąpienia jest niestawienie się do odbioru lub aktu (art. 43 ust. 8 obecnej ustawy deweloperskiej).",
+    "**Czy obowiązuje tylko Ciebie.** Jeżeli za porównywalne naruszenie deweloper nie płaci nic, wchodzi w grę art. 385³ pkt 16 k.c.",
+    "**Czy jest rażąco wygórowana.** Sąd w sprawie VII AGa 1959/18 uznał za rażąco wygórowane odstępne 4%. Z kolei Sąd Najwyższy w sprawie IV CSK 508/13 uznał karę 5%, zastrzeżoną dla obu stron, za ważną.",
+    "**Zawsze żądaj też zmniejszenia kary.** Art. 484 § 2 k.c. pozwala żądać miarkowania, gdy kara jest rażąco wygórowana. W sprawie IV CSK 508/13 nabywcy podnieśli tylko nieważność kary i sąd miarkowania nie badał."
+   ]
+  ],
+  [
+   "p",
+   "Inne zapisy, które mogą Cię nie wiązać, omawiam w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić."
+  ],
+  [
+   "h2",
+   "6. Umowy zawarte po 1.07.2022"
+  ],
+  [
+   "p",
+   "Nowa ustawa deweloperska obowiązuje od 1.07.2022. Do inwestycji, w których przed tym dniem ruszyła sprzedaż i zawarto choć jedną umowę, stosuje się ustawę z 2011 r. (art. 76). Sprawdź więc najpierw, która ustawa dotyczy Twojej umowy."
+  ],
+  [
+   "p",
+   "W nowej ustawie zasada z art. 25 jest w art. 39 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Jeżeli w umowie deweloperskiej (...) określono wysokość odsetek zastrzeżonych na rzecz dewelopera i kar umownych zastrzeżonych na rzecz nabywcy, wysokość należności z tytułu odsetek przysługujących deweloperowi nie może przewyższać wysokości należności z tytułu kar umownych zastrzeżonych na rzecz nabywcy.”"
+  ],
+  [
+   "p",
+   "Jeżeli umowa nie przewiduje ani kary, ani odsetek, deweloper płaci nabywcy rekompensatę w wysokości odsetek ustawowych (art. 39 ust. 2). Postanowienia mniej korzystne dla nabywców niż ustawa są nieważne, a w ich miejsce stosuje się przepisy ustawy (art. 42). Przy ustawowym odstąpieniu nabywcy z art. 43 ust. 1 nie wolno zastrzec, że nabywca odstąpi „za zapłatą oznaczonej sumy”, a nabywca „nie ponosi żadnych kosztów związanych z odstąpieniem od umowy” (art. 44 ust. 1 i 2). Kara za takie odstąpienie jest nieważna z mocy ustawy, bez badania, czy jest niedozwolona."
+  ],
+  [
+   "p",
+   "Ustawa nie zakazuje natomiast kar dla nabywcy. Umowa deweloperska zawiera „określenie wysokości odsetek i kar umownych dla stron umowy deweloperskiej, jeżeli strony to przewidziały” (art. 35 ust. 1 pkt 14)."
+  ],
+  [
+   "p",
+   "Osobna ścieżka to Prezes UOKiK. Stosowanie niedozwolonych postanowień we wzorcach umów z konsumentami jest zakazane (art. 23a ustawy o ochronie konkurencji i konsumentów). Prawomocna decyzja o uznaniu postanowienia wzorca za niedozwolone działa wobec wszystkich konsumentów, którzy zawarli umowę na podstawie tego wzorca (art. 23d). Pieniądze od dewelopera i tak trzeba odzyskać w sądzie cywilnym. Od 17.04.2026 wpisy w rejestrze klauzul niedozwolonych nie mają już rozszerzonej skuteczności. Podobny wpis to dziś tylko argument w sporze."
+  ],
+  [
+   "p",
+   "O odszkodowaniu ponad karę piszę w tekście Kara umowna za opóźnienie dewelopera to nie wszystko. Przełomowa uchwała Sądu Najwyższego."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy kara umowna dla nabywcy w umowie deweloperskiej jest zawsze niedozwolona?"
+  ],
+  [
+   "p",
+   "Nie. Ustawa przewiduje kary dla obu stron, a Sąd Najwyższy uznał karę 5% zastrzeżoną dla obu stron za ważną. Niedozwolona bywa kara rażąco wygórowana albo nałożona wyłącznie na nabywcę."
+  ],
+  [
+   "h3",
+   "Deweloper twierdzi, że kara należy się tylko za zawinione opóźnienie. Czy ma rację?"
+  ],
+  [
+   "p",
+   "Nie zawsze. Jeżeli Ty płacisz odsetki za każde opóźnienie, a deweloper karę tylko za zawinione, sąd może uznać, że zapis istotnie ogranicza jego odpowiedzialność. W sprawie XXVII Ca 1429/24 ryzyko przyłączy, znane przy podpisaniu umowy, obciążyło dewelopera."
+  ],
+  [
+   "h3",
+   "Czy symetryczny limit kar ratuje zapis?"
+  ],
+  [
+   "p",
+   "Nie musi. Sąd Apelacyjny w Warszawie uznał limit 4% za niedozwolony, choć dotyczył obu stron, bo pozwalał deweloperowi opóźniać się dowolnie długo za niską karę."
+  ],
+  [
+   "h3",
+   "Co się dzieje z umową, gdy zapis jest niedozwolony?"
+  ],
+  [
+   "p",
+   "Zapis Cię nie wiąże, a reszta umowy obowiązuje (art. 385¹ § 2 k.c.). Jeżeli odpada limit kary, kara dzienna liczy się bez limitu."
+  ],
+  [
+   "h3",
+   "Czy sprawę mogę zgłosić do UOKiK?"
+  ],
+  [
+   "p",
+   "Tak, Prezes UOKiK może uznać postanowienie wzorca za niedozwolone i taka decyzja działa wobec wszystkich nabywców z tego wzorca. Kary od dewelopera dochodzisz jednak sam w sądzie cywilnym."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-podnosi-cene-po-podpisaniu-umowy-waloryzacja",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, prospekt informacyjny i pismo dewelopera z wyliczeniem dopłaty, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper podnosi cenę po podpisaniu umowy: kiedy klauzula waloryzacyjna Cię nie wiąże",
+ "metaTitle": "Deweloper podnosi cenę po umowie: kiedy klauzula nie wiąże",
+ "metaDesc": "Deweloper żąda dopłaty na podstawie klauzuli waloryzacyjnej? Pokazuję, kiedy taka klauzula Cię nie wiąże i dlaczego nie podpisywać aktu z wyższą ceną.",
+ "excerpt": "Deweloper żąda 48 000 zł dopłaty, a kredyt jest w stałej kwocie. Pokazuję, jak sądy oceniają klauzule waloryzacyjne i co zrobić przed aktem notarialnym.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "klauzula waloryzacyjna",
+  "umowa deweloperska",
+  "klauzule niedozwolone",
+  "podwyżka ceny mieszkania",
+  "zwrot dopłaty"
+ ],
+ "cover": "/assets/blog-deweloper-podnosi-cene-po-podpisaniu-umowy-waloryzacja.jpg",
+ "coverAlt": "Okładka wpisu: „Podwyżka ceny – po umowie?”, obok budowany blok mieszkalny z dźwigiem",
+ "related": [
+  "klauzule-abuzywne-deweloper"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może podnieść cenę po podpisaniu umowy deweloperskiej?",
+   "a": "Tylko wtedy, gdy umowa zawiera klauzulę waloryzacyjną i ta klauzula Cię wiąże. Bez klauzuli płacisz cenę z umowy."
+  },
+  {
+   "q": "Czy klauzula waloryzacyjna bez prawa odstąpienia jest ważna?",
+   "a": "W razie wątpliwości uważa się ją za niedozwoloną (art. 385³ pkt 20 k.c.). Sąd Najwyższy dopuścił jednak waloryzację według obiektywnego, automatycznego wskaźnika bez nieograniczonego prawa odstąpienia."
+  },
+  {
+   "q": "Bank nie podwyższy kredytu. Co mogę zrobić?",
+   "a": "Najpierw oceń, czy klauzula Cię wiąże, i wyślij deweloperowi pisemne stanowisko. Jeżeli deweloper blokuje odbiór, możesz zapłacić z zastrzeżeniem zwrotu i dochodzić dopłaty w sądzie."
+  },
+  {
+   "q": "Podpisałem akt z wyższą ceną. Czy odzyskam dopłatę?",
+   "a": "To możliwe, ale niepewne. Część sądów uznaje, że akt nie leczy niedozwolonej klauzuli, a część, że cena z aktu jest ważną podstawą zapłaty."
+  },
+  {
+   "q": "Ile mam czasu na pozew o zwrot dopłaty?",
+   "a": "6 lat, a termin kończy się w ostatnim dniu roku kalendarzowego (art. 118 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Podpisałeś umowę deweloperską na mieszkanie za 600 000 zł. Bank przyznał kredyt dokładnie pod tę cenę, a wkład własny już wpłaciłeś. Po 20 miesiącach deweloper przysyła „rozliczenie waloryzacji”: masz dopłacić 48 000 zł, czyli 8%. Bez dopłaty nie będzie odbioru ani aktu notarialnego."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Deweloper może podnieść cenę po podpisaniu umowy tylko wtedy, gdy umowa to przewiduje. Sama klauzula waloryzacyjna nie jest zakazana. O tym, czy Cię wiąże, decyduje jej treść. O tym, czy odzyskasz dopłatę, często decyduje to, co zrobisz przed aktem. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera mieszkanie o powierzchni ok. 60 m² za 600 000 zł. Budowa jeszcze się nie zaczęła. Nabywcy biorą kredyt hipoteczny na 480 000 zł, a 120 000 zł wkładu własnego to cała ich gotówka."
+  ],
+  [
+   "p",
+   "Umowa pochodzi z wzorca dewelopera. Nikt jej nie negocjował. Jeden z paragrafów stanowi, że cena „podlega zwiększeniu” co miesiąc o wskaźnik inflacji GUS albo o wskaźnik cen produkcji budowlano-montażowej, w zależności od tego, który jest wyższy. Cena może tylko rosnąć. Nie ma górnej granicy. Dopłatę trzeba zapłacić przed odbiorem. Nabywcy mogą odstąpić od umowy tylko w przypadkach przewidzianych w ustawie."
+  ],
+  [
+   "p",
+   "Po 20 miesiącach deweloper przysyła wyliczenie: 48 000 zł dopłaty. Bank odmawia podwyższenia kredytu bez nowej wyceny i nowej oceny zdolności kredytowej. Deweloper odpowiada, że bez dopłaty nie wyda kluczy."
+  ],
+  [
+   "p",
+   "Nabywcy dopłacają i podpisują akt notarialny z ceną 648 000 zł. Potem pozywają dewelopera o zwrot."
+  ],
+  [
+   "p",
+   "Sąd uznaje, że klauzula nie wiąże nabywców. Jest niejednoznaczna, bo opiera się na dwóch wskaźnikach i zasadzie „który wyższy”. Działa tylko w górę, nie ma limitu, nie daje realnego prawa odstąpienia i nie była negocjowana. Akt notarialny nie zmienia tej oceny. Sąd zasądza zwrot całych 48 000 zł z odsetkami ustawowymi za opóźnienie i kosztami procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W sporze o waloryzację ceny są trzy pytania. Czy klauzula w ogóle wiąże nabywcę. Czy deweloper policzył dopłatę zgodnie z nią. I co się dzieje, gdy nabywca już zapłacił i podpisał akt z wyższą ceną."
+  ],
+  [
+   "p",
+   "Kredyt w stałej kwocie zmienia ciężar sprawy. Bank finansuje cenę z umowy, a dopłatę nabywca musi znaleźć sam, często w kilka tygodni. Deweloper o tym wie i dlatego wiąże dopłatę z odbiorem kluczy."
+  ],
+  [
+   "p",
+   "Kiedy dostaję do oceny takie żądanie, najpierw czytam klauzulę obok prospektu informacyjnego. Sprawdzam, czy wskaźnik jest obiektywny i działa automatycznie, czy cena może też spaść, czy jest górna granica i od jakiego progu nabywca może odstąpić od umowy. Dopiero potem liczę samą dopłatę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kodeks cywilny dopuszcza waloryzację umowną. Art. 358¹ § 2 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Strony mogą zastrzec w umowie, że wysokość świadczenia pieniężnego zostanie ustalona według innego niż pieniądz miernika wartości.”"
+  ],
+  [
+   "p",
+   "Bez takiej klauzuli obowiązuje zasada nominalizmu (art. 358¹ § 1 k.c.): płacisz kwotę z umowy. Deweloper nie może też sam iść do sądu o waloryzację sądową. Art. 358¹ § 4 k.c.:"
+  ],
+  [
+   "quote",
+   "„Z żądaniem zmiany wysokości lub sposobu spełnienia świadczenia pieniężnego nie może wystąpić strona prowadząca przedsiębiorstwo, jeżeli świadczenie pozostaje w związku z prowadzeniem tego przedsiębiorstwa.”"
+  ],
+  [
+   "p",
+   "Granice klauzuli waloryzacyjnej wyznacza art. 385¹ § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy zawieranej z konsumentem nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy (niedozwolone postanowienia umowne). Nie dotyczy to postanowień określających główne świadczenia stron, w tym cenę lub wynagrodzenie, jeżeli zostały sformułowane w sposób jednoznaczny.”"
+  ],
+  [
+   "p",
+   "Art. 385³ pkt 20 k.c. stanowi, że w razie wątpliwości niedozwolone są postanowienia, które:"
+  ],
+  [
+   "quote",
+   "„przewidują uprawnienie kontrahenta konsumenta do określenia lub podwyższenia ceny lub wynagrodzenia po zawarciu umowy bez przyznania konsumentowi prawa odstąpienia od umowy;”"
+  ],
+  [
+   "p",
+   "To domniemanie, a nie automat. Postanowienie przejęte z wzorca uważa się za nieuzgodnione indywidualnie (art. 385¹ § 3 k.c.), a ciężar dowodu, że je uzgodniono, spoczywa na deweloperze (art. 385¹ § 4 k.c.). Jeżeli klauzula nie wiąże, umowa wiąże w pozostałym zakresie (art. 385¹ § 2 k.c.). Płacisz wtedy cenę nominalną."
+  ],
+  [
+   "p",
+   "Ustawa deweloperska nie zakazuje waloryzacji. Wzór prospektu informacyjnego ma jednak osobną rubrykę: „Dopuszczenie waloryzacji ceny oraz określenie zasad waloryzacji”. Jeżeli umowa nie zgadza się z prospektem albo prospekt nie zawiera danych z wzoru, nabywca może odstąpić od umowy (art. 43 ust. 1 pkt 2 i 5). Ma na to 30 dni od zawarcia umowy (art. 43 ust. 2). Ustawa nie daje osobnego prawa odstąpienia z powodu podwyżki ceny."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Orzecznictwo nie mówi, że każda klauzula waloryzacyjna jest zła. Mówi, że musi być przewidywalna i uczciwa dla obu stron. Spór toczy się o szczegóły."
+  ],
+  [
+   "p",
+   "**Sąd rejonowy: klauzula bez limitu nie wiąże, a akt jej nie leczy.** Na tej sprawie opiera się opisany wyżej kazus. W [wyroku z 12.06.2018, I C 376/17](https://www.saos.org.pl/judgments/377113), Sąd Rejonowy w Gdyni ocenił klauzulę opartą na dwóch wskaźnikach GUS, działającą tylko w górę. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Sporna klauzula pozwala niewątpliwie na zmianę ceny nie zakreślając górnej granicy, a zatem w oparciu o nią może dojść jedynie do podwyższenia ceny i to znacznie, jak w niniejszej sprawie.”"
+  ],
+  [
+   "p",
+   "Sąd zwrócił uwagę na kredyt: nabywca zaciągnął go w wysokości odpowiadającej cenie z umowy, więc żądanie dopłaty „stanowiło dla niego istotną niedogodność”. Uznał też, że „zawarcie umowy w formie aktu notarialnego nie daje nowej podstawy prawnej do akceptowania ceny ustalonej w oparciu o niedozwoloną klauzulę umowną”. Zasądził zwrot całej dopłaty z odsetkami."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy: obiektywny wskaźnik to jeszcze nie „podwyższenie ceny przez dewelopera”.** To uczciwa linia przeciwna. W [wyroku z 2.04.2015, I CSK 257/14](https://www.saos.org.pl/judgments/168724), SN uchylił wyrok, który uznał klauzulę waloryzacyjną za niedozwoloną, i przekazał sprawę do ponownego rozpoznania. SN wskazał:"
+  ],
+  [
+   "quote",
+   "„Co do zasady, wprowadzenie do wzorca umowy mechanizmu waloryzowania ceny za lokal mieszkalny według zobiektywizowanych wskaźników, na które żadna ze stron nie ma wpływu, nie jest równoznaczne z upoważnieniem podmiotu zobowiązanego do wybudowania i sprzedaży lokalu do „określenia lub podwyższenia ceny” za ten lokal w rozumieniu art. 385³ pkt 20 k.c.”"
+  ],
+  [
+   "p",
+   "Klauzula automatyczna, oparta na wskaźniku niezależnym od dewelopera, może się więc obronić także bez nieograniczonego prawa odstąpienia."
+  ],
+  [
+   "p",
+   "**Sąd apelacyjny po wyroku SN: mechanizm w obie strony i realne prawo odstąpienia.** Po ponownym rozpoznaniu tej sprawy, w [wyroku z 3.09.2015, VI ACa 830/15](https://www.saos.org.pl/judgments/180800), Sąd Apelacyjny w Warszawie i tak uznał klauzulę za niedozwoloną. Nabywca mógł odstąpić dopiero przy wzroście ceny o ponad 10%. Sąd wyjaśnił:"
+  ],
+  [
+   "quote",
+   "„Biorąc pod uwagę interesy obydwu stron i ich nierówną pozycję należy uznać, iż umowa może przewidywać waloryzację świadczenia nabywcy na podstawie zobiektywizowanych czynników, jednakże powinien to być mechanizm działający w obydwie strony i nie uzależniony od subiektywnej decyzji dewelopera, nadto konsument powinien mieć zagwarantowane szerzej prawo odstąpienia od umowy.”"
+  ],
+  [
+   "p",
+   "Sąd dodał, że próg 10% oznacza kilkadziesiąt tysięcy złotych, a to kwota trudna do uzyskania, zwłaszcza przy kredycie. Wskazał jednak, że nie przy każdym wzroście ceny konsument musi mieć prawo odstąpienia."
+  ],
+  [
+   "p",
+   "**Akt notarialny z wyższą ceną: tu sądy się różnią.** W [wyroku z 5.06.2018, VI ACa 1653/16](https://www.saos.org.pl/judgments/367262), Sąd Apelacyjny w Warszawie zgodził się, że klauzula waloryzacyjna była niedozwolona. Mimo to oddalił powództwo nabywców o zwrot dopłat. Uznał, że zawarcie umów sprzedaży, w których dopłaty zaliczono na poczet ceny, „prowadzi do powstania ważnej podstawy świadczenia, jaką jest uiszczenie ceny nabycia prawa do lokalu”. Nabywcy dopłacili i podpisali akty z ceną po waloryzacji."
+  ],
+  [
+   "p",
+   "Ta rozbieżność to najważniejsza lekcja z orzecznictwa. Ten sam typ klauzuli, a różny wynik, bo różnie oceniono skutek aktu notarialnego."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy deweloper żąda dopłaty"
+  ],
+  [
+   "ol",
+   [
+    "**Nie płać od razu.** Poproś na piśmie o pełne wyliczenie: jaki wskaźnik, za jakie miesiące, z jakiego komunikatu GUS.",
+    "**Porównaj umowę z prospektem informacyjnym.** Sprawdź rubrykę o waloryzacji ceny. Jeżeli od zawarcia umowy nie minęło 30 dni, a umowa nie zgadza się z prospektem albo prospekt pomija tę informację, możesz odstąpić od umowy (art. 43 ust. 1 pkt 2 i 5, ust. 2 ustawy deweloperskiej).",
+    "**Oceń klauzulę.** Czy wskaźnik jest obiektywny i działa automatycznie. Czy cena może także spaść. Czy jest górna granica. Od jakiego progu możesz odstąpić od umowy. Czy klauzula pochodzi z wzorca.",
+    "**Wyślij pisemne stanowisko.** Napisz, że klauzula nie wiąże Cię na podstawie art. 385¹ § 1 k.c. i że płacisz cenę z umowy w terminach. Krótko, bez emocji.",
+    "**Pilnuj wezwania do zapłaty.** Deweloper może odstąpić od umowy, jeżeli nabywca nie zapłaci mimo pisemnego wezwania z 30-dniowym terminem (art. 43 ust. 7 ustawy deweloperskiej). Jeżeli klauzula Cię nie wiąże, zaległości nie ma. Odpowiedź na takie wezwanie nie może jednak czekać.",
+    "**Jeżeli deweloper blokuje odbiór lub akt, płać z zastrzeżeniem.** W tytule przelewu i w osobnym piśmie zaznacz, że płacisz „z zastrzeżeniem zwrotu” i „w celu uniknięcia przymusu” (art. 411 pkt 1 k.c.). Nie zgadzaj się na zdanie w akcie, że strony znoszą wszelkie wzajemne roszczenia.",
+    "**Pozew o zwrot.** Roszczenie konsumenta o zwrot nienależnego świadczenia przedawnia się po 6 latach, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.). Opłata od pozwu o 48 000 zł to 5%, czyli 2 400 zł (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Przy takim żądaniu staram się, żeby spór zaczął się przed aktem, a nie po nim. Po podpisaniu aktu z wyższą ceną deweloper ma argument z wyroku VI ACa 1653/16."
+  ],
+  [
+   "p",
+   "Inne zapisy, które mogą Cię nie wiązać, opisuję w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić. Co sprawdzić w prospekcie przed podpisaniem umowy, piszę w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę."
+  ],
+  [
+   "h2",
+   "6. Bez klauzuli, rejestr UOKiK i zapowiedź zmian"
+  ],
+  [
+   "p",
+   "**Czy deweloper może podnieść cenę, gdy umowa nie ma klauzuli waloryzacyjnej?** Nie sam. Waloryzacja sądowa z art. 358¹ § 3 k.c. jest dla niego wyłączona. Zostaje mu art. 357¹ § 1 k.c., ale to droga przez sąd i wymaga „nadzwyczajnej zmiany stosunków”, której strony nie przewidywały przy zawarciu umowy."
+  ],
+  [
+   "p",
+   "**Rejestr klauzul niedozwolonych nie działa już jak dawniej.** Od kwietnia 2026 r. wpisy do rejestru UOKiK nie mają rozszerzonego skutku wobec osób trzecich (art. 9 i 12 ustawy z 5.08.2015). Dawne wpisy o klauzulach waloryzacyjnych są tylko wskazówką. Prawomocna decyzja Prezesa UOKiK o uznaniu postanowienia wzorca za niedozwolone ma natomiast skutek wobec dewelopera i wszystkich konsumentów, którzy zawarli z nim umowę na tym wzorcu (art. 23d ustawy o ochronie konkurencji i konsumentów)."
+  ],
+  [
+   "p",
+   "**Projekt zakazu waloryzacji.** W wykazie prac legislacyjnych Rady Ministrów jest projekt UD361, który ma wprowadzić ustawowy zakaz waloryzacji ceny po zawarciu umowy deweloperskiej. Na 24.12.2026 to tylko projekt. Nie obowiązuje i nie wiadomo, jakie będą przepisy przejściowe."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może podnieść cenę po podpisaniu umowy deweloperskiej?"
+  ],
+  [
+   "p",
+   "Tylko wtedy, gdy umowa zawiera klauzulę waloryzacyjną i ta klauzula Cię wiąże. Bez klauzuli płacisz cenę z umowy."
+  ],
+  [
+   "h3",
+   "Czy klauzula waloryzacyjna bez prawa odstąpienia jest ważna?"
+  ],
+  [
+   "p",
+   "W razie wątpliwości uważa się ją za niedozwoloną (art. 385³ pkt 20 k.c.). Sąd Najwyższy dopuścił jednak waloryzację według obiektywnego, automatycznego wskaźnika bez nieograniczonego prawa odstąpienia."
+  ],
+  [
+   "h3",
+   "Bank nie podwyższy kredytu. Co mogę zrobić?"
+  ],
+  [
+   "p",
+   "Najpierw oceń, czy klauzula Cię wiąże, i wyślij deweloperowi pisemne stanowisko. Jeżeli deweloper blokuje odbiór, możesz zapłacić z zastrzeżeniem zwrotu i dochodzić dopłaty w sądzie."
+  ],
+  [
+   "h3",
+   "Podpisałem akt z wyższą ceną. Czy odzyskam dopłatę?"
+  ],
+  [
+   "p",
+   "To możliwe, ale niepewne. Część sądów uznaje, że akt nie leczy niedozwolonej klauzuli, a część, że cena z aktu jest ważną podstawą zapłaty."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na pozew o zwrot dopłaty?"
+  ],
+  [
+   "p",
+   "6 lat, a termin kończy się w ostatnim dniu roku kalendarzowego (art. 118 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-zmienil-projekt-mieszkania-bez-zgody-balkon-sciana",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską z rzutem lokalu, protokół odbioru i zdjęcia zmian, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper zmienił projekt mieszkania bez zgody: mniejszy balkon, przesunięta ściana",
+ "metaTitle": "Deweloper zmienił projekt mieszkania bez zgody",
+ "metaDesc": "Przy odbiorze sypialnia jest mniejsza, a balkon węższy niż na rzucie z umowy? Pokazuję, kiedy klauzula o zmianach nieistotnych Cię nie wiąże i co zrobić.",
+ "excerpt": "Ściana przesunięta o 35 cm, balkon mniejszy o 1,8 m², a w umowie zapis o „zmianach nieistotnych”. Pokazuję, jak sądy oceniają takie klauzule i jakie roszczenia zostają.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "zmiana projektu mieszkania",
+  "umowa deweloperska",
+  "klauzule niedozwolone",
+  "odbiór mieszkania",
+  "rękojmia",
+  "obniżenie ceny"
+ ],
+ "cover": "/assets/blog-deweloper-zmienil-projekt-mieszkania-bez-zgody-balkon-sciana.jpg",
+ "coverAlt": "Okładka wpisu: „Zmiana projektu – bez Twojej zgody?”, obok balkony nowego budynku mieszkalnego",
+ "related": [
+  "klauzule-abuzywne-deweloper",
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może zmienić układ mieszkania po podpisaniu umowy?",
+   "a": "Ustawa deweloperska nie przewiduje takiego uprawnienia. Układ i powierzchnia pomieszczeń są obowiązkową treścią umowy (art. 35 ust. 1 pkt 6 u.d.), więc zmiana bez zgody nabywcy oznacza niezgodność z umową."
+  },
+  {
+   "q": "Czy zapis o „zmianach nieistotnych” mnie wiąże?",
+   "a": "Jeżeli deweloper sam decyduje, co jest nieistotne, a nabywca nie ma prawa odstąpienia ani zmiany ceny, sądy uznawały takie klauzule za niedozwolone (XVII AmA 117/13, VI ACa 1283/15). Taki zapis może nie wiązać konsumenta."
+  },
+  {
+   "q": "Projektant uznał zmianę za nieistotną. Czy to kończy sprawę?",
+   "a": "Nie. Kwalifikacja z art. 36a Prawa budowlanego mówi o legalności budowy, a nie o zgodności mieszkania z umową."
+  },
+  {
+   "q": "Czy mogę odstąpić od umowy z powodu mniejszego balkonu?",
+   "a": "Zwykle nie. Odstąpienie wymaga wady istotnej (art. 41 u.d., art. 560 § 4 k.c.), a mniejszy balkon w mieszkaniu nadającym się do zamieszkania to najczęściej wada nieistotna. Realne jest obniżenie ceny."
+  },
+  {
+   "q": "Ile wynosi obniżenie ceny?",
+   "a": "Tyle, ile wynika z proporcji wartości lokalu z wadą do wartości lokalu zgodnego z umową (art. 560 § 3 k.c.). Kwotę ustala rzeczoznawca lub biegły."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przychodzisz na odbiór mieszkania z rzutem z umowy w ręku. Sypialnia jest węższa, szafa z projektu wnętrz się w niej nie mieści. Balkon ma prawie dwa metry kwadratowe mniej. Nikt Cię o tym nie zawiadomił."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Deweloper odpowiada jednym zdaniem: „umowa pozwala na zmiany nieistotne”. Taki zapis nie zamyka sprawy. Trzeba jednak wiedzieć, co z niego wynika, a czego nie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje w 2023 r. mieszkanie trzypokojowe na etapie budowy. Do umowy deweloperskiej dołączono rzut lokalu: sypialnia 12,4 m², balkon 6,2 m². Balkon jest w cenie, bez osobnej stawki za metr."
+  ],
+  [
+   "p",
+   "W umowie jest zapis: „Deweloper może wprowadzać zmiany nieistotne, w szczególności wynikające z projektu wykonawczego; zmiany takie nie stanowią wady i nie uprawniają do zmiany ceny”."
+  ],
+  [
+   "p",
+   "Odbiór odbywa się w 2025 r. Ściana między salonem a sypialnią jest przesunięta o około 35 cm. Sypialnia ma 11,0 m². Balkon ma 4,4 m², bo zmieniono elewację."
+  ],
+  [
+   "p",
+   "Deweloper tłumaczy: zmiany są nieistotne, projektant je tak zakwalifikował, umowa na nie pozwala, a powierzchnia całego mieszkania mieści się w tolerancji."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Pytanie główne: czy zapis o „zmianach nieistotnych” pozwala deweloperowi zmienić układ pomieszczeń i balkon bez zgody nabywcy."
+  ],
+  [
+   "p",
+   "Pod spodem są dwa pytania praktyczne:"
+  ],
+  [
+   "ol",
+   [
+    "Czy zmiana jest wadą, czyli niezgodnością z umową.",
+    "Jakie roszczenia zostają: usunięcie wady, obniżenie ceny, odstąpienie od umowy, odszkodowanie."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach zaczynam od zestawienia trzech dokumentów: rzutu dołączonego do umowy, prospektu informacyjnego i stanu w naturze z pomiarem. Potem czytam klauzulę zmian słowo po słowie. Najważniejsze jest jedno: kto według umowy decyduje, co jest „nieistotne”."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Układ pomieszczeń to treść umowy.** Art. 35 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) wymaga, aby umowa deweloperska zawierała w szczególności:"
+  ],
+  [
+   "quote",
+   "„6) określenie powierzchni użytkowej lokalu mieszkalnego albo domu jednorodzinnego, powierzchni i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych, do których wykonania zobowiązuje się deweloper;”"
+  ],
+  [
+   "p",
+   "Powierzchnia i układ pomieszczeń są więc częścią świadczenia dewelopera. Jeżeli ściana stoi gdzie indziej, mieszkanie nie odpowiada umowie. W umowach zawartych według dawnej ustawy z 2011 r. ten sam obowiązek wynikał z jej art. 22."
+  ],
+  [
+   "p",
+   "**Zmiany przed umową wymagają zgody.** Ustawa reguluje tylko zmiany wprowadzone między doręczeniem prospektu a podpisaniem umowy. Takie postanowienia trzeba w umowie „wyraźnie podkreślić”, a według art. 35 ust. 3 u.d.:"
+  ],
+  [
+   "quote",
+   "„Zmiany w treści umowy deweloperskiej, o których mowa w ust. 2, wiążą nabywcę tylko wtedy, gdy wyraził zgodę na włączenie ich do treści umowy.”"
+  ],
+  [
+   "p",
+   "Przepisu, który pozwalałby deweloperowi zmienić projekt lokalu po podpisaniu umowy, ustawa nie zawiera. Według art. 42 u.d. postanowienia umowy „mniej korzystne dla nabywców niż przepisy ustawy są nieważne”."
+  ],
+  [
+   "p",
+   "**Klauzula zmian a Kodeks cywilny.** Art. 385³ Kodeksu cywilnego (dalej: k.c.) wymienia postanowienia, które w razie wątpliwości uważa się za niedozwolone. Są wśród nich te, które:"
+  ],
+  [
+   "quote",
+   "„19) przewidują wyłącznie dla kontrahenta konsumenta jednostronne uprawnienie do zmiany, bez ważnych przyczyn, istotnych cech świadczenia;”"
+  ],
+  [
+   "p",
+   "Postanowienie niedozwolone nie wiąże konsumenta (art. 385¹ k.c.)."
+  ],
+  [
+   "p",
+   "**Zmiana jako wada.** Art. 556¹ § 1 k.c. stanowi: „Wada polega na niezgodności rzeczy sprzedanej z umową.” Rzecz jest niezgodna z umową między innymi wtedy, gdy „nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym przedstawiając próbkę lub wzór”. Rzut lokalu dołączony do umowy jest takim zapewnieniem."
+  ],
+  [
+   "p",
+   "Kupujący może wtedy złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (art. 560 § 1 k.c.). Obniżona cena „powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady” (art. 560 § 3 k.c.). Jednak według art. 560 § 4 k.c.:"
+  ],
+  [
+   "quote",
+   "„Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna.”"
+  ],
+  [
+   "p",
+   "**„Nieistotne” w Prawie budowlanym.** Art. 36a ust. 5 Prawa budowlanego uznaje za istotne odstąpienie od projektu m.in. zmianę powierzchni zabudowy o ponad 5%, wysokości, długości lub szerokości obiektu o ponad 2% oraz zmianę liczby kondygnacji. Kwalifikację robi projektant. Jeżeli uzna odstąpienie za nieistotne, „dołącza do dokumentacji budowy odpowiednie informacje (rysunek i opis)” (art. 36a ust. 6). Progi te dotyczą całego budynku. Mówią, czy zmiana jest legalna budowlanie. Nie mówią, czy mieszkanie odpowiada umowie."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Na początek uczciwie: w publicznych bazach orzeczeń z lat 2020–2026 nie znalazłem wielu indywidualnych sporów o przesunięcie ściany czy zmniejszenie balkonu po umowie. Jest za to linia orzeczeń o klauzulach zmian i o mniejszej powierzchni jako wadzie."
+  ],
+  [
+   "p",
+   "**Deweloper nie może sam decydować, co jest drobne.** Sąd Okręgowy w Warszawie – Sąd Ochrony Konkurencji i Konsumentów w [wyroku z 5.04.2017, XVII AmA 117/13](https://www.saos.org.pl/judgments/282484), ocenił wzorzec umowy dewelopera. Wzorzec pozwalał na „drobne zmiany w ramach nadzoru autorskiego” i samodzielne zmiany w projekcie, o ile nie zmienią projektu lokalu i nie obniżą „ogólnie” standardu. Sąd w zasadniczej części oddalił odwołanie dewelopera od decyzji Prezesa UOKiK. Uchylił tylko nałożoną karę i obowiązek zaproponowania aneksów. O klauzulach napisał: „Po pierwsze takie klauzule pozostawiają przedsiębiorcy wyłączne prawo do decydowania o tym kiedy te zmiany mają „drobny” charakter lub „nie prowadzą do ogólnego obniżenia standardu wykończenia” a jednocześnie prowadzą niewątpliwie do zmiany treści umowy, bez zgody konsumenta i to w odniesieniu do głównego przedmiotu świadczenia jakim jest wybudowanie lokalu mieszkalnego.” Sąd dodał, że drobne elementy mogą mieć dla konsumenta istotne znaczenie. Wyrok zapadł według przepisów o rejestrze klauzul, który już nie obowiązuje. Ocena oparta na art. 385¹ i 385³ k.c. pozostaje aktualna. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Zmiana balkonu bez prawa odstąpienia to klauzula szara.** Sąd Apelacyjny w Warszawie w [wyroku z 27.10.2016, VI ACa 1283/15](https://www.saos.org.pl/judgments/257706), rozpoznał spór o wzorzec, w którym cena zmieniała się z powierzchnią lokalu, a nabywca mógł odstąpić tylko przy wzroście ceny. U nabywcy cena się nie zmieniła, ale zmniejszył się ogródek. Sąd zmienił wyrok pierwszej instancji i oddalił powództwo konsumenta, bo usunięcie klauzuli o odstąpieniu pogorszyłoby sytuację nabywców. Wskazał jednak zasadę: „Niewątpliwie natomiast przy przyznaniu deweloperowi możliwości jednostronnej zmiany umowy w zakresie powierzchni lokalu (tarasu, loggi, balkonu, ogródka) konsument powinien mieć zagwarantowane prawo odstąpienia od umowy, bowiem może to naruszać jego interesy ekonomiczne jak i nieekonomiczne, jak to zasadnie wskazał Sąd Okręgowy.” Bez takiego prawa klauzula zmiany powierzchni jest postanowieniem z art. 385³ pkt 19 k.c."
+  ],
+  [
+   "p",
+   "**Mniejszy balkon niż obiecany to wada.** Sąd Rejonowy w Giżycku w [wyroku z 24.03.2022, I C 559/20](https://www.saos.org.pl/judgments/461920), rozpoznał sprawę balkonów zmienionych w trakcie budowy. W tej sprawie balkony powiększono. Sąd odróżnił to od sytuacji odwrotnej: „Gdyby balkon miał mniejsze wymiary niż obiecywane przez sprzedającego, to niewątpliwie można by mówić o braku właściwości przedmiotu, o których istnieniu sprzedawca zapewnił kupującego.” Powództwo nabywców o obniżenie ceny o 10% sąd oddalił. Powody opisuję w punkcie 6."
+  ],
+  [
+   "p",
+   "**Mniejsza powierzchnia obniża wartość, nawet gdy da się mieszkać.** Sąd Najwyższy w [wyroku z 25.02.2022, II CSKP 109/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen), rozpoznał sprawę lokalu kupionego za cenę ryczałtową. W umowie było 87,80 m², pomiar wykazał 64,90 m². Sądy niższych instancji uznały, że lokal nadal się nadaje do użytku. Sąd Najwyższy uchylił wyrok: „Tymczasem mniejsza niż umówiona powierzchnia lokalu obniża jego wartość handlową, co wypełnia kryterium wady fizycznej rzeczy (art. 556 § 1 k.c.) i upoważnia kupującego do skorzystania z uprawnień z rękojmi (art. 560 k.c.).” Była to sprzedaż lokalu użytkowego, nie umowa deweloperska, i dawne brzmienie przepisu o wadzie. Obecny art. 556¹ k.c. jest dla kupującego korzystniejszy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Udokumentuj zmiany przy odbiorze.** Pomiar, zdjęcia, porównanie z rzutem z umowy.",
+    "**Wpisz każdą zmianę do protokołu odbioru jako wadę.** Do protokołu nabywca może zgłosić wady lokalu (art. 41 ust. 3 u.d.). Opisz ją konkretnie: „sypialnia 11,0 m² zamiast 12,4 m², ściana przesunięta o ok. 35 cm; balkon 4,4 m² zamiast 6,2 m²”.",
+    "**Poproś o dokumentację zmiany.** Jeżeli projektant zakwalifikował odstąpienie jako nieistotne, w dokumentacji budowy jest rysunek i opis (art. 36a ust. 6 Prawa budowlanego). To dowód, kiedy i co zmieniono.",
+    "**Pilnuj 14 dni.** Deweloper ma 14 dni od podpisania protokołu na uznanie wad albo odmowę z podaniem przyczyn. Jeżeli milczy, „uważa się, że uznał wady” (art. 41 ust. 4–5 u.d.). Uznane wady usuwa w 30 dni (art. 41 ust. 6 u.d.).",
+    "**Nie podpisuj aneksu ani oświadczenia o akceptacji zmian bez analizy.** Zgoda na zmianę odbiera argument z art. 35 ust. 3 u.d. i z art. 385³ pkt 19 k.c.",
+    "**Zleć wycenę różnicy wartości.** Rzeczoznawca porównuje wartość lokalu zgodnego z umową z wartością lokalu w stanie faktycznym. To podstawa kwoty obniżenia (art. 560 § 3 k.c.).",
+    "**Złóż oświadczenie o obniżeniu ceny z konkretną kwotą.** Wskaż wadę, wyliczenie, opinię rzeczoznawcy i powód, dla którego klauzula zmian nie wiąże. Wyślij listem poleconym za potwierdzeniem odbioru.",
+    "**Pilnuj terminów rękojmi.** Przy nieruchomości rękojmia obejmuje wady stwierdzone w ciągu pięciu lat od wydania (art. 568 § 1 k.c.). Gdy deweloper nie zapłaci, zostaje pozew."
+   ]
+  ],
+  [
+   "p",
+   "Przy zmianie, której nie da się cofnąć, roszczenie o usunięcie wady jest zwykle iluzoryczne. Balkonu po zmianie elewacji się nie powiększy. Wtedy realne są obniżenie ceny i ewentualnie odszkodowanie za nienależyte wykonanie zobowiązania (art. 471 k.c.)."
+  ],
+  [
+   "p",
+   "Jak przygotować się do samego odbioru, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy. Inne zapisy, które mogą nie wiązać nabywcy, omawiam w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić. O różnicy powierzchni całego lokalu piszę w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię."
+  ],
+  [
+   "h2",
+   "6. Ryzyka: odstąpienie, dowód i wcześniejsza zgoda"
+  ],
+  [
+   "p",
+   "**Odstąpienie od umowy jest trudne.** Prawo odstąpienia z art. 43 ust. 1 pkt 1–5 u.d. przysługuje tylko w 30 dni od zawarcia umowy (art. 43 ust. 2 u.d.). Dotyczy wad samej umowy lub prospektu, a nie zmiany wykrytej na budowie."
+  ],
+  [
+   "p",
+   "Przy odbiorze droga do odstąpienia wiedzie przez wadę istotną. Nabywca może odmówić odbioru, jeżeli lokal ma wadę istotną, a deweloper odmówi jej uznania (art. 41 ust. 9 u.d.). Przy powtórnym odbiorze potrzebna jest opinia rzeczoznawcy budowlanego, o którą trzeba wystąpić w miesiąc od odmowy (art. 41 ust. 13 u.d.). Jeżeli rzeczoznawca stwierdzi wadę istotną, nabywca może odstąpić od umowy (art. 41 ust. 15, art. 43 ust. 1 pkt 11 u.d.). Wtedy umowę uważa się za niezawartą, a zwrot środków następuje w 30 dni od oświadczenia (art. 44 ust. 2–3 u.d.)."
+  ],
+  [
+   "p",
+   "Ustawa nie definiuje wady istotnej. W bazach publicznych nie znalazłem orzeczenia z lat 2023–2026, które uznałoby zmianę układu pomieszczeń za wadę istotną w rozumieniu art. 41 u.d. Przesunięta ściana i mniejszy balkon w mieszkaniu, które nadaje się do zamieszkania, to zwykle wada nieistotna. Odmowa odbioru i odstąpienie są wtedy ryzykowne, a realnym celem jest obniżenie ceny."
+  ],
+  [
+   "p",
+   "**Obniżenie ceny wymaga dowodu.** W sprawie z Giżycka nabywcy żądali obniżenia ceny o 10%. Biegły uznał zmianę balkonów za istotne odstępstwo od projektu w rozumieniu Prawa budowlanego, ale spadku wartości nie dało się wycenić. Sąd uznał oparcie kwoty wyłącznie na odczuciu jednej ze stron za „nazbyt daleko idącą dowolność”. Kwota musi wynikać z wyceny, nie z szacunku „na oko”."
+  ],
+  [
+   "p",
+   "**Zmiana widoczna przed umową osłabia sprawę.** W tej samej sprawie zmiana balkonów nastąpiła przed rezerwacją, więc nabywcy mogli ją zobaczyć. Sąd wziął to pod uwagę. Podobnie działa aneks, którym nabywca zgodził się na zmianę."
+  ],
+  [
+   "p",
+   "**Nie przenoś roszczeń bez namysłu.** Nabywcy z Giżycka wcześniej przelali roszczenia z rękojmi na wspólnotę mieszkaniową. Sąd uznał, że nie mogą ich już dochodzić sami."
+  ],
+  [
+   "p",
+   "**Argument dewelopera o tolerancji.** Deweloper powoła się na to, że niewielkie odstępstwa od projektu są w budownictwie często nieuniknione. Sąd Apelacyjny w sprawie VI ACa 1283/15 przyjął, że prawo odstąpienia można ograniczyć do zmian istotnych, ponad umówioną tolerancję. Klauzula z jasnym progiem i prawem odstąpienia ponad próg jest więc do obrony. Klauzula, w której deweloper sam ocenia, co jest nieistotne, i odbiera prawo do zmiany ceny, według linii SOKiK i SA w Warszawie nie."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może zmienić układ mieszkania po podpisaniu umowy?"
+  ],
+  [
+   "p",
+   "Ustawa deweloperska nie przewiduje takiego uprawnienia. Układ i powierzchnia pomieszczeń są obowiązkową treścią umowy (art. 35 ust. 1 pkt 6 u.d.), więc zmiana bez zgody nabywcy oznacza niezgodność z umową."
+  ],
+  [
+   "h3",
+   "Czy zapis o „zmianach nieistotnych” mnie wiąże?"
+  ],
+  [
+   "p",
+   "Jeżeli deweloper sam decyduje, co jest nieistotne, a nabywca nie ma prawa odstąpienia ani zmiany ceny, sądy uznawały takie klauzule za niedozwolone (XVII AmA 117/13, VI ACa 1283/15). Taki zapis może nie wiązać konsumenta."
+  ],
+  [
+   "h3",
+   "Projektant uznał zmianę za nieistotną. Czy to kończy sprawę?"
+  ],
+  [
+   "p",
+   "Nie. Kwalifikacja z art. 36a Prawa budowlanego mówi o legalności budowy, a nie o zgodności mieszkania z umową."
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy z powodu mniejszego balkonu?"
+  ],
+  [
+   "p",
+   "Zwykle nie. Odstąpienie wymaga wady istotnej (art. 41 u.d., art. 560 § 4 k.c.), a mniejszy balkon w mieszkaniu nadającym się do zamieszkania to najczęściej wada nieistotna. Realne jest obniżenie ceny."
+  ],
+  [
+   "h3",
+   "Ile wynosi obniżenie ceny?"
+  ],
+  [
+   "p",
+   "Tyle, ile wynika z proporcji wartości lokalu z wadą do wartości lokalu zgodnego z umową (art. 560 § 3 k.c.). Kwotę ustala rzeczoznawca lub biegły."
+  ]
+ ]
+},
+{
+ "slug": "zwrot-oplaty-rezerwacyjnej-odmowa-kredytu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę rezerwacyjną, prospekt informacyjny i decyzję banku, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zwrot opłaty rezerwacyjnej po odmowie kredytu. Kiedy deweloper musi oddać pieniądze",
+ "metaTitle": "Zwrot opłaty rezerwacyjnej po odmowie kredytu",
+ "metaDesc": "Bank odmówił kredytu, a deweloper zatrzymuje opłatę rezerwacyjną? Pokazuję, kiedy ustawa deweloperska nakazuje zwrot i jak odzyskać pieniądze.",
+ "excerpt": "Umowa rezerwacyjna nie mówi nic o zwrocie, a bank odmówił kredytu. Pokazuję, kiedy deweloper musi oddać opłatę z mocy ustawy i ile wolno mu było pobrać.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "umowa rezerwacyjna",
+  "opłata rezerwacyjna",
+  "odmowa kredytu",
+  "zdolność kredytowa",
+  "ustawa deweloperska"
+ ],
+ "cover": "/assets/blog-zwrot-oplaty-rezerwacyjnej-odmowa-kredytu.jpg",
+ "coverAlt": "Okładka wpisu: „Opłata rezerwacyjna – po odmowie kredytu”, obok nowy budynek mieszkalny w budowie i biuro sprzedaży dewelopera",
+ "related": [
+  "sprawdzenie-umowy-rezerwacyjnej"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper musi oddać opłatę rezerwacyjną, jeśli umowa nie przewiduje zwrotu po odmowie kredytu?",
+   "a": "Tak, jeżeli bank odmówił z powodu negatywnej oceny zdolności kredytowej, a umowa jest umową rezerwacyjną w rozumieniu ustawy deweloperskiej. Obowiązek zwrotu wynika z art. 34 ust. 1 pkt 1 tej ustawy, nie z umowy."
+  },
+  {
+   "q": "Czy po odmowie kredytu dostanę opłatę w podwójnej wysokości?",
+   "a": "Nie. Podwójny zwrot przysługuje, gdy deweloper nie wykonuje zobowiązania z umowy rezerwacyjnej, albo w przypadku nieusuniętych wad z protokołu odbioru."
+  },
+  {
+   "q": "Ile może wynosić opłata rezerwacyjna?",
+   "a": "Najwyżej 1% ceny lokalu z prospektu informacyjnego (art. 32 ust. 2 ustawy deweloperskiej). Przy cenie 640 000 zł to 6 400 zł."
+  },
+  {
+   "q": "W jakim terminie deweloper musi zwrócić opłatę?",
+   "a": "Ustawa mówi „niezwłocznie”. W praktyce wysyłasz wezwanie z konkretnym terminem, a po jego upływie należą się odsetki ustawowe za opóźnienie."
+  },
+  {
+   "q": "Co, jeśli sam zrezygnowałem z kredytu?",
+   "a": "Wtedy art. 34 ust. 1 pkt 1 nie zadziała, bo nie ma negatywnej oceny zdolności kredytowej. Możesz jednak żądać zwrotu kwoty ponad limit 1%, a przy jednostronnej klauzuli przepadku powołać się na art. 385¹ k.c."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Zarezerwowałeś mieszkanie u dewelopera i zapłaciłeś opłatę rezerwacyjną. Bank odmówił kredytu. Deweloper odpisuje, że to Twój problem, a pieniądze przepadają. Czytasz umowę rezerwacyjną i nie znajdujesz ani słowa o zwrocie po odmowie kredytu."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Brak takiego zapisu w umowie nie przesądza sprawy. Obowiązek zwrotu wynika wprost z ustawy deweloperskiej, ale tylko przy spełnieniu konkretnych warunków. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje mieszkanie z rynku pierwotnego. Cena w prospekcie informacyjnym wynosi 640 000 zł. Podpisują z deweloperem umowę rezerwacyjną na 6 tygodni i płacą 10 000 zł opłaty rezerwacyjnej."
+  ],
+  [
+   "p",
+   "W umowie jest jedno zdanie o pieniądzach: opłata nie podlega zwrotowi, jeżeli umowa deweloperska nie zostanie zawarta z przyczyn leżących po stronie rezerwującego. O kredycie umowa milczy."
+  ],
+  [
+   "p",
+   "Wniosek o kredyt hipoteczny składają w pierwszym tygodniu. Bank potrzebuje projektu umowy deweloperskiej. Deweloper przesyła go z opóźnieniem. W piątym tygodniu bank wydaje decyzję odmowną: po analizie dochodów i zobowiązań uznaje, że nie mają zdolności kredytowej."
+  ],
+  [
+   "p",
+   "Przesyłają decyzję deweloperowi. Odpowiedź: „Odmowa kredytu to Państwa przyczyna. Opłata przepada”."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper opiera się na umowie. Skoro umowa nie przewiduje zwrotu po odmowie kredytu, a kredyt to sprawa kupujących, opłata ma przepaść."
+  ],
+  [
+   "p",
+   "Kiedy dostaję do analizy taką umowę, najpierw sprawdzam trzy rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "czy to w ogóle umowa rezerwacyjna w rozumieniu ustawy deweloperskiej,",
+    "dlaczego bank odmówił kredytu i kiedy wydał decyzję,",
+    "ile wynosiła opłata w stosunku do ceny z prospektu."
+   ]
+  ],
+  [
+   "p",
+   "W tej sprawie każda z tych odpowiedzi działa na korzyść kupujących. Trzecia daje argument niezależny od kredytu: 10 000 zł to więcej, niż deweloper w ogóle mógł pobrać."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Umowę rezerwacyjną reguluje ustawa z 20.05.2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Obowiązuje od 1.07.2022."
+  ],
+  [
+   "p",
+   "**Czym jest umowa rezerwacyjna.** Art. 29 ust. 2 ustawy deweloperskiej:"
+  ],
+  [
+   "quote",
+   "Umowa rezerwacyjna to umowa między deweloperem albo przedsiębiorcą innym niż deweloper, o którym mowa w art. 4, a osobą zainteresowaną ofertą sprzedaży, zwaną dalej „rezerwującym”, której przedmiotem jest zobowiązanie do czasowego wyłączenia z oferty sprzedaży lokalu mieszkalnego albo domu jednorodzinnego wybranego przez rezerwującego."
+  ],
+  [
+   "p",
+   "Umowę zawiera się w formie pisemnej pod rygorem nieważności (art. 30 ust. 1). Zawiera się ją na czas określony. Jeżeli rezerwujący ubiega się o kredyt, ten czas powinien uwzględniać okres niezbędny do uzyskania decyzji kredytowej (art. 31)."
+  ],
+  [
+   "p",
+   "**Kiedy deweloper musi zwrócić opłatę.** Art. 34 ust. 1 ustawy deweloperskiej:"
+  ],
+  [
+   "quote",
+   "Opłata rezerwacyjna, o której mowa w art. 32 ust. 1, jest niezwłocznie zwracana rezerwującemu w przypadku, gdy: 1) rezerwujący nie uzyskał pozytywnej decyzji kredytowej lub przyrzeczenia udzielenia kredytu, o których mowa w art. 31 zdanie drugie, w związku z negatywną oceną zdolności kredytowej w rozumieniu art. 4 pkt 11 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami; 2) deweloper albo przedsiębiorca inny niż deweloper, o którym mowa w art. 4, nie wykonuje zobowiązania wynikającego z umowy rezerwacyjnej; 3) deweloper dokonał zmiany w prospekcie informacyjnym lub jego załącznikach bez poinformowania rezerwującego."
+  ],
+  [
+   "p",
+   "Ocena zdolności kredytowej to według art. 4 pkt 11 ustawy o kredycie hipotecznym ocena zdolności konsumenta do spłaty kredytu wraz z odsetkami, w terminach z umowy, dokonywana przez kredytodawcę. Bank przekazuje decyzję kredytową na trwałym nośniku w dwudziestym pierwszym dniu od otrzymania wniosku, chyba że konsument zgodzi się na wcześniejsze przekazanie (art. 14 ust. 2 tej ustawy)."
+  ],
+  [
+   "p",
+   "**Ile może wynosić opłata.** Art. 32 ust. 2 ustawy deweloperskiej:"
+  ],
+  [
+   "quote",
+   "Wysokość opłaty rezerwacyjnej nie może przekraczać 1 % ceny lokalu mieszkalnego albo domu jednorodzinnego określonej w prospekcie informacyjnym."
+  ],
+  [
+   "p",
+   "Przy cenie 640 000 zł limit wynosi 6 400 zł. Opłata 10 000 zł przekracza go o 3 600 zł."
+  ],
+  [
+   "p",
+   "**Co z zapisem w umowie.** Art. 42 ustawy deweloperskiej (nieważność postanowień mniej korzystnych niż ustawa) wymienia umowę deweloperską, ale nie wymienia umowy rezerwacyjnej. Deweloper może się na to powołać. Art. 34 ust. 1 i art. 32 ust. 2 są jednak sformułowane kategorycznie: opłata „jest niezwłocznie zwracana”, jej wysokość „nie może przekraczać”. Postanowienie sprzeczne z ustawą jest nieważne (art. 58 § 1 k.c.), a umowa pozostaje w mocy co do reszty (art. 58 § 3 k.c.). Wpłata ponad limit jest świadczeniem nienależnym (art. 410 § 2 k.c.). Wyroku, który rozstrzyga ten spór wprost, w bazach publicznych nie znalazłem, więc to argument z przepisów, nie z orzecznictwa."
+  ],
+  [
+   "p",
+   "Przy umowie z konsumentem dochodzi art. 385¹ § 1 k.c.: postanowienia nieuzgodnione indywidualnie nie wiążą konsumenta, jeżeli kształtują jego prawa i obowiązki w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Opublikowanego wyroku, który stosuje art. 34 ust. 1 pkt 1 ustawy deweloperskiej do umowy zawartej po 1.07.2022, w bazach publicznych nie znalazłem. Przepis jest na tyle jasny, że spory dotyczą raczej faktów niż jego wykładni. Sądy rozstrzygały za to sprawy o opłaty rezerwacyjne na podstawie umowy i kodeksu cywilnego."
+  ],
+  [
+   "p",
+   "**Deweloper utrudnił kredyt, opłata do zwrotu.** Sąd Rejonowy dla Warszawy-Śródmieścia w Warszawie w [wyroku z 21.12.2022 r., VI C 561/21](https://orzeczenia.ms.gov.pl/details/$N/154505300003003_VI_C_000561_2021_Uz_2023-02-22_001), zasądził od dewelopera zwrot 20 000 zł opłaty rezerwacyjnej z odsetkami. Umowa z 2019 r. przewidywała zwrot po dwóch odmownych decyzjach kredytowych albo z przyczyn po stronie dewelopera. Rezerwujący potrzebowali do banku projektu umowy deweloperskiej. Deweloper przesłał go 3 dni przed końcem rezerwacji i z błędami. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "W takim wypadku uzyskanie jakiejkolwiek decyzji kredytowej przed końcem umowy rezerwacyjnej było niemożliwe."
+  ],
+  [
+   "p",
+   "Umowa była sprzed ustawy deweloperskiej, więc sąd nie stosował art. 34. Teza praktyczna jest aktualna: deweloper, który utrudnia procedurę kredytową, nie zatrzyma opłaty. Portal Orzeczeń oznacza wyrok jako nieprawomocny."
+  ],
+  [
+   "p",
+   "**Przepadek obciążający tylko konsumenta jest niedozwolony.** Sąd Rejonowy Poznań-Nowe Miasto i Wilda w Poznaniu w [wyroku z 14.08.2023 r., V C 1291/21](https://orzeczenia.ms.gov.pl/details/$N/153510350002503_V_C_001291_2021_Uz_2023-09-26_002), zasądził zwrot 10 000 zł. Opłatę nazwano w umowie „wynagrodzeniem” za rezerwację, przepadającym, jeżeli umowa deweloperska nie zostanie zawarta z przyczyn niezależnych od dewelopera. Rezerwujący finansowali zakup m.in. kredytem. Deweloper odmówił przedłużenia rezerwacji i zatrzymał pieniądze. Sąd uznał, że:"
+  ],
+  [
+   "quote",
+   "zapis wprowadzony przez pozwanego do umowy rezerwacyjnej, który nakłada wyłącznie na konsumenta obowiązek zapłaty ustalonej sumy, na wypadek rezygnacji z zawarcia lub wykonania umowy, jest sprzeczny z dobrymi obyczajami, rażąco naruszał prawa powodów jako konsumentów."
+  ],
+  [
+   "p",
+   "Umowa też była sprzed ustawy deweloperskiej. Art. 385¹ § 1 k.c. obowiązuje w tym samym brzmieniu."
+  ],
+  [
+   "p",
+   "**Druga strona: nazwa umowy nie decyduje.** Sąd Rejonowy w Gdyni w [wyroku z 6.12.2023 r., I C 100/23](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000100_2023_Uz_2024-01-20_001), oddalił powództwo o zwrot 44 000 zł. Kupujący podpisał ze spółką, właścicielem lokalu, „umowę rezerwacyjną”, która zobowiązywała do zawarcia umowy sprzedaży w określonym terminie. Opłata wynosiła 10% ceny. Kupujący przesunął termin aktu i nie stawił się u notariusza. Sąd stwierdził, że:"
+  ],
+  [
+   "quote",
+   "mimo nazwania przez strony wyżej wskazanej umowy „rezerwacyjną” nie stanowiła ona umowy rezerwacyjnej w rozumieniu art. 29 ust. 2 ustawy z dnia 20 maja 2021 roku o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  ],
+  [
+   "p",
+   "Ochrona z art. 34 i limit 1% działają więc tylko przy umowie rezerwacyjnej w rozumieniu ustawy. Jeżeli „rezerwacja” jest w istocie umową przedwstępną, liczą się jej postanowienia i kodeks cywilny. Wtedy opłata może przepaść, jeżeli to kupujący zawinił. Piszę o tym szerzej w tekście Umowa przedwstępna kupna mieszkania: forma, zadatek, terminy i pułapki."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy deweloper nie oddaje opłaty"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, jaką umowę podpisałeś.** Druga strona to deweloper albo przedsiębiorca, o którym mowa w art. 4 ustawy deweloperskiej. Przedmiot umowy to czasowe wyłączenie lokalu z oferty sprzedaży, a nie zobowiązanie do zawarcia umowy sprzedaży. Umowa ma formę pisemną.",
+    "**Zdobądź dowód, dlaczego bank odmówił.** Decyzja kredytowa to pierwszy dokument. Drugi to wyjaśnienie oceny zdolności kredytowej. Bank przekazuje je na Twój wniosek, w formie pisemnej (art. 70a ust. 1 Prawa bankowego). Wniosek składasz w ciągu roku od otrzymania oceny, a bank odpowiada najpóźniej w 30 dni (art. 70a ust. 1c i 1d). Wyjaśnienie obejmuje czynniki, które wpłynęły na ocenę (art. 70a ust. 2). To pismo pokazuje, że odmowa wynikła z negatywnej oceny zdolności kredytowej, a nie np. z braku dokumentów.",
+    "**Policz limit 1%.** Weź cenę lokalu z prospektu informacyjnego i pomnóż przez 1%. Nadwyżka ponad tę kwotę podlega zwrotowi niezależnie od kredytu.",
+    "**Wyślij wezwanie do zapłaty.** Wskaż kwotę, podstawę (art. 34 ust. 1 pkt 1 ustawy deweloperskiej, a co do nadwyżki także art. 32 ust. 2 tej ustawy i art. 410 § 2 k.c.), numer rachunku i termin. Ustawa mówi „niezwłocznie”, bez liczby dni. Dlatego w wezwaniu podaj konkretny termin, np. 7 dni (art. 455 k.c.). Dołącz decyzję banku. Od dnia po terminie należą się odsetki ustawowe za opóźnienie (art. 481 § 1 k.c.).",
+    "**Pozew do sądu rejonowego.** Jeżeli deweloper nie zapłaci, zostaje pozew. Przy żądaniu 10 000 zł opłata od pozwu wynosi 500 zł (art. 13 ust. 1 pkt 5 ustawy o kosztach sądowych w sprawach cywilnych). Roszczenie konsumenta o zwrot przedawnia się po 6 latach, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "W pozwie kolejność argumentów jest taka sama jak w tym tekście: najpierw art. 34 ust. 1 pkt 1, potem limit 1%, na końcu art. 385¹ k.c. Opóźnione przekazanie projektu umowy deweloperskiej dokładam jako okoliczność dodatkową. Pokazuje, że to deweloper utrudniał procedurę kredytową, jak w sprawie z Warszawy."
+  ],
+  [
+   "h2",
+   "6. Kiedy opłata może przepaść"
+  ],
+  [
+   "p",
+   "Art. 34 ust. 1 pkt 1 nie zadziała w każdej sprawie z kredytem w tle. Spór zwykle dotyczy faktów:"
+  ],
+  [
+   "ol",
+   [
+    "**Inna przyczyna odmowy.** Jeżeli nie złożyłeś dokumentów, wycofałeś wniosek albo zmieniłeś zdanie, nie ma negatywnej oceny zdolności kredytowej. Zostaje wtedy argument z limitu 1% i ewentualnie z art. 385¹ k.c.",
+    "**Decyzja po upływie rezerwacji.** Przepis wiąże zwrot z decyzją kredytową, o której mowa w art. 31, a więc tą, na którą ma przypadać okres rezerwacji. Dlatego przy podpisywaniu umowy policz, czy czas rezerwacji obejmuje 21 dni na decyzję banku i czas na dokumenty.",
+    "**Umowa przedwstępna zamiast rezerwacyjnej.** Tak jak w sprawie z Gdyni. Ustawa deweloperska nie obejmuje też zakupu od osoby prywatnej na rynku wtórnym.",
+    "**Umowa sprzed 1.07.2022.** Ustawa deweloperska nie zawiera przepisu przejściowego dla umów rezerwacyjnych zawartych wcześniej. Moim zdaniem art. 34 się do nich nie stosuje, ale co najmniej jeden sąd rejonowy przyjął inaczej."
+   ]
+  ],
+  [
+   "p",
+   "Zwrot po odmowie kredytu jest pojedynczy. Opłatę zwraca się w podwójnej wysokości tylko wtedy, gdy deweloper nie wykonuje zobowiązania z umowy rezerwacyjnej (art. 34 ust. 3), albo gdy nie usunął wad zgłoszonych do protokołu odbioru i nabywca nie przystąpił do umowy przenoszącej własność (art. 34 ust. 2). Różnicę między zadatkiem a opłatą opisuję w tekście Zadatek a zaliczka: czym się różnią i kiedy odzyskasz pieniądze (podwójny zadatek)."
+  ],
+  [
+   "p",
+   "Jeżeli dopiero planujesz rezerwację, zapisy o opłacie i jej zwrocie omawiam w tekście Umowa rezerwacyjna mieszkania: co powinna zawierać (wzór zapisów) i kiedy odzyskasz opłatę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper musi oddać opłatę rezerwacyjną, jeśli umowa nie przewiduje zwrotu po odmowie kredytu?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli bank odmówił z powodu negatywnej oceny zdolności kredytowej, a umowa jest umową rezerwacyjną w rozumieniu ustawy deweloperskiej. Obowiązek zwrotu wynika z art. 34 ust. 1 pkt 1 tej ustawy, nie z umowy."
+  ],
+  [
+   "h3",
+   "Czy po odmowie kredytu dostanę opłatę w podwójnej wysokości?"
+  ],
+  [
+   "p",
+   "Nie. Podwójny zwrot przysługuje, gdy deweloper nie wykonuje zobowiązania z umowy rezerwacyjnej, albo w przypadku nieusuniętych wad z protokołu odbioru."
+  ],
+  [
+   "h3",
+   "Ile może wynosić opłata rezerwacyjna?"
+  ],
+  [
+   "p",
+   "Najwyżej 1% ceny lokalu z prospektu informacyjnego (art. 32 ust. 2 ustawy deweloperskiej). Przy cenie 640 000 zł to 6 400 zł."
+  ],
+  [
+   "h3",
+   "W jakim terminie deweloper musi zwrócić opłatę?"
+  ],
+  [
+   "p",
+   "Ustawa mówi „niezwłocznie”. W praktyce wysyłasz wezwanie z konkretnym terminem, a po jego upływie należą się odsetki ustawowe za opóźnienie."
+  ],
+  [
+   "h3",
+   "Co, jeśli sam zrezygnowałem z kredytu?"
+  ],
+  [
+   "p",
+   "Wtedy art. 34 ust. 1 pkt 1 nie zadziała, bo nie ma negatywnej oceny zdolności kredytowej. Możesz jednak żądać zwrotu kwoty ponad limit 1%, a przy jednostronnej klauzuli przepadku powołać się na art. 385¹ k.c."
+  ]
+ ]
+},
+{
+ "slug": "prospekt-informacyjny-niezgodny-z-rzeczywistoscia",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz prospekt informacyjny z załącznikami oraz umowę z datą zawarcia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Prospekt informacyjny niezgodny z rzeczywistością. Co z odstąpieniem od umowy",
+ "metaTitle": "Prospekt niezgodny z rzeczywistością: odstąpienie w 30 dni",
+ "metaDesc": "Reklama obiecywała zieleń, a prospekt pominął drogę z planu? Pokazuję, kiedy nabywca może odstąpić od umowy deweloperskiej i co zostaje po 30 dniach.",
+ "excerpt": "Prospekt nie wspominał o drodze, którą od lat przewidywał plan miejscowy. Pokazuję, kiedy ustawa deweloperska daje prawo odstąpienia i co zrobić, gdy minęło 30 dni.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "prospekt informacyjny",
+  "odstąpienie od umowy deweloperskiej",
+  "ustawa deweloperska",
+  "plan miejscowy",
+  "UOKiK"
+ ],
+ "cover": "/assets/blog-prospekt-informacyjny-niezgodny-z-rzeczywistoscia.jpg",
+ "coverAlt": "Okładka wpisu: „Prospekt niezgodny – z rzeczywistością?”, obok nowe domy szeregowe i pole z palikami wyznaczającymi przyszłą drogę",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na odstąpienie od umowy z powodu wadliwego prospektu?",
+   "a": "30 dni od dnia zawarcia umowy (art. 43 ust. 2 ustawy deweloperskiej). Termin biegnie od podpisania, nie od odkrycia problemu."
+  },
+  {
+   "q": "Czy prospekt musi informować o planowanej drodze obok osiedla?",
+   "a": "Tak, jeżeli wynika ona z planu miejscowego dla działek do 100 m albo z dokumentów o inwestycjach w promieniu 1 km. Przypis 6 do wzoru prospektu wymienia drogi na pierwszym miejscu."
+  },
+  {
+   "q": "Co, jeśli droga pojawiła się w planie po podpisaniu umowy?",
+   "a": "Wtedy art. 43 nie daje prawa odstąpienia. Niezgodność ocenia się według stanu z dnia zawarcia umowy."
+  },
+  {
+   "q": "Czy wadliwy prospekt oznacza, że umowa jest nieważna?",
+   "a": "Nie. Sąd Okręgowy w Szczecinie (II Ca 33/18) uznał, że skutkiem jest prawo odstąpienia, a nie nieważność umowy."
+  },
+  {
+   "q": "Co mogę zrobić po upływie 30 dni?",
+   "a": "Porozumienie z deweloperem, skarga do UOKiK, ewentualnie uchylenie się od skutków błędu w ciągu roku od jego wykrycia (art. 84, 86, 88 k.c.) albo roszczenie o odszkodowanie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupiłeś dom od dewelopera, bo w reklamie była cisza, zieleń i las za płotem. Kilka miesięcy po podpisaniu umowy sąsiad znajduje w planie miejscowym pas drogowy 90 m od Twojego ogrodu. W prospekcie informacyjnym nie było o nim ani słowa."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsze pytanie brzmi zawsze tak samo: czy mogę się z tej umowy wycofać. Odpowiedź zależy od dwóch dat i od tego, co dokładnie było w prospekcie, a co tylko w folderze reklamowym. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para z dzieckiem kupuje dom w szeregowcu na nowym osiedlu na skraju miasta. Reklama mówi: „cisza, zieleń, las za płotem”. Przed umową deweloper doręcza prospekt informacyjny."
+  ],
+  [
+   "p",
+   "W rubryce o planie miejscowym dla działek w odległości do 100 m prospekt podaje tylko „zabudowa mieszkaniowa jednorodzinna” i numer uchwały. W rubryce o inwestycjach w promieniu 1 km wymienia inwestycje odległe: przebudowę ulicy w centrum i halę sportową. Nie wymienia drogi zbiorczej, którą obowiązujący od lat plan miejscowy wyznacza ok. 90 m od ogrodów."
+  ],
+  [
+   "p",
+   "Umowę deweloperską podpisują we wrześniu. Biorą kredyt i sprzedają dotychczasowe mieszkanie. W styczniu sąsiad znajduje pas drogowy w planie i opisuje to na forum osiedla. Od umowy minęło już ponad 30 dni."
+  ],
+  [
+   "p",
+   "Część rodzin z umowami rezerwacyjnymi i deweloperskimi rezygnuje. Deweloper, po fali rezygnacji i skardze do UOKiK, rozwiązuje z nimi umowy za porozumieniem i zwraca całe wpłaty. Nowy prospekt uzupełnia o drogę. Prezes UOKiK uznaje praktykę za naruszającą zbiorowe interesy konsumentów i nakłada karę. Sąd ochrony konkurencji i konsumentów oddala odwołanie dewelopera. Nasi bohaterowie, z kredytem i bez mieszkania, zostają."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Prospekt był wadliwy. Mimo to ustawowe prawo odstąpienia przepadło, bo nabywcy dowiedzieli się o drodze po 30 dniach. Rodziny, które wyszły z umów, nie wygrały w sądzie. Wyszły przez porozumienie z deweloperem."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam cztery rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "datę zawarcia umowy i ile dni zostało z 30,",
+    "co prospekt podaje w rubryce planu miejscowego (100 m) i w rubryce inwestycji (1 km),",
+    "jaki był stan planu miejscowego i decyzji w dniu podpisania umowy,",
+    "czy „zieleń” jest w prospekcie, czy tylko w reklamie i na wizualizacjach."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Sprawę reguluje ustawa z 20.05.2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Obowiązuje od 1.07.2022."
+  ],
+  [
+   "p",
+   "**Prawo odstąpienia.** Art. 43 ust. 1 ustawy deweloperskiej wymienia przypadki dotyczące prospektu. Dwa najważniejsze dla tej sprawy:"
+  ],
+  [
+   "quote",
+   "4) jeżeli dane lub informacje zawarte w prospekcie informacyjnym lub jego załącznikach, na podstawie których zawarto umowę deweloperską albo umowę, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, są niezgodne ze stanem faktycznym lub prawnym w dniu zawarcia umowy; 5) jeżeli prospekt informacyjny, na podstawie którego zawarto umowę deweloperską albo umowę, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, nie zawiera danych lub informacji określonych we wzorze prospektu informacyjnego;"
+  ],
+  [
+   "p",
+   "Ten sam przepis daje prawo odstąpienia, gdy umowa nie jest zgodna z prospektem (pkt 2) i gdy deweloper nie doręczył prospektu albo informacji o jego zmianie (pkt 3). Prospekt doręcza się przed umową, nieodpłatnie, na trwałym nośniku (art. 21). Zmianę doręcza się jako aneks albo nowy prospekt, w terminie pozwalającym zapoznać się z nią przed umową (art. 22)."
+  ],
+  [
+   "p",
+   "**Termin.** Art. 43 ust. 2:"
+  ],
+  [
+   "quote",
+   "2. W przypadkach, o których mowa w ust. 1 pkt 1–5, nabywca ma prawo odstąpienia od umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, w terminie 30 dni od dnia jej zawarcia."
+  ],
+  [
+   "p",
+   "**Co musi być w prospekcie.** Wzór prospektu (załącznik do ustawy) ma dwie rubryki o otoczeniu. Pierwsza to ustalenia planu miejscowego dla działek w odległości do 100 m od granicy terenu inwestycji. Druga to przewidziane inwestycje w promieniu 1 km, zawarte m.in. w planach miejscowych, decyzjach o warunkach zabudowy, decyzjach o środowiskowych uwarunkowaniach i decyzjach lokalizacyjnych, w tym w decyzji o zezwoleniu na realizację inwestycji drogowej. Przypis 6 do wzoru mówi:"
+  ],
+  [
+   "quote",
+   "Wskazane inwestycje dotyczą w szczególności budowy lub rozbudowy dróg, budowy linii szynowych oraz przewidzianych korytarzy powietrznych, inwestycji komunalnych, takich jak: oczyszczalnie ścieków, spalarnie śmieci, wysypiska, cmentarze."
+  ],
+  [
+   "p",
+   "Droga z planu miejscowego 90 m od ogrodów mieści się w obu rubrykach."
+  ],
+  [
+   "p",
+   "**Skutki odstąpienia.** Art. 44 ust. 2 i 3:"
+  ],
+  [
+   "quote",
+   "2. W przypadku skorzystania przez nabywcę z prawa odstąpienia, o którym mowa w art. 43 ust. 1, umowa uważana jest za niezawartą, a nabywca nie ponosi żadnych kosztów związanych z odstąpieniem od umowy. 3. Deweloper ma obowiązek niezwłocznie, jednak nie później niż w terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy, zwrócić nabywcy środki wypłacone deweloperowi przez bank lub kasę z otwartego mieszkaniowego rachunku powierniczego (...)"
+  ],
+  [
+   "p",
+   "Deweloper nie może też zastrzec, że odstąpisz tylko za zapłatą oznaczonej sumy (art. 44 ust. 1)."
+  ],
+  [
+   "p",
+   "**Po 30 dniach.** Zostaje kodeks cywilny. Art. 84 § 1 k.c. pozwala uchylić się od skutków oświadczenia woli złożonego pod wpływem błędu, jeżeli błąd wywołała druga strona, chociażby bez jej winy. Błąd musi być istotny (art. 84 § 2 k.c.). Art. 86 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "Jeżeli błąd wywołała druga strona podstępnie, uchylenie się od skutków prawnych oświadczenia woli złożonego pod wpływem błędu może nastąpić także wtedy, gdy błąd nie był istotny, jak również wtedy, gdy nie dotyczył treści czynności prawnej."
+  ],
+  [
+   "p",
+   "Oświadczenie składa się na piśmie. Uprawnienie wygasa z upływem roku od wykrycia błędu (art. 88 k.c.)."
+  ],
+  [
+   "p",
+   "Dla przedsięwzięć, których sprzedaż ruszyła przed 1.07.2022, przez 2 lata stosowano dawną ustawę z 2011 r. (art. 76 ust. 1). Jej art. 29 też dawał 30 dni na odstąpienie, gdy prospekt był niezgodny ze stanem faktycznym i prawnym w dniu podpisania umowy. Dlatego orzeczenia wydane na tle dawnej ustawy zachowują aktualność."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W bazach publicznych nie znalazłem wyroku, w którym nabywca odstąpił od umowy z powodu pominiętej inwestycji w otoczeniu. Są za to dwa wyroki o jednym osiedlu i wyrok o skutkach wadliwego prospektu."
+  ],
+  [
+   "p",
+   "**Deweloper odpowiada za wiedzę swojego zarządu.** Sąd Apelacyjny w Łodzi w [wyroku z 11.10.2018 r., I ACa 114/18](https://www.saos.org.pl/judgments/364270), oddalił apelację dewelopera. Deweloper pozwał nabywcę, który opisał sprawę na forum, o ochronę dóbr osobistych i 117 303 zł odszkodowania. Prospekt pomijał park logistyczny planowany ok. 100 m od osiedla. Sąd uznał, że deweloper naruszył obowiązek informacyjny, a krytyka była prawdziwa. Sąd Apelacyjny napisał:"
+  ],
+  [
+   "quote",
+   "„Nie może zaś budzić wątpliwości, że stan wiedzy prezesa zarządu spółki jest równoznaczny z wiedzą samej spółki co do takiej inwestycji, nawet jeśli prezes zarządu nie przekazał tych informacji podległym pracownikom.”"
+  ],
+  [
+   "p",
+   "Sąd Okręgowy, którego ocenę Sąd Apelacyjny podzielił, ujął zakres rubryki 1 km tak:"
+  ],
+  [
+   "quote",
+   "„Z treści wynika, że powinny się tam znaleźć wszelkie publicznie dostępne informacje, na temat inwestycji przewidzianych w promieniu 1 km od przedmiotowej nieruchomości, bez względu na stopień zaawansowania realizacji takich planów, czy subiektywną ocenę samego dewelopera odnoszącą się do istotności takiej informacji.”"
+  ],
+  [
+   "p",
+   "Sam nabywca z tej sprawy nie odstąpił od umowy. Dowiedział się po 30 dniach, miał kredyt i sprzedane mieszkanie."
+  ],
+  [
+   "p",
+   "**Deweloper nie wybiera, które inwestycje pokaże.** Sąd Okręgowy w Warszawie – Sąd Ochrony Konkurencji i Konsumentów w [wyroku z 6.10.2021 r., XVII AmA 2/19](https://www.saos.org.pl/judgments/450190), oddalił odwołanie tego samego dewelopera od decyzji Prezesa UOKiK. Utrzymał dwie kary: 28 414 zł i 26 046 zł. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Wskazanie konsumentowi jedynie numeru uchwały, nie spełnia wymogu udzielenia informacji zgodnie z art. 20 ust. 1 ustawy.”"
+  ],
+  [
+   "p",
+   "I dalej, o rubryce inwestycji:"
+  ],
+  [
+   "quote",
+   "„Nie był on zatem uprawniony do dokonania wyboru, które przewidziane inwestycje ujęte w publicznie dostępnych dokumentach zostaną przez niego zawarte w przedmiotowej rubryce.”"
+  ],
+  [
+   "p",
+   "Klientom, którzy chcieli się wycofać, spółka rozwiązała umowy za porozumieniem i zwróciła wpłaty. W bazie nie ma wyroku drugiej instancji, więc nie wiem, czy ten wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Niezgodność prospektu to nie nieważność umowy.** Sąd Okręgowy w Szczecinie w [wyroku z 15.10.2018 r., II Ca 33/18](https://www.saos.org.pl/judgments/363402), oddalił apelację nabywców domu w zabudowie bliźniaczej. Żądali zwrotu wpłat, bo prospekt i załącznik do umowy różnie opisywały standard i harmonogram. Uważali, że umowa jest nieważna. Sąd wskazał, że skutki takich braków określa przepis o odstąpieniu, nie nieważność:"
+  ],
+  [
+   "quote",
+   "„Sygnalizowane przez skarżących sprzeczności w treści umowy i porspektu takie jak brak sprecyzowania materiałów, z którego miały być wykonane ściany, czy niesprecyzowanie szczegółów w zakresie okien nie mogą automatycznie prowadzić do nieważności całego kontraktu.” (pisownia oryginału)"
+  ],
+  [
+   "p",
+   "Kto przegapi 30 dni, nie obejdzie tego zarzutem nieważności."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli od umowy nie minęło 30 dni:**"
+  ],
+  [
+   "ol",
+   [
+    "**Policz dni od zawarcia umowy.** Oświadczenie o odstąpieniu musi zmieścić się w 30 dniach od dnia zawarcia umowy.",
+    "**Zestaw prospekt z dokumentami z dnia umowy.** Rubrykę 100 m porównaj z planem miejscowym. Rubrykę 1 km porównaj z planem, decyzjami o warunkach zabudowy, decyzjami środowiskowymi i decyzjami drogowymi.",
+    "**Wskaż podstawę.** Dane niezgodne ze stanem z dnia umowy to art. 43 ust. 1 pkt 4. Pominięta inwestycja z rubryki 1 km to art. 43 ust. 1 pkt 5.",
+    "**Złóż oświadczenie o odstąpieniu na piśmie i zachowaj dowód doręczenia.** Umowa jest wtedy uważana za niezawartą. Środki wypłacone deweloperowi z rachunku powierniczego deweloper zwraca najpóźniej w 30 dni od otrzymania oświadczenia."
+   ]
+  ],
+  [
+   "p",
+   "Więcej o samym odstąpieniu piszę w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi."
+  ],
+  [
+   "p",
+   "**Jeżeli minęło 30 dni:**"
+  ],
+  [
+   "ol",
+   [
+    "**Rozmowa o porozumieniu.** W sprawie z Łodzi i Warszawy rodziny wyszły z umów właśnie tak, ze zwrotem całych wpłat.",
+    "**Skarga do UOKiK.** Pominięcie inwestycji w prospekcie sąd uznał za praktykę naruszającą zbiorowe interesy konsumentów. Kara nie przywraca terminu, ale zmienia pozycję w rozmowie z deweloperem.",
+    "**Uchylenie się od skutków błędu.** Jeżeli deweloper wiedział o drodze i ją zataił, można rozważyć oświadczenie z art. 84 i 86 k.c., na piśmie, w ciągu roku od wykrycia błędu. Orzeczenia, w którym nabywca skutecznie uchylił się w takim układzie, w bazach publicznych nie znalazłem. To możliwość, nie pewnik.",
+    "**Odszkodowanie.** Jeżeli zostajesz w umowie, można rozważyć roszczenie z art. 471 k.c. (odpowiedzialność za nienależyte wykonanie zobowiązania)."
+   ]
+  ],
+  [
+   "p",
+   "Art. 59 ustawy deweloperskiej przewiduje też odpowiedzialność karną za podanie nieprawdziwych lub zatajenie prawdziwych informacji w prospekcie, do 2 lat pozbawienia wolności. To sygnał, jak poważnie ustawa traktuje prospekt, a nie droga do odzyskania pieniędzy."
+  ],
+  [
+   "h2",
+   "6. Kiedy art. 43 nie pomoże"
+  ],
+  [
+   "ol",
+   [
+    "**Reklama to nie prospekt.** „Teren zielony” z folderu i wizualizacji nie jest daną z prospektu. Jeżeli zieleń wynika z rubryki planu (np. teren ZP), a plan w dniu umowy mówił co innego, działa art. 43 ust. 1 pkt 4. Jeżeli była tylko w reklamie, zostaje UOKiK i kodeks cywilny.",
+    "**Plan zmieniony po umowie.** Niezgodność ocenia się w dniu zawarcia umowy. Jeżeli plan miejscowy albo decyzja drogowa pojawiły się po podpisaniu, art. 43 nie działa.",
+    "**Zmiana podkreślona w umowie.** Zmiany prospektu wprowadzone przed umową podkreśla się w umowie wyraźnie i jednoznacznie. Wiążą one nabywcę tylko wtedy, gdy wyraził zgodę na ich włączenie (art. 35 ust. 2–3).",
+    "**Umowa rezerwacyjna.** Przy rezerwacji działa inny przepis: opłatę zwraca się niezwłocznie, gdy deweloper zmienił prospekt bez poinformowania rezerwującego (art. 34 ust. 1 pkt 3). Piszę o tym w tekście Umowa rezerwacyjna mieszkania: co powinna zawierać (wzór zapisów) i kiedy odzyskasz opłatę.",
+    "**Plan ogólny gminy.** Wzór prospektu nie ma rubryki o planie ogólnym. Ten dokument sprawdzasz sam, przed podpisaniem."
+   ]
+  ],
+  [
+   "p",
+   "Co sprawdzić w prospekcie przed umową, opisuję w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę."
+  ],
+  [
+   "p",
+   "**Uchylanie się od umowy działa w obie strony.** Sąd Okręgowy w Warszawie w [wyroku z 29.11.2023 r., I C 77/23](https://www.saos.org.pl/judgments/499309), uznał, że to deweloper skutecznie uchylił się od skutków umowy deweloperskiej. Jego pracownik doprowadził do aktu, zatajając odmowę zarządu. Sąd napisał: „Nie ulega również wątpliwości, że zachowano termin roku od momentu wykrycia błędu (art. 88§2 k.c.).” Wyrok pokazuje, że przepisy o błędzie i podstępie stosuje się do umowy deweloperskiej. Nie mówi jednak, jak sąd oceni zatajoną inwestycję w otoczeniu. Nie wiem, czy jest prawomocny."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na odstąpienie od umowy z powodu wadliwego prospektu?"
+  ],
+  [
+   "p",
+   "30 dni od dnia zawarcia umowy (art. 43 ust. 2 ustawy deweloperskiej). Termin biegnie od podpisania, nie od odkrycia problemu."
+  ],
+  [
+   "h3",
+   "Czy prospekt musi informować o planowanej drodze obok osiedla?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli wynika ona z planu miejscowego dla działek do 100 m albo z dokumentów o inwestycjach w promieniu 1 km. Przypis 6 do wzoru prospektu wymienia drogi na pierwszym miejscu."
+  ],
+  [
+   "h3",
+   "Co, jeśli droga pojawiła się w planie po podpisaniu umowy?"
+  ],
+  [
+   "p",
+   "Wtedy art. 43 nie daje prawa odstąpienia. Niezgodność ocenia się według stanu z dnia zawarcia umowy."
+  ],
+  [
+   "h3",
+   "Czy wadliwy prospekt oznacza, że umowa jest nieważna?"
+  ],
+  [
+   "p",
+   "Nie. Sąd Okręgowy w Szczecinie (II Ca 33/18) uznał, że skutkiem jest prawo odstąpienia, a nie nieważność umowy."
+  ],
+  [
+   "h3",
+   "Co mogę zrobić po upływie 30 dni?"
+  ],
+  [
+   "p",
+   "Porozumienie z deweloperem, skarga do UOKiK, ewentualnie uchylenie się od skutków błędu w ciągu roku od jego wykrycia (art. 84, 86, 88 k.c.) albo roszczenie o odszkodowanie."
+  ]
+ ]
+},
+{
+ "slug": "upadlosc-dewelopera-co-z-pieniedzmi",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, zestawienie wpłat z banku i obwieszczenie o upadłości, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Upadłość dewelopera w trakcie budowy: co z pieniędzmi, gdy wpłaciłeś 60% ceny",
+ "metaTitle": "Upadłość dewelopera: co z pieniędzmi nabywców",
+ "metaDesc": "Deweloper ogłosił upadłość, a Ty wpłaciłeś 60% ceny? Pokazuję, kiedy syndyk dokończy budowę, kiedy płaci fundusz gwarancyjny i co zgłosić w 30 dni.",
+ "excerpt": "Budowa stoi na stanie surowym, sąd ogłasza upadłość dewelopera, a na rachunku powierniczym zostało 35 000 zł z 390 000 zł wpłat. Pokazuję, co dzieje się z pieniędzmi i co zrobić od razu.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "upadłość dewelopera",
+  "rachunek powierniczy",
+  "Deweloperski Fundusz Gwarancyjny",
+  "syndyk",
+  "umowa deweloperska"
+ ],
+ "cover": "/assets/blog-upadlosc-dewelopera-co-z-pieniedzmi.jpg",
+ "coverAlt": "Okładka wpisu: „Upadłość dewelopera – a wpłaty?”, obok niedokończony blok w stanie surowym z żurawiem",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Czy po upadłości dewelopera tracę wpłacone pieniądze?",
+   "a": "Nie zawsze. Przy umowie z nowej ustawy wpłaty na otwarty rachunek powierniczy zwraca bank i fundusz gwarancyjny, jeżeli budowa nie będzie kontynuowana. Jeżeli syndyk dokończy budowę, dostajesz mieszkanie."
+  },
+  {
+   "q": "Kiedy fundusz gwarancyjny wypłaci pieniądze?",
+   "a": "Dopiero gdy wiadomo, że budowy nikt nie dokończy, i po Twoim wniosku. Fundusz wypłaca w 30 dni od wniosku, a po przedłużeniu najpóźniej w 90 dni."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie wierzytelności syndykowi?",
+   "a": "30 dni od obwieszczenia postanowienia o ogłoszeniu upadłości w Krajowym Rejestrze Zadłużonych. Zgłoszenie składasz przez system teleinformatyczny."
+  },
+  {
+   "q": "Czy syndyk może dokończyć budowę?",
+   "a": "Tak, za zgodą sędziego-komisarza, jeżeli dalsza budowa jest ekonomicznie uzasadniona i są szanse na jej ukończenie. Wtedy płacisz resztę ceny i dostajesz mieszkanie."
+  },
+  {
+   "q": "Co, jeśli płaciłem deweloperowi poza rachunkiem powierniczym?",
+   "a": "Fundusz tych wpłat nie zwraca. Zgłaszasz je syndykowi jako wierzytelność i czekasz na podział sum ze sprzedaży majątku dewelopera."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Budowa stoi od dwóch miesięcy. Na placu nie ma ekip, deweloper nie odbiera telefonów. Potem przychodzi wiadomość od innego nabywcy: sąd ogłosił upadłość dewelopera. Ty wpłaciłeś już 60% ceny mieszkania."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsze pytanie brzmi zawsze tak samo: czy te pieniądze przepadły. Odpowiedź zależy od trzech rzeczy: jaki masz rachunek powierniczy, kiedy podpisałeś umowę i czy syndyk dokończy budowę. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Spółka buduje dwa budynki, razem około 60 mieszkań. Sprzedaż w tej inwestycji ruszyła w 2023 r. Para nabywców podpisuje w 2024 r. umowę deweloperską na mieszkanie za 650 000 zł. Umowa przewiduje otwarty mieszkaniowy rachunek powierniczy. Nabywcy płacą raty po kolejnych etapach budowy. Po stanie surowym zamkniętym wpłacili 390 000 zł, czyli 60% ceny."
+  ],
+  [
+   "p",
+   "Budowa staje. Wykonawcy schodzą z placu, a sąd ogłasza upadłość dewelopera. Nabywcy dowiadują się o tym z obwieszczenia w Krajowym Rejestrze Zadłużonych. Bank prowadzący rachunek wstrzymuje wypłaty. Na rachunku zostało 35 000 zł z ostatniej raty. Pozostałe 355 000 zł bank wypłacił już deweloperowi na zakończone etapy."
+  ],
+  [
+   "p",
+   "Syndyk występuje o zgodę na dalsze prowadzenie budowy. Sędzia-komisarz się zgadza. Nabywcy zgłaszają wierzytelności, a około jednej czwartej z nich składa propozycje układowe. Wtedy sąd rejonowy umarza postępowanie upadłościowe, bo dwaj najwięksi wierzyciele, niezainteresowani układem, nie wpłacili w całości zaliczki na koszty."
+  ],
+  [
+   "p",
+   "Nabywcy i inni wierzyciele dopłacają sami. Na rachunku masy upadłości jest ponad 100 000 zł. Składają zażalenia. Sąd okręgowy uchyla umorzenie i sprawa wraca do sądu rejonowego. W sprawie o bardzo podobnych faktach (opisuję ją w punkcie 4) tak właśnie się stało."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Nabywcy widzą liczbę 390 000 zł i myślą, że leży ona na rachunku powierniczym. Przy otwartym rachunku tak nie jest. Bank wypłaca pieniądze deweloperowi po każdym zakończonym etapie. Na rachunku zostaje zwykle niewiele."
+  ],
+  [
+   "p",
+   "Drugi problem: nabywcy nie wiedzą, do kogo się zwrócić. Do syndyka, do banku, do Ubezpieczeniowego Funduszu Gwarancyjnego? Trzeci: jeżeli syndyk dokończy budowę, zwrotu pieniędzy nie będzie. Będzie mieszkanie i obowiązek zapłaty reszty ceny."
+  ],
+  [
+   "p",
+   "Kiedy analizuję sprawę nabywcy po upadłości dewelopera, zaczynam od trzech dokumentów: umowy deweloperskiej z datą zawarcia, prospektu z datą rozpoczęcia sprzedaży i zestawienia wpłat z banku prowadzącego rachunek. Z nich wynika, które przepisy stosuje się do umowy, ile jest na rachunku i ile może zwrócić fundusz."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Rodzaj rachunku.** Ustawa o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) zna dwa rachunki. Otwarty mieszkaniowy rachunek powierniczy to rachunek, „z którego wypłata zdeponowanych środków następuje zgodnie z harmonogramem przedsięwzięcia deweloperskiego” (art. 5 pkt 9 u.d.). Przy zamkniętym rachunku wypłata następuje „jednorazowo, po przeniesieniu na nabywcę każdego z praw wynikających z tych umów” (art. 5 pkt 10 u.d.)."
+  ],
+  [
+   "p",
+   "Nabywca płaci „po zakończeniu danego etapu przedsięwzięcia deweloperskiego” (art. 8 ust. 3 u.d.). Bank wypłaca deweloperowi pieniądze z otwartego rachunku „po stwierdzeniu zakończenia danego etapu realizacji przedsięwzięcia deweloperskiego” (art. 16 ust. 1 u.d.)."
+  ],
+  [
+   "p",
+   "**Co robi bank po upadłości.** W razie wszczęcia wobec dewelopera postępowania upadłościowego:"
+  ],
+  [
+   "quote",
+   "„bank lub kasa wstrzymuje wypłatę środków pieniężnych, o których mowa w art. 16 ust. 1 lub 3, i wyznacza deweloperowi termin na usunięcie nieprawidłowości.” (art. 17 ust. 7 pkt 3 u.d.)"
+  ],
+  [
+   "p",
+   "**Decyzja o budowie.** Kluczowy jest art. 425e ust. 1 Prawa upadłościowego (dalej: p.u.):"
+  ],
+  [
+   "quote",
+   "„W postępowaniu upadłościowym syndyk może dalej prowadzić przedsięwzięcie deweloperskie upadłego za zgodą sędziego-komisarza. Sędzia-komisarz udziela zgody, jeżeli racjonalne względy wskazują, że dalsze prowadzenie przedsięwzięcia deweloperskiego jest ekonomicznie uzasadnione i istnieją szanse na jego ukończenie.”"
+  ],
+  [
+   "p",
+   "Dalej są dwie drogi."
+  ],
+  [
+   "p",
+   "**Droga 1: budowa jest kontynuowana.** Wtedy syndyk nie może odstąpić od umowy deweloperskiej, a „roszczenie nabywcy zaspokajane jest przez przeniesienie własności lokalu” (art. 425f ust. 1 p.u.). Syndyk może też, za zgodą sędziego-komisarza, sprzedać nieruchomość przedsiębiorcy, „który zobowiąże się do kontynuacji przedsięwzięcia deweloperskiego” (art. 425l ust. 1 p.u.). W obu przypadkach dostajesz mieszkanie i płacisz resztę ceny."
+  ],
+  [
+   "p",
+   "**Droga 2: budowy nikt nie dokończy.** Art. 425e ust. 2a p.u. stanowi:"
+  ],
+  [
+   "quote",
+   "„Wydanie przez sędziego-komisarza postanowienia o odmowie dalszego prowadzenia przedsięwzięcia deweloperskiego albo o wyrażeniu zgody na odstąpienie od dalszego prowadzenia przedsięwzięcia deweloperskiego albo niewydanie przez sędziego-komisarza postanowienia w przedmiocie dalszego prowadzenia przedsięwzięcia deweloperskiego w terminie 3 miesięcy od dnia ogłoszenia upadłości wywołuje z mocy prawa skutek odstąpienia przez syndyka od umów deweloperskich na podstawie art. 98 (...)”"
+  ],
+  [
+   "p",
+   "Tak samo jest, gdy w toku postępowania sędzia-komisarz zgodzi się na zaprzestanie budowy (art. 425h ust. 1 p.u.). Wtedy syndyk „składa dyspozycję zwrotu środków znajdujących się na rachunku nabywcom” (art. 425e ust. 2b p.u.)."
+  ],
+  [
+   "p",
+   "**Kolejność zwrotu.** Najpierw bank zwraca to, co zostało na rachunku (art. 55 ust. 2 u.d.). Potem Deweloperski Fundusz Gwarancyjny pokrywa różnicę. Jego środki „przeznacza się na zwrot wpłat nabywców dokonanych na otwarty mieszkaniowy rachunek powierniczy” (art. 48 ust. 1 u.d.). Przy upadłości fundusz płaci m.in. po odmowie dalszego prowadzenia budowy, po zgodzie na odstąpienie od niej, po prawomocnej zgodzie na zaprzestanie budowy i gdy sędzia-komisarz nie wyda postanowienia w 3 miesiące (art. 48 ust. 1 pkt 1–3 i 8 u.d.)."
+  ],
+  [
+   "p",
+   "Fundusz wypłaca różnicę „między wysokością środków wpłaconych przez nabywcę na mieszkaniowy rachunek powierniczy a wysokością środków zwróconych nabywcy przez bank” (art. 55 ust. 1 pkt 3 u.d.). Robi to na wniosek nabywcy, „niepóźniej niż w terminie 30 dni od dnia złożenia wniosku” (art. 55 ust. 10 u.d.). Termin można przedłużyć, ale „niewięcej niż do 90 dni od dnia złożenia wniosku przez nabywcę” (art. 55 ust. 11 u.d.)."
+  ],
+  [
+   "p",
+   "**W kazusie:** gdyby budowy nie kontynuowano, bank zwróciłby 35 000 zł z rachunku. Po wniosku nabywców fundusz wypłaciłby 355 000 zł, najpóźniej w 90 dni. Potem roszczenie przechodzi na Ubezpieczeniowy Fundusz Gwarancyjny z mocy prawa, „także po ogłoszeniu upadłości dewelopera” (art. 48 ust. 8 u.d.). Fundusz sam dochodzi tych pieniędzy od masy upadłości."
+  ],
+  [
+   "p",
+   "**Kiedy umowa jest objęta funduszem.** Ustawa obowiązuje od 1.07.2022. Do inwestycji, w których sprzedaż ruszyła przed tym dniem i zawarto choć jedną umowę, przez 2 lata stosowano przepisy dotychczasowe (art. 76 ust. 1 u.d.). Te same przepisy stosuje się do umów z tego okresu, przy których do 1.07.2024 nie przeniesiono własności (art. 76 ust. 2 u.d.). Dawna ustawa z 2011 r. nie przewiduje funduszu gwarancyjnego. W kazusie sprzedaż ruszyła w 2023 r., więc umowa jest objęta nową ustawą."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Postępowanie ma prowadzić do zaspokojenia nabywców.** Sąd Okręgowy w Bydgoszczy w [postanowieniu z 10.08.2022, VIII Gz 95/22](https://www.saos.org.pl/judgments/472834), rozpoznał zażalenia na umorzenie upadłości dewelopera. Wierzycieli było ponad stu, w tym nabywcy lokali. Sędzia-komisarz zgodził się na dalsze prowadzenie budowy przez syndyka, a nabywcy dążyli do układu. Sąd rejonowy umorzył postępowanie, bo dwaj najwięksi wierzyciele nie wpłacili w całości zaliczki. Nabywcy i inni wierzyciele dopłacili sami, na rachunku masy było 115 000 zł."
+  ],
+  [
+   "p",
+   "Sąd okręgowy uchylił umorzenie. Wskazał, że postępowanie wobec dewelopera „powinno być nakierowane na kontynuację przedsięwzięcia deweloperskiego, przejęcie przedsięwzięcia deweloperskiego i jego kontynuację przez nowego inwestora albo likwidację nieruchomości, na której prowadzone jest przedsięwzięcie deweloperskie, i zaspokojenie nabywców na zasadach analogicznych do wierzycieli zabezpieczonych rzeczowo.” Dodał, że „uzasadnionym było uwzględnienie również stanowiska wierzycieli – nabywców lokali.” Postanowienie jest prawomocne. Wynika z niego jedno: nabywcy nie są w tym postępowaniu biernymi widzami."
+  ],
+  [
+   "p",
+   "**Fundusz gwarancyjny realnie wypłaca.** Sąd Okręgowy w Warszawie w [wyroku z 16.07.2026, I C 829/25](https://www.saos.org.pl/judgments/551124), uwzględnił w całości powództwo Ubezpieczeniowego Funduszu Gwarancyjnego przeciwko deweloperowi. Nabywcy wpłacali na otwarty rachunek powierniczy, odstąpili od umów, a deweloper nie zwrócił pieniędzy. Sąd opisał to tak: „Wobec faktu, iż pozwana spółka nie wywiązała się ze swojego ustawowego obowiązku, nabywcy wystąpili do Ubezpieczeniowego Funduszu Gwarancyjnego, by ten w trybie art. 55 ustawy deweloperskiej wypłacił należne im środki z Deweloperskiego Funduszu Gwarancyjnego.” Fundusz wypłacił im łącznie 1 197 039,14 zł, a sąd zasądził tę kwotę od dewelopera na rzecz funduszu. Uczciwie zaznaczam: to nie była upadłość. Bank wypowiedział umowę rachunku, a deweloper nie otworzył nowego. Tryb wniosku z art. 55 u.d. jest jednak ten sam. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Kontynuacja kończy się aktem, nie przelewem.** Sąd Najwyższy w [postanowieniu z 26.02.2020, V CSK 473/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=zlyyRZcBZvGrB8P_nWYF), rozpoznał sprawę nabywców, którzy w 2010 r. zawarli umowę przedwstępną z deweloperem i mieli wpisane roszczenie w księdze wieczystej. Po upadłości dewelopera zdecydowano o kontynuacji. Syndyk przeniósł na nich własność lokalu, gdy zapłacili pełną cenę. Bank z hipoteką łączną chciał wpisu hipoteki na tym lokalu. Sąd Najwyższy oddalił jego skargę kasacyjną. Przypomniał, że od 1.01.2016 r. obowiązuje art. 425f p.u., który przy dalszym prowadzeniu budowy wyłącza prawo syndyka do odstąpienia od umowy deweloperskiej. Sprawa dotyczyła dawnych przepisów, więc traktuję ją jako ilustrację drogi „kontynuacja i akt”, nie jako wzór dla dzisiejszych umów."
+  ],
+  [
+   "p",
+   "Orzeczenia o wypłacie z funduszu gwarancyjnego po upadłości dewelopera w publicznych bazach nie znalazłem. Nie znalazłem też orzeczenia, które takiej wypłaty by odmawiało."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Znajdź obwieszczenie w Krajowym Rejestrze Zadłużonych.** Od dnia obwieszczenia postanowienia o ogłoszeniu upadłości biegnie 30 dni na zgłoszenie wierzytelności syndykowi (art. 51 ust. 1 pkt 4 p.u.). Zgłoszenie składasz przez system teleinformatyczny (art. 236 ust. 1 p.u.).",
+    "**Sprawdź księgę wieczystą.** Umowa deweloperska jest podstawą wpisu Twojego roszczenia do księgi wieczystej (art. 38 ust. 1 u.d.). Jeżeli roszczenie nie jest ujawnione, zgłoś je syndykowi w tych samych 30 dniach, pod rygorem utraty prawa powoływania się na nie w postępowaniu upadłościowym (art. 51 ust. 1 pkt 5 p.u.).",
+    "**Poproś bank o zestawienie wpłat i wypłat.** Bank prowadzący rachunek podaje nabywcy na żądanie daty i kwoty wpłat oraz wypłat (art. 7 ust. 4 u.d.). Ta liczba rozstrzyga, ile zwróci bank, a ile fundusz.",
+    "**Nie płać kolejnych rat poza rachunkiem.** Fundusz zwraca tylko wpłaty na otwarty rachunek powierniczy. Przelew na konto firmowe dewelopera albo gotówka „do ręki” to zwykła wierzytelność w upadłości.",
+    "**Skontaktuj się z innymi nabywcami.** Nabywcy stanowiący co najmniej 20% wszystkich nabywców mogą zgłosić propozycje układowe w 30 dni od ogłoszenia upadłości (art. 425n p.u.). Wspólnie możecie też dopłacić zaliczkę na koszty i złożyć zażalenie, jak w sprawie VIII Gz 95/22.",
+    "**Licz 3 miesiące od ogłoszenia upadłości.** Jeżeli sędzia-komisarz w tym czasie nie wyda postanowienia o dalszym prowadzeniu budowy, umowy uważa się za odstąpione z mocy prawa (art. 425e ust. 2a p.u.).",
+    "**Po informacji syndyka złóż wniosek do UFG.** Najpierw bank zwraca to, co zostało na rachunku. Potem składasz wniosek o wypłatę różnicy z funduszu gwarancyjnego."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli syndyk zażąda wykonania umowy na podstawie art. 98 p.u., masz prawo odstąpić od umowy deweloperskiej (art. 43 ust. 1 pkt 12 u.d.). Fundusz zwraca wtedy wpłaty z otwartego rachunku (art. 48 ust. 1 pkt 7 u.d.). To decyzja, którą trzeba policzyć: zwrot pieniędzy albo mieszkanie po dopłacie reszty ceny."
+  ],
+  [
+   "p",
+   "Szerzej o samym odstąpieniu piszę w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi. Co sprawdzić w umowie, zanim ją podpiszesz, opisuję w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem."
+  ],
+  [
+   "h2",
+   "6. Czego fundusz nie pokryje i co z resztą"
+  ],
+  [
+   "p",
+   "Fundusz zwraca wpłaty w nominalnej wysokości. Nie pokrywa kar umownych, odsetek, kosztów kredytu ani pieniędzy zapłaconych poza rachunkiem powierniczym. Te kwoty zgłaszasz syndykowi jako wierzytelność."
+  ],
+  [
+   "p",
+   "Zaspokojenie tej reszty zależy od sprzedaży nieruchomości, na której toczy się budowa. Roszczenia nabywcy z odstąpienia są zaspokajane z sum uzyskanych z likwidacji tej nieruchomości. Art. 425j p.u. dodaje:"
+  ],
+  [
+   "quote",
+   "„Nabywcy przysługuje pierwszeństwo wynikające z ujawnienia w księdze wieczystej przysługującego mu roszczenia z umowy deweloperskiej, także w przypadku gdy wpis o ujawnieniu tego roszczenia został wykreślony.”"
+  ],
+  [
+   "p",
+   "Jeżeli bank kredytujący dewelopera zgodził się na bezobciążeniowe wyodrębnienie lokalu, Twoje roszczenie ma pierwszeństwo przed hipoteką „w zakresie, w jakim dokonał wpłat na poczet umowy” (art. 425i p.u.)."
+  ],
+  [
+   "p",
+   "Przy zamkniętym rachunku sytuacja jest prostsza. Pieniądze leżą na rachunku do aktu przeniesienia własności, więc bank zwraca całość (art. 18 ust. 1 i 2 u.d.). Przy umowie ze starej inwestycji, objętej ustawą z 2011 r., funduszu gwarancyjnego nie ma. Wtedy zostaje rachunek powierniczy, wpis w księdze wieczystej i zgłoszenie wierzytelności."
+  ],
+  [
+   "p",
+   "O tym, co wynika z prospektu przed zakupem, piszę w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po upadłości dewelopera tracę wpłacone pieniądze?"
+  ],
+  [
+   "p",
+   "Nie zawsze. Przy umowie z nowej ustawy wpłaty na otwarty rachunek powierniczy zwraca bank i fundusz gwarancyjny, jeżeli budowa nie będzie kontynuowana. Jeżeli syndyk dokończy budowę, dostajesz mieszkanie."
+  ],
+  [
+   "h3",
+   "Kiedy fundusz gwarancyjny wypłaci pieniądze?"
+  ],
+  [
+   "p",
+   "Dopiero gdy wiadomo, że budowy nikt nie dokończy, i po Twoim wniosku. Fundusz wypłaca w 30 dni od wniosku, a po przedłużeniu najpóźniej w 90 dni."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie wierzytelności syndykowi?"
+  ],
+  [
+   "p",
+   "30 dni od obwieszczenia postanowienia o ogłoszeniu upadłości w Krajowym Rejestrze Zadłużonych. Zgłoszenie składasz przez system teleinformatyczny."
+  ],
+  [
+   "h3",
+   "Czy syndyk może dokończyć budowę?"
+  ],
+  [
+   "p",
+   "Tak, za zgodą sędziego-komisarza, jeżeli dalsza budowa jest ekonomicznie uzasadniona i są szanse na jej ukończenie. Wtedy płacisz resztę ceny i dostajesz mieszkanie."
+  ],
+  [
+   "h3",
+   "Co, jeśli płaciłem deweloperowi poza rachunkiem powierniczym?"
+  ],
+  [
+   "p",
+   "Fundusz tych wpłat nie zwraca. Zgłaszasz je syndykowi jako wierzytelność i czekasz na podział sum ze sprzedaży majątku dewelopera."
+  ]
+ ]
+},
+{
+ "slug": "deweloperski-fundusz-gwarancyjny-wyplata",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, oświadczenie o odstąpieniu z dowodem doręczenia oraz pisma z banku, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloperski Fundusz Gwarancyjny: kiedy jest wypłata i jak złożyć wniosek",
+ "metaTitle": "Deweloperski Fundusz Gwarancyjny: kiedy wypłaca pieniądze",
+ "metaDesc": "Bank oddał po odstąpieniu tylko część wpłat, a deweloper milczy. Pokazuję, kiedy DFG wypłaca resztę, gdzie złożyć wniosek i w jakim terminie.",
+ "excerpt": "Bank oddał 45 000 zł, a 145 000 zł poszło już do dewelopera. Wyjaśniam, kiedy brakującą kwotę wypłaca Deweloperski Fundusz Gwarancyjny, kto przyjmuje wniosek i ile trwa wypłata.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "Deweloperski Fundusz Gwarancyjny",
+  "odstąpienie od umowy deweloperskiej",
+  "mieszkaniowy rachunek powierniczy",
+  "UFG",
+  "ustawa deweloperska"
+ ],
+ "cover": "/assets/blog-deweloperski-fundusz-gwarancyjny-wyplata.jpg",
+ "coverAlt": "Okładka wpisu: „Wypłata z DFG – kiedy?”, obok niedokończony budynek mieszkalny z dźwigiem",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Gdzie złożyć wniosek o wypłatę z Deweloperskiego Funduszu Gwarancyjnego?",
+   "a": "Do Ubezpieczeniowego Funduszu Gwarancyjnego, który prowadzi fundusz (art. 46 i art. 55 ust. 6 ustawy deweloperskiej). Nie do banku i nie do dewelopera."
+  },
+  {
+   "q": "Kiedy mogę złożyć wniosek?",
+   "a": "Przy odstąpieniu z art. 43 ust. 1 pkt 1–11: gdy deweloper nie zwrócił pieniędzy w 30 dni od otrzymania Twojego oświadczenia o odstąpieniu."
+  },
+  {
+   "q": "Ile czasu fundusz ma na wypłatę?",
+   "a": "30 dni od złożenia wniosku. Termin może być przedłużony, ale najwyżej do 90 dni."
+  },
+  {
+   "q": "Czy fundusz wypłaci odsetki i karę umowną?",
+   "a": "Nie. Fundusz zwraca wpłaty w części, która nie wróciła z banku ani od dewelopera. Odsetki i karę umowną dochodzisz od dewelopera."
+  },
+  {
+   "q": "Bank oddał mi tylko część pieniędzy. Czy złamał prawo?",
+   "a": "Co do zasady nie. Bank oddaje środki pozostałe na rachunku (art. 18 ust. 1). Jeżeli jednak bank odmawia wypłaty pieniędzy, które na rachunku nadal są, to osobny problem."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Odstąpiłeś od umowy deweloperskiej. Bank oddał Ci tylko część wpłat. Pytasz o resztę i słyszysz, że bank więcej pieniędzy nie ma. Deweloper nie odbiera telefonu."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Brakująca kwota nie musi przepaść. Jeżeli płaciłeś na otwarty mieszkaniowy rachunek powierniczy i odstąpiłeś z przyczyny wskazanej w ustawie, resztę może wypłacić Deweloperski Fundusz Gwarancyjny. Wniosek nie idzie jednak do banku ani do dewelopera. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo podpisuje umowę deweloperską na mieszkanie w budynku wielorodzinnym. Cena to 540 000 zł, płatna w transzach na otwarty mieszkaniowy rachunek powierniczy (czyli rachunek w banku, z którego deweloper dostaje pieniądze po zakończeniu kolejnych etapów budowy). Po kilku miesiącach nabywcy wpłacili 190 000 zł. Bank po kontroli etapów wypłacił z tego deweloperowi 145 000 zł. Na subkoncie nabywców zostało 45 000 zł."
+  ],
+  [
+   "p",
+   "Bank wypowiada deweloperowi umowę rachunku z ważnych powodów i w ciągu 10 dni zawiadamia o tym nabywców. Mija 60 dni. Deweloper nie zawiera umowy rachunku z innym bankiem. Bank zwraca nabywcom 45 000 zł, które leżały na rachunku."
+  ],
+  [
+   "p",
+   "Nabywcy pytają w banku o pozostałe 145 000 zł. Słyszą, że bank tych pieniędzy nie ma. Składają deweloperowi oświadczenie o odstąpieniu od umowy. Deweloper nie odpowiada. Mija 30 dni bez zwrotu."
+  ],
+  [
+   "p",
+   "Wtedy nabywcy składają wniosek do Ubezpieczeniowego Funduszu Gwarancyjnego. Podają swoje dane, numer rachunku powierniczego, numer konta do wypłaty i oświadczenie, że deweloper zwrócił 0 zł. Fundusz wypłaca 145 000 zł. Odsetek i kary umownej z funduszu nie dostają. Te roszczenia zostają im wobec dewelopera."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Nabywcy myślą, że bank odmówił zwrotu. To nieprecyzyjne. Bank po odstąpieniu oddaje tylko to, co zostało na rachunku. Pieniędzy wypłaconych już deweloperowi po etapach bank nie ma i nie musi ich oddawać."
+  ],
+  [
+   "p",
+   "Drugie pytanie: gdzie i kiedy złożyć wniosek o resztę. Nie do banku i nie do dewelopera, tylko do Ubezpieczeniowego Funduszu Gwarancyjnego. I nie od razu po odstąpieniu, tylko po upływie 30 dni, które deweloper ma na zwrot."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam, z jakiej przyczyny i kiedy złożono oświadczenie o odstąpieniu, bo od tego zależy, czy fundusz w ogóle zapłaci. Potem porównuję historię subkonta z tym, co wróciło. Bank ewidencjonuje wpłaty i wypłaty odrębnie dla każdego nabywcy i na żądanie podaje ich szczegóły (art. 7 ust. 4 ustawy deweloperskiej)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Chodzi o ustawę z 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz.U. 2026 poz. 880, dalej: ustawa deweloperska). Obowiązuje od 1.07.2022. Fundusz jest wyodrębnionym rachunkiem w Ubezpieczeniowym Funduszu Gwarancyjnym, który zapewnia jego obsługę (art. 46)."
+  ],
+  [
+   "p",
+   "**Co oddaje bank.** Art. 18 ust. 1 stanowi, że po odstąpieniu:"
+  ],
+  [
+   "quote",
+   "„(...) bank lub kasa wypłaca nabywcy przypadające mu środki pieniężne pozostałe na mieszkaniowym rachunku powierniczym w nominalnej wysokości niezwłocznie po otrzymaniu oświadczenia o odstąpieniu od jednej z tych umów.”"
+  ],
+  [
+   "p",
+   "Kluczowe są słowa „pozostałe na mieszkaniowym rachunku powierniczym”. Z otwartego rachunku bank wypłaca deweloperowi pieniądze po stwierdzeniu zakończenia danego etapu przedsięwzięcia (art. 16 ust. 1). Tych pieniędzy na rachunku już nie ma."
+  ],
+  [
+   "p",
+   "Przy wypowiedzeniu rachunku zwrot następuje jeszcze przed odstąpieniem. Jeżeli deweloper w 60 dni nie przedstawi oświadczenia nowego banku, bank lub kasa „niezwłocznie zwracają nabywcom środki znajdujące się na tym rachunku” (art. 10 ust. 3). Wtedy nabywca może odstąpić od umowy na podstawie art. 43 ust. 1 pkt 7:"
+  ],
+  [
+   "quote",
+   "„w przypadku gdy deweloper nie zawrze umowy mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą w trybie i terminie, o których mowa w art. 10 ust. 1”."
+  ],
+  [
+   "p",
+   "Art. 43 ust. 4 dodaje, że w tym przypadku odstąpienie przysługuje po dokonaniu przez bank zwrotu środków."
+  ],
+  [
+   "p",
+   "**Co oddaje deweloper.** Art. 44 ust. 3:"
+  ],
+  [
+   "quote",
+   "„Deweloper ma obowiązek niezwłocznie, jednak niepóźniej niż w terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy, zwrócić nabywcy środki wypłacone deweloperowi przez bank lub kasę z otwartego mieszkaniowego rachunku powierniczego (...)”."
+  ],
+  [
+   "p",
+   "Po odstąpieniu umowa jest uważana za niezawartą, a nabywca nie ponosi żadnych kosztów związanych z odstąpieniem (art. 44 ust. 2)."
+  ],
+  [
+   "p",
+   "**Kiedy płaci fundusz.** Art. 48 ust. 1 pkt 6:"
+  ],
+  [
+   "quote",
+   "„Środki Funduszu przeznacza się na zwrot wpłat nabywców dokonanych na otwarty mieszkaniowy rachunek powierniczy (...) w przypadku: (...) 6) odstąpienia od jednej z tych umów przez nabywcę na podstawie art. 43 ust. 1 pkt 1–11 i nieotrzymania przez nabywcę zwrotu środków w terminie, o którym mowa w art. 44 ust. 3”."
+  ],
+  [
+   "p",
+   "Ten sam przepis obejmuje też odstąpienie przez nabywcę, gdy syndyk zażądał wykonania umowy (pkt 7), oraz przypadki związane z upadłością dewelopera (pkt 1–5 i 8)."
+  ],
+  [
+   "p",
+   "**Jak wygląda wypłata.** Fundusz wypłaca pieniądze po złożeniu przez nabywcę wniosku oraz oświadczenia o wysokości środków zwróconych przez dewelopera (art. 55 ust. 6). Termin określa art. 55 ust. 10:"
+  ],
+  [
+   "quote",
+   "„Ubezpieczeniowy Fundusz Gwarancyjny wypłaca nabywcy środki (...) niepóźniej niż w terminie 30 dni od dnia złożenia wniosku przez nabywcę.”"
+  ],
+  [
+   "p",
+   "Termin może być przedłużony, gdy fundusz weryfikuje wniosek albo brakuje mu środków, ale nie więcej niż do 90 dni od złożenia wniosku (art. 55 ust. 11). Przy niedoborze środków wnioski są realizowane według kolejności wpływu (art. 55 ust. 12)."
+  ],
+  [
+   "p",
+   "Po wypłacie roszczenie nabywcy wobec dewelopera przechodzi z mocy prawa na Ubezpieczeniowy Fundusz Gwarancyjny (art. 48 ust. 8). Fundusz może potem sam dochodzić zwrotu od dewelopera."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Ustawa obowiązuje od 1.07.2022, więc orzeczeń o Deweloperskim Funduszu Gwarancyjnym jest na razie mało. W publicznych bazach orzeczeń jest jedno, które dotyczy wprost wypłat z funduszu. Jest nieprawomocne."
+  ],
+  [
+   "p",
+   "[Sąd Okręgowy w Warszawie, wyrok z 16.07.2026, I C 829/25](https://orzeczenia.ms.gov.pl/details/$N/154505000000303_I_C_000829_2025_Uz_2026-08-31_001). Nabywcy zawarli umowy deweloperskie w drugiej połowie 2024 r. i płacili na otwarty rachunek powierniczy. Bank wypowiedział deweloperowi umowę rachunku. Deweloper nie zawarł umowy z innym bankiem i nie zwrócił wpłat. W maju 2025 r. nabywcy odstąpili od umów z powodu braku nowego rachunku. Po upływie 30 dni złożyli wnioski do Ubezpieczeniowego Funduszu Gwarancyjnego. Fundusz wypłacił im łącznie ok. 1,2 mln zł, około dwóch–trzech miesięcy po odstąpieniu."
+  ],
+  [
+   "p",
+   "Sąd opisał to tak:"
+  ],
+  [
+   "quote",
+   "„Wobec faktu, iż pozwana spółka nie wywiązała się ze swojego ustawowego obowiązku, nabywcy wystąpili do Ubezpieczeniowego Funduszu Gwarancyjnego, by ten w trybie art. 55 ustawy deweloperskiej wypłacił należne im środki z Deweloperskiego Funduszu Gwarancyjnego.”"
+  ],
+  [
+   "p",
+   "Potem fundusz pozwał dewelopera o zwrot. Sąd zasądził całą kwotę z odsetkami od dat wypłat. Uznał, że fundusz musi wykazać tylko istnienie roszczenia nabywcy, wypłatę i przejście roszczenia. Zarzuty dewelopera co do wyliczenia kwot odrzucił. O charakterze wypłaty sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Działanie to nie miało charakteru dobrowolnej spłaty cudzego zadłużenia lecz miało charakter gwarancyjny i z chwilą wypłaty środków nabywcom, powód uzyskał legitymację do domagania się zwrotu spełnionych świadczeń.”"
+  ],
+  [
+   "p",
+   "Dla nabywcy ważne jest to, że spór funduszu z deweloperem toczy się już bez niego. Orzeczeń odmawiających wypłaty z funduszu albo podważających jego roszczenie zwrotne w bazach publicznych nie ma. To jednak jeden nieprawomocny wyrok, a nie utrwalona linia orzecznicza."
+  ],
+  [
+   "h2",
+   "5. Co zrobić krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź rodzaj rachunku.** Fundusz zwraca wpłaty dokonane na otwarty mieszkaniowy rachunek powierniczy (art. 48 ust. 1). Rodzaj rachunku znajdziesz w umowie deweloperskiej.",
+    "**Sprawdź podstawę odstąpienia.** Fundusz płaci przy odstąpieniu z art. 43 ust. 1 pkt 1–11. Każda podstawa ma swoje warunki. Przy pkt 1–5 (braki umowy lub prospektu, niezgodności) masz 30 dni od zawarcia umowy (art. 43 ust. 2). Przy pkt 6 (brak przeniesienia własności w terminie) najpierw wyznaczasz deweloperowi 120-dniowy termin (art. 43 ust. 3). Przy pkt 7 odstępujesz po zwrocie środków przez bank (art. 43 ust. 4).",
+    "**Doręcz deweloperowi oświadczenie o odstąpieniu i zachowaj dowód doręczenia.** Od dnia, w którym deweloper je otrzymał, liczy się 30 dni na zwrot (art. 44 ust. 3).",
+    "**Poproś bank o zestawienie wpłat i wypłat z Twojego subkonta** (art. 7 ust. 4). Z niego wynika, ile poszło do dewelopera.",
+    "**Po 30 dniach bez zwrotu złóż wniosek do Ubezpieczeniowego Funduszu Gwarancyjnego.** Wniosek zawiera: imię i nazwisko, PESEL, adres korespondencyjny i zameldowania, numer rachunku powierniczego i nazwę banku, na który płaciłeś, oraz numer rachunku do wypłaty (art. 55 ust. 7).",
+    "**Dołącz oświadczenie o kwocie zwróconej przez dewelopera.** Musi zawierać klauzulę: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.” (art. 55 ust. 8). Wpisz kwotę zgodną z prawdą, także wtedy, gdy deweloper nie oddał nic.",
+    "**Przy wadzie istotnej stwierdzonej przez rzeczoznawcę (art. 43 ust. 1 pkt 11) dołącz opinię rzeczoznawcy budowlanego.** Bez niej fundusz nie wypłaci (art. 55 ust. 10 zd. 2).",
+    "**Licz terminy.** 30 dni od złożenia wniosku, najwyżej 90 dni przy przedłużeniu.",
+    "**Odsetki i karę umowną dochodź od dewelopera osobno.** Fundusz ich nie wypłaca."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o samych przyczynach odstąpienia piszę w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi. O karze za spóźnienie z aktem piszę w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+  ],
+  [
+   "h2",
+   "6. Kiedy fundusz nie zapłaci"
+  ],
+  [
+   "ol",
+   [
+    "**Rachunek zamknięty.** Przy zamkniętym rachunku deweloper dostaje pieniądze jednorazowo, po przeniesieniu własności (art. 15). Do tego czasu leżą one na rachunku i po odstąpieniu oddaje je bank (art. 18 ust. 1). Fundusz wchodzi tu tylko przy upadłości banku, w części nieobjętej gwarancją Bankowego Funduszu Gwarancyjnego (art. 48 ust. 2).",
+    "**Wadliwe odstąpienie.** Odstąpienie z pkt 6 bez 120-dniowego terminu albo z pkt 1–5 po 30 dniach od zawarcia umowy nie daje podstawy z art. 48 ust. 1 pkt 6.",
+    "**Odstąpienie spoza art. 43 ust. 1.** Fundusz nie obejmuje odstąpienia przez dewelopera (art. 43 ust. 7–8), rozwiązania umowy za porozumieniem ani odstąpienia przewidzianego tylko w umowie.",
+    "**Umowa według starej ustawy.** Jeżeli sprzedaż w inwestycji ruszyła przed 1.07.2022 i przed tym dniem zawarto choć jedną umowę deweloperską, do umów z dwóch pierwszych lat nowej ustawy stosuje się przepisy dotychczasowe (art. 76 ust. 1–2). Ustawa z 2011 r. funduszu nie przewidywała. Zostaje roszczenie do dewelopera.",
+    "**Upadłość dewelopera.** Tryb jest inny (art. 48 ust. 1 pkt 1–5 i 8, art. 55 ust. 1–2). To temat na osobny tekst."
+   ]
+  ],
+  [
+   "p",
+   "Zanim podpiszesz umowę, sprawdź, jaki rachunek wybrał deweloper. Co jeszcze sprawdzić, opisuję w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Gdzie złożyć wniosek o wypłatę z Deweloperskiego Funduszu Gwarancyjnego?"
+  ],
+  [
+   "p",
+   "Do Ubezpieczeniowego Funduszu Gwarancyjnego, który prowadzi fundusz (art. 46 i art. 55 ust. 6 ustawy deweloperskiej). Nie do banku i nie do dewelopera."
+  ],
+  [
+   "h3",
+   "Kiedy mogę złożyć wniosek?"
+  ],
+  [
+   "p",
+   "Przy odstąpieniu z art. 43 ust. 1 pkt 1–11: gdy deweloper nie zwrócił pieniędzy w 30 dni od otrzymania Twojego oświadczenia o odstąpieniu."
+  ],
+  [
+   "h3",
+   "Ile czasu fundusz ma na wypłatę?"
+  ],
+  [
+   "p",
+   "30 dni od złożenia wniosku. Termin może być przedłużony, ale najwyżej do 90 dni."
+  ],
+  [
+   "h3",
+   "Czy fundusz wypłaci odsetki i karę umowną?"
+  ],
+  [
+   "p",
+   "Nie. Fundusz zwraca wpłaty w części, która nie wróciła z banku ani od dewelopera. Odsetki i karę umowną dochodzisz od dewelopera."
+  ],
+  [
+   "h3",
+   "Bank oddał mi tylko część pieniędzy. Czy złamał prawo?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Bank oddaje środki pozostałe na rachunku (art. 18 ust. 1). Jeżeli jednak bank odmawia wypłaty pieniędzy, które na rachunku nadal są, to osobny problem."
+  ]
+ ]
+},
+{
+ "slug": "spor-z-deweloperem-miejsce-postojowe-w-cenie-mieszkania",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, prospekt oraz pismo dewelopera, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Spór z deweloperem o miejsce postojowe, które miało być w cenie mieszkania",
+ "metaTitle": "Miejsce postojowe w cenie? Spór z deweloperem",
+ "metaDesc": "Umowa mówi, że miejsce w garażu jest w cenie, a deweloper chce dopłaty, bo to „była oferta”? Pokazuję, co przesądza i jakie roszczenia masz.",
+ "excerpt": "W akcie notarialnym miejsce w garażu jest „w cenie lokalu”, a przed aktem końcowym deweloper żąda 38 000 zł. Pokazuję, co rozstrzyga taki spór i co zrobić.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "miejsce postojowe",
+  "umowa deweloperska",
+  "garaż podziemny",
+  "akt końcowy",
+  "oświadczenie woli",
+  "odszkodowanie od dewelopera"
+ ],
+ "cover": "/assets/blog-spor-z-deweloperem-miejsce-postojowe-w-cenie-mieszkania.jpg",
+ "coverAlt": "Okładka wpisu: „Miejsce w garażu – miało być w cenie”, obok pusta hala garażowa nowego budynku mieszkalnego",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej",
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może uznać zapis o miejscu w cenie za „ofertę, która wygasła”?",
+   "a": "Nie, jeżeli zapis jest w akcie notarialnym umowy deweloperskiej. Zmiana takiej umowy wymaga aktu notarialnego (art. 77 § 1 i art. 158 k.c.)."
+  },
+  {
+   "q": "Czy muszę płacić za parkowanie przed aktem końcowym?",
+   "a": "Jeżeli deweloper wydał pilota i pozwolił parkować, sąd w sprawie I C 150/24 uznał, że nie było to bezumowne korzystanie. Oceń to na podstawie własnych dokumentów."
+  },
+  {
+   "q": "Co, jeśli „miejsce w cenie” było tylko w reklamie?",
+   "a": "Reklama w razie wątpliwości jest zaproszeniem do zawarcia umowy, nie ofertą (art. 71 k.c.). Bez zapisu w akcie lub prospekcie szanse są słabe."
+  },
+  {
+   "q": "Deweloper sprzedał moje miejsce komuś innemu. Odzyskam je?",
+   "a": "Jeżeli nowy nabywca ma prawo ujawnione w księdze wieczystej, zwykle nie. Zostaje odszkodowanie według rynkowej wartości miejsca (art. 471 k.c.)."
+  },
+  {
+   "q": "Ile kosztuje pozew o miejsce postojowe?",
+   "a": "Opłata wynosi 5% wartości przedmiotu sporu powyżej 20 000 zł. Przy miejscu wartym 40 000 zł to 2000 zł."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz mieszkanie z miejscem w garażu podziemnym. W umowie stoi, że miejsce jest w cenie lokalu. Dostajesz pilota do bramy i parkujesz. Kilka tygodni przed aktem końcowym przychodzi pismo: miejsce jest „do wykupu”, a zapis w umowie „był ofertą”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Taki spór rozstrzyga przede wszystkim to, co jest napisane w akcie notarialnym i w prospekcie. Nie to, co deweloper twierdzi po fakcie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera mieszkanie trzypokojowe w bloku z halą garażową. W akcie notarialnym umowy deweloperskiej jest zapis: nabywcy otrzymają prawo do wyłącznego korzystania z miejsca nr 14 w garażu podziemnym, „którego wartość uwzględniono w cenie lokalu”. W prospekcie informacyjnym miejsce nie ma osobnej ceny."
+  ],
+  [
+   "p",
+   "Przy odbiorze mieszkania nabywcy dostają pilota do bramy garażu. Parkują na miejscu nr 14."
+  ],
+  [
+   "p",
+   "Kilka tygodni przed umową przenoszącą własność deweloper przysyła projekt aktu bez miejsca postojowego. Do tego pismo: miejsce nr 14 jest „do wykupu” za 38 000 zł, a zapis w umowie „był ofertą promocyjną, która wygasła”. Deweloper dolicza też 300 zł miesięcznie za „bezumowne korzystanie” z miejsca."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Pytanie główne: czy deweloper może po podpisaniu umowy deweloperskiej uznać, że miejsce postojowe nie jest objęte ceną."
+  ],
+  [
+   "p",
+   "Pod spodem są trzy pytania praktyczne:"
+  ],
+  [
+   "ol",
+   [
+    "Jaką konstrukcję prawną ma obiecane miejsce: udział w hali garażowej, garaż jako pomieszczenie przynależne czy prawo do wyłącznego korzystania z części nieruchomości wspólnej.",
+    "Czego nabywca może żądać: zawarcia aktu z miejscem, odszkodowania czy zwrotu pieniędzy.",
+    "Co, jeżeli deweloper zdążył już sprzedać miejsce komuś innemu."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach zaczynam od trzech dokumentów: aktu notarialnego umowy deweloperskiej, prospektu informacyjnego z załącznikami i projektu aktu końcowego. Szukam miejsca postojowego w każdym z nich i porównuję zapisy o cenie. Odpowiedź zwykle jest w tym, gdzie miejsce się pojawia, a gdzie znika."
+  ],
+  [
+   "p",
+   "Jedna uwaga do potocznego „po odbiorze okazało się”. Protokół odbioru dotyczy wad lokalu. Miejsce postojowe przechodzi na nabywcę dopiero w umowie przenoszącej własność. Dlatego najważniejszy moment to treść aktu końcowego."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Miejsce jest częścią świadczenia dewelopera.** Ustawa o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) w art. 35 ust. 1 wymaga, aby umowa deweloperska zawierała w szczególności:"
+  ],
+  [
+   "quote",
+   "„2) cenę nabycia praw wynikających z umowy deweloperskiej; (…) 19) zobowiązanie dewelopera do wybudowania budynku oraz ustanowienia odrębnej własności lokalu mieszkalnego i przeniesienia własności tego lokalu oraz praw niezbędnych do korzystania z tego lokalu na nabywcę (…).”"
+  ],
+  [
+   "p",
+   "Prawo do wyłącznego korzystania z miejsca w garażu, opisane w umowie, mieści się w tym zobowiązaniu."
+  ],
+  [
+   "p",
+   "**Udział w hali garażowej też jest chroniony.** Jeżeli miejsce to udział w lokalu użytkowym (hali garażowej) kupowany razem z mieszkaniem, ustawę stosuje się także do tej umowy (art. 2 ust. 2 u.d.). Taka umowa zawiera w szczególności „cenę nabycia prawa wynikającego z umowy” i termin przeniesienia prawa (art. 35 ust. 4 u.d.)."
+  ],
+  [
+   "p",
+   "**Prospekt jest częścią umowy.** Według art. 23 ust. 2 u.d.:"
+  ],
+  [
+   "quote",
+   "„Prospekt informacyjny wraz z załącznikami stanowi integralną część umowy deweloperskiej (…)”"
+  ],
+  [
+   "p",
+   "Wzór prospektu ma rubryki „Liczba miejsc garażowych i postojowych” oraz „Cena lokalu użytkowego albo ułamkowej części własności lokalu użytkowego”. Jeżeli miejsce ma być osobno płatne, jego cena powinna być w prospekcie."
+  ],
+  [
+   "p",
+   "**Postanowienia gorsze od ustawy nie działają.** Art. 42 u.d. stanowi, że postanowienia umowy deweloperskiej „mniej korzystne dla nabywców niż przepisy ustawy są nieważne, a w ich miejsce stosuje się odpowiednie przepisy ustawy”."
+  ],
+  [
+   "p",
+   "**Trzy konstrukcje miejsca.** Ustawa o własności lokali (dalej: u.w.l.) pozwala, by do lokalu przynależał garaż jako pomieszczenie przynależne (art. 2 ust. 4 u.w.l.). Hala garażowa może też być osobnym lokalem użytkowym, w którym nabywca dostaje udział. Trzecia droga to prawo do wyłącznego korzystania z miejsca w nieruchomości wspólnej, czyli w gruncie i częściach budynku, które „nie służą wyłącznie do użytku właścicieli lokali” (art. 3 ust. 2 u.w.l.)."
+  ],
+  [
+   "p",
+   "**„Oferta” a umowa.** Ofertą jest oświadczenie woli zawarcia umowy, które „określa istotne postanowienia tej umowy” (art. 66 § 1 Kodeksu cywilnego, dalej: k.c.). Gdy strony podpiszą akt notarialny, nie ma już oferty, jest umowa. Zmienić ją można tylko w tej samej formie:"
+  ],
+  [
+   "quote",
+   "„Uzupełnienie lub zmiana umowy wymaga zachowania takiej formy, jaką ustawa lub strony przewidziały w celu jej zawarcia.” (art. 77 § 1 k.c.)"
+  ],
+  [
+   "p",
+   "Umowa zobowiązująca do przeniesienia własności nieruchomości wymaga aktu notarialnego (art. 158 k.c.). Pismo dewelopera nie zmienia więc aktu."
+  ],
+  [
+   "p",
+   "Inaczej jest z reklamą. Według art. 71 k.c. ogłoszenia, reklamy i cenniki „poczytuje się w razie wątpliwości nie za ofertę, lecz za zaproszenie do zawarcia umowy”. Jeżeli „miejsce w cenie” było tylko w ulotce, a akt milczy, argument dewelopera jest dużo silniejszy."
+  ],
+  [
+   "p",
+   "**Wykładnia umowy.** Gdy zapis jest niejasny, art. 65 § 2 k.c. każe badać, „jaki był zgodny zamiar stron i cel umowy, aniżeli opierać się na jej dosłownym brzmieniu”."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Na początek uczciwie: w publicznych bazach nie znalazłem orzeczenia z dokładnie takim stanem faktycznym ani wyroku Sądu Najwyższego wprost o „miejscu w cenie”. Nie ma tu utrwalonej linii. Sądy rozstrzygają przez wykładnię konkretnej umowy. Poniższe wyroki pokazują jednak, jak ocenia się poszczególne elementy takiego sporu."
+  ],
+  [
+   "p",
+   "**Miejsce „w cenie” to część świadczenia.** Sąd Rejonowy dla m.st. Warszawy w [wyroku z 13.12.2021, I C 1515/21](https://orzeczenia.ms.gov.pl/details/$N/154505250000503_I_C_001515_2021_Uz_2022-01-07_001), rozpoznał sprawę, w której umowa deweloperska przewidywała wyłączne prawo do konkretnego miejsca w garażu podziemnym, a jego wartość była już w cenie lokalu. Deweloper spóźnił się z aktem końcowym i twierdził, że karę umowną liczy się tylko od mieszkania. Sąd uwzględnił powództwo w całości. Uznał, że „opóźnienie dotyczyło zawarcia umowy opiewającej tak na przeniesienie własności lokalu, jak i udziału w nieruchomości wspólnej (w skład której wchodzi miejsce postojowe) oraz ustaleniu podziału quoad usum wielostanowiskowego garażu podziemnego.” (podział quoad usum to umowa o tym, kto korzysta z którego miejsca). Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Parkowanie za zgodą dewelopera to nie bezumowne korzystanie.** Sąd Okręgowy w Warszawie w [wyroku z 27.08.2024, I C 150/24](https://orzeczenia.ms.gov.pl/details/$N/154505000000303_I_C_000150_2024_Uz_2024-09-20_001), rozpoznał sprawę nabywców, którzy razem z umową deweloperską zawarli umowę przedwstępną na dwa miejsca w garażu i zapłacili całą cenę. Dostali pilota i parkowali, ale umowy przyrzeczonej nie zawarto. Deweloper zwrócił część pieniędzy, a resztę „potrącił” z opłatą za rzekomo bezumowne korzystanie z miejsc. Sąd zasądził od dewelopera resztę ceny miejsc i karę umowną. Potrącenie uznał za nieskuteczne: „Objęcie miejsc postojowych w posiadanie nastąpiło w okolicznościach uzasadniających przekonanie powodów, że pozwany wyraził na to zgodę.” W tym samym wyroku sąd przypomniał, że zmiana umowy wymaga formy z art. 77 § 1 k.c. Umowa była zawarta według dawnej ustawy z 2011 r., ale tezy z Kodeksu cywilnego są aktualne. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Gdy miejsca już nie ma, liczy się wartość rynkowa.** Sąd Apelacyjny w Krakowie w [wyroku z 18.05.2026, I ACa 1400/23](https://orzeczenia.ms.gov.pl/details/$N/152000000000503_I_ACa_001400_2023_Uz_2026-05-18_003), zmienił wyrok pierwszej instancji i zasądził od dewelopera odszkodowanie z art. 471 k.c. Deweloper miał przenieść mieszkanie z prawem do miejsca w garażu podziemnym, ale lokal nie powstał w umówionym kształcie. Bronił się, że należy się tylko zwrot reszty ceny. Sąd przyjął, że szkodą jest rynkowa wartość obiecanego świadczenia: „Tym uszczerbkiem jest równowartość rynkowa lokalu mieszkalnego o uzgodnionych wzajemnie przez strony cechach / w tym wraz miejscem postojowym / , skoro to właśnie brak lokalu a nie zapłacenie reszta ceny stanowi ten uszczerbek.” Stan faktyczny był nietypowy (część ceny gruntu miała być zapłacona mieszkaniem). Teza o wysokości szkody ma jednak znaczenie ogólne."
+  ],
+  [
+   "p",
+   "**Wpis w księdze wieczystej chroni nowego nabywcę.** Sąd Najwyższy w [wyroku z 8.02.2019, I CSK 770/17](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=Z1uQRJcBZvGrB8P_7NOF), rozpoznał sprawę, w której deweloper „przydzielił” to samo stanowisko w garażu dwóm różnym nabywcom. Sąd Najwyższy uchylił wyrok i przekazał sprawę do ponownego rozpoznania. Wyjaśnił, że „uprawnienie do miejsca postojowego w takim garażu ma charakter obligacyjny i jest związane z udziałem w nieruchomości wspólnej.” Przyjął też, że „ujawnione w księdze wieczystej uprawnienie do wyłącznego korzystania ze stanowiska postojowego w garażu wielostanowiskowym jest objęte rękojmią wiary publicznej ksiąg wieczystych.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna: gdy umowa milczy.** Sąd Rejonowy w Tczewie w [wyroku z 14.07.2017, I C 2573/14](https://orzeczenia.ms.gov.pl/details/$N/151015450000503_I_C_002573_2014_Uz_2017-07-14_002), rozpoznał sprawę nabywcy, który parkował na miejscu wskazanym ustnie i twierdził, że należy mu się bezpłatnie. W akcie notarialnym prawa do miejsca nie było, a oferta sprzedaży mówiła o miejscach dodatkowo płatnych. Sąd zasądził od nabywcy wynagrodzenie za korzystanie z miejsca i nakazał zwrot pilota. Uznał, że przepis o miejscach postojowych nie nakłada na inwestora „obowiązku zapewnienia bezpłatnych miejsc parkingowych dla użytkowników budynku, ale wyłącznie do urządzenia miejsc postojowych w liczbie wskazanej w decyzji administracyjnej.” Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "W naszej sprawie zapis o miejscu jest w akcie, a prospekt nie podaje osobnej ceny. To układ z wyroku I C 1515/21, nie z Tczewa. „Oferta, która wygasła” nie ma podstawy, bo umowy nie zmieniono aktem notarialnym. Żądanie 300 zł miesięcznie odpada, bo nabywcy parkowali za zgodą dewelopera."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dokumenty.** Akt notarialny umowy deweloperskiej, prospekt z załącznikami, projekt aktu końcowego, pismo dewelopera, potwierdzenie wydania pilota.",
+    "**Ustal konstrukcję miejsca.** Czy to udział w hali garażowej, pomieszczenie przynależne, czy prawo do wyłącznego korzystania z nieruchomości wspólnej. Od tego zależy treść żądania.",
+    "**Sprawdź księgę wieczystą.** Czy miejsce nie zostało już ujawnione na rzecz innej osoby. Jeżeli tak, celem staje się odszkodowanie, nie miejsce.",
+    "**Nie podpisuj aktu końcowego bez miejsca w ciemno.** Najpierw odpowiedz deweloperowi na piśmie. Jeżeli akt musi zostać podpisany, rozważ zastrzeżenie roszczeń co do miejsca w jego treści. To, czy podpis bez zastrzeżenia zamyka roszczenie, zależy od treści aktu.",
+    "**Wyślij wezwanie.** Wskaż zapis z umowy, art. 77 § 1 k.c. i art. 42 u.d. Wezwij do zawarcia aktu obejmującego miejsce w wyznaczonym terminie. Zakwestionuj opłatę za „bezumowne korzystanie”. List polecony za potwierdzeniem odbioru.",
+    "**Gdy deweloper odmawia, pozew o złożenie oświadczenia woli.** Prawomocne orzeczenie sądu zastępuje oświadczenie dewelopera (art. 64 k.c., art. 1047 § 1 k.p.c.). Opłata od pozwu w sprawie o prawa majątkowe powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy miejscu wartym 38 000 zł to 1900 zł.",
+    "**Gdy miejsca już nie ma, pozew o odszkodowanie.** Podstawa to art. 471 k.c. Wysokość według rynkowej wartości miejsca, ustalonej przez biegłego (I ACa 1400/23)."
+   ]
+  ],
+  [
+   "p",
+   "Jak w ogóle działają miejsca postojowe w budynku, opisuję w tekście Miejsce postojowe i garaż: udział, księga wieczysta, sprzedaż i spory we wspólnocie. Co sprawdzić w prospekcie, zanim podpiszesz umowę, piszę w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę. Szerzej o samej umowie piszę w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem."
+  ],
+  [
+   "h2",
+   "6. Ryzyka: osobna umowa, przedawnienie i ustne obietnice"
+  ],
+  [
+   "p",
+   "**Osobna umowa przedwstępna na miejsce.** Jeżeli miejsce było w osobnej umowie przedwstępnej, liczy się jej forma. Gdy spełnia wymagania co do formy umowy przyrzeczonej, można dochodzić zawarcia umowy przyrzeczonej (art. 390 § 2 k.c.). Gdy nie spełnia, zostaje odszkodowanie za to, że liczyło się na jej zawarcie (art. 390 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Roczny termin.** Roszczenia z umowy przedwstępnej przedawniają się z upływem roku od dnia, w którym umowa przyrzeczona miała być zawarta (art. 390 § 3 k.c.). Do roszczeń nabywcy z samej umowy deweloperskiej co do zasady stosuje się ogólny termin z art. 118 k.c.: sześć lat, z końcem roku kalendarzowego. Przy osobnej umowie przedwstępnej nie czekaj."
+  ],
+  [
+   "p",
+   "**Klauzula pozwalająca deweloperowi zabrać miejsce.** Jeżeli umowa z konsumentem zawiera nieuzgodnione indywidualnie postanowienie, które rażąco narusza jego interesy, takie postanowienie go nie wiąże (art. 385¹ § 1 k.c.). Trzeba to ocenić na konkretnym zapisie."
+  ],
+  [
+   "p",
+   "**Ustne zapewnienia.** Jeżeli „miejsce w cenie” obiecał tylko handlowiec, a akt i prospekt milczą, szanse są słabe. Tak było w sprawie z Tczewa."
+  ],
+  [
+   "p",
+   "**Miejsce sprzedane osobie trzeciej z wpisem w księdze.** Według wyroku I CSK 770/17 taki wpis chroni rękojmia wiary publicznej ksiąg wieczystych. Realnie zostaje wtedy odszkodowanie od dewelopera."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może uznać zapis o miejscu w cenie za „ofertę, która wygasła”?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli zapis jest w akcie notarialnym umowy deweloperskiej. Zmiana takiej umowy wymaga aktu notarialnego (art. 77 § 1 i art. 158 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy muszę płacić za parkowanie przed aktem końcowym?"
+  ],
+  [
+   "p",
+   "Jeżeli deweloper wydał pilota i pozwolił parkować, sąd w sprawie I C 150/24 uznał, że nie było to bezumowne korzystanie. Oceń to na podstawie własnych dokumentów."
+  ],
+  [
+   "h3",
+   "Co, jeśli „miejsce w cenie” było tylko w reklamie?"
+  ],
+  [
+   "p",
+   "Reklama w razie wątpliwości jest zaproszeniem do zawarcia umowy, nie ofertą (art. 71 k.c.). Bez zapisu w akcie lub prospekcie szanse są słabe."
+  ],
+  [
+   "h3",
+   "Deweloper sprzedał moje miejsce komuś innemu. Odzyskam je?"
+  ],
+  [
+   "p",
+   "Jeżeli nowy nabywca ma prawo ujawnione w księdze wieczystej, zwykle nie. Zostaje odszkodowanie według rynkowej wartości miejsca (art. 471 k.c.)."
+  ],
+  [
+   "h3",
+   "Ile kosztuje pozew o miejsce postojowe?"
+  ],
+  [
+   "p",
+   "Opłata wynosi 5% wartości przedmiotu sporu powyżej 20 000 zł. Przy miejscu wartym 40 000 zł to 2000 zł."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-nie-wyodrebnil-lokalu-w-terminie-wina-urzedu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, protokół odbioru oraz korespondencję z deweloperem o terminie aktu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper nie wyodrębnił lokalu w terminie, bo czekał na urząd. Czy należy się kara?",
+ "metaTitle": "Deweloper nie wyodrębnił lokalu w terminie: kara umowna",
+ "metaDesc": "Deweloper spóźnia się z aktem i mówi, że to wina starosty? Pokazuję, kiedy sądy zasądzają karę umowną, a kiedy deweloper nie odpowiada za urząd.",
+ "excerpt": "Mieszkanie gotowe, cena zapłacona, a aktu nie ma, bo brakuje zaświadczenia o samodzielności lokalu. Pokazuję, kto odpowiada za czas urzędu i jak liczyć karę.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "opóźnienie dewelopera",
+  "kara umowna",
+  "zaświadczenie o samodzielności lokalu",
+  "wyodrębnienie lokalu",
+  "akt przeniesienia własności",
+  "księga wieczysta"
+ ],
+ "cover": "/assets/blog-deweloper-nie-wyodrebnil-lokalu-w-terminie-wina-urzedu.jpg",
+ "coverAlt": "Okładka wpisu: „Wina urzędu – a kara?”, obok nowo ukończony budynek mieszkalny na osiedlu",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper odpowiada za to, że starosta wydał zaświadczenie później?",
+   "a": "Co do zasady tak, jeżeli chodzi o typowy czas pracy urzędu albo o błąd w jego wniosku. Sądy przyjmują, że profesjonalista ma to przewidzieć. Nie odpowiada za bezprawną odmowę organu, jeżeli złożył poprawny wniosek na czas."
+  },
+  {
+   "q": "Ile urząd ma na wydanie zaświadczenia o samodzielności lokalu?",
+   "a": "Zaświadczenie wydaje się bez zbędnej zwłoki, nie później niż w 7 dni (art. 217 § 3 k.p.a.). Odmowa następuje postanowieniem, na które służy zażalenie (art. 219 k.p.a.)."
+  },
+  {
+   "q": "Kto musi udowodnić, czyja to wina?",
+   "a": "Deweloper. Z art. 471 i 476 k.c. wynika domniemanie, że odpowiada za opóźnienie, a to on musi wykazać przyczyny, za które odpowiedzialności nie ponosi."
+  },
+  {
+   "q": "Co, jeżeli w umowie nie ma kary umownej?",
+   "a": "Przy umowach z obecnej ustawy deweloper płaci wtedy rekompensatę w wysokości odsetek ustawowych, które przysługiwałyby jemu za Twoje opóźnienie (art. 39 ust. 2 u.d.)."
+  },
+  {
+   "q": "Czy mogę odstąpić od umowy, bo deweloper nie wyodrębnił lokalu?",
+   "a": "Tak, po wyznaczeniu 120-dniowego terminu i jego bezskutecznym upływie (art. 43 ust. 3 u.d.). Zachowujesz karę za okres opóźnienia, ale tracisz lokal."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkanie jest gotowe, odbiór za Tobą, cała cena zapłacona. Termin aktu z umowy deweloperskiej minął, a deweloper pisze, że czeka na zaświadczenie o samodzielności lokalu. Na pytanie o karę umowną odpowiada jednym zdaniem: „opóźnienie to wina urzędów”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Do czasu aktu i wpisu do księgi wieczystej nie jesteś właścicielem lokalu. Nie sprzedasz go i nie obciążysz hipoteką, bo lokal nie jest jeszcze odrębną nieruchomością. Jeżeli liczysz na kredyt na wykończenie, sprawdź w umowie kredytu, czego bank wymaga do ustanowienia hipoteki i ile kosztuje okres przejściowy. Pokażę na przykładzie, kto odpowiada za czas urzędu i kiedy kara się należy."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupuje od dewelopera mieszkanie ok. 60 m² za 420 000 zł. W umowie deweloperskiej jest termin: akt ustanowienia odrębnej własności lokalu i przeniesienia własności najpóźniej do 30 czerwca. Za każdy dzień zwłoki deweloper płaci karę 0,04% ceny, czyli 168 zł dziennie. Nabywczyni płaci całą cenę wiosną."
+  ],
+  [
+   "p",
+   "Budynek jest gotowy w maju. Pod koniec maja deweloper składa wniosek o pozwolenie na użytkowanie. Decyzję trzeba prostować, bo deweloper podał we wniosku błędne powierzchnie i liczbę mieszkań. Wniosek o zaświadczenie o samodzielności lokali składa dopiero po sprostowaniu. Starosta wydaje zaświadczenie w połowie lipca, a akt zostaje podpisany w połowie sierpnia, ok. 45 dni po terminie."
+  ],
+  [
+   "p",
+   "Deweloper odmawia zapłaty kary. Przed aktem proponuje jeszcze zdanie, że strony „nie zgłaszają wobec siebie roszczeń”. Nabywczyni go nie podpisuje, wzywa dewelopera do zapłaty i wnosi pozew."
+  ],
+  [
+   "p",
+   "Sąd zasądza karę za cały okres opóźnienia z odsetkami i nie miarkuje jej. Deweloper jako profesjonalista mógł przewidzieć, ile trwa decyzja nadzoru budowlanego i zaświadczenie. Błąd we wniosku to jego błąd. W tym kazusie kara wynosi ok. 7 560 zł (45 dni × 168 zł)."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper twierdzi, że za opóźnienie odpowiada urząd, a nie on. Nabywca słyszy to i często odpuszcza."
+  ],
+  [
+   "p",
+   "Tymczasem bez zaświadczenia starosty lokal nie może stać się odrębną nieruchomością, więc deweloper wie od początku, że musi je uzyskać. Pytanie nie brzmi: „czy urząd się spóźnił?”. Brzmi: „czy deweloper zaplanował ścieżkę papierową realnie i złożył poprawne wnioski na czas?”."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od osi czasu z dokumentów. Termin z umowy, data wniosku o pozwolenie na użytkowanie i data decyzji, data wniosku o zaświadczenie i data jego wydania, data aktu. Zaświadczenie notariusz zwykle wymienia w akcie końcowym, więc daty łatwo odtworzyć. Odpowiedź, kto odpowiada za opóźnienie, prawie zawsze widać w odstępach między tymi datami."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zaświadczenie o samodzielności lokalu wydaje starosta (w mieście na prawach powiatu prezydent miasta). Art. 2 ust. 3 ustawy o własności lokali stanowi:"
+  ],
+  [
+   "quote",
+   "„Spełnienie wymagań, o których mowa w ust. 1a–2, stwierdza starosta w formie zaświadczenia.”"
+  ],
+  [
+   "p",
+   "Odrębna własność lokalu powstaje dopiero z wpisem do księgi wieczystej. Art. 7 ust. 2 u.w.l.:"
+  ],
+  [
+   "quote",
+   "„Umowa o ustanowieniu odrębnej własności lokalu powinna być dokonana w formie aktu notarialnego; do powstania tej własności niezbędny jest wpis do księgi wieczystej.”"
+  ],
+  [
+   "p",
+   "Jeżeli odrębną własność ustanowiono bez zaświadczenia, powództwo o stwierdzenie nieważności może wnieść także wójt, burmistrz, prezydent miasta albo starosta (art. 7 ust. 3 u.w.l.). Dlatego w praktyce notariusz wymaga zaświadczenia przed aktem."
+  ],
+  [
+   "p",
+   "Ile trwa wydanie zaświadczenia? Kodeks postępowania administracyjnego każe je wydać „bez zbędnej zwłoki, nie później jednak niż w terminie siedmiu dni” (art. 217 § 3 k.p.a.). Odmowa następuje w drodze postanowienia, na które służy zażalenie (art. 219 k.p.a.)."
+  ],
+  [
+   "p",
+   "Odbiór lokalu następuje po uprawomocnieniu się decyzji o pozwoleniu na użytkowanie (art. 41 ust. 1 ustawy deweloperskiej). Umowa deweloperska musi zawierać termin przeniesienia praw na nabywcę oraz wysokość kar umownych, „jeżeli strony to przewidziały” (art. 35 ust. 1 pkt 7 i 14 u.d.). Jeżeli umowa nie przewiduje ani kary, ani odsetek, deweloper płaci rekompensatę w wysokości odsetek ustawowych, które przysługiwałyby mu za opóźnienie nabywcy (art. 39 ust. 2 u.d.)."
+  ],
+  [
+   "p",
+   "Kluczowy jest art. 476 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Dłużnik dopuszcza się zwłoki, gdy nie spełnia świadczenia w terminie, a jeżeli termin nie jest oznaczony, gdy nie spełnia świadczenia niezwłocznie po wezwaniu przez wierzyciela. Nie dotyczy to wypadku, gdy opóźnienie w spełnieniu świadczenia jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Art. 471 k.c. działa tak samo przy odszkodowaniu: dłużnik odpowiada, „chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi”. Kara umowna należy się w zastrzeżonej wysokości „bez względu na wysokość poniesionej szkody” (art. 484 § 1 k.c.). Z tych przepisów wynika, że to deweloper musi wykazać, że nie odpowiada za opóźnienie. Nabywca nie musi udowadniać jego winy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Profesjonalista ma przewidzieć czas urzędu.** Sąd Rejonowy w Gliwicach w [wyroku z 16.09.2020, I C 429/20](https://orzeczenia.ms.gov.pl/details/$N/151515050000503_I_C_000429_2020_Uz_2020-10-08_001), zasądził od dewelopera karę za 43 dni opóźnienia aktu i nie zmniejszył jej. Deweloper musiał prostować decyzję o pozwoleniu na użytkowanie przez własny błąd, a o zaświadczenie wystąpił dopiero potem. Sąd napisał: „W ocenie Sądu mogła przewidzieć jaki czas potrzebny jest na otrzymanie decyzji organu nadzoru budowlanego oraz otrzymanie zaświadczenia od organu gminy.” Dodał: „Strona pozwana winna była realistycznie ocenić swoje możliwości w zakresie dotrzymania terminu zawarcia umowy.” Kwota była niewielka, a według Portalu Orzeczeń wyrok w chwili publikacji był nieprawomocny."
+  ],
+  [
+   "p",
+   "**Należyta staranność to plan z zapasem.** Sąd Rejonowy dla Warszawy-Śródmieścia w [wyroku z 27.10.2022, VI C 98/22](https://www.saos.org.pl/judgments/482192), zasądził 23 058 zł kary, czyli roczne maksimum z umowy (5% ceny 461 160 zł). Akt podpisano 360 dni po terminie. Sąd uznał pandemię za siłę wyższą, ale opóźnienie sprzed pandemii obciążało dewelopera. Kluczowe zdanie: „Zachowanie należytej staranności w przypadku podmiotu prowadzącego działalność deweloperską wymaga zatem takiego zaplanowania prac i czynności urzędowych, które uwzględnia typowe, możliwe opóźnienia oraz czas, jaki organy administracji mają na wyjaśnienie sprawy i wydanie decyzji.” Sąd ocenił, że pozwolenie na użytkowanie, zaświadczenia, kartoteki lokali i termin u notariusza zajęłyby, optymistycznie, co najmniej dwa miesiące. To ocena jednego sądu, wyrok pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Liczy się, co deweloper wiedział w dniu umowy.** Sąd Okręgowy w Olsztynie w [wyroku z 12.05.2023, IX Ca 213/23](https://www.saos.org.pl/judgments/489441), rozpoznał sprawy dwóch grup nabywców z tej samej inwestycji, z tym samym terminem aktu i tą samą karą. Deweloper tłumaczył się procedurami (zaświadczenia o samodzielności wymagały najpierw decyzji o podziale działki), opóźnionym przyłączem energetycznym i pandemią. Nabywcy z umową z marca przegrali: deweloper wykazał, że tych przeszkód nie mógł przewidzieć. Nabywczyni z umową podpisaną dwa miesiące później wygrała ok. 14 060 zł za 130 dni. Sąd napisał: „W tej sytuacji pozwany jako profesjonalista nie powinien podpisywać z powódką umowy, w której zobowiązywał się do zakończenia robót do 30 czerwca 2020 r. i do przeniesienia na powódkę własności lokalu do 31 grudnia 2020 r.” Ogólną zasadę ujął tak: „To pozwany ma zatem wykazać, że przekroczył wiążący go termin z powodu przyczyn, za które nie ponosi odpowiedzialności.” Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: bezprawna odmowa urzędu.** Sąd Okręgowy w Poznaniu w [wyroku z 1.02.2017, II Ca 1136/16](https://www.saos.org.pl/judgments/276175), nakazał nabywcom zwrócić deweloperowi 42 972,80 zł kary, którą wcześniej wyegzekwowali z aktu notarialnego, z odsetkami i kosztami obu instancji. Umowa przewidywała karę tylko za opóźnienie z przyczyn, za które odpowiada deweloper. Deweloper złożył wniosek o zaświadczenia przed terminem aktu. Organ odmówił, kolegium utrzymało odmowę, a dopiero sąd administracyjny ją uchylił. Sąd okręgowy uznał: „W świetle powyższego powód wykazał, że opóźnienie w zawarciu umowy było wynikiem przyczyn, za które odpowiedzialności nie ponosi – powód nie odpowiada za bezprawne działania organów administracji.” Wyrok jest prawomocny i starszy, ale teza o art. 471 k.c. pozostaje aktualna."
+  ],
+  [
+   "p",
+   "Wniosek z tych czterech spraw: deweloper odpowiada za typowy czas pracy urzędu i za własne błędy we wnioskach. Nie odpowiada za bezprawną odmowę organu, jeżeli złożył poprawny wniosek w rozsądnym terminie. W sprawie VI C 98/22 sąd przyjął też, że słowo „opóźnienie” w umowie samo nie rozszerza odpowiedzialności dewelopera na każde opóźnienie."
+  ],
+  [
+   "p",
+   "Wszystkie cztery wyroki dotyczyły umów zawartych według ustawy deweloperskiej z 2011 r. Część takich umów nadal jej podlega (art. 76 u.d.). Mechanizm kary z Kodeksu cywilnego jest ten sam przy umowach z obecnej ustawy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz daty.** Termin aktu z umowy, data odbioru, data decyzji o pozwoleniu na użytkowanie, data zaświadczenia o samodzielności, data aktu. Jeżeli aktu jeszcze nie ma, poproś dewelopera na piśmie o daty złożenia wniosków.",
+    "**Przeczytaj paragraf o karach.** Sprawdź, czy kara jest za „zwłokę” czy za „opóźnienie”, czy ma limit roczny albo łączny i czy termin aktu nie jest liczony od dnia wydania zaświadczenia. Jeżeli jest, szukaj daty granicznej, po której termin biegnie niezależnie od urzędu.",
+    "**Sprawdź listę „przyczyn niezależnych od dewelopera”.** Jeżeli umowa zwalnia go z kary przy „zwłoce organów administracji”, ta klauzula może Cię nie wiązać. Piszę o tym w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić.",
+    "**Policz karę.** Dni opóźnienia razy stawka z umowy, z uwzględnieniem limitu. Jeżeli umowa nie przewiduje kary ani odsetek, liczysz rekompensatę z art. 39 ust. 2 u.d.",
+    "**Sprawdź księgę wieczystą gruntu.** W dziale III powinno być ujawnione Twoje roszczenie o ustanowienie odrębnej własności lokalu i przeniesienie jego własności (art. 38 ust. 2 pkt 4 u.d.). Przy umowach z obecnej ustawy roszczenia nie wykreśla się po roku, bo art. 19 u.k.w.h. nie stosuje się (art. 38 ust. 3 u.d.). W dziale IV sprawdź hipotekę banku dewelopera i to, czy bank zgodził się na wyodrębnienie lokalu bez obciążenia. Jak czytać księgę, opisuję w tekście Księga wieczysta: jak ją sprawdzić, jak wpisać własność i co, gdy jej brak.",
+    "**Nie podpisuj zrzeczenia się roszczeń.** Jeżeli w projekcie aktu albo protokołu jest zdanie, że strony „nie zgłaszają wobec siebie roszczeń”, poproś o jego usunięcie przed podpisem.",
+    "**Wezwij do zapłaty.** Podaj wyliczenie kary i termin zapłaty, zwykle 7–14 dni. Zachowaj dowód doręczenia.",
+    "**Oceń uczciwie odpowiedź dewelopera.** Jeżeli pokaże, że złożył poprawne wnioski na czas, a organ bezprawnie odmówił zaświadczenia, szanse są słabsze. Egzekucja kary z aktu notarialnego bez sprawdzenia przyczyn opóźnienia może skończyć się zwrotem pieniędzy z odsetkami i kosztami, jak w sprawie z Poznania."
+   ]
+  ],
+  [
+   "p",
+   "Ogólne zasady kar i odsetek opisuję w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+  ],
+  [
+   "h2",
+   "6. Odstąpienie po 120 dniach i inne ryzyka"
+  ],
+  [
+   "p",
+   "**Długie opóźnienie.** Jeżeli deweloper nie przenosi praw w terminie z umowy, możesz wyznaczyć mu 120-dniowy termin. Art. 43 ust. 3 u.d. stanowi, że po jego bezskutecznym upływie nabywca „jest uprawniony do odstąpienia od tej umowy. Nabywca zachowuje roszczenie z tytułu kary umownej za okres opóźnienia.” Przy odebranym mieszkaniu oznacza to jednak utratę lokalu, więc to rozwiązanie na długi przestój, nie na kilka tygodni."
+  ],
+  [
+   "p",
+   "**Pozew o przeniesienie własności nie pomoże.** Jeżeli przeszkodą jest brak zaświadczenia, wyrok nie zastąpi dokumentu od starosty. Bez zaświadczenia lokal nie trafi do księgi wieczystej. Realnym roszczeniem jest kara umowna (albo rekompensata) za okres zwłoki."
+  ],
+  [
+   "p",
+   "**Data umowy ma znaczenie.** Jeżeli deweloper w dniu podpisania umowy wiedział, że termin jest nierealny, trudniej mu się bronić. Jeżeli przeszkoda pojawiła się później i była nie do przewidzenia, może wykazać brak winy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper odpowiada za to, że starosta wydał zaświadczenie później?"
+  ],
+  [
+   "p",
+   "Co do zasady tak, jeżeli chodzi o typowy czas pracy urzędu albo o błąd w jego wniosku. Sądy przyjmują, że profesjonalista ma to przewidzieć. Nie odpowiada za bezprawną odmowę organu, jeżeli złożył poprawny wniosek na czas."
+  ],
+  [
+   "h3",
+   "Ile urząd ma na wydanie zaświadczenia o samodzielności lokalu?"
+  ],
+  [
+   "p",
+   "Zaświadczenie wydaje się bez zbędnej zwłoki, nie później niż w 7 dni (art. 217 § 3 k.p.a.). Odmowa następuje postanowieniem, na które służy zażalenie (art. 219 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Kto musi udowodnić, czyja to wina?"
+  ],
+  [
+   "p",
+   "Deweloper. Z art. 471 i 476 k.c. wynika domniemanie, że odpowiada za opóźnienie, a to on musi wykazać przyczyny, za które odpowiedzialności nie ponosi."
+  ],
+  [
+   "h3",
+   "Co, jeżeli w umowie nie ma kary umownej?"
+  ],
+  [
+   "p",
+   "Przy umowach z obecnej ustawy deweloper płaci wtedy rekompensatę w wysokości odsetek ustawowych, które przysługiwałyby jemu za Twoje opóźnienie (art. 39 ust. 2 u.d.)."
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy, bo deweloper nie wyodrębnił lokalu?"
+  ],
+  [
+   "p",
+   "Tak, po wyznaczeniu 120-dniowego terminu i jego bezskutecznym upływie (art. 43 ust. 3 u.d.). Zachowujesz karę za okres opóźnienia, ale tracisz lokal."
+  ]
+ ]
+},
+{
+ "slug": "brak-pozwolenia-na-uzytkowanie-deweloper-klucze",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, dokument wydania kluczy oraz korespondencję z deweloperem o pozwoleniu na użytkowanie, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Brak pozwolenia na użytkowanie, a deweloper daje klucze. Czy można się wprowadzić?",
+ "metaTitle": "Brak pozwolenia na użytkowanie: czy można się wprowadzić?",
+ "metaDesc": "Deweloper daje klucze, choć budynek nie ma pozwolenia na użytkowanie? Pokazuję, kto płaci karę nadzoru budowlanego i co z karą umowną za opóźnienie.",
+ "excerpt": "Klucze są, aktu nie ma, bo budynek nie ma pozwolenia na użytkowanie. Pokazuję, kogo dotyczy kara PINB, co to znaczy dla umowy i dlaczego zamieszkanie nie zmniejsza kary umownej.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "pozwolenie na użytkowanie",
+  "nielegalne użytkowanie",
+  "kara umowna",
+  "odbiór mieszkania",
+  "opóźnienie dewelopera",
+  "nadzór budowlany"
+ ],
+ "cover": "/assets/blog-brak-pozwolenia-na-uzytkowanie-deweloper-klucze.jpg",
+ "coverAlt": "Okładka wpisu: „Klucze bez pozwolenia – wprowadzić się?”, obok nowy budynek mieszkalny z niedokończonym otoczeniem",
+ "related": [
+  "nadzor-budowlany-pinb",
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę zamieszkać w mieszkaniu, jeżeli budynek nie ma pozwolenia na użytkowanie?",
+   "a": "Prawnie budynek bez pozwolenia nie może być użytkowany. Karę za nielegalne użytkowanie nadzór budowlany kieruje jednak do inwestora lub właściciela, czyli przed aktem do dewelopera."
+  },
+  {
+   "q": "Czy wydanie kluczy to odbiór mieszkania?",
+   "a": "Nie. Odbiór następuje dopiero po uprawomocnieniu się decyzji o pozwoleniu na użytkowanie (art. 41 ust. 1 u.d.). Wcześniejsze spotkanie to najwyżej przedodbiór."
+  },
+  {
+   "q": "Czy kara umowna maleje, bo już mieszkam?",
+   "a": "Sąd Okręgowy w Łodzi uznał, że nie. Możliwość zamieszkania bez odbioru i przeniesienia własności nie jest wykonaniem umowy przez dewelopera."
+  },
+  {
+   "q": "Czy deweloper zwolni się z kary, bo to „wina urzędu”?",
+   "a": "Tylko wtedy, gdy wykaże przeszkodę, której nie mógł przewidzieć w dniu umowy. Odmowa pozwolenia z powodu odstępstw od projektu obciąża dewelopera."
+  },
+  {
+   "q": "Ile wynosi kara PINB za użytkowanie bez pozwolenia?",
+   "a": "Według wzoru z ustawy dla budynku wielorodzinnego ok. 20 000–50 000 zł za pierwszą karę i ok. 10 000–25 000 zł za każdą kolejną, zależnie od kubatury. Najpierw jednak musi być pouczenie i 60 dni."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Termin aktu minął dawno. Deweloper dzwoni i proponuje: „Proszę wziąć klucze, wykończyć i zamieszkać. Akt podpiszemy, jak przyjdzie pozwolenie na użytkowanie”. Płacisz ratę kredytu i czynsz za wynajem, więc ta propozycja kusi."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Zaraz potem pojawia się strach. Czy nadzór budowlany nałoży karę na Ciebie? Czy wydanie kluczy oznacza, że deweloper wykonał umowę i kara umowna przepada? Odpowiadam na przykładzie sprawy, która przeszła przez dwie instancje."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupuje od dewelopera mieszkanie w trzykondygnacyjnym budynku wielorodzinnym. Umowa przewiduje przeniesienie własności w ciągu kilku miesięcy. Całą cenę płaci z kredytu."
+  ],
+  [
+   "p",
+   "Termin mija. Deweloper tłumaczy, że „czeka na papiery z nadzoru”. Później wychodzi na jaw, że nadzór budowlany odmówił pozwolenia na użytkowanie. Deweloper wybudował na ostatniej kondygnacji pomieszczenia, których nie było w zatwierdzonym projekcie, i teraz musi je legalizować."
+  ],
+  [
+   "p",
+   "Mimo to deweloper wydaje lokale nabywcom. Ci je wykańczają i się wprowadzają. Mijają kolejne lata bez pozwolenia, bez odbioru i bez aktu. Bank podnosi marżę, bo na lokalu nie ma hipoteki. Za media mieszkańcy płacą stawki jak przedsiębiorcy."
+  ],
+  [
+   "p",
+   "Nabywczyni pozywa dewelopera o karę umowną za opóźnienie. Deweloper odpowiada, że winne są decyzje urzędu, a poza tym nabywczyni już mieszka, więc umowa została w dużej części wykonana. Sąd rejonowy przyznaje karę, ale obniża ją o 30%, właśnie dlatego, że nabywczyni korzysta z lokalu. Zamiast ok. 58 tys. zł zasądza ok. 41 tys. zł."
+  ],
+  [
+   "p",
+   "Sąd okręgowy zmienia wyrok i zasądza pełną karę. Przyczyną odmowy pozwolenia były odstępstwa od projektu, a za nie odpowiada deweloper. Wpuszczenie nabywczyni do lokalu nie jest wykonaniem umowy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sytuacji nabywca ma dwa pytania. Pierwsze jest administracyjne: czy wolno mieszkać w budynku bez pozwolenia na użytkowanie i kto zapłaci karę. Drugie jest cywilne: czy wydanie kluczy zmienia coś w umowie deweloperskiej i w karze umownej."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od dwóch dokumentów. Pierwszy to umowa deweloperska: termin przeniesienia własności i paragraf o karach. Drugi to wszystko, co nabywca podpisał przy wydaniu kluczy. Bardzo często deweloper nazywa to „protokołem odbioru”, choć prawnie odbioru jeszcze być nie mogło. Bywa też, że w dokumencie stoi „wydanie do remontu, bez zgody na zamieszkanie”. Takie zdanie ma potem znaczenie w sporze."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kiedy potrzebne jest pozwolenie na użytkowanie.** Budynek wielorodzinny jest w załączniku do Prawa budowlanego w kategorii XIII („pozostałe budynki mieszkalne”). Dla takiego budynku art. 55 ust. 1 Prawa budowlanego wymaga:"
+  ],
+  [
+   "quote",
+   "„Przed przystąpieniem do użytkowania obiektu budowlanego należy uzyskać decyzję o pozwoleniu na użytkowanie (…)”"
+  ],
+  [
+   "p",
+   "Dom jednorodzinny (kategoria I) co do zasady wymaga tylko zawiadomienia o zakończeniu budowy. Z art. 54 ust. 1 wynika, że do użytkowania można przystąpić, jeżeli nadzór budowlany w terminie 14 dni od doręczenia zawiadomienia nie zgłosi sprzeciwu w drodze decyzji. Inwestor może też zamiast zawiadomienia wystąpić o pozwolenie na użytkowanie (art. 55 ust. 2)."
+  ],
+  [
+   "p",
+   "**Kto jest stroną.** Art. 59 ust. 7 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Stroną w postępowaniu w sprawie pozwolenia na użytkowanie jest wyłącznie inwestor.”"
+  ],
+  [
+   "p",
+   "Nabywca nie złoży więc wniosku za dewelopera i nie odwoła się od odmowy. Nadzór budowlany może odmówić pozwolenia, jeżeli budynek nie spełnia wymagań (art. 59 ust. 5), albo wydać je z warunkami użytkowania lub z obowiązkiem wykonania określonych robót w oznaczonym terminie (art. 59 ust. 2)."
+  ],
+  [
+   "p",
+   "**Kara za nielegalne użytkowanie.** Dziś jest w art. 59i Prawa budowlanego. Ust. 1 stanowi:"
+  ],
+  [
+   "quote",
+   "„W przypadku stwierdzenia użytkowania obiektu budowlanego lub jego części z naruszeniem przepisów art. 54 i art. 55 organ nadzoru budowlanego poucza inwestora lub właściciela, że obiekt budowlany nie może być użytkowany bez uzyskania decyzji o pozwoleniu na użytkowanie lub dokonania skutecznego zawiadomienia o zakończeniu budowy.”"
+  ],
+  [
+   "p",
+   "Kolejność jest stała. Najpierw pouczenie. Po 60 dniach od jego doręczenia nadzór sprawdza, czy budynek nadal jest użytkowany (ust. 3). Jeżeli tak, wymierza karę w drodze postanowienia (ust. 4). Po 30 dniach sprawdza ponownie i może wymierzać kolejne kary, nie częściej niż co 30 dni (ust. 5–7). Na postanowienia przysługuje zażalenie (ust. 8)."
+  ],
+  [
+   "p",
+   "Według wzoru z art. 59f w zw. z art. 59i stawkę 500 zł mnoży się przy pierwszej karze przez 10, przy kolejnych przez 5, a następnie przez współczynniki z załącznika. Dla budynku wielorodzinnego daje to, zależnie od kubatury, ok. 20 000–50 000 zł za pierwszą karę i ok. 10 000–25 000 zł za każdą kolejną. Dla domu jednorodzinnego: 10 000 zł i 5 000 zł."
+  ],
+  [
+   "p",
+   "**Odbiór i akt.** Art. 41 ust. 1 ustawy deweloperskiej mówi, że odbiór lokalu następuje „po uprawomocnieniu się decyzji o pozwoleniu na użytkowanie”. Bez pozwolenia starosta nie wyda też zaświadczenia o samodzielności lokalu (art. 2 ust. 1a i 3 ustawy o własności lokali). Nie ma więc wyodrębnienia lokalu, aktu ani hipoteki banku na lokalu."
+  ],
+  [
+   "p",
+   "**Kara umowna.** Umowa deweloperska określa termin przeniesienia praw oraz kary umowne, jeżeli strony je przewidziały (art. 35 ust. 1 pkt 7 i 14 u.d.). Kara należy się bez względu na wysokość szkody (art. 484 § 1 k.c.). Postanowienia mniej korzystne dla nabywcy niż ustawa są nieważne (art. 42 u.d.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Zamieszkanie nie zmniejsza kary.** Sąd Okręgowy w Łodzi w [wyroku z 10.06.2024, III Ca 421/23](https://orzeczenia.ms.gov.pl/details/$N/152510000001503_III_Ca_000421_2023_Uz_2024-06-10_001), na którym oparłem kazus, oddalił apelację dewelopera i podwyższył karę z 37 400,52 zł do 53 429,31 zł. Sąd napisał: „Możliwość zamieszkania w lokalu – bez jego odbioru technicznego i przeniesienia własności – nie może być w tym zakresie okolicznością wskazującą na jakiekolwiek wykonanie umownych obowiązków przez pozwanego, z którymi była związana kara umowna.” O sytuacji nabywczyni dodał, że „de facto zamieszkuje zatem w lokalu nieprzydatnym do zamieszkania z punktu widzenia administracyjnego”. Wyrok jest prawomocny. Dotyczył umowy z ustawy z 2011 r., ale teza o karze umownej się nie zmieniła."
+  ],
+  [
+   "p",
+   "**Spotkanie przed pozwoleniem to nie odbiór.** Sąd Rejonowy w Gdyni w [wyroku z 17.04.2024, I C 280/23](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000280_2023_Uz_2024-06-26_001), zasądził od dewelopera 70 946,42 zł kar umownych i odmówił ich miarkowania. Deweloper złożył wniosek o pozwolenie na użytkowanie z brakami na trzy tygodnie przed terminem aktu. Sąd uznał, że w dniu spotkania z nabywcami „strony nie mogły dokonać skutecznego protokolarnego odbioru lokalu, skoro – co niesporne – w dacie tej deweloper nie uzyskał jeszcze pozwolenia na użytkowanie”. O staranności dewelopera: „Zachowanie należytej staranności w przypadku podmiotu prowadzącego działalność deweloperską wymaga zatem takiego zaplanowania prac i czynności urzędowych, które uwzględnia typowe, możliwe opóźnienia oraz czas, jaki organy administracji mają na wyjaśnienie sprawy i wydanie decyzji.” To wyrok sądu pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Kara PINB nie jest automatyczna.** Wojewódzki Sąd Administracyjny w Poznaniu w [wyroku z 5.08.2026, II SA/Po 208/26](https://orzeczenia.nsa.gov.pl/doc/25A8B55870), uchylił postanowienia o karze za nielegalne użytkowanie domu jednorodzinnego. Organy nie ustaliły, od kiedy dom jest użytkowany, i nie rozważyły odstąpienia od kary. Sąd wskazał, że „organ nie może poprzestać na prostym stwierdzeniu, że doszło do użytkowania obiektu z naruszeniem art. 54 lub art. 55 p.b. i stan ten trwa pomimo pouczenia skierowanego do inwestora, a następnie niejako automatycznie wymierzyć karę”. O przedawnieniu: termin wynosi „trzech lat od końca roku, w którym inwestor przystąpił do użytkowania obiektu budowlanego lub jego części z naruszeniem art. 54 lub art. 55 p.b.”. Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: przeszkoda nie do przewidzenia.** Sąd Okręgowy w Olsztynie w [wyroku z 12.05.2023, IX Ca 213/23](https://www.saos.org.pl/judgments/489441), rozpoznał sprawy nabywców z tej samej inwestycji. Operator sieci miesiącami nie mógł ustalić lokalizacji stacji transformatorowej, więc przyłącze, a za nim pozwolenie na użytkowanie, się opóźniły. Kara była zastrzeżona „za zwłokę”. Nabywcy z wcześniejszą umową przegrali, bo deweloper wykazał, że tych przeszkód nie mógł przewidzieć. Nabywczyni, która podpisała umowę dwa miesiące później, dostała 14 059,76 zł. Sąd uznał, że skoro deweloper już wiedział o problemie i mimo to związał się terminami, opóźnienie nastąpiło z przyczyn, za które odpowiada. Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "Wniosek: deweloper odpowiada za własne błędy w projekcie i dokumentach oraz za typowy czas pracy urzędów. Może się zwolnić z kary za zwłokę tylko wtedy, gdy wykaże konkretną przeszkodę, której w dniu umowy nie mógł przewidzieć (art. 476 k.c.)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zapytaj dewelopera na piśmie o stan sprawy.** Czy złożył zawiadomienie albo wniosek o pozwolenie na użytkowanie, kiedy, i czy dostał odmowę. Nie jesteś stroną tego postępowania, więc informacje masz od dewelopera.",
+    "**Przeczytaj dokument wydania kluczy, zanim go podpiszesz.** Nie podpisuj zdania, że to „odbiór lokalu” ani że nie masz roszczeń. Odbiór z ustawy możliwy jest dopiero po uprawomocnieniu się pozwolenia na użytkowanie. Wady wpisane wcześniej zgłoś jeszcze raz przy właściwym odbiorze. Jak go przeprowadzić, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy.",
+    "**Policz karę umowną od terminu z umowy.** Wydanie kluczy jej nie zatrzymuje. Sprawdź, czy kara jest za „zwłokę” czy za „opóźnienie”, i czy umowa ma limit. Szerzej piszę o tym w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy.",
+    "**Sprawdź listę „przyczyn niezależnych od dewelopera”.** Jeżeli umowa zwalnia go z kary przy działaniach urzędów i dostawców mediów, przeczytaj tekst Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić.",
+    "**Zbieraj koszty.** Wyższa marża kredytu, czynsz za wynajem, wyższe stawki za media. To argumenty przeciw obniżeniu kary.",
+    "**Wezwij do zapłaty kary.** Podaj wyliczenie i termin zapłaty. Zachowaj dowód doręczenia.",
+    "**Jeżeli budynek jest legalizowany, licz się z długim czasem.** W sprawie z Łodzi nabywczyni mieszkała bez aktu blisko 5 lat."
+   ]
+  ],
+  [
+   "h2",
+   "6. Kara PINB, odstąpienie i inne ryzyka"
+  ],
+  [
+   "p",
+   "**Kogo dotyczy kara.** Art. 59i ust. 1 wskazuje inwestora lub właściciela. Do aktu przenoszącego własność oboje to deweloper. Nabywca z kluczami nie jest ani inwestorem, ani właścicielem. Nie znaczy to, że wprowadzenie się jest legalne. Budynek bez pozwolenia nie może być użytkowany, a deweloper po pouczeniu ma 60 dni na zaprzestanie użytkowania. Wtedy może naciskać na nabywców, żeby się wyprowadzili."
+  ],
+  [
+   "p",
+   "**Szybsza prawomocność.** Odbiór i akt wymagają prawomocnego pozwolenia. Odwołanie od decyzji wnosi się w 14 dni (art. 129 § 2 k.p.a.). Inwestor może się go zrzec (art. 127a k.p.a.) i wtedy decyzja staje się prawomocna od doręczenia oświadczenia. Możesz poprosić dewelopera, żeby z tego skorzystał."
+  ],
+  [
+   "p",
+   "**Odstąpienie od umowy.** Przy umowach z obecnej ustawy deweloperskiej, jeżeli deweloper nie przenosi praw w terminie, wyznaczasz mu 120-dniowy termin. Po jego bezskutecznym upływie możesz odstąpić od umowy. Art. 43 ust. 3 u.d. dodaje: „Nabywca zachowuje roszczenie z tytułu kary umownej za okres opóźnienia.” Przy wykończonym i zamieszkanym lokalu to decyzja na długi przestój, nie na kilka tygodni."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę zamieszkać w mieszkaniu, jeżeli budynek nie ma pozwolenia na użytkowanie?"
+  ],
+  [
+   "p",
+   "Prawnie budynek bez pozwolenia nie może być użytkowany. Karę za nielegalne użytkowanie nadzór budowlany kieruje jednak do inwestora lub właściciela, czyli przed aktem do dewelopera."
+  ],
+  [
+   "h3",
+   "Czy wydanie kluczy to odbiór mieszkania?"
+  ],
+  [
+   "p",
+   "Nie. Odbiór następuje dopiero po uprawomocnieniu się decyzji o pozwoleniu na użytkowanie (art. 41 ust. 1 u.d.). Wcześniejsze spotkanie to najwyżej przedodbiór."
+  ],
+  [
+   "h3",
+   "Czy kara umowna maleje, bo już mieszkam?"
+  ],
+  [
+   "p",
+   "Sąd Okręgowy w Łodzi uznał, że nie. Możliwość zamieszkania bez odbioru i przeniesienia własności nie jest wykonaniem umowy przez dewelopera."
+  ],
+  [
+   "h3",
+   "Czy deweloper zwolni się z kary, bo to „wina urzędu”?"
+  ],
+  [
+   "p",
+   "Tylko wtedy, gdy wykaże przeszkodę, której nie mógł przewidzieć w dniu umowy. Odmowa pozwolenia z powodu odstępstw od projektu obciąża dewelopera."
+  ],
+  [
+   "h3",
+   "Ile wynosi kara PINB za użytkowanie bez pozwolenia?"
+  ],
+  [
+   "p",
+   "Według wzoru z ustawy dla budynku wielorodzinnego ok. 20 000–50 000 zł za pierwszą karę i ok. 10 000–25 000 zł za każdą kolejną, zależnie od kubatury. Najpierw jednak musi być pouczenie i 60 dni."
+  ]
+ ]
+},
+{
+ "slug": "umowa-deweloperska-brak-kredytu-odstapienie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, decyzję banku i korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Umowa deweloperska a brak kredytu: odstąpienie, kara 10% i co mówi ustawa",
+ "metaTitle": "Umowa deweloperska a brak kredytu: odstąpienie i kara",
+ "metaDesc": "Bank odmówił kredytu po podpisaniu umowy deweloperskiej? Pokazuję, czy ustawa pozwala odstąpić, kiedy deweloper może żądać 10% ceny i jak się bronić.",
+ "excerpt": "Umowa podpisana, wniosek kredytowy w banku, a po kilku tygodniach odmowa. Pokazuję, dlaczego ustawa deweloperska tu nie pomaga, co decyduje o karze 10% i co zrobić przed podpisaniem.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "umowa deweloperska",
+  "odmowa kredytu",
+  "odstąpienie od umowy",
+  "kara umowna",
+  "klauzula kredytowa"
+ ],
+ "cover": "/assets/blog-umowa-deweloperska-brak-kredytu-odstapienie.jpg",
+ "coverAlt": "Okładka wpisu: „Brak kredytu – i kara 10%?”, obok nowy budynek wielorodzinny na ukończeniu",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę odstąpić od umowy deweloperskiej, jeśli bank odmówi kredytu?",
+   "a": "Z ustawy nie. Art. 43 ust. 1 ustawy deweloperskiej nie wymienia odmowy kredytu. Możesz odstąpić bez kosztów tylko wtedy, gdy umowa zawiera klauzulę kredytową."
+  },
+  {
+   "q": "Czy deweloper może żądać kary 10% ceny?",
+   "a": "Może, jeżeli umowa wiąże karę z odstąpieniem i deweloper dochował trybu z art. 43 ust. 7. Wysokość można kwestionować jako rażąco wygórowaną i żądać jej zmniejszenia (art. 484 § 2 k.c.)."
+  },
+  {
+   "q": "Co, jeśli po prostu przestanę płacić raty?",
+   "a": "Umowa nadal obowiązuje. Deweloper może wezwać Cię na piśmie do zapłaty, a po 30 dniach od doręczenia wezwania odstąpić od umowy i rozliczyć karę."
+  },
+  {
+   "q": "Czy przy umowie rezerwacyjnej jest inaczej?",
+   "a": "Tak. Jeżeli bank odmówił z powodu negatywnej oceny zdolności kredytowej, deweloper musi niezwłocznie zwrócić opłatę rezerwacyjną (art. 34 ust. 1 pkt 1 ustawy deweloperskiej)."
+  },
+  {
+   "q": "Jak zapisać klauzulę kredytową?",
+   "a": "Jako warunek (art. 89 k.c.) albo umowne prawo odstąpienia w oznaczonym terminie (art. 395 k.c.). Wpisz termin, dowód odmowy banku, brak kary i pełny zwrot wpłat."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Podpisujesz u notariusza umowę deweloperską, bo termin goni, a doradca mówi, że kredyt to formalność. Po kilku tygodniach bank odmawia. Deweloper przypomina o kolejnej racie, a na pytanie o wyjście z umowy odpowiada: proszę bardzo, ale zapłacicie 10% ceny."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Wiele osób jest przekonanych, że ustawa deweloperska pozwala odstąpić od umowy, gdy bank odmówi kredytu. Nie pozwala. Pokażę na przykładzie, jak taka sprawa wygląda w sądzie i gdzie jeszcze jest pole do działania."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie podpisują umowę deweloperską na mieszkanie za 420 000 zł. Cena jest płatna w ratach. Wniosek kredytowy złożyli dzień przed aktem. Umowa nie zawiera żadnego zapisu o kredycie. Przewiduje za to, że jeżeli nabywca odstąpi od umowy z przyczyn leżących po jego stronie, zapłaci deweloperowi 10% ceny, czyli 42 000 zł."
+  ],
+  [
+   "p",
+   "Bank odmawia kredytu z powodu historii kredytowej jednego z małżonków. Do tego czasu nabywcy wpłacili 48 000 zł. Przestają płacić kolejne raty i żądają zwrotu wpłat. Twierdzą, że bez kredytu umowa upadła. Deweloper odpowiada, że mogą odstąpić od umowy, ale z obowiązkiem zapłaty 10% ceny."
+  ],
+  [
+   "p",
+   "Nabywcy idą do sądu o zwrot 48 000 zł. Sąd oddala powództwo. Umowa jest ważna, a wpłaty były należne deweloperowi na poczet ceny. Odmowa kredytu nie zmienia ani jednego, ani drugiego. Sąd zwraca też uwagę, że wstrzymanie wpłat utrudniło deweloperowi finansowanie inwestycji."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Błędem nie była sama odmowa banku. Błędem były dwie decyzje: podpisanie umowy bez klauzuli kredytowej i późniejsze „przestaniemy płacić, to się rozwiąże”."
+  ],
+  [
+   "p",
+   "Ustawa deweloperska chroni kupującego przy odmowie kredytu tylko na etapie umowy rezerwacyjnej. Po podpisaniu umowy deweloperskiej o tym, czy możesz wyjść z umowy i ile Cię to kosztuje, decyduje treść umowy i Kodeks cywilny."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam trzy rzeczy: czy umowa zawiera jakikolwiek zapis o finansowaniu, jak dokładnie sformułowano karę (za odstąpienie czy za opóźnienie w zapłacie) i czy deweloper wysłał już pisemne wezwanie do zapłaty."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Prawo nabywcy do odstąpienia od umowy deweloperskiej reguluje art. 43 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Przepis zaczyna się tak:"
+  ],
+  [
+   "quote",
+   "„Nabywca ma prawo odstąpić od umowy deweloperskiej (…)”"
+  ],
+  [
+   "p",
+   "Dalej jest zamknięty katalog 12 sytuacji. Wszystkie dotyczą uchybień po stronie dewelopera: braków w umowie, niezgodności z prospektem informacyjnym, niedoręczenia prospektu, nieprzeniesienia własności w terminie, nieusuniętej wady istotnej, żądania wykonania umowy przez syndyka. Odmowy kredytu w tym katalogu nie ma."
+  ],
+  [
+   "p",
+   "Ochrona „kredytowa” jest w ustawie tylko przy umowie rezerwacyjnej. Art. 34 ust. 1 pkt 1 nakazuje zwrot opłaty rezerwacyjnej, gdy rezerwujący nie uzyskał pozytywnej decyzji kredytowej w związku z negatywną oceną zdolności kredytowej. Art. 31 wymaga, aby czas rezerwacji uwzględniał okres potrzebny na decyzję kredytową."
+  ],
+  [
+   "p",
+   "Dla dewelopera ustawa przewiduje osobną podstawę odstąpienia. Art. 43 ust. 7:"
+  ],
+  [
+   "quote",
+   "„Deweloper ma prawo odstąpić od umowy deweloperskiej (…) w przypadku niespełnienia przez nabywcę świadczenia pieniężnego w terminie lub wysokości określonych w umowie, mimo wezwania nabywcy w formie pisemnej do uiszczenia zaległych kwot w terminie 30 dni od dnia doręczenia wezwania, chyba że niespełnienie przez nabywcę świadczenia pieniężnego jest spowodowane działaniem siły wyższej.”"
+  ],
+  [
+   "p",
+   "Ochrona przed kosztami z art. 44 dotyczy tylko odstąpienia z ustawy:"
+  ],
+  [
+   "quote",
+   "„1. W przypadku skorzystania przez nabywcę z prawa odstąpienia, o którym mowa w art. 43 ust. 1, nie jest dopuszczalne zastrzeżenie, że nabywcy wolno odstąpić od umowy deweloperskiej (…) za zapłatą oznaczonej sumy. 2. W przypadku skorzystania przez nabywcę z prawa odstąpienia, o którym mowa w art. 43 ust. 1, umowa uważana jest za niezawartą, a nabywca nie ponosi żadnych kosztów związanych z odstąpieniem od umowy.”"
+  ],
+  [
+   "p",
+   "Jeżeli więc nabywca wychodzi z umowy z innego powodu albo to deweloper odstępuje na podstawie art. 43 ust. 7, o karze decyduje umowa. Granice wyznacza Kodeks cywilny. Kara umowna może dotyczyć tylko zobowiązania niepieniężnego (art. 483 § 1 k.c.). Sąd może ją zmniejszyć na żądanie dłużnika:"
+  ],
+  [
+   "quote",
+   "„Jeżeli zobowiązanie zostało w znacznej części wykonane, dłużnik może żądać zmniejszenia kary umownej; to samo dotyczy wypadku, gdy kara umowna jest rażąco wygórowana.” (art. 484 § 2 k.c.)"
+  ],
+  [
+   "p",
+   "W umowie z konsumentem w razie wątpliwości niedozwolone są postanowienia, które „nakładają wyłącznie na konsumenta obowiązek zapłaty ustalonej sumy na wypadek rezygnacji z zawarcia lub wykonania umowy” albo „nakładają na konsumenta, który nie wykonał zobowiązania lub odstąpił od umowy, obowiązek zapłaty rażąco wygórowanej kary umownej lub odstępnego” (art. 385³ pkt 16 i 17 k.c.). Taki zapis nie wiąże konsumenta, jeżeli nie był uzgodniony indywidualnie (art. 385¹ § 1 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Wszystkie poniższe wyroki zapadły na gruncie poprzedniej ustawy deweloperskiej z 2011 r. Obecna ustawa z 2021 r. także nie zawiera przesłanki „odmowa kredytu”, więc mechanizm się nie zmienił."
+  ],
+  [
+   "p",
+   "**Brak kredytu nie unieważnia umowy.** [Sąd Okręgowy w Szczecinie w wyroku z 15.10.2018, II Ca 33/18](https://www.saos.org.pl/judgments/363402), oddalił apelację nabywców, którym bank odmówił kredytu. Żądali zwrotu wpłat, a umowa przewidywała odstępne 10% ceny. Sąd uznał umowę za ważną: „Co za tym idzie należy uznać, że spełnione przez nich świadczenie na poczet umowy w kwocie 50.650 zł nie może być traktowane jako świadczenie nienależne.” Na tym wyroku oparłem opis sprawy z punktu 1."
+  ],
+  [
+   "p",
+   "**Źródło pieniędzy to sprawa nabywcy.** W sprawie rozpoznanej przez [Sąd Apelacyjny w Katowicach w wyroku z 19.11.2021, V ACa 67/20](https://www.saos.org.pl/judgments/462504), przytoczono rozważania sądu pierwszej instancji: „Z punktu widzenia umowy deweloperskiej nie ma znaczenia w jaki sposób nabywca pozyskuje środki”. Sąd Apelacyjny dodał: „Dopuszczalne było zastrzeżenie kary umownej za odstąpienie od umowy deweloperskiej, gdyż regulująca tę materię ustawa nie normuje takiego zagadnienia”. W tej sprawie wygrali akurat nabywcy, bo to deweloper się opóźnił. Jego obrona, że nabywcy wstrzymali płatności, nie powiodła się, bo wcześniej nie wzywał ich do zapłaty."
+  ],
+  [
+   "p",
+   "**Kara 5% nie jest rażąco wygórowana.** To linia korzystna dla deweloperów. [Sąd Najwyższy w wyroku z 15.05.2014, IV CSK 508/13](https://www.saos.org.pl/judgments/105104), oddalił skargę kasacyjną nabywców-konsumentów. Inwestor potrącił karę umowną 5% ceny za odstąpienie od umowy po tym, jak nabywcy nie płacili rat. SN uznał, że klauzula zastrzegająca karę umowną w wysokości 5% ceny nie uzasadnia „kwalifikacji kary w tej wysokości jako rażąco wygórowanej”. Nabywcy nie wnieśli o zmniejszenie kary, więc SN tej kwestii nie badał."
+  ],
+  [
+   "p",
+   "**Zatrzymanie procentu ceny tak, odsetki nie.** [Sąd Apelacyjny w Gdańsku w wyroku z 4.07.2019, I ACa 774/18](https://www.saos.org.pl/judgments/419885), utrzymał rozstrzygnięcie, w którym deweloper po odstąpieniu zatrzymał 7% ceny jako zadatek. Postanowienie działało w obie strony, więc nie było niedozwolone. Deweloper musiał jednak oddać potrącone odsetki: „Skoro na skutek odstąpienia od umowy przestaje ona istnieć, nie istnieje również obowiązek świadczenia, a tym samym przestaje istnieć także świadczenie uboczne jakim są odsetki za opóźnienie w jego spełnieniu.”"
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków: kara za odstąpienie jest co do zasady ważna, a sądy akceptowały 5% i 7%. Przy 10% pole do zarzutu rażącego wygórowania jest większe, ale wyniku nie da się obiecać. Dużo zależy od tego, czy zapis jest symetryczny i jak go sformułowano."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Przed podpisaniem umowy deweloperskiej:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zacznij od umowy rezerwacyjnej.** Jeżeli bank odmówi z powodu negatywnej oceny zdolności kredytowej, opłata rezerwacyjna wraca do Ciebie z mocy art. 34 ust. 1 pkt 1. Czas rezerwacji ma uwzględniać okres na decyzję kredytową (art. 31). Bank wydaje decyzję kredytową niezwłocznie, nie później niż 21. dnia od złożenia wniosku (art. 14 ust. 2 ustawy o kredycie hipotecznym).",
+    "**Wpisz klauzulę kredytową.** Masz dwie drogi. Pierwsza to warunek (art. 89 k.c.): umowa wiąże, jeżeli uzyskasz kredyt. Druga to umowne prawo odstąpienia (art. 395 § 1 k.c.): „Można zastrzec, że jednej lub obu stronom przysługiwać będzie w ciągu oznaczonego terminu prawo odstąpienia od umowy.” W klauzuli wpisz termin, dowód odmowy (decyzja banku), brak kary i pełny zwrot wpłat. Ustawa tego nie zabrania. Art. 42 ustawy deweloperskiej unieważnia tylko postanowienia mniej korzystne dla nabywcy niż ustawa.",
+    "**Przeczytaj karę.** Umowa musi określać warunki odstąpienia i wysokość kar umownych, jeżeli strony je przewidziały (art. 35 ust. 1 pkt 13 i 14). Sprawdź, czy kara działa w obie strony i za co dokładnie się należy."
+   ]
+  ],
+  [
+   "p",
+   "Jak czytać projekt przed aktem, opisuję w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem. Zapisy o opłacie rezerwacyjnej omawiam w tekście Umowa rezerwacyjna mieszkania: co powinna zawierać (wzór zapisów) i kiedy odzyskasz opłatę."
+  ],
+  [
+   "p",
+   "**Gdy umowa jest już podpisana, a bank odmówił:**"
+  ],
+  [
+   "ol",
+   [
+    "**Nie przestawaj płacić bez planu.** Wstrzymanie rat nie rozwiązuje umowy. Daje deweloperowi podstawę do wezwania z art. 43 ust. 7, a po 30 dniach do odstąpienia i żądania kary.",
+    "**Zbierz dowody starań o kredyt.** Na Twój wniosek bank wyjaśnia na piśmie przyczyny odmowy (art. 70a Prawa bankowego). Złóż wniosek w innym banku. Te dokumenty przydadzą się w negocjacjach i przy żądaniu zmniejszenia kary.",
+    "**Zaproponuj porozumienie.** Możesz zaproponować deweloperowi np. przejęcie umowy przez nowego nabywcę albo rozwiązanie umowy za niższą kwotą. To kwestia negocjacji, nie uprawnienie z ustawy.",
+    "**Jeżeli sam odstępujesz,** zachowaj formę. Oświadczenie nabywcy o odstąpieniu jest skuteczne, jeżeli jest złożone w formie pisemnej z podpisami notarialnie poświadczonymi i zawiera zgodę na wykreślenie roszczeń z księgi wieczystej (art. 45 ust. 1)."
+   ]
+  ],
+  [
+   "p",
+   "**Gdy deweloper odstępuje i żąda kary:**"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź tryb.** Czy było pisemne wezwanie, kiedy je doręczono i czy minęło 30 dni od doręczenia (art. 43 ust. 7). Bez tego odstąpienie jest wadliwe, a kara związana z odstąpieniem nie powstaje.",
+    "**Sprawdź podstawę kary.** Jeżeli umowa przewiduje karę wprost „za opóźnienie w zapłacie” ceny, to kara za zobowiązanie pieniężne. Takie zastrzeżenie jest nieważne (art. 483 § 1 i art. 58 § 1 k.c.). Kara „za odstąpienie” co do zasady jest ważna.",
+    "**Sprawdź symetrię i wysokość.** Kara tylko po stronie nabywcy albo rażąco wygórowana to argument z art. 385³ pkt 16 i 17 k.c., jeżeli zapis nie był uzgodniony indywidualnie. Więcej o takich zapisach piszę w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić.",
+    "**Wnieś wprost o zmniejszenie kary.** Art. 484 § 2 k.c. mówi, że to dłużnik „może żądać zmniejszenia kary umownej”. W sprawie IV CSK 508/13 SN nie badał tej kwestii, bo nabywcy o to nie wnieśli. Żądanie musi więc paść w piśmie.",
+    "**Policz rozliczenie.** Sprawdź, co dokładnie deweloper potrąca z Twoich wpłat. Odsetek za opóźnienie w płatności rat po odstąpieniu nie może już doliczyć (wyrok SA w Gdańsku I ACa 774/18)."
+   ]
+  ],
+  [
+   "p",
+   "Pozostałe sytuacje, w których nabywca może odstąpić od umowy, opisuję w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy deweloperskiej, jeśli bank odmówi kredytu?"
+  ],
+  [
+   "p",
+   "Z ustawy nie. Art. 43 ust. 1 ustawy deweloperskiej nie wymienia odmowy kredytu. Możesz odstąpić bez kosztów tylko wtedy, gdy umowa zawiera klauzulę kredytową."
+  ],
+  [
+   "h3",
+   "Czy deweloper może żądać kary 10% ceny?"
+  ],
+  [
+   "p",
+   "Może, jeżeli umowa wiąże karę z odstąpieniem i deweloper dochował trybu z art. 43 ust. 7. Wysokość można kwestionować jako rażąco wygórowaną i żądać jej zmniejszenia (art. 484 § 2 k.c.)."
+  ],
+  [
+   "h3",
+   "Co, jeśli po prostu przestanę płacić raty?"
+  ],
+  [
+   "p",
+   "Umowa nadal obowiązuje. Deweloper może wezwać Cię na piśmie do zapłaty, a po 30 dniach od doręczenia wezwania odstąpić od umowy i rozliczyć karę."
+  ],
+  [
+   "h3",
+   "Czy przy umowie rezerwacyjnej jest inaczej?"
+  ],
+  [
+   "p",
+   "Tak. Jeżeli bank odmówił z powodu negatywnej oceny zdolności kredytowej, deweloper musi niezwłocznie zwrócić opłatę rezerwacyjną (art. 34 ust. 1 pkt 1 ustawy deweloperskiej)."
+  ],
+  [
+   "h3",
+   "Jak zapisać klauzulę kredytową?"
+  ],
+  [
+   "p",
+   "Jako warunek (art. 89 k.c.) albo umowne prawo odstąpienia w oznaczonym terminie (art. 395 k.c.). Wpisz termin, dowód odmowy banku, brak kary i pełny zwrot wpłat."
+  ]
+ ]
+},
+{
+ "slug": "podatek-od-nieruchomosci-mieszkanie-przed-aktem",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję podatkową, umowę deweloperską oraz akt notarialny, jeśli już go masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Na odwołanie masz 14 dni od doręczenia decyzji.",
+ "title": "Podatek od nieruchomości za mieszkanie przed aktem: kto płaci i jak się odwołać",
+ "metaTitle": "Podatek od nieruchomości za mieszkanie przed aktem",
+ "metaDesc": "Gmina wysłała decyzję podatkową, zanim podpisałeś akt? Pokazuję, od kiedy płacisz podatek od mieszkania i jak w 14 dni odwołać się do SKO.",
+ "excerpt": "Klucze są od listopada, akt w marcu, a w lutym decyzja podatkowa za cały rok. Wyjaśniam, kto jest podatnikiem przed aktem, od którego miesiąca płaci nabywca i co napisać w odwołaniu.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "podatek od nieruchomości",
+  "mieszkanie od dewelopera",
+  "akt notarialny",
+  "odwołanie od decyzji podatkowej",
+  "odrębna własność lokalu"
+ ],
+ "cover": "/assets/blog-podatek-od-nieruchomosci-mieszkanie-przed-aktem.jpg",
+ "coverAlt": "Okładka wpisu: „Podatek przed aktem – kto płaci?”, obok nowy blok mieszkalny",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Czy płacę podatek od nieruchomości od dnia odbioru mieszkania?",
+   "a": "Nie. Odbiór i klucze nie przenoszą własności. Płacisz od pierwszego dnia miesiąca po miesiącu, w którym podpisałeś akt notarialny, a notariusz złożył wniosek o wpis."
+  },
+  {
+   "q": "Kto płaci podatek za mieszkanie przed aktem notarialnym?",
+   "a": "Deweloper, jako właściciel budynku. Lokal, w którym nie ustanowiono odrębnej własności, jest częścią jego budynku. Deweloper płaci do końca miesiąca, w którym podpisano akt."
+  },
+  {
+   "q": "Podpisałem akt w marcu. Za ile miesięcy zapłacę w tym roku?",
+   "a": "Za 9: od kwietnia do grudnia. Podatek za rok nabycia ustala się proporcjonalnie do liczby miesięcy, w których istniał obowiązek podatkowy."
+  },
+  {
+   "q": "Ile mam czasu na odwołanie od decyzji podatkowej?",
+   "a": "14 dni od doręczenia decyzji. Odwołanie kierujesz do samorządowego kolegium odwoławczego, ale składasz je za pośrednictwem wójta, burmistrza albo prezydenta miasta, który wydał decyzję."
+  },
+  {
+   "q": "Czy po akcie muszę coś zgłosić w gminie?",
+   "a": "Tak. W 14 dni od powstania obowiązku podatkowego składasz informację o nieruchomościach (IN-1). Nie licz, że zrobi to za Ciebie notariusz."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Klucze do mieszkania od dewelopera odebrałeś w listopadzie. Akt notarialny jest wyznaczony na marzec. W lutym w skrzynce leży decyzja wójta: podatek od nieruchomości za mieszkanie za cały rok, na Twoje nazwisko."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: skoro mieszkam, to pewnie płacę. Nie. O podatku od nieruchomości nie decydują klucze ani protokół odbioru. Decyduje akt notarialny i wniosek o wpis do księgi wieczystej. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupuje od dewelopera mieszkanie o powierzchni użytkowej 58 m² w nowym bloku. Umowę deweloperską podpisuje w 2024 r. Odbiór lokalu i klucze ma w listopadzie 2025 r. Od tej pory mieszka w lokalu na podstawie umowy deweloperskiej. Akt ustanowienia odrębnej własności lokalu i sprzedaży wyznaczono na 18.03.2026."
+  ],
+  [
+   "p",
+   "Deweloper składa korektę deklaracji na podatek od nieruchomości. Mieszkania wydane nabywcom „zdejmuje” z opodatkowania. W lutym 2026 r. wójt doręcza nabywczyni decyzję ustalającą podatek od nieruchomości za cały 2026 r., czyli za 12 miesięcy."
+  ],
+  [
+   "p",
+   "Nabywczyni składa odwołanie w 14 dni. Pisze, że w dniu wydania decyzji nie była ani właścicielką, ani posiadaczką samoistną. Mieszkała w lokalu na podstawie umowy deweloperskiej."
+  ],
+  [
+   "p",
+   "18.03.2026 podpisuje akt. Notariusz tego samego dnia wysyła wniosek o wpis do księgi wieczystej. Sąd wpisuje odrębną własność lokalu w czerwcu 2026 r."
+  ],
+  [
+   "p",
+   "Typowy przebieg takiej sprawy: samorządowe kolegium odwoławcze uchyla decyzję, bo za styczeń, luty i marzec 2026 r. podatnikiem jest deweloper. Nabywczyni składa informację o nieruchomościach do 1.04.2026, czyli w 14 dni od aktu. Dostaje nową decyzję za kwiecień–grudzień, czyli za 9 miesięcy z 12."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Gmina potraktowała wydanie kluczy jak przeniesienie własności. To dwie różne rzeczy. Po odbiorze nabywca korzysta z mieszkania, ale właścicielem nadal jest deweloper. Lokal, w którym nie ustanowiono odrębnej własności, jest częścią budynku dewelopera."
+  ],
+  [
+   "p",
+   "Gdy analizuję taką decyzję, zaczynam od zestawienia trzech dat: odbioru, aktu notarialnego i wniosku o wpis do księgi wieczystej. Potem sprawdzam, za jakie miesiące gmina liczy podatek. Jeżeli decyzja obejmuje miesiące sprzed aktu, błąd widać już w tym zestawieniu."
+  ],
+  [
+   "p",
+   "Sam odbiór ma znaczenie dla wad i terminów, nie dla podatku. Piszę o nim w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kto jest podatnikiem.** Art. 3 ust. 1 ustawy o podatkach i opłatach lokalnych (dalej: u.p.o.l.):"
+  ],
+  [
+   "quote",
+   "„Podatnikami podatku od nieruchomości są osoby fizyczne, osoby prawne, jednostki organizacyjne, w tym spółki nieposiadające osobowości prawnej, będące: 1) właścicielami nieruchomości lub obiektów budowlanych, z zastrzeżeniem ust. 3; 2) posiadaczami samoistnymi nieruchomości lub obiektów budowlanych;”"
+  ],
+  [
+   "p",
+   "Posiadacz samoistny to ktoś, kto włada rzeczą jak właściciel. Jeżeli taki posiadacz jest, płaci on, a nie właściciel (art. 3 ust. 3 u.p.o.l.)."
+  ],
+  [
+   "p",
+   "**Kiedy powstaje odrębna własność lokalu.** Art. 7 ust. 2 ustawy o własności lokali:"
+  ],
+  [
+   "quote",
+   "„Umowa o ustanowieniu odrębnej własności lokalu powinna być dokonana w formie aktu notarialnego; do powstania tej własności niezbędny jest wpis do księgi wieczystej.”"
+  ],
+  [
+   "p",
+   "**Od kiedy działa wpis.** Art. 29 ustawy o księgach wieczystych i hipotece:"
+  ],
+  [
+   "quote",
+   "„Wpis w księdze wieczystej ma moc wsteczną od chwili złożenia wniosku o dokonanie wpisu (...)”"
+  ],
+  [
+   "p",
+   "Notariusz składa wniosek o wpis „niepóźniej niż w dniu jego sporządzenia” (art. 92 § 4 Prawa o notariacie), czyli w dniu aktu. Wpis zrobiony w czerwcu działa więc od dnia aktu."
+  ],
+  [
+   "p",
+   "**Od kiedy płacisz.** Art. 6 ust. 1 u.p.o.l.:"
+  ],
+  [
+   "quote",
+   "„Obowiązek podatkowy powstaje od pierwszego dnia miesiąca następującego po miesiącu, w którym powstały okoliczności uzasadniające powstanie tego obowiązku.”"
+  ],
+  [
+   "p",
+   "Obowiązek dewelopera „wygasa z upływem miesiąca, w którym ustały okoliczności uzasadniające ten obowiązek” (art. 6 ust. 4 u.p.o.l.). Za rok, w którym obowiązek powstał lub wygasł, podatek ustala się proporcjonalnie do liczby miesięcy (art. 6 ust. 5 u.p.o.l.)."
+  ],
+  [
+   "p",
+   "W kazusie akt i wniosek są z 18.03.2026. Deweloper płaci za lokal do 31.03.2026. Nabywczyni płaci od 1.04.2026."
+  ],
+  [
+   "p",
+   "**Informacja i raty.** Osoba fizyczna składa informację o nieruchomościach (formularz IN-1) w 14 dni od powstania obowiązku podatkowego (art. 6 ust. 6 u.p.o.l.). Potem gmina wydaje decyzję. Podatek płaci się w ratach do 15 marca, 15 maja, 15 września i 15 listopada (art. 6 ust. 7 u.p.o.l.). Jeżeli nie przekracza 100 zł, płacisz go jednorazowo w terminie pierwszej raty (art. 6 ust. 11a u.p.o.l.)."
+  ],
+  [
+   "p",
+   "Po wyodrębnieniu lokali właściciele płacą też podatek od gruntu i części wspólnych budynku, w zakresie odpowiadającym ich udziałowi w nieruchomości wspólnej (art. 3 ust. 5 u.p.o.l.)."
+  ],
+  [
+   "p",
+   "**Ile to jest.** Stawki ustala rada gminy, w granicach z obwieszczenia ministra finansów. Górna granica dla budynków mieszkalnych lub ich części to 1,25 zł za m² powierzchni użytkowej w 2026 r. i 1,29 zł w 2027 r. Za lokal 58 m² to najwyżej 72,50 zł za cały 2026 r. Za 9 miesięcy około 54 zł."
+  ],
+  [
+   "p",
+   "Kwota jest niewielka. Decyzja ma jednak znaczenie, bo wskazuje Cię jako podatnika za okres, w którym nim nie byłeś. Przy lokalu związanym z działalnością gospodarczą górna stawka to 35,53 zł za m², czyli do 2 060,74 zł rocznie za 58 m²."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Orzeczenia o identycznym stanie faktycznym (mieszkanie od dewelopera, decyzja wydana nabywcy przed aktem) nie znalazłem. Są za to wyroki, które odpowiadają na dwa pytania: czy bez aktu jest odrębna własność lokalu i od kiedy płaci nabywca."
+  ],
+  [
+   "p",
+   "**Bez aktu nie ma odrębnej własności lokalu.** Naczelny Sąd Administracyjny w [wyroku z 21.02.2018, II FSK 1924/17](https://orzeczenia.nsa.gov.pl/doc/2A3D47A217), oddalił skargę kasacyjną właściciela budynku z lokalami. Właściciel twierdził, że lokale wyodrębniono wcześniej, bo miał zaświadczenia starosty o ich samodzielności. Sąd uznał, że zaświadczenie to tylko dokument potrzebny do aktu. Do dnia pierwszego aktu budynek opodatkowano jako całość. NSA napisał: „Jak wyjaśniono powyżej, aby mówić o wyodrębnieniu lokalu musi być umowa lub jednostronne oświadczenie w formie aktu notarialnego (ewentualnie orzeczenie sądowe) o takim wyodrębnieniu.”"
+  ],
+  [
+   "p",
+   "**Deweloper płaci od lokali niewyodrębnionych jako części budynku.** W sprawie zakończonej [wyrokiem NSA z 22.11.2023, III FSK 564/23](https://orzeczenia.nsa.gov.pl/doc/B47C7DD460), gmina opodatkowała dewelopera za 2021 r. jako właściciela budynku, także od lokali, w których nie ustanowiono odrębnej własności. Organy przyjęły, że takie lokale „stanowią część budynku mieszkalnego, a zatem nie stanowią odrębnego przedmiotu opodatkowania”. Spór dotyczył stawek, a nie tego, kto jest podatnikiem. Wojewódzki Sąd Administracyjny w Lublinie (wyrok z 21.12.2022, I SA/Lu 405/22) oddalił skargę dewelopera, a NSA oddalił skargę kasacyjną z przyczyn formalnych. Sądy tego założenia nie podważyły, ale też nie rozstrzygały go wprost."
+  ],
+  [
+   "p",
+   "**Między umową a wpisem nabywca nie jest posiadaczem samoistnym.** Naczelny Sąd Administracyjny w [wyroku z 9.07.2013, II FSK 2917/11](https://orzeczenia.nsa.gov.pl/doc/0D3B285F68), oddalił skargi kasacyjne samorządowego kolegium odwoławczego i spółki. Spółka kupiła nieruchomość w użytkowaniu wieczystym z budynkami i od razu ją objęła. Pierwszy wniosek o wpis sąd wieczystoksięgowy oddalił, skuteczny wpis był po około 1,5 roku. SKO uznało spółkę za podatnika od miesiąca po umowie. Sądy się z tym nie zgodziły. NSA napisał: „W tym czasie skarżąca nie mogła w pełni realizować prawa i nie władała nieruchomością jak właściciel.” Dodał też: „Dla ustalenia daty nabycia prawa użytkowania wieczystego istotna jest data złożenia wniosku o wpisanie tego prawa do księgi wieczystej, którego następstwem było skuteczne dokonanie wpisu do księgi wieczystej, a nie data wniosku, który został oddalony.” Wyrok dotyczy użytkowania wieczystego, a nie lokalu, i jest starszy. Mechanizm jest jednak ten sam: prawo powstaje dopiero z wpisem do księgi wieczystej."
+  ],
+  [
+   "p",
+   "**Ryzyko: posiadanie samoistne.** Wojewódzki Sąd Administracyjny w Gliwicach w [wyroku z 14.04.2026, I SA/Gl 486/25](https://orzeczenia.nsa.gov.pl/doc/F82BF5459B), oddalił skargę podatnika. Wyrok jest prawomocny. Skarżący „kupił” budynek w 1991 r. bez aktu notarialnego. Przez 33 lata korzystał z niego z wyłączeniem innych, przebudował go, wynajmował i nazywał się właścicielem. Własność przeszła na niego aktem dopiero w 2024 r. Sąd uznał go za posiadacza samoistnego i podatnika: „art. 3 ust. 3 u.p.o.l. stanowi swoistą normę kolizyjną, rozstrzygającą, że w sytuacji gdy samoistny posiadacz nieruchomości nie jest jej właścicielem, to on, a nie właściciel, pozostaje zobowiązany do zapłaty podatku od nieruchomości.”"
+  ],
+  [
+   "p",
+   "To stan faktyczny skrajny. Nabywca, który mieszka na podstawie umowy deweloperskiej i czeka na akt, korzysta z lokalu za zgodą właściciela. W mojej ocenie to posiadanie zależne, a nie samoistne. Gmina musiałaby wykazać, że władasz lokalem jak właściciel. Wyroku, w którym sąd uznałby nabywcę od dewelopera przed aktem za podatnika, nie znalazłem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, za jaki okres jest decyzja.** Zestaw go z datą aktu. Podatek od Ciebie należy się od pierwszego dnia miesiąca po miesiącu aktu. Jeżeli aktu jeszcze nie ma, co do zasady nie jesteś podatnikiem.",
+    "**Złóż odwołanie w 14 dni od doręczenia decyzji.** Odwołanie wnosi się do samorządowego kolegium odwoławczego za pośrednictwem organu, który wydał decyzję, czyli wójta, burmistrza albo prezydenta miasta (art. 223 Ordynacji podatkowej).",
+    "**Napisz konkretne zarzuty.** Po pierwsze: naruszenie art. 3 ust. 1 u.p.o.l., bo w spornym okresie nie byłeś właścicielem ani posiadaczem samoistnym. Po drugie: naruszenie art. 6 ust. 1 u.p.o.l., bo obowiązek podatkowy powstaje dopiero od miesiąca po akcie. Po trzecie: art. 7 ust. 2 ustawy o własności lokali, bo odrębna własność powstaje z wpisem do księgi wieczystej.",
+    "**Dołącz dokumenty.** Umowę deweloperską i protokół odbioru (pokazują, że korzystasz z lokalu na podstawie umowy). Jeżeli akt już jest: akt notarialny z datą i wydruk z księgi wieczystej z datą wniosku o wpis.",
+    "**Po akcie złóż informację IN-1 w 14 dni.** Notariusz wysyła wniosek o wpis do sądu. Z art. 92 § 4 Prawa o notariacie nie wynika obowiązek zawiadomienia gminy. Informację składasz sam.",
+    "**Zapytaj dewelopera, za jaki okres zgłosił lokal w deklaracji.** Jeżeli „zdjął” go od dnia odbioru, gmina ma lukę za miesiące przed aktem i szuka podatnika u Ciebie.",
+    "**Jeżeli termin na odwołanie minął.** Ordynacja przewiduje stwierdzenie nieważności decyzji ostatecznej, która „została skierowana do osoby niebędącej stroną w sprawie” (art. 247 § 1 pkt 5 Ordynacji podatkowej). To tryb nadzwyczajny i trudniejszy niż odwołanie. Nie traktuj go jako zastępstwa za 14 dni na odwołanie."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli spór dotyczy nie osoby podatnika, tylko powierzchni lub danych w ewidencji, piszę o tym w tekście Zawyżony podatek od nieruchomości przez błąd w ewidencji? Zobacz, z kim tak naprawdę musisz walczyć."
+  ],
+  [
+   "h2",
+   "6. Wyjątki i ryzyka"
+  ],
+  [
+   "ol",
+   [
+    "**Akt jest, kluczy jeszcze nie ma.** Działa to w obie strony. Kto podpisał akt, płaci od następnego miesiąca, nawet jeśli odbiór jeszcze się nie odbył.",
+    "**Sąd oddalił wniosek o wpis.** Wtedy liczy się późniejszy wniosek, który doprowadził do wpisu (II FSK 2917/11). Do tego czasu podatnikiem co do zasady pozostaje deweloper.",
+    "**Kupiłeś udział w nieruchomości, a nie lokal.** Jeżeli lokalu nie wyodrębniono, a w akcie nabyłeś udział, jesteś współwłaścicielem całej nieruchomości. Współwłaściciele odpowiadają za podatek solidarnie (art. 3 ust. 4 u.p.o.l.).",
+    "**Wieloletnie władanie bez aktu.** Jeżeli akt latami się nie odbywa, a Ty wynajmujesz lokal na własny rachunek i przebudowujesz go jak swój, gmina może próbować argumentu o posiadaniu samoistnym (I SA/Gl 486/25).",
+    "**2027 r.** Zmiany ustawy o podatkach i opłatach lokalnych wchodzące od 1.01.2027 nie dotyczą art. 3 ani art. 6. Zmienia się górna granica stawki: 1,29 zł za m² dla lokali mieszkalnych."
+   ]
+  ],
+  [
+   "p",
+   "Na co uważać przy samym podpisywaniu, opisuję w tekście Akt notarialny kupna sprzedaży nieruchomości: co zawiera, jak wygląda podpisanie i co sprawdzić przed wizytą u notariusza."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy płacę podatek od nieruchomości od dnia odbioru mieszkania?"
+  ],
+  [
+   "p",
+   "Nie. Odbiór i klucze nie przenoszą własności. Płacisz od pierwszego dnia miesiąca po miesiącu, w którym podpisałeś akt notarialny, a notariusz złożył wniosek o wpis."
+  ],
+  [
+   "h3",
+   "Kto płaci podatek za mieszkanie przed aktem notarialnym?"
+  ],
+  [
+   "p",
+   "Deweloper, jako właściciel budynku. Lokal, w którym nie ustanowiono odrębnej własności, jest częścią jego budynku. Deweloper płaci do końca miesiąca, w którym podpisano akt."
+  ],
+  [
+   "h3",
+   "Podpisałem akt w marcu. Za ile miesięcy zapłacę w tym roku?"
+  ],
+  [
+   "p",
+   "Za 9: od kwietnia do grudnia. Podatek za rok nabycia ustala się proporcjonalnie do liczby miesięcy, w których istniał obowiązek podatkowy."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na odwołanie od decyzji podatkowej?"
+  ],
+  [
+   "p",
+   "14 dni od doręczenia decyzji. Odwołanie kierujesz do samorządowego kolegium odwoławczego, ale składasz je za pośrednictwem wójta, burmistrza albo prezydenta miasta, który wydał decyzję."
+  ],
+  [
+   "h3",
+   "Czy po akcie muszę coś zgłosić w gminie?"
+  ],
+  [
+   "p",
+   "Tak. W 14 dni od powstania obowiązku podatkowego składasz informację o nieruchomościach (IN-1). Nie licz, że zrobi to za Ciebie notariusz."
+  ]
+ ]
+},
+{
+ "slug": "pekniecia-scian-mieszkanie-od-dewelopera-rekojmia-osiadanie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół odbioru, zdjęcia rys z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rękojmia za wady mieszkania od dewelopera: pęknięcia ścian 2 lata po odbiorze",
+ "metaTitle": "Pęknięcia ścian po 2 latach: rękojmia dewelopera",
+ "metaDesc": "Rysy na ścianach dwa lata po odbiorze, a deweloper mówi o osiadaniu? Pokazuję, kto musi udowodnić przyczynę, co robi biegły i czego żądać.",
+ "excerpt": "Dwa lata po odbiorze na ścianach pojawiają się rysy szerokości 2 mm. Deweloper twierdzi, że to naturalne osiadanie. Pokazuję, jak sądy oddzielają osiadanie od wady wykonawczej.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "wady mieszkania",
+  "pęknięcia ścian",
+  "osiadanie budynku",
+  "biegły",
+  "odszkodowanie od dewelopera"
+ ],
+ "cover": "/assets/blog-pekniecia-scian-mieszkanie-od-dewelopera-rekojmia-osiadanie.jpg",
+ "coverAlt": "Okładka wpisu: „Rysy na ścianach – to osiadanie?”, obok pęknięta ściana w nowym mieszkaniu",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może zwolnić się z rękojmi zapisem w umowie?",
+   "a": "Wobec konsumenta ograniczenie lub wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 k.c.)."
+  },
+  {
+   "q": "Czy muszę zgłosić rysę w ciągu miesiąca, bo inaczej stracę rękojmię?",
+   "a": "Nie. Obowiązek niezwłocznego zawiadomienia pod rygorem utraty rękojmi (art. 563 § 1 k.c.) dotyczy sprzedaży między przedsiębiorcami. Konsumenta wiąże termin pięciu lat od wydania lokalu."
+  },
+  {
+   "q": "Czy przez rysy mogę odstąpić od umowy?",
+   "a": "Tylko jeżeli wada jest istotna (art. 560 § 4 k.c.). Przy rysach ścian działowych realne są żądanie naprawy, obniżenie ceny albo odszkodowanie."
+  },
+  {
+   "q": "Ile ma rysa, żeby była wadą?",
+   "a": "Przepisy nie podają takiej liczby. O tym, czy rysa wynika z wady, czy z normalnej pracy budynku, decyduje biegły na podstawie przyczyny, powtarzalności i rozwarcia rysy."
+  },
+  {
+   "q": "Deweloper raz zaszpachlował rysy. Czy to coś zmienia?",
+   "a": "Tak. Jeżeli rzecz była już naprawiana, deweloper nie może zablokować obniżenia ceny kolejną naprawą (art. 560 § 1 k.c.). Powrót rys po szpachlowaniu jest też argumentem dla biegłego."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkasz w nowym mieszkaniu od dwóch lat. Na styku ścian z sufitem pojawiają się rysy, najszersza ma około 2 mm. Piszesz do dewelopera, a on odpowiada jednym zdaniem: to naturalne osiadanie nowego budynku."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czasem ma rację. Czasem rysa jest objawem błędu przy budowie. Po dwóch latach od wydania lokalu to Ty musisz pokazać, która wersja jest prawdziwa. Pokażę na przykładzie, jak wygląda taka sprawa i od czego zależy wynik."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera mieszkanie na czwartym piętrze nowego bloku. Klucze dostają w marcu, akt przenoszący własność podpisują kilka tygodni później."
+  ],
+  [
+   "p",
+   "Po około dwóch latach na styku ścian działowych z sufitem w salonie i sypialni pojawiają się rysy. Najszersza ma około 2 mm. W kilku miejscach tynk odspaja się od stropu. Sąsiedzi z tej samej klatki zgłaszają podobne rysy."
+  ],
+  [
+   "p",
+   "Nabywcy zgłaszają wadę na piśmie i żądają jej usunięcia. Deweloper odpisuje, że to „naturalne osiadanie”, proponuje „obserwację przez rok”, a potem szpachluje dwie rysy. Po kilku miesiącach rysy wracają w tych samych miejscach i są szersze."
+  ],
+  [
+   "p",
+   "Nabywcy zlecają prywatną opinię rzeczoznawcy i wnoszą pozew. Żądają kwoty odpowiadającej kosztowi naprawy, łącznie 62 000 zł, w tym koszt przeprowadzki i najmu mieszkania na czas remontu. Biegły sądowy ustala, że rysy nie wynikają tylko z osiadania. Przyczyną jest brak zbrojenia ścian murowanych w spoinach i zbyt wąska szczelina między ścianą a stropem, wypełniona sztywnym gipsem zamiast masy elastycznej. Szpachlowanie nie pomoże. Potrzebne są zbrojenie rys, poszerzenie i wypełnienie dylatacji, nowe tynki i malowanie."
+  ],
+  [
+   "p",
+   "Deweloper broni się jeszcze inaczej: rysy w drugim pokoju powiększyła ścianka działowa postawiona przez nabywców. Nie przedstawia na to dowodu. Biegły wyłącza z wyceny tylko tę jedną ściankę."
+  ],
+  [
+   "p",
+   "Sąd uznaje odpowiedzialność dewelopera co do zasady. Zasądza kwotę odpowiadającą kosztowi prac koniecznych, ale nie całe żądanie. Oddala koszty przeprowadzki i najmu, których nabywcy nie ponieśli, oraz koszt naprawy ścianki postawionej przez nabywców. To wygrana częściowa."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Kto musi udowodnić przyczynę rys.** Przez pierwszy rok od wydania lokalu konsumenta chroni domniemanie, że wada istniała już przy wydaniu. Po dwóch latach tego domniemania już nie ma. Nabywca musi wykazać, że przyczyna tkwiła w budynku od początku (art. 6 k.c.). W praktyce rozstrzyga opinia biegłego.",
+    "**Czy rysa to wada, czy normalna praca budynku.** Sądy przyznają, że osiadanie jest zjawiskiem normalnym. Wada to rysa, której przyczyna leży w projekcie lub wykonaniu.",
+    "**Czego żądać.** W rękojmi nie ma roszczenia „o koszt naprawy”. Jest żądanie usunięcia wady, obniżenie ceny i odstąpienie od umowy. Koszt naprawy jest miarą odszkodowania na zasadach ogólnych."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam datę wydania lokalu, a nie datę aktu. Od niej liczy się rok domniemania i pięć lat rękojmi. Potem czytam całą korespondencję z deweloperem: kiedy wada została zgłoszona, czego nabywca zażądał i czy deweloper próbował naprawy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Do odpowiedzialności dewelopera za wady stosuje się przepisy Kodeksu cywilnego o rękojmi przy sprzedaży. Od 9.09.2025 mówi o tym wprost art. 41a ustawy deweloperskiej. Wcześniej sądy stosowały Kodeks cywilny bezpośrednio."
+  ],
+  [
+   "p",
+   "Wada polega na niezgodności rzeczy sprzedanej z umową (art. 556¹ § 1 k.c.). Kluczowy dla rys po dwóch latach jest art. 556² k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupującym jest konsument, a wada została stwierdzona przed upływem roku od dnia wydania rzeczy sprzedanej, domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego.”"
+  ],
+  [
+   "p",
+   "Termin rękojmi dla nieruchomości wynika z art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Kupujący może żądać usunięcia wady (art. 561 § 1 k.c.). Koszty naprawy ponosi sprzedawca (art. 561³ k.c.). Jeżeli konsument zażądał usunięcia wady, a sprzedawca nie ustosunkował się do żądania w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.)."
+  ],
+  [
+   "p",
+   "Kupujący może też złożyć oświadczenie o obniżeniu ceny. Sposób liczenia określa art. 560 § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady.”"
+  ],
+  [
+   "p",
+   "Deweloper może zablokować obniżenie ceny tylko wtedy, gdy niezwłocznie i bez nadmiernych niedogodności dla kupującego usunie wadę. Ograniczenie to nie działa, jeżeli rzecz była już naprawiana (art. 560 § 1 k.c.). Od umowy nie można odstąpić, jeżeli wada jest nieistotna (art. 560 § 4 k.c.)."
+  ],
+  [
+   "p",
+   "Obok rękojmi działa art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Ciężar dowodu przy odszkodowaniu.** Sąd Apelacyjny w Krakowie, [wyrok z 17.02.2025, I ACa 245/23](https://www.saos.org.pl/judgments/536876), dotyczył domu w zabudowie bliźniaczej sprzedanego przez spółkę budowlaną. Kilka lat po wydaniu pojawiły się pęknięcia ścian nośnych prawie we wszystkich pomieszczeniach. Spółka nazywała je „zarysowaniami o minimalnym rozwarciu”, a prywatna opinia mówiła o nierównomiernym osiadaniu. Opinia instytutu naukowego wykazała błędy projektowe i wykonawcze. Sąd zasądził odszkodowanie z art. 471 k.c., ale w mniejszej kwocie niż sąd pierwszej instancji. Dwa zdania z uzasadnienia: „Sprzedawca odpowiada z mocy art. 471 k.c. nie tyle za wady co za szkodę spowodowaną wadą wynikłą z nienależytego wykonania umowy polegającego na wydaniu kupującemu rzeczy wadliwej.” oraz „Jeżeli więc pozwana twierdziła, że część spękań nie jest wynikiem wadliwego sposobu wykonania zobowiązania to powinna to udowodnić.”"
+  ],
+  [
+   "p",
+   "Miarą szkody był koszt prac koniecznych do usunięcia zagrożenia. Sąd nie przyznał kosztów przeprowadzki ani prac „kosmetycznych”, których nie wykonano."
+  ],
+  [
+   "p",
+   "**Koszt naprawy to nie to samo co obniżenie ceny.** Sąd Okręgowy w Lublinie, [wyrok z 4.01.2022, II Ca 1363/19](https://www.saos.org.pl/judgments/479395), rozpoznawał apelację w sprawie domu szeregowego kupionego od dewelopera. Nabywcy zgłaszali m.in. pęknięcia ścian nośnych, a deweloper twierdził, że rysy to skutek osiadania. Sąd rejonowy zasądził jako obniżenie ceny pełny koszt usunięcia wad. Sąd okręgowy ten wyrok uchylił i przekazał sprawę do ponownego rozpoznania: „Okoliczności związane z kosztami napraw lub usunięcia wad przedmiotu sprzedaży nie mogły stanowić samodzielnego wyznacznika zakresu obniżenia ceny sprzedaży.” Obniżenie ceny wymaga ustalenia wartości lokalu z wadą i bez wady."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: drobne rysy to konserwacja.** Sąd Okręgowy w Warszawie, [wyrok z 5.12.2023, I C 1916/21](https://www.saos.org.pl/judgments/496527), rozpoznawał pozew wspólnoty o koszty napraw części wspólnych według prywatnego kosztorysu. Wspólnota żądała ponad 700 000 zł, sąd zasądził około 1,5% tej kwoty. Biegły uznał, że rysy przy dylatacjach i drobne rysy na korytarzach będą się pojawiać przy normalnej pracy budynku. Sąd: „Nie sposób uznać, aby w sytuacji kiedy budynek będzie z biegiem czasu osiadać, a ściany pracować w wyniku tego procesu, aby ewentualnie każda nowo powstała rysa (…) obciążała pozwanego.”"
+  ],
+  [
+   "p",
+   "**Czekanie na „ustabilizowanie” kosztuje.** Sąd Okręgowy w Warszawie, [wyrok z 10.04.2024, I C 122/24](https://www.saos.org.pl/judgments/495587), dotyczył mieszkania od dewelopera z rysami na styku ścian i sufitów. Nabywcy długo uważali je za „pracę” nowego budynku. Ekspertyzy wykazały m.in. brak zbrojenia ścian murowanych i za wąską dylatację wypełnioną gipsem. Sąd przyznał, że „pojawianie się pęknięć, rys tynku może być przejawem „osiadania” budynku, które jest normalnym zjawiskiem”. Powództwo oddalił, bo nabywcy zgłosili wadę po upływie terminu rękojmi (wtedy trzech lat, dziś pięciu)."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika prosty podział:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Sąd uznaje rysy za wadę",
+     "Sąd nie uznaje"
+    ],
+    [
+     "biegły wskazuje przyczynę w projekcie lub wykonaniu",
+     "rysy drobne, przy dylatacjach, do uzupełnienia przy malowaniu"
+    ],
+    [
+     "rysy wracają po naprawie, rozwarcie rośnie",
+     "rysy wywołane przez prace nabywcy"
+    ],
+    [
+     "deweloper nie udowodnił innej przyczyny",
+     "nabywca oparł się tylko na prywatnym kosztorysie"
+    ],
+    [
+     "osiadanie jest tylko częścią przyczyny",
+     "termin rękojmi minął"
+    ]
+   ]
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoś wadę na piśmie od razu.** Nie czekaj, aż rysy „się ustabilizują”. W zgłoszeniu wskaż pomieszczenia, długość i szerokość rys oraz datę ich zauważenia.",
+    "**Dokumentuj.** Zdjęcia z miarką przy rysie, z datą, powtarzane co kilka tygodni. Zapisz, czy rysa wraca po szpachlowaniu i czy się poszerza.",
+    "**Zażądaj usunięcia wady.** To żądanie z art. 561 § 1 k.c. Jeżeli deweloper nie odpowie w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Oceń próbę naprawy.** Jeżeli rysy wróciły po szpachlowaniu, rzecz była już naprawiana. Wtedy deweloper nie zablokuje obniżenia ceny kolejną naprawą (art. 560 § 1 k.c.).",
+    "**Zleć opinię rzeczoznawcy.** Opinia prywatna nie zastąpi biegłego sądowego, ale pokaże, czy jest przyczyna konstrukcyjna. Jeżeli remont lub upływ czasu może zatrzeć ślady, rozważ wniosek o zabezpieczenie dowodu (art. 310 k.p.c.).",
+    "**Wybierz roszczenie.** Obniżenie ceny wymaga wyceny wartości lokalu z wadą i bez wady. Odszkodowanie z art. 471 k.c. mierzy się kosztem prac koniecznych. W pozwie można postawić żądanie główne i ewentualne.",
+    "**Policz koszty.** Opłata od pozwu powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy 62 000 zł to 3 100 zł."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew w sprawie rys, w żądaniu zostawiam tylko koszty, które biegły może powiązać z wadą. Przeprowadzka i najem zastępczy wchodzą wtedy, gdy są rzeczywiście poniesione albo konieczne. W przeciwnym razie zwiększają opłatę i koszty procesu, a sąd je oddala."
+  ],
+  [
+   "p",
+   "Szerzej o samych uprawnieniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Jak liczyć szkodę, opisuję w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "6. Terminy i pułapki"
+  ],
+  [
+   "ul",
+   [
+    "**5 lat od wydania.** Wada musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.).",
+    "**Rok od stwierdzenia.** Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady. U konsumenta nie może to nastąpić przed upływem pięciu lat od wydania (art. 568 § 2 k.c.).",
+    "**Termin na obniżenie ceny.** Jeżeli najpierw żądałeś naprawy, termin na oświadczenie o obniżeniu ceny biegnie od bezskutecznego upływu terminu na naprawę (art. 568 § 3 k.c.).",
+    "**Pozew zawiesza termin.** Dochodzenie przed sądem jednego uprawnienia z rękojmi zawiesza termin na pozostałe do prawomocnego zakończenia sprawy (art. 568 § 4 k.c.).",
+    "**Art. 471 k.c. po rękojmi.** Odszkodowania na zasadach ogólnych można dochodzić także po utracie uprawnień z rękojmi. Roszczenie przedawnia się co do zasady po sześciu latach, z końcem roku kalendarzowego (art. 118 k.c.).",
+    "**Tryb 14 i 30 dni z ustawy deweloperskiej tu nie działa.** Dotyczy wad z protokołu odbioru i zgłoszonych przed aktem przenoszącym własność (art. 41 ust. 3–8 i 19 ustawy deweloperskiej). Rysy po dwóch latach idą przez Kodeks cywilny."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli deweloper nie reaguje na zgłoszenia, przeczytaj też tekst Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może zwolnić się z rękojmi zapisem w umowie?"
+  ],
+  [
+   "p",
+   "Wobec konsumenta ograniczenie lub wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy muszę zgłosić rysę w ciągu miesiąca, bo inaczej stracę rękojmię?"
+  ],
+  [
+   "p",
+   "Nie. Obowiązek niezwłocznego zawiadomienia pod rygorem utraty rękojmi (art. 563 § 1 k.c.) dotyczy sprzedaży między przedsiębiorcami. Konsumenta wiąże termin pięciu lat od wydania lokalu."
+  ],
+  [
+   "h3",
+   "Czy przez rysy mogę odstąpić od umowy?"
+  ],
+  [
+   "p",
+   "Tylko jeżeli wada jest istotna (art. 560 § 4 k.c.). Przy rysach ścian działowych realne są żądanie naprawy, obniżenie ceny albo odszkodowanie."
+  ],
+  [
+   "h3",
+   "Ile ma rysa, żeby była wadą?"
+  ],
+  [
+   "p",
+   "Przepisy nie podają takiej liczby. O tym, czy rysa wynika z wady, czy z normalnej pracy budynku, decyduje biegły na podstawie przyczyny, powtarzalności i rozwarcia rysy."
+  ],
+  [
+   "h3",
+   "Deweloper raz zaszpachlował rysy. Czy to coś zmienia?"
+  ],
+  [
+   "p",
+   "Tak. Jeżeli rzecz była już naprawiana, deweloper nie może zablokować obniżenia ceny kolejną naprawą (art. 560 § 1 k.c.). Powrót rys po szpachlowaniu jest też argumentem dla biegłego."
+  ]
+ ]
+},
+{
+ "slug": "wykonawstwo-zastepcze-deweloper-usterki-na-jego-koszt",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, protokół odbioru oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper nie usuwa usterek z protokołu odbioru. Wykonawstwo zastępcze na jego koszt",
+ "metaTitle": "Wykonawstwo zastępcze: usterki na koszt dewelopera",
+ "metaDesc": "Deweloper nie usunął usterek z protokołu w 30 dni? Pokazuję, kiedy możesz zlecić naprawę innej firmie na jego koszt i jakie pismo wysłać najpierw.",
+ "excerpt": "Minęło 30 dni od odbioru, a usterki dalej są. Zanim zlecisz naprawę innej firmie, musisz wyznaczyć deweloperowi nowy termin. Pokazuję kroki i dokumenty.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "usterki",
+  "protokół odbioru",
+  "wykonawstwo zastępcze",
+  "ustawa deweloperska",
+  "rękojmia",
+  "koszt naprawy"
+ ],
+ "cover": "/assets/blog-wykonawstwo-zastepcze-deweloper-usterki-na-jego-koszt.jpg",
+ "coverAlt": "Okładka wpisu: „Usterki z protokołu – na koszt dewelopera?”, obok wnętrze nowego domu w stanie deweloperskim ze schodami na słupie",
+ "related": [
+  "usuniecie-wad-protokol",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy po 30 dniach mogę od razu zlecić naprawę innej firmie?",
+   "a": "Nie. Najpierw wyznaczasz deweloperowi nowy termin na piśmie. Na koszt dewelopera naprawiasz dopiero po jego bezskutecznym upływie (art. 41 ust. 8 ustawy deweloperskiej)."
+  },
+  {
+   "q": "Czy potrzebuję zgody sądu na wykonawstwo zastępcze?",
+   "a": "Przy umowie z obecnej ustawy deweloperskiej i wadach z protokołu – nie. Przy starszych umowach i wadach po akcie co do zasady tak, chyba że zachodzi wypadek nagły (art. 480 k.c.)."
+  },
+  {
+   "q": "Jak długi ma być termin, który wyznaczam deweloperowi?",
+   "a": "Ustawa nie podaje liczby dni. Termin ma być realny do zakresu prac, inny dla klamek, inny dla przebudowy schodów."
+  },
+  {
+   "q": "Czy deweloper odda mi całą kwotę z faktury?",
+   "a": "Jeżeli zapłaci dobrowolnie – tak. Jeżeli sprawa trafi do sądu, sąd zasądzi koszt niezbędnej naprawy. W sprawie z Gdyni zamiast wymiany szyb przyznał koszt polerowania."
+  },
+  {
+   "q": "Co, jeżeli deweloper w ogóle nie odpowiedział na protokół?",
+   "a": "Po 14 dniach od podpisania protokołu uważa się, że uznał wady (art. 41 ust. 5 ustawy deweloperskiej). Liczysz wtedy 30 dni na naprawę i przechodzisz do pisma z nowym terminem."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przy odbiorze domu wpisałeś do protokołu 12 usterek. Deweloper ich nie zakwestionował. Minęło 30 dni, a naprawione są dwie drobne. Schody, balustrada i porysowane szyby wyglądają tak samo jak w dniu odbioru."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Najprostszy pomysł to zamówić inną firmę i wysłać deweloperowi fakturę. Ustawa deweloperska na to pozwala, ale nie od razu po 30 dniach. Po drodze jest jedno pismo, które trzeba wysłać. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera dom w zabudowie szeregowej, w standardzie deweloperskim. Umowa deweloperska jest z 2023 r., więc podlega obecnej ustawie deweloperskiej. Projekt przewiduje schody wspornikowe (czyli bez podpór od dołu)."
+  ],
+  [
+   "p",
+   "Przy odbiorze nabywcy wpisują do protokołu 12 usterek. Najpoważniejsza: schody wewnętrzne mają dodatkowy słup podporowy, którego w projekcie nie ma. Poza tym przesunięta balustrada balkonu, rysy na trzech szybach, brak klamek w drzwiach balkonowych, zabrudzona elewacja przy wejściu."
+  ],
+  [
+   "p",
+   "Deweloper przez 14 dni nie odpowiada. Po 30 dniach usunięte są dwie drobne usterki. Nabywcy chcą od razu zlecić resztę innej firmie. Zamiast tego wysyłają deweloperowi pismo z listą usterek i nowym, 21-dniowym terminem. Ekipa dewelopera przychodzi raz. Schodów nie rusza, bo „tak jest bezpieczniej”."
+  ],
+  [
+   "p",
+   "Nabywcy nie znajdują szybko wykonawcy do przebudowy schodów. Zamawiają kosztorys, wzywają dewelopera do zapłaty, a po odmowie wnoszą pozew o 48 000 zł. Biegły potwierdza, że schody wykonano niezgodnie z projektem, i wycenia ich wymianę na 41 000 zł. Za schody nabywcy żądali 27 000 zł i tyle sąd zasądza, bo nie może wyjść ponad żądanie. Zamiast wymiany szyb sąd przyznaje koszt ich polerowania. Mycie elewacji oddala, bo strony uzgodniły je tylko mailowo, poza umową. Łącznie nabywcy dostają ok. 31 000 zł, czyli ok. 65% żądania."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwa błędy do uniknięcia."
+  ],
+  [
+   "p",
+   "Pierwszy: zlecenie naprawy zaraz po 30 dniach. Ustawa pozwala usunąć wady na koszt dewelopera dopiero po bezskutecznym upływie terminu, który wyznacza mu nabywca. Bez tego pisma faktura za naprawę daje deweloperowi łatwy argument, że nie miał szansy jej wykonać."
+  ],
+  [
+   "p",
+   "Drugi: przekonanie, że „na koszt dewelopera” oznacza zwrot każdej faktury. Jeżeli deweloper nie zapłaci, o kwocie zdecyduje sąd. A sąd liczy koszt niezbędnej naprawy, nie lepszego standardu."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam trzy daty: zawarcia umowy deweloperskiej, podpisania protokołu odbioru i odpowiedzi dewelopera, jeżeli jakaś była. Pierwsza mówi, która ustawa się stosuje. Dwie pozostałe mówią, jakie terminy już minęły."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Tryb usuwania wad z protokołu odbioru opisuje art. 41 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Najpierw deweloper ma 14 dni na odpowiedź (ust. 4). Milczenie ma skutek:"
+  ],
+  [
+   "quote",
+   "„Jeżeli deweloper nie poinformuje nabywcy o uznaniu wad albo o odmowie uznania wad oraz jej przyczynach w terminie, o którym mowa w ust. 4, uważa się, że uznał wady.” (art. 41 ust. 5)"
+  ],
+  [
+   "p",
+   "Potem ma 30 dni na naprawę:"
+  ],
+  [
+   "quote",
+   "„Deweloper jest obowiązany w terminie 30 dni od dnia podpisania protokołu, o którym mowa w ust. 3, usunąć uznane wady lokalu mieszkalnego albo domu jednorodzinnego.” (art. 41 ust. 6)"
+  ],
+  [
+   "p",
+   "Jeżeli mimo należytej staranności nie zdąży, może wskazać inny termin z uzasadnieniem opóźnienia. Ten termin nie może powodować nadmiernych niedogodności dla nabywcy (ust. 7). Podstawą wykonawstwa zastępczego jest dopiero ust. 8:"
+  ],
+  [
+   "quote",
+   "„Jeżeli deweloper nie usunie wad w terminie wskazanym na podstawie ust. 7 albo nie wskaże takiego terminu, nabywca wyznacza deweloperowi nowy termin na usunięcie wad. Po bezskutecznym upływie tego terminu nabywca może usunąć wady na koszt dewelopera.” (art. 41 ust. 8)"
+  ],
+  [
+   "p",
+   "Kolejność jest więc taka: 30 dni, ewentualnie termin dewelopera, termin nabywcy, dopiero potem naprawa na koszt dewelopera. Upoważnienie sądu nie jest potrzebne. Ustawa nie mówi, jak długi ma być termin nabywcy. Powinien być realny do zakresu prac."
+  ],
+  [
+   "p",
+   "Ten sam tryb stosuje się do wad, które wyjdą po odbiorze, a przed aktem przenoszącym własność. Terminy 14 i 30 dni liczy się wtedy od dnia zgłoszenia wady (ust. 19). Jeżeli deweloper uznał w protokole wadę istotną i nie usunął jej w terminie, nabywca może odstąpić od umowy (ust. 11 i art. 43 ust. 1 pkt 10). Postanowienia umowy mniej korzystne dla nabywcy niż ustawa są nieważne (art. 42)."
+  ],
+  [
+   "p",
+   "**Stara ustawa.** Do przedsięwzięć, w których sprzedaż ruszyła przed 1.07.2022, przez 2 lata stosowano ustawę z 2011 r. (art. 76 ust. 1–2). Ona znała terminy 14 i 30 dni, ale nie miała fikcji uznania wad ani naprawy na koszt dewelopera bez sądu. Odsyłała do rękojmi z Kodeksu cywilnego (art. 27 ust. 6). Wtedy działa art. 480 k.c.:"
+  ],
+  [
+   "quote",
+   "„W razie zwłoki dłużnika w wykonaniu zobowiązania czynienia, wierzyciel może, zachowując roszczenie o naprawienie szkody, żądać upoważnienia przez sąd do wykonania czynności na koszt dłużnika.” (art. 480 § 1 k.c.)"
+  ],
+  [
+   "p",
+   "Bez upoważnienia sądu można działać tylko „w wypadkach nagłych” (art. 480 § 3 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W bazie SAOS nie znalazłem jeszcze opublikowanego wyroku, który stosowałby art. 41 ust. 8 ustawy deweloperskiej z 2021 r. Spory z nowych umów dopiero trafiają do sądów. Poniższe wyroki dotyczą drogi kodeksowej. Pokazują, jak sądy liczą koszt naprawy i kiedy odmawiają."
+  ],
+  [
+   "p",
+   "**Koszt naprawy jako odszkodowanie.** Sąd Rejonowy w Gdyni w [wyroku z 23.10.2023, I C 334/21](https://www.saos.org.pl/judgments/525220), zasądził od dewelopera ok. 27 tys. zł z ok. 42 tys. zł żądania (art. 471 k.c.). Nabywcy domu wpisali wady do protokołu odbioru, wezwali dewelopera do ich usunięcia, a schody nadal miały słup zamiast konstrukcji z projektu. Sąd uznał: „W związku z powyższym należało uznać, że schody zostały wykonane w zupełnie innej konstrukcji aniżeli przewidziana w projekcie, a więc zostały wykonane w sposób sprzeczny z umową.” Biegły wycenił wymianę schodów wyżej, niż żądali nabywcy, ale sąd zasądził kwotę z pozwu. Zamiast wymiany szyb przyznał koszt polerowania. Koszt naprawy zasądził, choć nabywcy jej jeszcze nie wykonali. Umowa była z 2018 r., czyli z dawnego stanu prawnego. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Zwrot kosztów naprawy w nagłej sytuacji.** Sąd Rejonowy w Sopocie w [wyroku z 28.12.2023, I C 336/23](https://www.saos.org.pl/judgments/519284), zasądził od dewelopera 550 zł za wykonanie zastępcze (art. 480 § 3 k.c.). Nabywczyni domu zgłosiła ciąg wsteczny w wentylacji i zawilgocenie ściany. Deweloper odmówił bez oględzin. Sąd napisał: „Pozwany całkowicie zignorował zgłoszenie powódki, nie dokonując nawet oględzin jej lokalu w celu weryfikacji zgłoszenia.” Zwrot uzasadniły faktura i nagłość: ryzyko dalszej szkody i zima. Żądanie 2000 zł odszkodowania sąd oddalił jako nieudowodnione. Sprawa dotyczyła rękojmi po przeniesieniu własności. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Nagłość musi udowodnić nabywca.** Sąd Najwyższy w [wyroku z 10.06.2021, II CSKP 36/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=L1zjRZcBZvGrB8P_W31o), uchylił wyrok sądu apelacyjnego, który oddalił żądanie zwrotu kosztów naprawy łodzi z gwarancji. Sąd apelacyjny uznał, że zamawiający powinien był iść do sądu po upoważnienie. SN wyjaśnił, że wykonanie bez upoważnienia „odbywa się na ryzyko wierzyciela, który musi udowodnić nagły charakter sytuacji uzasadniającej podjęcie przez niego działania bez uprzedniego upoważnienia sądowego”. To spór między firmami, nie z deweloperem. Pokazuje jednak, czym grozi naprawa na własną rękę poza ustawą deweloperską."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: bierność nabywcy.** Sąd Apelacyjny w Warszawie w [wyroku z 13.07.2017, I ACa 615/16](https://www.saos.org.pl/judgments/294850), oddalił apelację nabywcy, który żądał od dewelopera 78 300 zł za wynajem innego mieszkania przez ponad dwa lata. Deweloper proponował naprawy, ale dostęp ekip do lokalu był ograniczony. Sąd wskazał, że bierność wierzyciela „może zostać – w przypadku zgłoszenia przez niego roszczenia o naprawienie szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania (albo ze zwłoki) – uznana za przyczynienie się do powstania tej szkody”. Wniosek: nie czekaj latami i nie blokuj ekipie wejścia."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Policz terminy od podpisania protokołu.** 14 dni na odpowiedź dewelopera, 30 dni na naprawę. Zachowaj protokół i dowód, że deweloper go dostał. Jeżeli nie odpowiedział w 14 dni, uważa się, że uznał wady (art. 41 ust. 5).",
+    "**Sprawdź, czy deweloper wskazał inny termin.** Musi być uzasadniony opóźnieniem mimo należytej staranności (art. 41 ust. 7). Jeżeli go nie wskazał albo go nie dotrzymał, przechodzisz do pisma.",
+    "**Wyznacz deweloperowi nowy termin na piśmie (art. 41 ust. 8).** W piśmie: lista nieusuniętych usterek z protokołu, konkretna data końcowa, propozycje terminów wejścia ekipy i zapowiedź usunięcia wad na koszt dewelopera po bezskutecznym upływie terminu. Wyślij je tak, żeby mieć dowód doręczenia. Kiedy przygotowuję takie pismo, termin dobieram do zakresu prac. Dla klamek wystarczą dni, dla przebudowy schodów potrzeba więcej.",
+    "**Wpuść ekipę dewelopera i dokumentuj każdą wizytę.** Data, kto przyszedł, co zrobił, czego nie zrobił. Bierność i blokowanie dostępu mogą obniżyć roszczenie (I ACa 615/16).",
+    "**Po bezskutecznym terminie udokumentuj stan.** Zdjęcia z datą, przy poważniejszych wadach opinia rzeczoznawcy. Zbierz 2–3 oferty wykonawców i wybierz zwykłą, niezbędną naprawę, bez podnoszenia standardu.",
+    "**Wezwij dewelopera do zapłaty.** Dołącz faktury albo kosztorys. Wyznacz termin zapłaty.",
+    "**Jeżeli nie zapłaci, wnieś pozew o zapłatę.** Kwotę oprzyj na kosztorysie, bo sąd nie zasądzi więcej, niż żądasz. Opłata od pozwu przy wartości ponad 20 000 zł to 5% (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy 48 000 zł to 2 400 zł. Przy niższych kwotach opłata jest stała, np. 750 zł przy 10 000–15 000 zł (art. 13 ust. 1)."
+   ]
+  ],
+  [
+   "p",
+   "Pełny przebieg terminów od odbioru opisuję w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Gdy umowa jest starsza albo wada wyszła po akcie"
+  ],
+  [
+   "p",
+   "Art. 41 ust. 8 ustawy deweloperskiej działa przy umowach objętych ustawą z 2021 r. i przy wadach zgłoszonych w protokole albo między odbiorem a aktem. W innych sytuacjach zostaje Kodeks cywilny:"
+  ],
+  [
+   "ol",
+   [
+    "**Rękojmia.** Możesz żądać usunięcia wady (art. 561 § 1 k.c.). Koszty naprawy, w tym robociznę i materiały, ponosi sprzedawca (art. 561³ k.c.). Jeżeli sprzedawca nie ustosunkuje się do żądania konsumenta w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Upoważnienie sądu.** Przed naprawą przez inną firmę złóż wniosek z art. 480 § 1 k.c. Bez niego tylko w wypadku nagłym: przeciek, zawilgocenie, zima (art. 480 § 3 k.c.).",
+    "**Odszkodowanie.** Koszt naprawy możesz dochodzić jako szkodę (art. 471 k.c.), jak w sprawie z Gdyni.",
+    "**Obniżenie ceny albo odstąpienie.** Gdy sprzedawca nie usunął wady, możesz złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (art. 560 § 1 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Pilnuj terminów. Przy nieruchomości sprzedawca odpowiada za wadę stwierdzoną przed upływem 5 lat od wydania. Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia, a u konsumenta nie przed upływem tych 5 lat (art. 568 k.c.). Więcej piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "p",
+   "Usterki w częściach wspólnych (klatka, elewacja, garaż) to osobny tryb. Opisuję go w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po 30 dniach mogę od razu zlecić naprawę innej firmie?"
+  ],
+  [
+   "p",
+   "Nie. Najpierw wyznaczasz deweloperowi nowy termin na piśmie. Na koszt dewelopera naprawiasz dopiero po jego bezskutecznym upływie (art. 41 ust. 8 ustawy deweloperskiej)."
+  ],
+  [
+   "h3",
+   "Czy potrzebuję zgody sądu na wykonawstwo zastępcze?"
+  ],
+  [
+   "p",
+   "Przy umowie z obecnej ustawy deweloperskiej i wadach z protokołu – nie. Przy starszych umowach i wadach po akcie co do zasady tak, chyba że zachodzi wypadek nagły (art. 480 k.c.)."
+  ],
+  [
+   "h3",
+   "Jak długi ma być termin, który wyznaczam deweloperowi?"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje liczby dni. Termin ma być realny do zakresu prac, inny dla klamek, inny dla przebudowy schodów."
+  ],
+  [
+   "h3",
+   "Czy deweloper odda mi całą kwotę z faktury?"
+  ],
+  [
+   "p",
+   "Jeżeli zapłaci dobrowolnie – tak. Jeżeli sprawa trafi do sądu, sąd zasądzi koszt niezbędnej naprawy. W sprawie z Gdyni zamiast wymiany szyb przyznał koszt polerowania."
+  ],
+  [
+   "h3",
+   "Co, jeżeli deweloper w ogóle nie odpowiedział na protokół?"
+  ],
+  [
+   "p",
+   "Po 14 dniach od podpisania protokołu uważa się, że uznał wady (art. 41 ust. 5 ustawy deweloperskiej). Liczysz wtedy 30 dni na naprawę i przechodzisz do pisma z nowym terminem."
+  ]
+ ]
+},
+{
+ "slug": "deweloper-nie-odpowiedzial-na-protokol-odbioru-14-dni-uznanie-wad",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół odbioru, umowę deweloperską oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Deweloper nie odpowiedział na protokół odbioru w 14 dni. Czy uznał usterki?",
+ "metaTitle": "Deweloper milczy 14 dni po odbiorze: czy uznał wady?",
+ "metaDesc": "Deweloper nie odpisał na usterki z protokołu odbioru w 14 dni? Pokazuję, kiedy ustawa uznaje wady za uznane, jak liczyć terminy i jakie pismo wysłać.",
+ "excerpt": "Usterki wpisane do protokołu, a deweloper milczy trzy tygodnie. Pokazuję, kiedy milczenie oznacza uznanie wad, do kiedy deweloper musi je usunąć i kiedy ta zasada nie działa.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "protokół odbioru",
+  "usterki",
+  "uznanie wad",
+  "ustawa deweloperska",
+  "odbiór mieszkania",
+  "rękojmia"
+ ],
+ "cover": "/assets/blog-deweloper-nie-odpowiedzial-na-protokol-odbioru-14-dni-uznanie-wad.jpg",
+ "coverAlt": "Okładka wpisu: „Deweloper milczy – 14 dni minęło?”, obok wnętrze nowego mieszkania z drzwiami balkonowymi i kartką protokołu na parapecie",
+ "related": [
+  "usuniecie-wad-protokol"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może odpowiedzieć na usterki przez telefon?",
+   "a": "Nie. Art. 41 ust. 4 ustawy deweloperskiej wymaga przekazania uznania albo odmowy „na papierze lub innym trwałym nośniku”. Odmowa musi zawierać przyczyny."
+  },
+  {
+   "q": "Od kiedy liczyć 14 dni na odpowiedź dewelopera?",
+   "a": "Od dnia podpisania protokołu odbioru, bez wliczania tego dnia (art. 111 § 2 k.c.). Przy wadach zgłoszonych po odbiorze, a przed aktem, od dnia zgłoszenia (art. 41 ust. 19)."
+  },
+  {
+   "q": "Deweloper milczał, a teraz twierdzi, że część usterek to nie wady. Co z tym?",
+   "a": "Po upływie terminu ustawa uważa, że deweloper uznał wady (art. 41 ust. 5). Przy bliźniaczym przepisie Kodeksu cywilnego sądy nie pozwalały sprzedawcy po terminie kwestionować wady. Do art. 41 ust. 5 wyroków jeszcze brak."
+  },
+  {
+   "q": "Do kiedy deweloper musi usunąć uznane usterki?",
+   "a": "W 30 dni od dnia podpisania protokołu (art. 41 ust. 6). Jeżeli mimo należytej staranności nie zdąży, musi wskazać inny termin i uzasadnić opóźnienie (ust. 7)."
+  },
+  {
+   "q": "Umowa daje deweloperowi 30 dni na odpowiedź. Który termin obowiązuje?",
+   "a": "Ustawowy, 14 dni. Postanowienia umowy mniej korzystne dla nabywcy niż ustawa są nieważne, a w ich miejsce stosuje się ustawę (art. 42)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przy odbiorze mieszkania wpisujesz do protokołu usterki. Krzywe drzwi balkonowe, rysa przy oknie, woda stojąca na balkonie. Podpisujesz, deweloper też podpisuje. Mijają trzy tygodnie i nie ma żadnego pisma. Jest tylko telefon: „część to nie wady, ekipa przyjdzie, jak będzie czas”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pytanie brzmi: czy deweloper coś uznał, skoro nic nie napisał? Ustawa deweloperska daje na to wprost odpowiedź. Ma ona jednak dwa zastrzeżenia, o których mało kto wie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje od dewelopera mieszkanie w nowym bloku. Umowę deweloperską zawiera w 2023 r., a sprzedaż mieszkań w tej inwestycji ruszyła po 1.07.2022. Po wydaniu pozwolenia na użytkowanie dochodzi do odbioru. Nabywcy przychodzą z inżynierem."
+  ],
+  [
+   "p",
+   "Do protokołu wpisują 9 usterek. Wśród nich: krzywo osadzone drzwi balkonowe, rysę na tynku przy oknie, brak spadku na balkonie (woda stoi przy progu) i nieszczelny parapet. Obie strony podpisują protokół 3 marca."
+  ],
+  [
+   "p",
+   "Deweloper nie przysyła ani listu, ani maila. Po trzech tygodniach przedstawiciel dzwoni i mówi, że część pozycji to nie wady, a ekipa przyjdzie, kiedy będzie miała czas. Nabywcy nie wiedzą, czy deweloper usterki uznał, czy odrzucił, i czy mogą czegoś żądać."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Nabywcy myślą, że skoro deweloper nie odpowiedział, to sprawa „wisi”. Że trzeba czekać na jego decyzję albo zacząć spór o każdą usterkę od nowa. To błąd."
+  ],
+  [
+   "p",
+   "Ustawa deweloperska nie każe nabywcy czekać. Daje deweloperowi 14 dni na odpowiedź na piśmie i określa skutek milczenia. Problem jest gdzie indziej: czy do tej umowy stosuje się nową ustawę i czy odpowiedź przez telefon w ogóle się liczy."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam trzy daty: kiedy podpisano protokół, kiedy zawarto umowę deweloperską i kiedy w tej inwestycji zaczęła się sprzedaż. Od nich zależy, czy milczenie dewelopera ma jakiekolwiek znaczenie prawne."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 41 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Zaczyna się od protokołu:"
+  ],
+  [
+   "quote",
+   "„Z odbioru, o którym mowa w ust. 1, sporządza się protokół, do którego nabywca może zgłosić wady lokalu mieszkalnego albo domu jednorodzinnego.” (art. 41 ust. 3)"
+  ],
+  [
+   "p",
+   "Potem obowiązek dewelopera:"
+  ],
+  [
+   "quote",
+   "„Deweloper jest obowiązany w terminie 14 dni od dnia podpisania protokołu, o którym mowa w ust. 3, przekazać nabywcy na papierze lub innym trwałym nośniku: 1) informację o uznaniu wad albo 2) oświadczenie o odmowie uznania wad oraz o przyczynach tej odmowy.” (art. 41 ust. 4)"
+  ],
+  [
+   "p",
+   "I najważniejsze zdanie:"
+  ],
+  [
+   "quote",
+   "„Jeżeli deweloper nie poinformuje nabywcy o uznaniu wad albo o odmowie uznania wad oraz jej przyczynach w terminie, o którym mowa w ust. 4, uważa się, że uznał wady.” (art. 41 ust. 5)"
+  ],
+  [
+   "p",
+   "To jest tzw. fikcja uznania (czyli ustawa traktuje milczenie tak, jakby deweloper napisał „uznaję”). Nie trzeba udowadniać, że deweloper chciał usterki uznać."
+  ],
+  [
+   "p",
+   "Uznane wady deweloper musi usunąć. Art. 41 ust. 6 daje mu na to 30 dni od dnia podpisania protokołu. Jeżeli mimo należytej staranności nie zdąży, wskazuje inny termin wraz z uzasadnieniem opóźnienia (ust. 7). Jeżeli nie usunie wad albo nie wskaże terminu, nabywca wyznacza nowy termin, a po jego bezskutecznym upływie „może usunąć wady na koszt dewelopera” (ust. 8)."
+  ],
+  [
+   "p",
+   "Umowa tego nie zmieni. Art. 42 stanowi, że postanowienia umowy deweloperskiej „mniej korzystne dla nabywców niż przepisy ustawy są nieważne”. Zapis typu „deweloper odpowie na zgłoszone usterki w terminie 30 dni” nie wiąże nabywcy."
+  ],
+  [
+   "h3",
+   "Jak liczyć terminy w tej sprawie"
+  ],
+  [
+   "p",
+   "Dnia podpisania protokołu nie wlicza się do terminu (art. 111 § 2 k.c.)."
+  ],
+  [
+   "table",
+   [
+    [
+     "Zdarzenie",
+     "Data"
+    ],
+    [
+     "Podpisanie protokołu",
+     "3 marca"
+    ],
+    [
+     "Koniec 14 dni na odpowiedź dewelopera (art. 41 ust. 4)",
+     "17 marca"
+    ],
+    [
+     "Telefon przedstawiciela dewelopera",
+     "ok. 24 marca"
+    ],
+    [
+     "Koniec 30 dni na usunięcie uznanych wad (art. 41 ust. 6)",
+     "2 kwietnia"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Do 17 marca deweloper nie przekazał na papierze ani na innym trwałym nośniku ani uznania, ani odmowy z przyczynami. Z mocy art. 41 ust. 5 uznał więc wszystkie 9 wad. Telefon tydzień po terminie tego skutku nie zmienia. Nie jest pismem i przyszedł za późno."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Najpierw uczciwa informacja. Wyroku, który stosowałby wprost art. 41 ust. 5 ustawy deweloperskiej, w publicznych bazach orzeczeń nie znalazłem. Przepis obowiązuje od 1.07.2022, a duża część umów z tego okresu podlega jeszcze dawnej ustawie (o tym w punkcie 6)."
+  ],
+  [
+   "p",
+   "Kodeks cywilny ma jednak przepis zbudowany tak samo. Art. 561⁵ k.c. stanowi, że jeżeli konsument zażądał usunięcia wady, a sprzedawca „nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione”. Tę samą konstrukcję miała dawna ustawa o sprzedaży konsumenckiej. Orzecznictwo do tych przepisów pokazuje, jak sądy rozumieją milczenie w terminie 14 dni."
+  ],
+  [
+   "p",
+   "**SN, wyrok z 5.07.2012, IV CSK 75/12** ([sn.pl](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=zV2nSJcBZvGrB8P_RMF9)). Konsumenci zażądali wymiany wielokrotnie naprawianego samochodu. Sprzedawca odmówił dopiero po 14 dniach. Sądy nakazały wymianę, a SN oddalił skargę kasacyjną sprzedawcy. Sąd Najwyższy napisał: „Brak odpowiedzi na zgłoszone przez kupującego żądanie stwarza fikcję jego uznania i tak jak przy uznaniu roszczenia oznacza przyznanie przez sprzedającego okoliczności niezgodności towaru z ustawą oraz zgodę co do treści żądania”. Sprzedawca po terminie nie może w procesie skutecznie kwestionować swojej odpowiedzialności. SN wskazał jednak granice. Sprzedawca może dalej podnosić, że świadczenie jest niemożliwe. W niektórych sytuacjach może też dowodzić, że rzecz była zgodna z umową w chwili wydania. Wyrok dotyczy dawnego przepisu, ale sądy przenoszą jego tezę na art. 561⁵ k.c."
+  ],
+  [
+   "p",
+   "**SR Szczecin-Centrum w Szczecinie, wyrok z 24.09.2024, III C 422/23** ([saos.org.pl](https://www.saos.org.pl/judgments/515911)). Nabywcy segmentu od dewelopera zgłosili przecieki z balkonu i zalanie sypialni. Złożyli oświadczenie o obniżeniu ceny o 40 000 zł. Deweloper odpowiedział propozycją rzeczoznawcy tydzień po upływie 14 dni. Sąd zasądził po 20 000 zł na rzecz każdego z nabywców i uznał, że deweloper nie mógł już kwestionować ani wady, ani kwoty obniżenia. Z uzasadnienia: „Milczenie sprzedawcy do czasu upływu 14-dniowego terminu jest równoznaczne z uznaniem żądania kupującego za uzasadnione.”"
+  ],
+  [
+   "p",
+   "**SR Szczecin-Centrum w Szczecinie, wyrok z 25.08.2023, III C 533/22** ([saos.org.pl](https://www.saos.org.pl/judgments/505378)). To przykład z drugiej strony. Nabywczyni lokalu obniżyła cenę o 30 000 zł i twierdziła, że deweloper odpowiedział po terminie. Sąd ustalił, że jej list doszedł do dewelopera później, niż sądziła, a odmowa doszła do jej pełnomocnika w ostatnim dniu terminu. Fikcji nie było, a powództwo oddalono. Sąd zauważył, że skutkiem uznania jest „swoista prekluzja zarzutu” co do braku odpowiedzialności sprzedawcy za wadę. W tej sprawie jednak takiego uznania nie stwierdził. Wniosek praktyczny: liczy się data, w której zgłoszenie doszło do dewelopera, i data, w której jego odpowiedź doszła do nabywcy."
+  ],
+  [
+   "p",
+   "**SR w Gdyni, wyrok z 17.04.2024, I C 280/23** ([saos.org.pl](https://www.saos.org.pl/judgments/524466)). Sprawa na gruncie dawnej ustawy. Deweloper przez wiele miesięcy nie doprowadzał do odbioru i uzależniał podpisanie protokołu od zrzeczenia się kar umownych. Sąd zasądził od niego 70 946,42 zł kar umownych. Przywołał też pogląd, że „Termin 14 dni nie może zostać wydłużony w żadnym wypadku.”"
+  ],
+  [
+   "p",
+   "Jest też linia przeciwna. W doktrynie pojawił się pogląd, że milczenie w terminie 14 dni tylko przerzuca ciężar dowodu, a sprzedawca nadal może wykazywać, że wady nie ma. SN w sprawie IV CSK 75/12 go odrzucił: „Pogląd ten, nie ma umocowania w ustawie”. Deweloperzy mogą jednak próbować tej argumentacji przy art. 41 ust. 5. Dlatego nie piszę, że sądy rozstrzygają to jednolicie. Do tego przepisu wyroków jeszcze brak."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy dostałeś cokolwiek na piśmie.** Przejrzyj skrzynkę pocztową, awizo, maila i portal klienta dewelopera. Ustawa wymaga papieru lub innego trwałego nośnika. Rozmowa telefoniczna tego wymogu nie spełnia.",
+    "**Policz termin.** 14 dni od dnia podpisania protokołu, bez dnia podpisania. Zapisz datę, w której minął.",
+    "**Wyślij pismo do dewelopera.** Listem poleconym za potwierdzeniem odbioru i równolegle mailem. W piśmie: - wskaż datę protokołu i listę wad z protokołu, - stwierdź, że w terminie z art. 41 ust. 4 nie otrzymałeś ani uznania, ani odmowy, więc zgodnie z art. 41 ust. 5 deweloper uznał wady, - wezwij do usunięcia wad w terminie z art. 41 ust. 6 (30 dni od protokołu) albo do wskazania innego terminu z uzasadnieniem (ust. 7), - zapowiedz, że jeżeli to nie nastąpi, wyznaczysz nowy termin, a po jego upływie usuniesz wady na koszt dewelopera (ust. 8).",
+    "**Zbierz dowody.** Zdjęcia każdej usterki z datą, opinię inżyniera z odbioru, kosztorys naprawy. Kosztorys przyda się, jeżeli dojdzie do usuwania wad na koszt dewelopera.",
+    "**Pilnuj kolejnych wad.** Jeżeli przed aktem przenoszącym własność znajdziesz nową usterkę, zgłoś ją na piśmie. Wtedy terminy 14 i 30 dni biegną od dnia zgłoszenia (art. 41 ust. 19)."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję takie pismo, cytuję w nim art. 41 ust. 5 dosłownie i dołączam kopię protokołu. Deweloper musi wtedy odnieść się do skutku z ustawy, a nie do rozmowy telefonicznej."
+  ],
+  [
+   "p",
+   "Sam odbiór opisuję szerzej w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy. Co robić, gdy minie także termin na naprawę, piszę w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Kiedy ta zasada nie działa"
+  ],
+  [
+   "p",
+   "**Stara inwestycja.** Ustawa deweloperska z 2021 r. weszła w życie 1.07.2022. Art. 76 ust. 1 stanowi, że do przedsięwzięć, w których sprzedaż rozpoczęła się przed tym dniem i przed tym dniem zawarto co najmniej jedną umowę deweloperską, przez 2 lata stosuje się przepisy dotychczasowe. Według art. 76 ust. 2 dotyczy to także umów zawartych w tym okresie, jeżeli po upływie 2 lat nie przeniesiono prawa. Dawna ustawa z 2011 r. też dawała deweloperowi 14 dni na odpowiedź (art. 27 ust. 4), ale nie mówiła, co oznacza milczenie. Fikcji uznania wad tam nie ma."
+  ],
+  [
+   "p",
+   "W takiej inwestycji, po akcie przeniesienia własności, zostaje Kodeks cywilny. Trzeba złożyć żądanie usunięcia wady na piśmie (art. 561 § 1 k.c.). Dopiero od niego biegnie 14 dni z art. 561⁵ k.c. Tą drogą poszli nabywcy w sprawie III C 422/23 (umowa deweloperska z 2021 r.), tyle że zamiast naprawy złożyli oświadczenie o obniżeniu ceny."
+  ],
+  [
+   "p",
+   "**Wady spoza protokołu.** Fikcja z art. 41 ust. 5 dotyczy wad wpisanych do protokołu albo zgłoszonych przed aktem (ust. 19). Nie obejmuje wszystkiego, na co nabywca skarży się później. Po akcie działa rękojmia z Kodeksu cywilnego: wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia, ale u konsumenta nie przed upływem tych pięciu lat (art. 568 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "**Odpowiedź w terminie.** Jeżeli deweloper w ciągu 14 dni przekazał na piśmie odmowę z przyczynami, fikcji nie ma. Spór przenosi się wtedy na to, czy wada istnieje. Tak było w sprawie III C 533/22."
+  ],
+  [
+   "p",
+   "**Uznanie to nie pieniądze ani odstąpienie.** Fikcja daje uznanie wad i obowiązek ich usunięcia w 30 dni. Usunięcie wad na koszt dewelopera wymaga przejścia procedury z ust. 7–8. Odstąpienie od umowy przewiduje art. 41 ust. 11 i art. 43 ust. 1 pkt 10 tylko przy wadzie istotnej uznanej w protokole i nieusuniętej mimo upływu terminu."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może odpowiedzieć na usterki przez telefon?"
+  ],
+  [
+   "p",
+   "Nie. Art. 41 ust. 4 ustawy deweloperskiej wymaga przekazania uznania albo odmowy „na papierze lub innym trwałym nośniku”. Odmowa musi zawierać przyczyny."
+  ],
+  [
+   "h3",
+   "Od kiedy liczyć 14 dni na odpowiedź dewelopera?"
+  ],
+  [
+   "p",
+   "Od dnia podpisania protokołu odbioru, bez wliczania tego dnia (art. 111 § 2 k.c.). Przy wadach zgłoszonych po odbiorze, a przed aktem, od dnia zgłoszenia (art. 41 ust. 19)."
+  ],
+  [
+   "h3",
+   "Deweloper milczał, a teraz twierdzi, że część usterek to nie wady. Co z tym?"
+  ],
+  [
+   "p",
+   "Po upływie terminu ustawa uważa, że deweloper uznał wady (art. 41 ust. 5). Przy bliźniaczym przepisie Kodeksu cywilnego sądy nie pozwalały sprzedawcy po terminie kwestionować wady. Do art. 41 ust. 5 wyroków jeszcze brak."
+  ],
+  [
+   "h3",
+   "Do kiedy deweloper musi usunąć uznane usterki?"
+  ],
+  [
+   "p",
+   "W 30 dni od dnia podpisania protokołu (art. 41 ust. 6). Jeżeli mimo należytej staranności nie zdąży, musi wskazać inny termin i uzasadnić opóźnienie (ust. 7)."
+  ],
+  [
+   "h3",
+   "Umowa daje deweloperowi 30 dni na odpowiedź. Który termin obowiązuje?"
+  ],
+  [
+   "p",
+   "Ustawowy, 14 dni. Postanowienia umowy mniej korzystne dla nabywcy niż ustawa są nieważne, a w ich miejsce stosuje się ustawę (art. 42)."
+  ]
+ ]
+},
+{
+ "slug": "grzyb-w-nowym-mieszkaniu-deweloper-wilgoc-sciana-zewnetrzna",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół odbioru, zdjęcia grzyba z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Grzyb w nowym mieszkaniu od dewelopera: wada budynku czy złe wietrzenie?",
+ "metaTitle": "Grzyb w nowym mieszkaniu: deweloper czy nabywca?",
+ "metaDesc": "Grzyb na ścianie zewnętrznej w pierwszą zimę, a deweloper mówi o wietrzeniu? Pokazuję, kto musi udowodnić przyczynę, co bada biegły i czego żądać.",
+ "excerpt": "W pierwszą zimę w narożniku sypialni pojawia się czarny nalot. Deweloper odpowiada, że to brak wietrzenia. Pokazuję, jak sądy oddzielają mostek termiczny od sposobu użytkowania.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "grzyb w mieszkaniu",
+  "wilgoć",
+  "mostek termiczny",
+  "rękojmia",
+  "odszkodowanie od dewelopera",
+  "biegły"
+ ],
+ "cover": "/assets/blog-grzyb-w-nowym-mieszkaniu-deweloper-wilgoc-sciana-zewnetrzna.jpg",
+ "coverAlt": "Okładka wpisu: „Grzyb na ścianie – Twoja wina?”, obok narożnik pokoju z ciemnym nalotem przy suficie",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper odpowiada za grzyb, jeśli suszę pranie w mieszkaniu?",
+   "a": "Suszenie prania w mieszkaniu to normalne użytkowanie. W sprawie z Gdyni biegły uznał zarzut dewelopera za absurdalny, bo mieszkanie zgodne z wiedzą techniczną to wytrzymuje."
+  },
+  {
+   "q": "Kto musi udowodnić, że grzyb to wina mieszkańców?",
+   "a": "Jeżeli kupujesz jako konsument i grzyb stwierdzono przed upływem roku od wydania, domniemywa się, że wada lub jej przyczyna istniała przy wydaniu (art. 556² k.c.). Po roku przyczynę musisz wykazać Ty."
+  },
+  {
+   "q": "Deweloper pomalował ścianę środkiem grzybobójczym. Czy to koniec sprawy?",
+   "a": "Nie. Jeżeli grzyb wraca w tych samych miejscach, to argument dla biegłego, że przyczyna jest w przegrodzie. W sprawach z Łodzi i Gdyni grzyb wracał po kolejnych „naprawach”."
+  },
+  {
+   "q": "Czy obecność małego dziecka zwalnia dewelopera?",
+   "a": "Nie. Warunki techniczne przyjmują do obliczeń pomieszczenia ogrzewane do co najmniej 20°C i wilgotność 50%. Biegły ocenia, czy przy takich warunkach w narożniku dochodzi do kondensacji."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie grzyba?",
+   "a": "Rękojmia obejmuje wady nieruchomości stwierdzone przed upływem pięciu lat od wydania. Domniemanie, które przerzuca ciężar dowodu na dewelopera, działa tylko w pierwszym roku."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Odbierasz klucze latem. W styczniu w narożniku sypialni, przy suficie, pojawia się mokra plama, a po kilku tygodniach czarny nalot. Zgłaszasz to deweloperowi. Serwis maluje ścianę środkiem grzybobójczym i zostawia notatkę: za duża wilgotność, suszenie prania, brak wietrzenia."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czasem deweloper ma rację. Częściej grzyb na ścianie zewnętrznej w pierwszą zimę jest objawem błędu w izolacji. Pokażę na przykładzie, jak wygląda taka sprawa, kto musi udowodnić przyczynę i od czego zależy wynik."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Młode małżeństwo z niemowlęciem odbiera od dewelopera mieszkanie pod koniec sierpnia. Mieszkanie jest na ostatnim piętrze, narożne, jedna ściana zewnętrzna wychodzi na północ. Okna są szczelne, bez nawiewników. Wentylacja grawitacyjna działa w kuchni i łazience."
+  ],
+  [
+   "p",
+   "W styczniu, około pięciu miesięcy po wydaniu, w narożniku sypialni przy styku ściany zewnętrznej ze stropem pojawia się mokra plama, potem czarny nalot. Podobna plama wychodzi nad oknem w salonie."
+  ],
+  [
+   "p",
+   "Nabywcy zgłaszają wadę mailem i pismem. Żądają jej usunięcia. Serwis dewelopera przyjeżdża, maluje ściany środkiem grzybobójczym i zapisuje w notatce przyczynę: nadmierna wilgotność, suszenie prania, brak wietrzenia, dziecko w domu. Deweloper odmawia dalszych prac."
+  ],
+  [
+   "p",
+   "Nabywcy kupują higrometr. Zimą wilgotność w mieszkaniu wynosi 45–55%. Wietrzą rano i wieczorem, ogrzewają do 21°C, odsuwają szafę od ściany. Następnej jesieni grzyb wraca w tych samych miejscach."
+  ],
+  [
+   "p",
+   "Składają wniosek o zabezpieczenie dowodu. Biegły ogląda mieszkanie zimą, wykonuje badanie termowizyjne. Potem nabywcy wnoszą pozew o koszt naprawy."
+  ],
+  [
+   "p",
+   "Biegły ustala brak ciągłości izolacji na styku ściany szczytowej i stropu, nieszczelną paroizolację i liniowy mostek termiczny. Przy normalnych warunkach (20°C, wilgotność 50%) temperatura w narożniku spada poniżej punktu rosy. Suszenie prania i obecność dziecka uznaje za normalne użytkowanie. Wentylacja bez nawiewników nie zapewnia wymiany powietrza, a to obowiązek projektu i wykonania."
+  ],
+  [
+   "p",
+   "Sąd zasądza od dewelopera koszt robót naprawczych wyliczony przez biegłego (docieplenie węzła, poprawienie paroizolacji, odgrzybienie, tynki, malowanie) z odsetkami oraz koszty procesu i biegłego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór w takich sprawach zawsze dotyczy jednego pytania: skąd się wzięła woda na ścianie. Deweloper mówi: z mieszkańców. Nabywca mówi: z budynku. Rozstrzyga biegły z zakresu budownictwa."
+  ],
+  [
+   "p",
+   "Druga sprawa to ciężar dowodu. Kto ma przekonać sąd, że przyczyna jest po drugiej stronie? Tu duże znaczenie ma data. Grzyb w pierwszą zimę to zwykle grzyb stwierdzony przed upływem roku od wydania lokalu."
+  ],
+  [
+   "p",
+   "Kiedy dostaję taką sprawę, najpierw ustalam dwie daty: wydania kluczy i pierwszego pisemnego zgłoszenia. Potem sprawdzam, gdzie dokładnie jest grzyb. Narożnik, styk ze stropem, nadproże okna to typowe miejsca mostków. Grzyb rozlany po całym pokoju częściej ma inną przyczynę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Od 9.09.2025 do odpowiedzialności dewelopera za wady stosuje się przepisy Kodeksu cywilnego o rękojmi przy sprzedaży (art. 41a ustawy deweloperskiej). Podstawowy przepis to art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Kluczowy dla grzyba w pierwszą zimę jest art. 556² k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupującym jest konsument, a wada została stwierdzona przed upływem roku od dnia wydania rzeczy sprzedanej, domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego.”"
+  ],
+  [
+   "p",
+   "W praktyce oznacza to, że w pierwszym roku to deweloper musi wykazać, że przyczyną jest sposób użytkowania. Jeżeli grzyb wyjdzie dopiero w drugą zimę, po roku od wydania, domniemanie nie działa. Wtedy obowiązuje zasada z art. 6 k.c.: ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne."
+  ],
+  [
+   "p",
+   "Co jest wadą w przypadku wilgoci, mówią warunki techniczne. Bloki oddawane dziś projektowano według rozporządzenia z 2002 r. Jego § 321 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Na wewnętrznej powierzchni nieprzezroczystej przegrody zewnętrznej nie może występować kondensacja pary wodnej umożliwiająca rozwój grzybów pleśniowych.”"
+  ],
+  [
+   "p",
+   "A § 322 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Rozwiązania materiałowo-konstrukcyjne zewnętrznych przegród budynku, warunki cieplno-wilgotnościowe, a także intensywność wymiany powietrza w pomieszczeniach, powinny uniemożliwiać powstanie zagrzybienia.”"
+  ],
+  [
+   "p",
+   "Załącznik nr 2 do rozporządzenia podaje miarę: współczynnik temperaturowy fRsi przegród i ich węzłów. Dopuszcza się przyjęcie wartości 0,72, przy założeniu wilgotności powietrza wewnętrznego 50% i pomieszczeń ogrzewanych do co najmniej 20°C."
+  ],
+  [
+   "p",
+   "Dlatego biegły sprawdza dwie rzeczy. Czy węzeł (narożnik, styk ze stropem, nadproże) spełnia ten wymóg. I czy mieszkańcy utrzymywali warunki zbliżone do założeń normy."
+  ],
+  [
+   "p",
+   "Od 1.12.2026 obowiązuje nowe rozporządzenie o warunkach technicznych (Dz.U. 2026 poz. 1579). Jego § 349 i § 350 powtarzają tę samą zasadę. Dla budynków, dla których wniosek o pozwolenie na budowę złożono, pozwolenie wydano albo dokonano zgłoszenia przed tą datą, stosuje się nadal rozporządzenie z 2002 r. (§ 394 ust. 1)."
+  ],
+  [
+   "p",
+   "Gdy rękojmia nie wystarcza, zostaje odszkodowanie z art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Deweloper odpowiada przy tym za projektanta i wykonawców jak za własne działania (art. 474 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pierwszy okres grzewczy i odpowiedź „proszę wietrzyć”.** Sąd Okręgowy w Łodzi, [wyrok z 9.05.2023, III Ca 1716/22](https://www.saos.org.pl/judgments/505826), rozpoznawał apelację dewelopera. Mieszkanie na pierwszym piętrze było częściowo wysunięte nad garaże. Wilgoć pojawiła się już w pierwszym okresie grzewczym: w narożniku, na suficie, wokół okien. Deweloper odpisał, że potrzebna jest prawidłowa wentylacja. Nabywcy wietrzyli, nie suszyli prania w mieszkaniu i używali osuszacza. Biegły wskazał mostki cieplne na styku ścian i stropów oraz odstępstwa wykonawcy od projektu. Sąd przyjął ustalenie: „Zawilgocenie ścian, podłóg oraz sufitów spowodowane jest nadmiernym spadkiem temperatury powierzchni wychłodzonych miejsc, do osiągnięcia granicy punktu rosy.” Apelację oddalono, nabywcy dostali koszt robót naprawczych."
+  ],
+  [
+   "p",
+   "Biegły przyznał w tej sprawie, że budynek oddany w kwietniu miał w murach „wilgoć technologiczną”. Nie wyłączyło to odpowiedzialności za mostki."
+  ],
+  [
+   "p",
+   "**Grzyb wraca mimo napraw.** Sąd Okręgowy w Łodzi, [wyrok z 30.07.2019, III Ca 1041/19](https://www.saos.org.pl/judgments/396128), dotyczył mieszkania nad nieogrzewanymi garażami. W pierwszą zimę ściany przy podłodze były zimne i wilgotne, w drugą pojawił się czarny nalot. Deweloper wstrzyknął piankę, potem docieplił słupy, a grzyb wracał. Biegły ustalił liniowy mostek cieplny i cieńszą izolację niż w projekcie. Sąd: „Aby opinię tę podważyć, a tym samym skutecznie zakwestionować odpowiedzialność pozwanego, należałoby wykazać, że powstałe w lokalu powodów skutki wynikają z nieprawidłowego użytkowania lokalu lub też nie są przez stronę pozwaną zawinione.” Apelację dewelopera oddalono."
+  ],
+  [
+   "p",
+   "**Suszenie prania to normalne życie.** Sąd Rejonowy w Gdyni, [wyrok z 19.09.2023, I C 300/21](https://www.saos.org.pl/judgments/497438), rozpoznawał sprawę mieszkania na ostatniej kondygnacji. Pleśń pojawiła się w pierwszą zimę. Wykonawca dewelopera dwa razy dokładał styropian i malował środkiem grzybobójczym, zarzucając suszenie prania, niewietrzenie i zakryte kratki. Biegły stwierdził brak ciągłości izolacji między ścianą a stropem, nieszczelną paroizolację i wadliwą wentylację. Sąd: „Przede wszystkim biegły stwierdził, że argumentacja pozwanej, iż suszenie prania w mieszkaniu wykonanym zgodnie z zasadami wiedzy technicznej powoduje zawilgocenie jest absurdalna, tym bardziej, że powódka nie wykorzystuje mieszkania do prowadzenia działalności w formie pralni, czy łaźni.” Zasądzono całą żądaną kwotę główną."
+  ],
+  [
+   "p",
+   "W tych trzech sprawach sądy zasądzały od około 30 do 46 tys. zł. Podstawą był art. 471 k.c., a miarą szkody koszt robót naprawczych według biegłego."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: przyczyna po stronie mieszkańców.** Sąd Rejonowy w Piszu, [wyrok z 7.12.2017, I C 933/15](https://www.saos.org.pl/judgments/321220), oddalił powództwo nabywców mieszkania nad garażami. Grzyb pojawił się przy kominie wentylacyjnym około 10 miesięcy po odbiorze. Biegły uznał zmiany w stosunku do projektu za nieistotne, a przyczynę zawilgocenia wskazał po stronie mieszkańców: „brak odpowiedniej cyrkulacji powietrza spowodowany samowolnym przerobieniem przez powoda otworów i wentylacji, przesłonienie otworu wentylacyjnego szafką kuchenną, znaczna emisja pary wodnej, niedogrzanie mieszkania (…)”. Koszty procesu ponieśli nabywcy. Sprawę oparto na art. 471 k.c., więc to nabywcy musieli wykazać wadę."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika prosty podział:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Sąd uznaje grzyb za wadę budynku",
+     "Sąd obciąża mieszkańca"
+    ],
+    [
+     "biegły znajduje mostek, brak ciągłości izolacji, cieńszą izolację niż w projekcie",
+     "biegły nie znajduje wady przegrody"
+    ],
+    [
+     "grzyb wraca w tych samych miejscach mimo „napraw”",
+     "nabywca przerabiał wentylację albo zasłonił kratki"
+    ],
+    [
+     "mieszkańcy ogrzewają, wietrzą, kontrolują wilgotność",
+     "mieszkanie niedogrzane, tapety i zabudowy przy zimnej ścianie"
+    ]
+   ]
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoś wadę na piśmie od razu.** Data zgłoszenia pokazuje, kiedy wadę stwierdzono. Jeżeli to pierwszy rok od wydania, działa domniemanie z art. 556² k.c.",
+    "**Zażądaj usunięcia wady.** To żądanie z art. 561 § 1 k.c. Jeżeli deweloper nie ustosunkuje się do niego w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Nie zamalowuj grzyba przed oględzinami.** Zrób zdjęcia z datą: narożnik, styk ze stropem, okolice okien. Powtarzaj je co kilka tygodni.",
+    "**Dokumentuj warunki w mieszkaniu.** Higrometr, temperatura w pokojach, sposób wietrzenia. To odpowiedź na zarzut „nie wietrzysz”.",
+    "**Nie przerabiaj wentylacji.** Nie zasłaniaj kratek i nie zabudowuj zimnej ściany. W sprawie z Pisza to przesądziło o przegranej.",
+    "**Zabezpiecz dowód zimą.** Mostek najlepiej widać w mrozy. Jeżeli zachodzi obawa, że dowód stanie się niewykonalny albo zbyt utrudniony, albo trzeba stwierdzić istniejący stan rzeczy, można złożyć wniosek o zabezpieczenie dowodu jeszcze przed pozwem (art. 310 i 311 k.p.c.).",
+    "**Wybierz roszczenie.** Usunięcie wady, koszt naprawy jako odszkodowanie z art. 471 k.c. albo obniżenie ceny. Obniżona cena ma pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość lokalu z wadą pozostaje do wartości lokalu bez wady (art. 560 § 3 k.c.). Sam koszt naprawy tego nie wykazuje.",
+    "**Policz opłatę od pozwu.** Przy wartości powyżej 20 000 zł wynosi 5% (art. 13 ustawy o kosztach sądowych w sprawach cywilnych). Przy 40 000 zł to 2 000 zł."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję zgłoszenie wady w takiej sprawie, opisuję w nim nie tylko grzyb, ale też warunki w mieszkaniu: temperaturę, wilgotność, sposób wietrzenia. Wtedy notatka serwisu o „braku wietrzenia” ma z czym się zmierzyć już na początku sporu."
+  ],
+  [
+   "p",
+   "Szerzej o samych uprawnieniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Jak liczyć szkodę, opisuję w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "6. Terminy i pułapki"
+  ],
+  [
+   "ul",
+   [
+    "**5 lat od wydania.** Deweloper odpowiada z rękojmi, jeżeli wada nieruchomości zostanie stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.).",
+    "**Rok od stwierdzenia.** Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady. U konsumenta nie może to nastąpić przed upływem pięciu lat od wydania (art. 568 § 2 k.c.).",
+    "**Podstępne zatajenie.** Upływ terminu nie wyłącza rękojmi, jeżeli sprzedawca wadę podstępnie zataił (art. 568 § 6 k.c.).",
+    "**Odszkodowanie.** Roszczenie z art. 471 k.c. przedawnia się po sześciu latach, z końcem roku kalendarzowego (art. 118 k.c.).",
+    "**Tryb 14 i 30 dni z ustawy deweloperskiej tu nie działa.** Dotyczy wad z protokołu odbioru i zgłoszonych przed aktem przenoszącym własność (art. 41 ust. 19 ustawy deweloperskiej). Grzyb ujawniony zimą po wydaniu idzie przez Kodeks cywilny.",
+    "**Wilgoć technologiczna.** Nowe mury schną w pierwszym roku. Ta wilgoć jest rozlana i mija. Grzyb na mostku wraca co zimę w tych samych miejscach."
+   ]
+  ],
+  [
+   "p",
+   "Jak zgłosić wadę w okresie gwarancji, opisuję w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper odpowiada za grzyb, jeśli suszę pranie w mieszkaniu?"
+  ],
+  [
+   "p",
+   "Suszenie prania w mieszkaniu to normalne użytkowanie. W sprawie z Gdyni biegły uznał zarzut dewelopera za absurdalny, bo mieszkanie zgodne z wiedzą techniczną to wytrzymuje."
+  ],
+  [
+   "h3",
+   "Kto musi udowodnić, że grzyb to wina mieszkańców?"
+  ],
+  [
+   "p",
+   "Jeżeli kupujesz jako konsument i grzyb stwierdzono przed upływem roku od wydania, domniemywa się, że wada lub jej przyczyna istniała przy wydaniu (art. 556² k.c.). Po roku przyczynę musisz wykazać Ty."
+  ],
+  [
+   "h3",
+   "Deweloper pomalował ścianę środkiem grzybobójczym. Czy to koniec sprawy?"
+  ],
+  [
+   "p",
+   "Nie. Jeżeli grzyb wraca w tych samych miejscach, to argument dla biegłego, że przyczyna jest w przegrodzie. W sprawach z Łodzi i Gdyni grzyb wracał po kolejnych „naprawach”."
+  ],
+  [
+   "h3",
+   "Czy obecność małego dziecka zwalnia dewelopera?"
+  ],
+  [
+   "p",
+   "Nie. Warunki techniczne przyjmują do obliczeń pomieszczenia ogrzewane do co najmniej 20°C i wilgotność 50%. Biegły ocenia, czy przy takich warunkach w narożniku dochodzi do kondensacji."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie grzyba?"
+  ],
+  [
+   "p",
+   "Rękojmia obejmuje wady nieruchomości stwierdzone przed upływem pięciu lat od wydania. Domniemanie, które przerzuca ciężar dowodu na dewelopera, działa tylko w pierwszym roku."
+  ]
+ ]
+},
+{
+ "slug": "obnizenie-ceny-mieszkania-z-rekojmi-jak-sad-wylicza-kwote",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, protokół odbioru, zgłoszenia wad oraz odpowiedzi dewelopera, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Obniżenie ceny mieszkania z rękojmi. Jak sąd wylicza kwotę, gdy naprawa wymaga wyprowadzki",
+ "metaTitle": "Obniżenie ceny mieszkania z rękojmi: jak liczy sąd",
+ "metaDesc": "Okna i posadzka z wadą, a naprawa wymaga wyprowadzki? Pokazuję, jak sąd liczy obniżenie ceny z rękojmi i dlaczego nie doliczy kosztu najmu zastępczego.",
+ "excerpt": "Wadliwe okna i płytki, dwie nieudane naprawy, a trzecia wymaga wyprowadzki na 2 tygodnie. Pokazuję, jak sąd liczy obniżenie ceny mieszkania z rękojmi i czego do niego nie doliczy.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "obniżenie ceny",
+  "wady mieszkania",
+  "deweloper",
+  "biegły",
+  "art. 560 k.c."
+ ],
+ "cover": "/assets/blog-obnizenie-ceny-mieszkania-z-rekojmi-jak-sad-wylicza-kwote.jpg",
+ "coverAlt": "Okładka wpisu: „Obniżenie ceny – o ile?”, obok przedpokój nowego mieszkania z płytkami i oknem",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może odmówić obniżenia ceny i zaproponować naprawę?",
+   "a": "Tak, ale tylko jeżeli naprawi wadę niezwłocznie i bez nadmiernych niedogodności dla Ciebie. Jeżeli lokal był już naprawiany albo deweloper nie usunął wady, takiej blokady nie ma (art. 560 § 1 k.c.)."
+  },
+  {
+   "q": "Czy obniżenie ceny to zawsze koszt naprawy?",
+   "a": "Nie. Ustawa każe liczyć proporcję wartości lokalu z wadą i bez wady (art. 560 § 3 k.c.). Sądy przyjmują koszt naprawy, gdy biegły potwierdzi, że odpowiada on spadkowi wartości."
+  },
+  {
+   "q": "Czy mogę doliczyć koszt wynajęcia mieszkania na czas remontu?",
+   "a": "Nie do obniżenia ceny, bo nie wpływa on na wartość lokalu. Możesz go dochodzić jako odszkodowania, gdy rzeczywiście go poniesiesz."
+  },
+  {
+   "q": "Co, jeśli biegły wyliczy więcej, niż wpisałem w oświadczeniu?",
+   "a": "W jednej z warszawskich spraw sąd uznał za skuteczne drugie oświadczenie o dalszym obniżeniu ceny, złożone po opinii biegłego. Konsumenta chroni pięcioletni termin z art. 568 § 2 k.c."
+  },
+  {
+   "q": "Deweloper nie odpowiedział na moje oświadczenie. Co dalej?",
+   "a": "Jeżeli jesteś konsumentem, podałeś kwotę obniżenia, a deweloper nie ustosunkował się w 14 dni, uważa się, że uznał żądanie za uzasadnione (art. 561⁵ k.c.). Wtedy wzywasz do zwrotu różnicy w cenie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Okna w dwóch pokojach przepuszczają powietrze, a płytki w przedpokoju i kuchni ruszają się pod stopami. Deweloper już dwa razy coś regulował i uzupełniał. Teraz proponuje trzecią naprawę, ale na 2 tygodnie musisz się wyprowadzić. Nie chcesz kolejnej naprawy. Chcesz, żeby mieszkanie kosztowało mniej."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Kodeks cywilny daje na to narzędzie: oświadczenie o obniżeniu ceny. Trudniejsze pytanie brzmi: o ile. Pokażę na przykładzie, jak sąd liczy tę kwotę i czego do niej nie doliczy."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje od dewelopera mieszkanie trzypokojowe za 600 000 zł. W pierwszym roku po odbiorze pojawiają się dwie wady. Okna w dwóch pokojach są nieszczelne: ościeża wilgotnieją, czuć przewiew. Posadzka z dużych płytek w przedpokoju i kuchni zaczyna „klawiszować” (płytki uginają się pod nogą), a fugi się kruszą."
+  ],
+  [
+   "p",
+   "Nabywcy zgłaszają wady na piśmie. Deweloper dwa razy reguluje okna i uzupełnia fugi. Bez efektu."
+  ],
+  [
+   "p",
+   "Nabywcy zlecają opinię budowlaną. Wynik: płytki położono na niewłaściwym podłożu, trzeba je skuć i ułożyć od nowa. Okna wymagają wymiany skrzydeł albo uszczelnienia osadzenia. Na około 2 tygodnie kuchnia i dojście do łazienki będą wyłączone z użytku, więc trzeba się wyprowadzić."
+  ],
+  [
+   "p",
+   "Deweloper proponuje kolejną naprawę „po sezonie”. Nabywcy nie chcą trzeciej naprawy ani przeprowadzki. Składają oświadczenie o obniżeniu ceny o 30 000 zł: 26 000 zł brutto to koszt naprawy według opinii, 4 000 zł to koszt najmu mieszkania na czas remontu. Deweloper odpowiada po 10 dniach, że kwestionuje wysokość obniżenia. Pieniędzy nie zwraca. Nabywcy wnoszą pozew."
+  ],
+  [
+   "p",
+   "Biegły sądowy potwierdza obie wady i koryguje koszt naprawy do około 24 000 zł brutto. Sąd uznaje obniżenie ceny za skuteczne i zasądza 24 000 zł. Oddala 4 000 zł kosztu najmu zastępczego oraz nadwyżkę ponad wycenę biegłego. To wygrana częściowa."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy nabywcy mogli wybrać obniżenie ceny, skoro deweloper oferował naprawę.** Sprzedawca może zablokować obniżenie ceny szybką naprawą. Ale nie zawsze.",
+    "**Jak policzyć kwotę obniżenia.** Ustawa każe liczyć proporcję wartości. W praktyce strony przynoszą kosztorys naprawy.",
+    "**Co z kosztem wyprowadzki.** Nabywcy doliczyli go do obniżenia ceny. Sąd tego nie przyjął."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam historię napraw: ile razy deweloper naprawiał tę samą wadę i z jakim skutkiem. Od tego zależy, czy może jeszcze zablokować obniżenie ceny. Potem sprawdzam, czy kwota w oświadczeniu ma oparcie w wycenie, którą da się obronić przed biegłym."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Do odpowiedzialności dewelopera za wady stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży. Od 9.09.2025 mówi o tym wprost art. 41a ustawy deweloperskiej. Wcześniej sądy stosowały Kodeks cywilny bezpośrednio, bo umowa przenosząca własność lokalu to sprzedaż."
+  ],
+  [
+   "p",
+   "Prawo do obniżenia ceny daje art. 560 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli rzecz sprzedana ma wadę, kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie. Ograniczenie to nie ma zastosowania, jeżeli rzecz była już wymieniona lub naprawiana przez sprzedawcę albo sprzedawca nie uczynił zadość obowiązkowi wymiany rzeczy na wolną od wad lub usunięcia wady.”"
+  ],
+  [
+   "p",
+   "W naszej sprawie okna i fugi były już naprawiane. Deweloper nie mógł więc zablokować obniżenia ceny kolejną naprawą."
+  ],
+  [
+   "p",
+   "Sposób liczenia określa art. 560 § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady.”"
+  ],
+  [
+   "p",
+   "Wzór wygląda tak: obniżona cena = cena z umowy × (wartość lokalu z wadą : wartość lokalu bez wady)."
+  ],
+  [
+   "p",
+   "Przykład liczbowy (liczby przykładowe, rachunek własny). Cena z umowy wynosi 600 000 zł. Biegły wycenia lokal bez wad na 620 000 zł, a z wadami na 590 000 zł. Obniżona cena to 600 000 × 590 000 : 620 000, czyli około 570 968 zł. Obniżka wynosi około 29 032 zł, a nie 30 000 zł różnicy wartości. Różnica wartości to tylko podstawa proporcji. Obniża się cenę z umowy, a nie wartość rynkową."
+  ],
+  [
+   "p",
+   "Najsilniejsze narzędzie konsumenta to art. 561⁵ k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupujący będący konsumentem zażądał wymiany rzeczy lub usunięcia wady albo złożył oświadczenie o obniżeniu ceny, określając kwotę, o którą cena ma być obniżona, a sprzedawca nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione.”"
+  ],
+  [
+   "p",
+   "Warunek jest jeden: oświadczenie musi zawierać konkretną kwotę. W naszej sprawie deweloper odpowiedział w 10 dni, więc mógł kwestionować wysokość obniżenia przed sądem."
+  ],
+  [
+   "p",
+   "Koszty, które nie wpływają na wartość lokalu, mogą wejść do odszkodowania. Art. 566 § 1 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Jeżeli z powodu wady fizycznej rzeczy sprzedanej kupujący złożył oświadczenie o odstąpieniu od umowy albo obniżeniu ceny, może on żądać naprawienia szkody, którą poniósł przez to, że zawarł umowę, nie wiedząc o istnieniu wady (...)”"
+  ],
+  [
+   "p",
+   "Ten sam przepis zachowuje odpowiedzialność na zasadach ogólnych, czyli z art. 471 k.c."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Mechanizm proporcji.** Sąd Najwyższy w [wyroku z 25.02.2022, II CSKP 109/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=ZVwgRpcBZvGrB8P_4Jnv), rozpoznawał sprawę lokalu użytkowego kupionego za 700 000 zł netto. W umowie wpisano 87,80 m², a pomiar po kilku latach wykazał 64,90 m². Sądy niższych instancji uznały, że to nie wada, bo cenę ustalono „za całość”. SN uchylił wyrok i przekazał sprawę do ponownego rozpoznania. Opisał też, jak liczy się obniżenie: „Mechanizm obniżenia ceny polega na ustaleniu relacji wartości rzeczy obarczonej wadą do wartości rzeczy bez wady, a następnie do odniesienia tak wyliczonej proporcji do ustalonej przez strony ceny umowy sprzedaży, celem jej skorygowania.” Obniża się cenę ustaloną w umowie, „a nie abstrakcyjnie określonej ceny rynkowej”. Sprawa dotyczyła dawnego brzmienia art. 560, ale treść § 3 jest ta sama."
+  ],
+  [
+   "p",
+   "**Koszt naprawy może być miarą obniżenia.** Sąd Apelacyjny w Poznaniu, [wyrok z 18.07.2019, I ACa 452/19](https://www.saos.org.pl/judgments/420212), dotyczył nowego domu w stanie deweloperskim kupionego za 400 000 zł. Ogrzewanie podłogowe było nieszczelne, a naprawy sprzedawcy nie pomogły. Biegły ustalił, że trzeba skuć posadzkę i wykonać system grzewczy od nowa za 45 000 zł. O tyle sąd obniżył cenę, a sąd apelacyjny ten wyrok utrzymał: „Słusznie skarżący podnosi, że tak określony stosunek, co do zasady, nie jest tożsamy z wartością kosztów usunięcia wady. Nie oznacza to jednak wykluczenia możliwości obniżenia ceny o koszty usunięcia wady.” Sąd wskazał, że w nowym budynku cena obejmowała koszt budowy wraz z instalacją, więc zasądzona kwota odpowiadała proporcji z art. 560 § 3 k.c."
+  ],
+  [
+   "p",
+   "**Koszt wyprowadzki nie obniża ceny.** Sąd Rejonowy dla Warszawy-Śródmieścia w Warszawie, [wyrok z 17.06.2024, VI C 910/21](https://www.saos.org.pl/judgments/510805), to stan faktyczny najbliższy naszemu. Konsumentka kupiła wyremontowane mieszkanie 45 m² za 607 000 zł. Miesiąc po wprowadzeniu się fugi zaczęły się kruszyć, a duże płytki „klawiszować”, bo ułożono je na drewnianym deskowaniu. Biegły wycenił naprawę na 19 268,02 zł i potwierdził, że na czas remontu trzeba się wyprowadzić. Kupująca obniżyła cenę o koszt naprawy i koszt najmu zastępczego. Sąd zasądził koszt naprawy, a 4 080,96 zł kosztu zakwaterowania oddalił: „tego rodzaju koszt nie jest przecież czynnikiem wpływającym na cenę lokalu, a zatem jego uwzględnianie przy obniżeniu ceny nie znajduje uzasadnienia.” Według sądu taki koszt może być szkodą z art. 471 k.c., ale dopiero gdy zostanie poniesiony. To wyrok sądu pierwszej instancji, a sprzedawcą była firma remontowo-handlowa, nie deweloper."
+  ],
+  [
+   "p",
+   "**Linia ostrzegawcza: sam kosztorys nie wystarczy.** Sąd Okręgowy w Lublinie, [wyrok z 4.01.2022, II Ca 1363/19](https://www.saos.org.pl/judgments/479395), rozpoznawał apelację w sprawie domu szeregowego kupionego od dewelopera za 675 000 zł. Nabywcy zgłaszali m.in. pęknięcia ścian i nieszczelne okna. Sąd rejonowy obniżył cenę o koszt napraw według biegłego. Sąd okręgowy uchylił wyrok w całości i przekazał sprawę do ponownego rozpoznania: „Okoliczności związane z kosztami napraw lub usunięcia wad przedmiotu sprzedaży nie mogły stanowić samodzielnego wyznacznika zakresu obniżenia ceny sprzedaży.” Zabrakło ustalenia wartości domu z wadami i bez wad."
+  ],
+  [
+   "p",
+   "Z tych wyroków wyciągam jeden wniosek. Sąd przyjmie koszt naprawy jako miarę obniżenia ceny, jeżeli biegły powiąże go z wartością lokalu: wada obniża wartość co najmniej o tyle, a koszt jest rozsądny w relacji do wartości lokalu. Najłatwiej o to w nowym budynku, gdzie cena odzwierciedla koszt wykonania, a wada jest usuwalna. Koszty „osobowe”, takie jak najem zastępczy i przeprowadzka, do obniżenia ceny nie wchodzą."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoś wady na piśmie i zażądaj ich usunięcia.** To żądanie z art. 561 § 1 k.c. Sprzedawca ma usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego (art. 561 § 2 k.c.).",
+    "**Dokumentuj każdą naprawę.** Daty, zakres prac, protokoły, zdjęcia przed i po. Nieudana naprawa odbiera deweloperowi możliwość zablokowania obniżenia ceny (art. 560 § 1 zd. 2 k.c.).",
+    "**Zamów wycenę, która obroni się przed biegłym.** Najlepiej opinię rzeczoznawcy majątkowego o wartości lokalu z wadami i bez wad. Jeżeli opierasz się na kosztorysie naprawy, niech opinia wyjaśnia, dlaczego ten koszt odpowiada spadkowi wartości lokalu.",
+    "**Złóż oświadczenie o obniżeniu ceny z konkretną kwotą.** Na piśmie, za potwierdzeniem odbioru. Termin 14 dni z art. 561⁵ k.c. liczy się od doręczenia. Jeżeli deweloper w tym czasie się nie ustosunkuje, uważa się, że uznał żądanie za uzasadnione.",
+    "**Wezwij do zwrotu różnicy w cenie.** Obniżenie ceny działa z chwilą złożenia oświadczenia. Potem żądasz zwrotu nadpłaty. Od daty wezwania zależy, od kiedy należą się odsetki (art. 455 i 481 k.c.).",
+    "**Koszt wyprowadzki licz osobno.** Do obniżenia ceny go nie doliczaj. Jeżeli remont się odbędzie, a Ty poniesiesz koszt najmu, dochodzisz go jako odszkodowania (art. 566 § 1, art. 471 k.c.) z umową najmu i potwierdzeniami zapłaty.",
+    "**Zabezpiecz dowód przed naprawą.** Jeżeli remont zatrze ślady wady przed procesem, rozważ wniosek o zabezpieczenie dowodu (art. 310 k.p.c.).",
+    "**Policz opłatę od pozwu.** Powyżej 20 000 zł wynosi ona 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy żądaniu 30 000 zł to 1 500 zł."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję oświadczenie o obniżeniu ceny, liczę kwotę dwiema drogami: z proporcji wartości i z kosztu naprawy. Do oświadczenia wpisuję tę, którą da się obronić opinią. Zawyżona kwota nie daje więcej. Zwiększa opłatę, koszty procesu i ryzyko, że sąd odrzuci całe wyliczenie."
+  ],
+  [
+   "p",
+   "Szerzej o wszystkich uprawnieniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Jeżeli deweloper w ogóle nie reaguje na zgłoszenia, przeczytaj tekst Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Terminy i ryzyka"
+  ],
+  [
+   "ul",
+   [
+    "**5 lat od wydania.** Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od dnia wydania lokalu (art. 568 § 1 k.c.).",
+    "**Termin na oświadczenie.** Oświadczenie o obniżeniu ceny składasz w terminie roku od stwierdzenia wady. U konsumenta termin ten nie może skończyć się przed upływem pięciu lat od wydania (art. 568 § 2 i 3 k.c.).",
+    "**Najpierw naprawa, potem obniżenie.** Jeżeli żądałeś usunięcia wady, termin na oświadczenie o obniżeniu ceny biegnie od bezskutecznego upływu terminu na naprawę (art. 568 § 3 zd. 2 k.c.).",
+    "**Pozew zawiesza termin.** Dochodzenie przed sądem jednego uprawnienia z rękojmi zawiesza termin na pozostałe do prawomocnego zakończenia sprawy (art. 568 § 4 k.c.).",
+    "**Pierwszy rok po wydaniu.** Jeżeli konsument stwierdził wadę przed upływem roku od wydania, domniemywa się, że wada istniała już wtedy (art. 556² k.c.). Później przyczynę wady trzeba wykazać.",
+    "**Wyprowadzka a blokada naprawą.** Uważam, że konieczność wyprowadzki na czas naprawy to mocny argument, że naprawa nie odbędzie się „bez nadmiernych niedogodności” (art. 560 § 1 k.c.). To jednak ocena, nie utrwalona linia orzecznicza. Pewniejszą podstawą są wcześniejsze, nieudane naprawy.",
+    "**Odstąpienie zamiast obniżenia.** Od umowy nie odstąpisz, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Przy oknach i płytkach realne jest obniżenie ceny."
+   ]
+  ],
+  [
+   "p",
+   "Jak liczyć szkodę, która nie mieści się w obniżeniu ceny, opisuję w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może odmówić obniżenia ceny i zaproponować naprawę?"
+  ],
+  [
+   "p",
+   "Tak, ale tylko jeżeli naprawi wadę niezwłocznie i bez nadmiernych niedogodności dla Ciebie. Jeżeli lokal był już naprawiany albo deweloper nie usunął wady, takiej blokady nie ma (art. 560 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy obniżenie ceny to zawsze koszt naprawy?"
+  ],
+  [
+   "p",
+   "Nie. Ustawa każe liczyć proporcję wartości lokalu z wadą i bez wady (art. 560 § 3 k.c.). Sądy przyjmują koszt naprawy, gdy biegły potwierdzi, że odpowiada on spadkowi wartości."
+  ],
+  [
+   "h3",
+   "Czy mogę doliczyć koszt wynajęcia mieszkania na czas remontu?"
+  ],
+  [
+   "p",
+   "Nie do obniżenia ceny, bo nie wpływa on na wartość lokalu. Możesz go dochodzić jako odszkodowania, gdy rzeczywiście go poniesiesz."
+  ],
+  [
+   "h3",
+   "Co, jeśli biegły wyliczy więcej, niż wpisałem w oświadczeniu?"
+  ],
+  [
+   "p",
+   "W jednej z warszawskich spraw sąd uznał za skuteczne drugie oświadczenie o dalszym obniżeniu ceny, złożone po opinii biegłego. Konsumenta chroni pięcioletni termin z art. 568 § 2 k.c."
+  ],
+  [
+   "h3",
+   "Deweloper nie odpowiedział na moje oświadczenie. Co dalej?"
+  ],
+  [
+   "p",
+   "Jeżeli jesteś konsumentem, podałeś kwotę obniżenia, a deweloper nie ustosunkował się w 14 dni, uważa się, że uznał żądanie za uzasadnione (art. 561⁵ k.c.). Wtedy wzywasz do zwrotu różnicy w cenie."
+  ]
+ ]
+},
+{
+ "slug": "odstapienie-od-umowy-wady-istotne-mieszkanie-przeciekajacy-taras",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, protokoły napraw, zdjęcia przecieków z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odstąpienie od umowy z powodu wad mieszkania: przeciekający taras i czwarta naprawa",
+ "metaTitle": "Odstąpienie od umowy z powodu wad mieszkania",
+ "metaDesc": "Taras przecieka po trzech naprawach, a deweloper proponuje czwartą? Pokazuję, kiedy wada jest istotna, jak odstąpić od umowy i co z ceną i hipoteką.",
+ "excerpt": "Woda wchodzi pod drzwiami tarasowymi przy każdym deszczu, deweloper naprawiał już trzy razy. Pokazuję, kiedy przecieki są wadą istotną i jak wygląda odstąpienie od umowy.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "odstąpienie od umowy",
+  "wada istotna",
+  "rękojmia",
+  "wady mieszkania",
+  "przeciekający taras",
+  "zwrot ceny"
+ ],
+ "cover": "/assets/blog-odstapienie-od-umowy-wady-istotne-mieszkanie-przeciekajacy-taras.jpg",
+ "coverAlt": "Okładka wpisu: „Taras przecieka – czwarta naprawa?”, obok mokry taras i kałuża przy drzwiach tarasowych",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Ile napraw musi być, żebym mógł odstąpić od umowy?",
+   "a": "Ustawa nie podaje liczby. Wystarczy, że lokal był już naprawiany przez sprzedawcę, a wada jest istotna (art. 560 § 1 zd. 2 i § 4 k.c.)."
+  },
+  {
+   "q": "Deweloper ma pozwolenie na użytkowanie budynku. Czy to wyklucza wadę?",
+   "a": "Nie. Sąd Apelacyjny w Krakowie (I AGa 53/24) przyjął, że decyduje kryterium funkcjonalne, czyli to, czy da się normalnie korzystać z lokalu."
+  },
+  {
+   "q": "Czy odstąpienie od umowy wymaga notariusza?",
+   "a": "Samo oświadczenie wystarczy stwierdzić pismem (art. 77 § 3 k.c.). Zwrotne przeniesienie własności wymaga już aktu notarialnego albo wyroku (art. 64 k.c.)."
+  },
+  {
+   "q": "Deweloper naprawiał taras w ramach gwarancji. Czy mogę odstąpić od umowy z rękojmi?",
+   "a": "Tak, rękojmia działa niezależnie od gwarancji (art. 579 § 1 k.c.). Termin rękojmi był zawieszony od zgłoszenia wady w ramach gwarancji."
+  },
+  {
+   "q": "Mam kredyt hipoteczny. Czy deweloper musi oddać pieniądze od razu?",
+   "a": "Deweloper może wstrzymać zwrot ceny, dopóki nie zaofiarujesz zwrotu lokalu (art. 496 k.c.). Oferta zwrotu mieszkania obciążonego hipoteką nie wystarczy (SN, V CSK 161/16)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przy każdym większym deszczu woda wchodzi pod drzwiami tarasowymi. Deweloper był już trzy razy: silikon, nowa listwa, farba przeciwgrzybiczna. Teraz proponuje czwartą wizytę serwisu. Ty masz dość i pytasz, czy możesz oddać mieszkanie i odzyskać pieniądze."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Co do zasady możesz, jeżeli wada jest istotna. Deweloper, który już naprawiał, nie zablokuje odstąpienia kolejną propozycją naprawy. Samo pismo o odstąpieniu nie kończy jednak sprawy. Pokażę na przykładzie, jak to wygląda."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera mieszkanie na parterze z tarasem, około 58 m², za 540 000 zł. Część ceny pokrywa kredyt hipoteczny. Pierwszej jesieni po wydaniu lokalu, po ulewie, pod drzwiami tarasowymi pojawia się woda, a na ścianie przy tarasie mokra plama."
+  ],
+  [
+   "p",
+   "Deweloper trzykrotnie „naprawia”. Raz uszczelnia próg silikonem, raz wymienia listwę, raz maluje ścianę preparatem przeciwgrzybicznym. Po każdym większym deszczu woda wraca. W narożniku pojawia się pleśń, w mieszkaniu zapach stęchlizny, panele puchną. Deweloper twierdzi, że winne są deszcze nawalne i zapchana kanalizacja deszczowa gminy. Proponuje czwartą wizytę serwisu."
+  ],
+  [
+   "p",
+   "Nabywcy zlecają ekspertyzę rzeczoznawcy budowlanemu. Wynik: taras wykonano bez właściwego spadku, próg drzwi tarasowych jest na poziomie posadzki tarasu, pod okładziną brakuje skutecznej izolacji. Woda zbiera się pod wylewką."
+  ],
+  [
+   "p",
+   "Nabywcy wyznaczają deweloperowi ostateczny, 30-dniowy termin na usunięcie przyczyny (przebudowę warstw tarasu i progu) z zastrzeżeniem odstąpienia od umowy. Deweloper odpowiada, że może „ponownie uszczelnić”. Po upływie terminu nabywcy składają oświadczenie o odstąpieniu od umowy. Wzywają do zwrotu ceny, kosztów aktu notarialnego i nakładów na wykończenie. Oferują zwrotne przeniesienie własności mieszkania."
+  ],
+  [
+   "p",
+   "W sprawach o takim przebiegu sąd, na podstawie opinii biegłego, uznaje cykliczne zalewanie za wadę istotną, a odstąpienie za skuteczne. Zasądza zwrot ceny z kosztami aktu i nakładami, ale za jednoczesnym zaofiarowaniem przez nabywców zwrotnego przeniesienia własności. Mieszkanie z hipoteką banku to osobny problem, do którego wrócę w punkcie 5."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W tej sprawie są trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Czy przecieki przez taras to wada istotna, czy tylko usterka do naprawy?",
+    "Czy deweloper może żądać kolejnej szansy na naprawę, zanim nabywca odstąpi od umowy?",
+    "Co dzieje się po odstąpieniu, skoro mieszkanie jest już w księdze wieczystej nabywców i obciążone hipoteką?"
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw oddzielam skutek od przyczyny. Plama na ścianie i spuchnięte panele to skutek. Brak spadku i izolacji to przyczyna. Deweloper, który trzy razy usuwa skutek, nie usunął wady. Od tego rozróżnienia zależą odpowiedzi na dwa pierwsze pytania."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Po akcie przenoszącym własność do odpowiedzialności dewelopera za wady stosuje się przepisy kodeksu cywilnego o rękojmi. Art. 41a ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska) mówi, że do tej odpowiedzialności:"
+  ],
+  [
+   "quote",
+   "„stosuje się odpowiednio przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny o rękojmi przy sprzedaży.”"
+  ],
+  [
+   "p",
+   "Podstawą odstąpienia jest art. 560 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli rzecz sprzedana ma wadę, kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy, chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie. Ograniczenie to nie ma zastosowania, jeżeli rzecz była już wymieniona lub naprawiana przez sprzedawcę albo sprzedawca nie uczynił zadość obowiązkowi wymiany rzeczy na wolną od wad lub usunięcia wady.”"
+  ],
+  [
+   "p",
+   "Kluczowe jest drugie zdanie. Propozycja naprawy blokuje odstąpienie tylko wtedy, gdy deweloper jeszcze nie naprawiał. Jeżeli lokal „był już naprawiany przez sprzedawcę”, czwarta wizyta serwisu niczego nie blokuje. Liczba napraw nie jest progiem z ustawy. Wystarczy, że naprawa była już raz."
+  ],
+  [
+   "p",
+   "Jedyną barierą zostaje art. 560 § 4 k.c.:"
+  ],
+  [
+   "quote",
+   "„Kupujący nie może odstąpić od umowy, jeżeli wada jest nieistotna.”"
+  ],
+  [
+   "p",
+   "Ustawa nie definiuje wady istotnej. Robią to sądy (punkt 4)."
+  ],
+  [
+   "p",
+   "Termin na odstąpienie wynika z art. 568 k.c. Wadę nieruchomości trzeba stwierdzić przed upływem pięciu lat od wydania (§ 1). Art. 568 § 3 k.c. dodaje:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupujący żądał wymiany rzeczy na wolną od wad lub usunięcia wady, bieg terminu do złożenia oświadczenia o odstąpieniu od umowy albo obniżeniu ceny rozpoczyna się z chwilą bezskutecznego upływu terminu do wymiany rzeczy lub usunięcia wady.”"
+  ],
+  [
+   "p",
+   "Jeżeli trzy naprawy szły „z gwarancji”, rękojmia nie przepada. Art. 579 § 1 k.c. stanowi, że kupujący może wykonywać uprawnienia z rękojmi „niezależnie od uprawnień wynikających z gwarancji”. Gdy kupujący korzysta z gwarancji, bieg terminu rękojmi ulega zawieszeniu z dniem zawiadomienia sprzedawcy o wadzie (art. 579 § 3 k.c.)."
+  ],
+  [
+   "p",
+   "Forma jest prosta. Umowa sprzedaży mieszkania ma formę aktu notarialnego, a wtedy odstąpienie od umowy „powinno być stwierdzone pismem” (art. 77 § 3 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Cykliczne zalewanie to wada istotna.** Sąd Apelacyjny w Krakowie w wyroku z 3.06.2024, [I AGa 53/24](https://www.saos.org.pl/judgments/525291), rozpatrywał sprawę lokalu użytkowego na parterze, kupionego od dewelopera. Po każdych opadach lokal był zalewany. Deweloper winił gminę i kanalizację, usuwał skutki, ale nie przyczynę. Biegły wskazał, że budynek posadowiono za nisko, a izolacja progów była niewystarczająca. Sąd okręgowy oddalił powództwo, a sąd apelacyjny zmienił ten wyrok i zasądził zwrot ceny, kosztów aktu i nakładów na wykończenie. Sąd wprost stwierdził:"
+  ],
+  [
+   "quote",
+   "„Cykliczne zalewanie utrudnia normalne korzystanie z nieruchomości zgodnie z jej przeznaczeniem.”"
+  ],
+  [
+   "p",
+   "W tym samym wyroku sąd odrzucił obronę „budynek ma pozwolenie na użytkowanie”: „przy ocenie istnienia wady nie jest decydujące kryterium normatywno-techniczne, lecz kryterium funkcjonalne.” Zwrot ceny zasądzono za jednoczesnym zaofiarowaniem przez nabywców zwrotnego przeniesienia własności lokalu."
+  ],
+  [
+   "p",
+   "**Gotowość naprawy skutków nie wystarcza.** Sąd Okręgowy w Olsztynie w wyroku z 23.09.2024, [I C 949/21](https://www.saos.org.pl/judgments/525167), oceniał lokal w kondygnacji podziemnej, do którego po ulewach przesiąkała woda. Ekspertyza wykazała brak izolacji ścian fundamentowych. Sprzedawcy deklarowali tylko zamalowanie plam. Sąd uznał, że takie deklaracje nie zniweczyły skutków odstąpienia, i przyjął definicję:"
+  ],
+  [
+   "quote",
+   "„Istotny charakter wady należy wiązać z zakłóceniem możliwości normalnego korzystania z rzeczy w zakresie jej podstawowych właściwości funkcjonalnych zgodnie z jej przeznaczeniem i oczekiwaniami kupującego.”"
+  ],
+  [
+   "p",
+   "Sąd przyjął też pogląd, że „niewystarczające jest jedynie zapewnienie (oświadczenie) sprzedawcy, że dokona naprawy”. Zasądził zwrot ceny z kosztami aktu i stwierdził obowiązek obu stron złożenia oświadczeń o zwrotnym przeniesieniu własności."
+  ],
+  [
+   "p",
+   "**Hipoteka na mieszkaniu blokuje rozliczenie.** Sąd Najwyższy w wyroku z 27.01.2017, [V CSK 161/16](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=nFsJRJcBZvGrB8P_F589), uznał zawilgocony strop z grzybem, wymagający uciążliwych robót, za wadę uprawniającą do odstąpienia. Problemem okazał się zwrot lokalu. Kupujący oferowali mieszkanie obciążone hipoteką na zabezpieczenie własnego kredytu. SN ocenił, że kupujący:"
+  ],
+  [
+   "quote",
+   "„nie wykonują należycie tak rozumianego zobowiązania do zwrotu wszystkiego, co otrzymali od sprzedawców (...), oferując jedynie zwrot nieruchomości znacznie przez nich obciążonej hipoteką”."
+  ],
+  [
+   "p",
+   "SN uchylił wyrok w części i przekazał sprawę do ponownego rozpoznania. Skuteczne prawo zatrzymania sprzedawcy wyłącza odsetki od zwrotu ceny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Nie znalazłem orzeczenia z ostatnich lat, w którym sąd uznałby cykliczne zalewanie lokalu za wadę nieistotną. Deweloperzy bronią się inaczej: „nie dano nam szansy naprawy”, „budynek jest zgodny z projektem”, „winna jest gmina”, „zwrot ceny tylko ze zwrotem lokalu”. Pierwsze trzy obrony sądy w powołanych sprawach odrzuciły. Czwarta jest zasadna (art. 496 k.c.)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Chronologia.** Spisz daty zgłoszeń, wizyt serwisu i opadów, po których woda wracała. Dołącz zdjęcia z datami i protokoły napraw. Jeżeli wadę stwierdzono przed upływem roku od wydania, kodeks domniemywa, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego (art. 556² k.c.).",
+    "**Przyczyna, nie skutek.** Zleć ekspertyzę rzeczoznawcy budowlanego. Ma wskazać, skąd idzie woda: spadek, izolacja, próg. Bez tego spór sprowadza się do słowa przeciwko słowu.",
+    "**Gwarancja czy rękojmia.** Sprawdź, w jakim trybie deweloper przyjmował zgłoszenia. Dla rękojmi liczy się, że lokal był już naprawiany, a termin był zawieszony od zgłoszenia w ramach gwarancji (art. 579 § 3 k.c.).",
+    "**Wezwanie z terminem.** Skoro deweloper już naprawiał, art. 560 § 1 zd. 2 k.c. nie wymaga dawania mu kolejnej szansy. W praktyce wezwanie do usunięcia przyczyny w oznaczonym terminie, z zastrzeżeniem odstąpienia, porządkuje dowody i bieg terminu z art. 568 § 3 k.c.",
+    "**Bank przed odstąpieniem.** Jeżeli mieszkanie jest obciążone hipoteką, porozmawiaj z bankiem, zanim wyślesz oświadczenie. Musisz mieć plan, jak oddać lokal bez obciążenia albo jak rozliczyć kredyt z ceny, którą zwróci deweloper.",
+    "**Oświadczenie o odstąpieniu.** Pismo, w którym wskazujesz wadę, wcześniejsze naprawy i ekspertyzę. Oferujesz zwrotne przeniesienie własności i wzywasz do zwrotu ceny. Konsumentowi zwrot świadczenia powinien nastąpić niezwłocznie (art. 494 § 2 k.c.). Możesz żądać też kosztów zawarcia umowy i zwrotu nakładów w zakresie, w jakim nie odniosłeś z nich korzyści (art. 566 § 1 k.c.).",
+    "**Sąd, jeżeli deweloper nie płaci.** Odstąpienie od umowy sprzedaży nieruchomości nie przenosi własności z powrotem automatycznie. Potrzebny jest akt notarialny albo wyrok, który zastępuje oświadczenie woli (art. 64 k.c.). W pozwie można połączyć żądanie zapłaty ze zwrotnym przeniesieniem własności. Opłata od pozwu przy takich kwotach to 5% wartości przedmiotu sporu, z górnym limitem z ustawy o kosztach sądowych."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o terminach i uprawnieniach szerzej w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "p",
+   "**Przed aktem obowiązują inne przepisy.** Jeżeli przecieki widać już przy odbiorze, a aktu przenoszącego własność jeszcze nie podpisałeś, odstępujesz od umowy deweloperskiej. Ustawa deweloperska pozwala na to, gdy deweloper uznał wadę istotną w protokole i nie usunął jej w terminie albo gdy rzeczoznawca stwierdził istnienie wady istotnej (art. 41 ust. 11 i 15, art. 43 ust. 1 pkt 10–11). Opisuję to w tekście Odstąpienie od umowy deweloperskiej: kiedy możesz to zrobić, jak i co z pieniędzmi."
+  ],
+  [
+   "p",
+   "**Milczenie dewelopera nie oznacza zgody na odstąpienie.** Fikcja uznania po 14 dniach z art. 561⁵ k.c. dotyczy żądania naprawy, wymiany i obniżenia ceny z podaną kwotą. Nie obejmuje oświadczenia o odstąpieniu od umowy."
+  ],
+  [
+   "p",
+   "**Odstąpienie nie zawsze się opłaca.** Przy kredycie, kosztach procesu i czasie sporu czasem lepsze jest obniżenie ceny albo odszkodowanie. Obniżona cena powinna pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość lokalu z wadą pozostaje do wartości lokalu bez wady (art. 560 § 3 k.c.). Jeżeli wada okaże się nieistotna, odstąpić nie można, ale te uprawnienia zostają."
+  ],
+  [
+   "p",
+   "**Podstępne zatajenie.** Jeżeli deweloper wadę podstępnie zataił, upływ terminu do stwierdzenia wady nie wyłącza rękojmi (art. 568 § 6 k.c.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile napraw musi być, żebym mógł odstąpić od umowy?"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje liczby. Wystarczy, że lokal był już naprawiany przez sprzedawcę, a wada jest istotna (art. 560 § 1 zd. 2 i § 4 k.c.)."
+  ],
+  [
+   "h3",
+   "Deweloper ma pozwolenie na użytkowanie budynku. Czy to wyklucza wadę?"
+  ],
+  [
+   "p",
+   "Nie. Sąd Apelacyjny w Krakowie (I AGa 53/24) przyjął, że decyduje kryterium funkcjonalne, czyli to, czy da się normalnie korzystać z lokalu."
+  ],
+  [
+   "h3",
+   "Czy odstąpienie od umowy wymaga notariusza?"
+  ],
+  [
+   "p",
+   "Samo oświadczenie wystarczy stwierdzić pismem (art. 77 § 3 k.c.). Zwrotne przeniesienie własności wymaga już aktu notarialnego albo wyroku (art. 64 k.c.)."
+  ],
+  [
+   "h3",
+   "Deweloper naprawiał taras w ramach gwarancji. Czy mogę odstąpić od umowy z rękojmi?"
+  ],
+  [
+   "p",
+   "Tak, rękojmia działa niezależnie od gwarancji (art. 579 § 1 k.c.). Termin rękojmi był zawieszony od zgłoszenia wady w ramach gwarancji."
+  ],
+  [
+   "h3",
+   "Mam kredyt hipoteczny. Czy deweloper musi oddać pieniądze od razu?"
+  ],
+  [
+   "p",
+   "Deweloper może wstrzymać zwrot ceny, dopóki nie zaofiarujesz zwrotu lokalu (art. 496 k.c.). Oferta zwrotu mieszkania obciążonego hipoteką nie wystarczy (SN, V CSK 161/16)."
+  ]
+ ]
+},
+{
+ "slug": "rekojmia-na-mieszkanie-ile-lat-termin-od-wydania",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny, protokół odbioru, zdjęcia wady z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rękojmia na mieszkanie: ile lat masz i jak liczyć 5 lat od wydania lokalu",
+ "metaTitle": "Rękojmia na mieszkanie: ile lat i jak liczyć termin",
+ "metaDesc": "Wada wyszła po 4 latach i 10 miesiącach? Pokazuję, od kiedy liczyć 5 lat rękojmi, ile czasu zostaje na pozew i jak nie przegapić terminu.",
+ "excerpt": "Wada w mieszkaniu wyszła tuż przed upływem 5 lat od odbioru kluczy, a deweloper pisze, że rękojmia minęła. Pokazuję, jak naprawdę liczy się termin i ile czasu zostaje.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "termin rękojmi",
+  "wady mieszkania",
+  "deweloper",
+  "przedawnienie",
+  "usunięcie wady"
+ ],
+ "cover": "/assets/blog-rekojmia-na-mieszkanie-ile-lat-termin-od-wydania.jpg",
+ "coverAlt": "Okładka wpisu: „Rękojmia 5 lat – od kiedy?”, obok ściana przy drzwiach balkonowych z zaciekiem i rysą nad nadprożem",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Ile lat trwa rękojmia na mieszkanie?",
+   "a": "5 lat od wydania lokalu, bo mieszkanie to nieruchomość (art. 568 § 1 k.c.). W tym czasie wadę trzeba stwierdzić. Na roszczenie o usunięcie wady masz rok od jej stwierdzenia, u konsumenta nie mniej niż do końca tych 5 lat."
+  },
+  {
+   "q": "Od kiedy liczyć 5 lat: od kluczy czy od aktu?",
+   "a": "Termin nie biegnie przed zawarciem umowy sprzedaży (SN, II CSK 415/13). Jeżeli klucze dostałeś przed aktem, liczysz od aktu."
+  },
+  {
+   "q": "Wada wyszła po 4 latach i 10 miesiącach. Czy muszę pozwać w 2 miesiące?",
+   "a": "Nie. Jeżeli stwierdziłeś wadę przed upływem 5 lat, roszczenie o jej usunięcie przedawnia się rok od dnia stwierdzenia (art. 568 § 2 k.c.). Pozew albo oświadczenie trzeba złożyć przed tą datą."
+  },
+  {
+   "q": "Czy muszę od razu zawiadomić dewelopera o wadzie?",
+   "a": "Obowiązek niezwłocznego zawiadomienia pod rygorem utraty rękojmi dotyczy tylko sprzedaży między przedsiębiorcami (art. 563 § 1 k.c.). Pisemne żądanie i tak się przydaje: daje dowód daty i uruchamia 14 dni z art. 561⁵ k.c."
+  },
+  {
+   "q": "Czy pismo do dewelopera przerywa przedawnienie?",
+   "a": "Nie. Przerywa je czynność przed sądem albo uznanie roszczenia przez dewelopera (art. 123 § 1 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkasz w lokalu od dewelopera prawie pięć lat. Po pierwszych mrozach przy drzwiach balkonowych pojawia się zaciek, a nad oknem rysa, która wraca po malowaniu. Piszesz do dewelopera. Odpowiedź: „rękojmia minęła, 5 lat od odbioru kluczy”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pytasz, ile lat trwa rękojmia na mieszkanie i czy jeszcze zdążysz. Odpowiedź zależy od trzech dat, a nie od jednej. Najczęściej zostaje więcej czasu, niż sugeruje deweloper. Pod warunkiem, że wiesz, co zrobić przed upływem każdego z terminów. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje mieszkanie od dewelopera. Protokół odbioru i klucze dostaje w połowie grudnia 2021 r. Akt notarialny przenoszący własność podpisuje 10 lutego 2022 r."
+  ],
+  [
+   "p",
+   "W grudniu 2026 r., po pierwszych mrozach, na ścianie przy drzwiach balkonowych pojawiają się zacieki. W narożnikach nadproży okiennych widać ukośne rysy, które po zamalowaniu wracają. Sąsiad z tego samego pionu ma to samo. 9 grudnia 2026 r. zarządca robi oględziny z udziałem przedstawiciela dewelopera i spisuje protokół z datą."
+  ],
+  [
+   "p",
+   "Kilka dni później przychodzi pismo dewelopera: rękojmia minęła 15 grudnia, 5 lat od odbioru, a zacieki to brak konserwacji obróbek, nie wada. Nabywcy liczą od kluczy i są przekonani, że przegapili termin albo że zostało im kilka dni na pozew."
+  ],
+  [
+   "p",
+   "W sprawach o takim przebiegu sąd liczy 5 lat od aktu, a nie od kluczy. Wada stwierdzona przed upływem tego terminu i udokumentowana protokołem z udziałem dewelopera pozwala dochodzić jej usunięcia. Na podstawie opinii biegłego sąd nakazuje deweloperowi usunięcie wad w terminie kilku miesięcy od uprawomocnienia wyroku. Część żądań, która dotyczy elementów wymagających zwykłej konserwacji, oddala."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper w swoim piśmie łączy dwie różne rzeczy. Pierwsza to termin na stwierdzenie wady. Druga to termin na dochodzenie roszczeń z rękojmi. To nie jest ta sama data."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech dat: protokołu odbioru, aktu notarialnego i dnia stwierdzenia wady. Potem szukam dowodu tej trzeciej daty. W tej sprawie są trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Od kiedy liczyć 5 lat: od kluczy czy od aktu?",
+    "Co trzeba zrobić przed upływem 5 lat, a co można zrobić później?",
+    "Czy wada po prawie pięciu latach to jeszcze wada, a nie zużycie?"
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Po akcie przenoszącym własność do odpowiedzialności dewelopera za wady stosuje się kodeks cywilny. Art. 41a ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska) mówi, że do tej odpowiedzialności „stosuje się odpowiednio przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny o rękojmi przy sprzedaży”."
+  ],
+  [
+   "p",
+   "Podstawowy przepis to art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Mieszkanie to nieruchomość, więc obowiązuje 5 lat, a nie 2. Przepis wymaga, żeby w tym czasie wadę stwierdzić. Nie wymaga, żeby w tym czasie wnieść pozew."
+  ],
+  [
+   "p",
+   "Na roszczenia jest osobny termin. Art. 568 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Roszczenie o usunięcie wady lub wymianę rzeczy sprzedanej na wolną od wad przedawnia się z upływem roku, licząc od dnia stwierdzenia wady. Jeżeli kupującym jest konsument, bieg terminu przedawnienia nie może zakończyć się przed upływem terminów określonych w § 1 zdanie pierwsze.”"
+  ],
+  [
+   "p",
+   "Oświadczenie o obniżeniu ceny albo odstąpieniu od umowy składasz w tych samych terminach (art. 568 § 3 k.c.). Jeżeli najpierw żądałeś usunięcia wady, termin na te oświadczenia biegnie od bezskutecznego upływu terminu na naprawę."
+  ],
+  [
+   "p",
+   "Termin w latach kończy się z upływem dnia, który datą odpowiada początkowemu dniowi terminu (art. 112 k.c.). Pięć lat od 10.02.2022 kończy się więc 10.02.2027."
+  ],
+  [
+   "p",
+   "Dwa przepisy działają na korzyść nabywcy-konsumenta:"
+  ],
+  [
+   "ol",
+   [
+    "Jeżeli konsument zażądał usunięcia wady albo złożył oświadczenie o obniżeniu ceny z podaną kwotą, a sprzedawca nie ustosunkował się w 14 dni, „uważa się, że żądanie to uznał za uzasadnione” (art. 561⁵ k.c.).",
+    "Obowiązek niezwłocznego zawiadomienia sprzedawcy o wadzie pod rygorem utraty rękojmi dotyczy tylko sprzedaży między przedsiębiorcami (art. 563 § 1 k.c.). Konsumenta nie obejmuje."
+   ]
+  ],
+  [
+   "p",
+   "Jeden przepis działa na jego niekorzyść. Domniemanie, że wada istniała już przy wydaniu, obowiązuje tylko wtedy, gdy wadę stwierdzono przed upływem roku od wydania (art. 556² k.c.). Po prawie pięciu latach to nabywca musi wykazać, że wada lub jej przyczyna tkwiła w lokalu w chwili przejścia niebezpieczeństwa (art. 559 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Termin nie biegnie przed umową sprzedaży.** Sąd Najwyższy w wyroku z 25.04.2014, [II CSK 415/13](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=mVuXQ5cBZvGrB8P_437q), rozpatrywał sprawę, w której sprzedawca najpierw oddał rzeczy kupującym w użyczenie, a sprzedał je dopiero później. Sprzedawca twierdził, że rękojmia biegła od faktycznego wydania. SN oddalił jego skargę kasacyjną:"
+  ],
+  [
+   "quote",
+   "„Przewidziany w art. 568 § 1 k.c. termin do dochodzenia uprawnień, liczony „…od dnia, kiedy rzecz została kupującemu wydana…”, nie może więc rozpocząć biegu przed zawarciem umowy sprzedaży. Jeżeli sprzedaż dotyczyła rzeczy znajdującej się – na podstawie innej umowy – w posiadaniu kupującego, termin ten rozpoczyna bieg z chwilą zawarcia umowy sprzedaży.”"
+  ],
+  [
+   "p",
+   "Sprawa dotyczyła rzeczy ruchomych i dawnego brzmienia art. 568 § 1. Początek terminu przepis określa jednak tak samo, a sądy powołują tę tezę nadal."
+  ],
+  [
+   "p",
+   "**Sprawa wspólnoty z 2026 r.** Sąd Okręgowy w Warszawie w wyroku z 19.02.2026, [I C 1058/22](https://www.saos.org.pl/judgments/543637), przyjął tę samą zasadę wobec dewelopera. Lokale sprzedano aktami z listopada i grudnia 2017 r. Wady części wspólnych (elewacja, rysy w narożach nadproży, zacieki pod balkonami) spisała w 2022 r. komisja z udziałem przedstawiciela dewelopera. Pozew wpłynął w ostatnim dniu 5 lat liczonych od ostatniego aktu. Deweloper zarzucał, że wady zgłoszono po terminie i nie wykazano, kiedy je stwierdzono. Sąd uznał, że:"
+  ],
+  [
+   "quote",
+   "„(…) wady, które w przedmiotowym postępowaniu zostały potwierdzone w sporządzonej opinii biegłego z zakresu budownictwa, zostały ujawnione jeszcze przed upływem 5 lat od dnia sprzedaży lokali poszczególnym właścicielom.”"
+  ],
+  [
+   "p",
+   "Sąd nakazał deweloperowi usunięcie wad w 6 miesięcy od uprawomocnienia wyroku. W części dotyczącej elementów, których nie konserwowano, powództwo oddalił. To wyrok pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Konsument ma co najmniej 5 lat.** Sąd Rejonowy dla Warszawy-Śródmieścia w wyroku z 17.06.2024, [VI C 910/21](https://www.saos.org.pl/judgments/510806), uznał za skuteczne drugie oświadczenie o obniżeniu ceny mieszkania, złożone około 4,5 roku po wykryciu wady posadzki. Sąd wyjaśnił:"
+  ],
+  [
+   "quote",
+   "„Jednak zgodnie z art. 568 § 2 zd. 2 k.c. w przypadku sprzedaży konsumenckiej bieg terminu przedawnienia (roczny) nie może zakończyć się przed upływem terminów określonych w § 1 tego przepisu, czyli w przypadku wad nieruchomości – pięciu lat.”"
+  ],
+  [
+   "p",
+   "**Skąd się bierze przekonanie, że trzeba pozwać w 5 lat.** Sąd Najwyższy w wyroku z 18.06.2024, [II CSKP 1617/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=3l0MSJcBZvGrB8P_hHn-), uchylił wyrok zasądzający obniżenie ceny domu kupionego w 2009 r. Kupująca zgłosiła wadę pismem w terminie, ale pozwała ponad rok po jego upływie. SN stwierdził:"
+  ],
+  [
+   "quote",
+   "„Niedostateczne dla przerwania terminu określonego w art. 568 § 1 jest tym samym wyłącznie zgłoszenie swoich roszczeń w piśmie skierowanym do sprzedawcy, czy podjęcie innych działań, nie zmierzających bezpośrednio do skierowania sprawy na drogę postępowania sądowego.”"
+  ],
+  [
+   "p",
+   "Ten wyrok dotyczy dawnego brzmienia art. 568, sprzed 25.12.2014. Wtedy uprawnienia wygasały po 3 latach dla budynku i trzeba było w tym czasie pozwać. Dziś 5 lat to termin na stwierdzenie wady. Przestroga zostaje aktualna w innym miejscu: samo pismo nie przerywa rocznego przedawnienia roszczenia o usunięcie wady."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal trzy daty.** Data protokołu odbioru, data aktu notarialnego, data stwierdzenia wady. Jeżeli klucze dostałeś przed aktem, 5 lat liczysz od aktu. Jeżeli klucze dostałeś po akcie, liczy się późniejsza data wydania.",
+    "**Przeczytaj akt.** Sprawdź, czy zapisano w nim datę wydania lokalu i postanowienia o rękojmi. Wobec konsumenta ograniczenie lub wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 k.c.).",
+    "**Udokumentuj dzień stwierdzenia wady.** Zdjęcia z datą, protokół oględzin, najlepiej z udziałem dewelopera albo zarządcy. W sprawie z 2026 r. deweloper bronił się właśnie tym, że nie wykazano, kiedy wady stwierdzono.",
+    "**Wyślij pisemne żądanie usunięcia wady z terminem.** Opisz wadę, podaj datę jej stwierdzenia i wyznacz termin naprawy. Zachowaj dowód doręczenia. Jeżeli deweloper nie ustosunkuje się w 14 dni, żądanie uważa się za uznane (art. 561⁵ k.c.).",
+    "**Zapisz w kalendarzu termin przedawnienia.** Rok od dnia stwierdzenia wady, a u konsumenta nie wcześniej niż koniec 5 lat od wydania. W naszej sprawie: wada stwierdzona 9.12.2026, termin mija 9.12.2027.",
+    "**Przed tą datą złóż pozew albo oświadczenie.** Bieg przedawnienia przerywa czynność przed sądem (art. 123 § 1 pkt 1 k.c.) albo uznanie roszczenia przez dewelopera (pkt 2). Rozmowy, maile i wizyty serwisu go nie przerywają. Zamiast naprawy możesz złożyć oświadczenie o obniżeniu ceny (art. 568 § 3 k.c.).",
+    "**Zadbaj o dowód przyczyny wady.** Po roku od wydania nie działa domniemanie z art. 556² k.c. Deweloper będzie twierdził, że to zużycie albo brak konserwacji. Ekspertyza rzeczoznawcy budowlanego przed procesem pokazuje, czy przyczyna tkwi w wykonaniu. Jeżeli deweloper może usunąć ślady wady, rozważ wniosek o zabezpieczenie dowodu (art. 310 k.p.c.), gdy dowód mógłby stać się niewykonalny albo zbyt utrudniony."
+   ]
+  ],
+  [
+   "p",
+   "Piszę szerzej o samych uprawnieniach w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Co robić, gdy deweloper przyjmuje zgłoszenie, ale nie naprawia, opisuję w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Co zawiesza termin, a co nie"
+  ],
+  [
+   "p",
+   "**Rozmowy z deweloperem terminu nie zawieszają.** To najczęstszy błąd. Nabywca czeka na kolejną wizytę serwisu, a rok od stwierdzenia wady mija."
+  ],
+  [
+   "p",
+   "**Mediacja i zawezwanie do próby ugodowej.** Bieg przedawnienia ulega zawieszeniu co do roszczeń objętych umową o mediację, przez czas trwania mediacji, oraz co do roszczeń objętych wnioskiem o zawezwanie do próby ugodowej, przez czas trwania postępowania pojednawczego (art. 121 pkt 5–6 k.c.)."
+  ],
+  [
+   "p",
+   "**Proces o jedno uprawnienie.** Jeżeli dochodzisz przed sądem jednego uprawnienia z rękojmi, termin do wykonania pozostałych ulega zawieszeniu do prawomocnego zakończenia postępowania (art. 568 § 4 k.c.). Odpowiednio dotyczy to mediacji (§ 5)."
+  ],
+  [
+   "p",
+   "**Podstępne zatajenie.** Upływ terminu do stwierdzenia wady nie wyłącza rękojmi, jeżeli sprzedawca wadę podstępnie zataił (art. 568 § 6 k.c.)."
+  ],
+  [
+   "p",
+   "**Wada przed aktem.** Jeżeli wadę stwierdzisz między protokołem odbioru a aktem przenoszącym własność, zgłaszasz ją deweloperowi w trybie ustawy deweloperskiej. Terminy z tej ustawy biegną wtedy od dnia zgłoszenia wady (art. 41 ust. 19 ustawy deweloperskiej)."
+  ],
+  [
+   "p",
+   "**Gwarancja i odszkodowanie to osobne terminy.** Gwarancja to inna podstawa odpowiedzialności niż rękojmia. Opisuję to w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę. Roszczenie o odszkodowanie z art. 471 k.c. przedawnia się z upływem 6 lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+  ],
+  [
+   "p",
+   "**Umowy sprzed 25.12.2014.** Do nich stosuje się dawne przepisy: 3 lata dla budynku i termin na dochodzenie uprawnień przed sądem. W 2026 r. ma to znaczenie praktycznie tylko przy podstępnym zatajeniu wady."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile lat trwa rękojmia na mieszkanie?"
+  ],
+  [
+   "p",
+   "5 lat od wydania lokalu, bo mieszkanie to nieruchomość (art. 568 § 1 k.c.). W tym czasie wadę trzeba stwierdzić. Na roszczenie o usunięcie wady masz rok od jej stwierdzenia, u konsumenta nie mniej niż do końca tych 5 lat."
+  ],
+  [
+   "h3",
+   "Od kiedy liczyć 5 lat: od kluczy czy od aktu?"
+  ],
+  [
+   "p",
+   "Termin nie biegnie przed zawarciem umowy sprzedaży (SN, II CSK 415/13). Jeżeli klucze dostałeś przed aktem, liczysz od aktu."
+  ],
+  [
+   "h3",
+   "Wada wyszła po 4 latach i 10 miesiącach. Czy muszę pozwać w 2 miesiące?"
+  ],
+  [
+   "p",
+   "Nie. Jeżeli stwierdziłeś wadę przed upływem 5 lat, roszczenie o jej usunięcie przedawnia się rok od dnia stwierdzenia (art. 568 § 2 k.c.). Pozew albo oświadczenie trzeba złożyć przed tą datą."
+  ],
+  [
+   "h3",
+   "Czy muszę od razu zawiadomić dewelopera o wadzie?"
+  ],
+  [
+   "p",
+   "Obowiązek niezwłocznego zawiadomienia pod rygorem utraty rękojmi dotyczy tylko sprzedaży między przedsiębiorcami (art. 563 § 1 k.c.). Pisemne żądanie i tak się przydaje: daje dowód daty i uruchamia 14 dni z art. 561⁵ k.c."
+  ],
+  [
+   "h3",
+   "Czy pismo do dewelopera przerywa przedawnienie?"
+  ],
+  [
+   "p",
+   "Nie. Przerywa je czynność przed sądem albo uznanie roszczenia przez dewelopera (art. 123 § 1 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "rekojmia-czy-gwarancja-dewelopera-przeciekajacy-dach",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, kartę gwarancyjną, zdjęcia przecieków z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rękojmia czy gwarancja dewelopera? Przecieka dach, a deweloper odsyła do dekarza",
+ "metaTitle": "Rękojmia czy gwarancja dewelopera, gdy przecieka dach",
+ "metaDesc": "Deweloper odsyła Cię do firmy dekarskiej z gwarancją? Pokazuję, dlaczego rękojmia działa niezależnie od gwarancji i jak żądać od dewelopera obniżenia ceny.",
+ "excerpt": "Po pierwszej zimie dach przecieka, a deweloper przesyła kartę gwarancyjną firmy dekarskiej. Pokazuję, do kogo kierować roszczenie i kiedy co się opłaca.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "gwarancja",
+  "deweloper",
+  "przeciekający dach",
+  "obniżenie ceny",
+  "wady mieszkania"
+ ],
+ "cover": "/assets/blog-rekojmia-czy-gwarancja-dewelopera-przeciekajacy-dach.jpg",
+ "coverAlt": "Okładka wpisu: „Dach przecieka – rękojmia czy gwarancja?”, obok zaciek i odpadający tynk na suficie sypialni na poddaszu",
+ "related": [
+  "gwarancja-jakosci-lokal",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Deweloper każe zgłosić przeciek do wykonawcy dachu. Czy muszę?",
+   "a": "Nie. Z rękojmi odpowiada sprzedawca, czyli deweloper (art. 556 k.c.). Gwarancja wykonawcy działa niezależnie od rękojmi (art. 579 § 1 k.c.)."
+  },
+  {
+   "q": "Czy skorzystanie z gwarancji odbiera mi rękojmię?",
+   "a": "Nie. Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy (art. 579 § 2 k.c.). Zawiadom jednak o wadzie dewelopera, bo od tego dnia termin rękojmi jest zawieszony."
+  },
+  {
+   "q": "Ile trwa rękojmia za mieszkanie od dewelopera?",
+   "a": "Wadę trzeba stwierdzić przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Gwarancja bez innego zastrzeżenia trwa dwa lata (art. 577 § 4 k.c.)."
+  },
+  {
+   "q": "Deweloper nie odpowiedział na moje żądanie. Co to oznacza?",
+   "a": "Jeżeli jesteś konsumentem, zażądałeś usunięcia wady albo obniżenia ceny z podaniem kwoty, a deweloper milczy 14 dni, uważa się, że uznał żądanie (art. 561⁵ k.c.)."
+  },
+  {
+   "q": "Przecieka dach całego bloku. Kto może pozwać dewelopera?",
+   "a": "Właściciel lokalu sam albo wspólnota po przelewie roszczeń od właścicieli (SN, III CZP 84/13). Bez przelewu wspólnota nie ma takich roszczeń."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Po pierwszej zimie w sypialni pojawia się zaciek, a potem odpada tynk. Piszesz do dewelopera. W odpowiedzi dostajesz kartę gwarancyjną firmy dekarskiej i zdanie: „za dach odpowiada wykonawca, prosimy kontaktować się bezpośrednio z gwarantem”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Nie musisz pisać do dekarza. Deweloper sprzedał Ci mieszkanie, więc odpowiada wobec Ciebie z rękojmi, bez względu na to, kto dał gwarancję. Pokażę na przykładzie, jak wygląda taka sprawa i kiedy co się opłaca."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera mieszkanie na ostatniej kondygnacji niewielkiego budynku za około 560 000 zł. Po pierwszej zimie woda przez źle wykonane obróbki blacharskie dachu i balkonu oraz przewiercone rury spustowe pod elewacją zalewa sypialnię. Odpada tynk, pojawia się grzyb, rdzewieją drzwi wejściowe."
+  ],
+  [
+   "p",
+   "Deweloper najpierw obiecuje naprawę i wymienia kilka dachówek. Przecieki wracają. Wtedy pisze, że za blacharkę odpowiada firma dekarska, która „dała gwarancję”, a za drzwi producent. Przesyła karty gwarancyjne. Ubezpieczyciel odmawia wypłaty."
+  ],
+  [
+   "p",
+   "Nabywcy nie idą do dekarza. Składają deweloperowi pisemne oświadczenie o obniżeniu ceny z tytułu rękojmi i podają konkretną kwotę: 36 000 zł, wyliczoną z kosztorysu napraw. Deweloper odpowiada dopiero po trzech tygodniach i proponuje „niezależnego rzeczoznawcę”. W sądzie biegły wycenia naprawy na około 47 000 zł."
+  ],
+  [
+   "p",
+   "W sprawach o takim przebiegu sąd zasądza całą żądaną kwotę obniżenia ceny z odsetkami. Brak odpowiedzi dewelopera w 14 dni oznacza uznanie żądania, a gwarancja wykonawcy albo producenta nie zwalnia sprzedawcy z rękojmi."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W tej sprawie są trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Do kogo kierować roszczenie: do dewelopera czy do firmy, która wystawiła kartę gwarancyjną?",
+    "Czy korzystanie z gwarancji odbiera albo skraca rękojmię?",
+    "Co się bardziej opłaca w przypadku przeciekającego dachu?"
+   ]
+  ],
+  [
+   "p",
+   "Kiedy dostaję do analizy takie pismo dewelopera, najpierw sprawdzam, komu gwarancja została udzielona. Karta gwarancyjna firmy dekarskiej najczęściej jest częścią umowy o roboty budowlane między wykonawcą a deweloperem. Nabywca nie jest jej stroną. Może z niej skorzystać dopiero wtedy, gdy deweloper przeniesie na niego prawa z gwarancji albo gdy oświadczenie gwarancyjne wystawiono bezpośrednio na nabywcę. Odpowiedzialność dewelopera z rękojmi istnieje niezależnie od tego."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawa jest w art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Sprzedawcą mieszkania jest deweloper, nie dekarz. Wada polega na niezgodności rzeczy sprzedanej z umową (art. 556¹ § 1 k.c.). Dach, przez który leje się woda, nie ma właściwości, które rzecz tego rodzaju powinna mieć."
+  ],
+  [
+   "p",
+   "Relację rękojmi i gwarancji rozstrzyga art. 579 k.c.:"
+  ],
+  [
+   "quote",
+   "„§ 1. Kupujący może wykonywać uprawnienia z tytułu niezgodności rzeczy sprzedanej z umową niezależnie od uprawnień wynikających z gwarancji. § 2. Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy z tytułu niezgodności rzeczy sprzedanej z umową.”"
+  ],
+  [
+   "p",
+   "Od 1.01.2023 przepis nie używa słowa „rękojmia”. Mówi o „niezgodności rzeczy sprzedanej z umową”, ale w kodeksie to jest właśnie wada, za którą sprzedawca odpowiada z rękojmi."
+  ],
+  [
+   "p",
+   "Gwarancja to coś innego. Powstaje przez złożenie oświadczenia gwarancyjnego, które określa obowiązki gwaranta (art. 577 § 1 k.c.). W razie wątpliwości gwarant jest obowiązany tylko do usunięcia wady fizycznej albo dostarczenia rzeczy wolnej od wad (art. 577 § 3 k.c.). Jeżeli nie zastrzeżono innego terminu, gwarancja trwa dwa lata od wydania rzeczy (art. 577 § 4 k.c.). Samo oświadczenie gwarancyjne ma zawierać:"
+  ],
+  [
+   "quote",
+   "„wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z umową kupującemu z mocy prawa przysługują środki ochrony prawnej ze strony i na koszt sprzedawcy oraz że gwarancja nie ma wpływu na te środki ochrony prawnej”"
+  ],
+  [
+   "p",
+   "Tak stanowi art. 577¹ § 2 pkt 1 k.c. Brak tego zdania w karcie nie unieważnia gwarancji (art. 577¹ § 3 k.c.), ale też nie odbiera Ci rękojmi."
+  ],
+  [
+   "p",
+   "Rękojmia daje więcej narzędzi. Kupujący może żądać usunięcia wady (art. 561 § 1 k.c.) albo złożyć oświadczenie o obniżeniu ceny lub odstąpieniu od umowy (art. 560 § 1 k.c.). Dla konsumenta ważny jest art. 561⁵ k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupujący będący konsumentem zażądał wymiany rzeczy lub usunięcia wady albo złożył oświadczenie o obniżeniu ceny, określając kwotę, o którą cena ma być obniżona, a sprzedawca nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione.”"
+  ],
+  [
+   "p",
+   "Terminy są długie. Przy wadach nieruchomości sprzedawca odpowiada, jeżeli wada zostanie stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Gwarancja producenta nie zwalnia sprzedawcy.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w wyroku z 24.09.2024, [III C 422/23](https://www.saos.org.pl/judgments/515911), rozpatrywał sprawę nabywców lokalu od dewelopera. Po pierwszej zimie woda przez wadliwe obróbki blacharskie, rury spustowe i nieszczelną izolację balkonu zalała sypialnię i zniszczyła drzwi. Deweloper przyznał, że wady wynikają z błędów wykonawcy. Na oświadczenie o obniżeniu ceny odpowiedział po terminie 14 dni, a w procesie twierdził, że za drzwi odpowiada producent z gwarancji. Sąd uwzględnił powództwo w całości i stwierdził:"
+  ],
+  [
+   "quote",
+   "„Powodowie dokonali wyboru dochodzenia roszczeń z tytułu rękojmi za wady sprzedanego lokalu i fakt udzielenia przez producenta drzwi gwarancji jakości nie zwalnia sprzedawcy z obowiązków wynikających z przepisów o rękojmi.”"
+  ],
+  [
+   "p",
+   "Sąd przyjął też, że milczenie dewelopera przez 14 dni oznacza uznanie żądania (art. 561⁵ k.c.). To wyrok sądu pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Przeciekający dach to część wspólna, ale roszczenie ma właściciel lokalu.** Sąd Najwyższy w wyroku z 7.10.2021, [IV CSKP 43/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=q1z1RpcBZvGrB8P_7P2F), oceniał spór wspólnoty z deweloperem o przeciekający stropodach garażu podziemnego. Wspólnota działała na podstawie przelewu roszczeń z rękojmi od jednego właściciela. SN wskazał:"
+  ],
+  [
+   "quote",
+   "„Wspólnota mieszkaniowa może zatem domagać się usunięcia wady w pełnym zakresie, bez względu na to, czy przelewu dokonali wszyscy współwłaściciele, czy tylko niektórzy.”"
+  ],
+  [
+   "p",
+   "SN uchylił wyrok sądu apelacyjnego i przekazał sprawę do ponownego rozpoznania, bo zabrakło ustaleń, czy wady dotyczą części wspólnej, czy lokali. Co do zasady przyznał jednak, że przelew od jednego właściciela wystarcza do żądania usunięcia wady w pełnym zakresie."
+  ],
+  [
+   "p",
+   "**Po rękojmi zostaje odszkodowanie.** Sąd Apelacyjny w Katowicach w wyroku z 31.01.2019, [I ACa 509/18](https://www.saos.org.pl/judgments/376465), rozpatrywał sprawę przedsiębiorcy, który sprzedał lokale i w umowach udzielił własnej gwarancji: trzyletniej na elementy budynku i rocznej na mieszkania. Ujawniły się wady pokrycia dachowego, rur spustowych i izolacji, a naprawy były nieskuteczne. Deweloper bronił się utratą rękojmi. Sąd oparł odpowiedzialność na art. 471 k.c. i przypomniał, że roszczeń odszkodowawczych:"
+  ],
+  [
+   "quote",
+   "„można dochodzić także po utracie uprawnień z tytułu rękojmi”"
+  ],
+  [
+   "p",
+   "Apelacja dewelopera została oddalona. Wspólnota dostała jednak tylko część kosztu napraw, w proporcji do udziałów właścicieli, którzy przelali na nią roszczenia."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Nie znalazłem orzeczenia, w którym sąd uznałby, że odesłanie nabywcy do gwaranta zwalnia dewelopera z rękojmi. Przepis jest w tym zakresie jednoznaczny. Ryzyko leży gdzie indziej: w tym, kto pozywa, i w terminach (punkty 5 i 6)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Pismo do dewelopera, nie do dekarza.** Adresatem rękojmi jest sprzedawca (art. 556 k.c.). Odpowiedź „proszę zwrócić się do gwaranta” nie zmienia adresata.",
+    "**Wybór uprawnienia.** Możesz żądać usunięcia wady w rozsądnym czasie (art. 561 § 1–2 k.c.) albo złożyć oświadczenie o obniżeniu ceny. Deweloper może zablokować obniżenie ceny niezwłoczną naprawą, ale nie wtedy, gdy rzecz była już naprawiana (art. 560 § 1 zd. 2 k.c.). Wymienione dachówki, po których przeciek wrócił, to właśnie wcześniejsza naprawa.",
+    "**Kwota w oświadczeniu.** Przy obniżeniu ceny podaj kwotę, najlepiej z kosztorysu. Bez kwoty fikcja uznania z art. 561⁵ k.c. nie zadziała.",
+    "**Licz 14 dni.** Zapisz datę doręczenia pisma. Jeżeli deweloper w tym terminie nie ustosunkuje się do żądania, uważa się, że uznał je za uzasadnione.",
+    "**Dowody.** Zdjęcia zacieków z datami, ekspertyza albo kosztorys, cała korespondencja, w tym pismo odsyłające do gwaranta. Jeżeli wadę stwierdzono przed upływem roku od wydania, kodeks domniemywa, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego (art. 556² k.c.).",
+    "**Gwarancja tylko świadomie.** Jeżeli chcesz skorzystać z gwarancji, zawiadom o wadzie także dewelopera. Bieg terminu rękojmi ulega zawieszeniu „z dniem zawiadomienia sprzedawcy o wadzie” (art. 579 § 3 k.c.), a nie gwaranta.",
+    "**Pilnuj terminów.** Wadę nieruchomości trzeba stwierdzić przed upływem pięciu lat od wydania. Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż z końcem tych pięciu lat (art. 568 § 1–2 k.c.). W tych samych terminach składasz oświadczenie o obniżeniu ceny (art. 568 § 3 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o samym porównaniu szerzej w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę."
+  ],
+  [
+   "h2",
+   "6. Kiedy co się opłaca i co z dachem w bloku"
+  ],
+  [
+   "p",
+   "**Rękojmia** daje obniżenie ceny i odstąpienie od umowy (przy wadzie istotnej, art. 560 § 4 k.c.), domniemanie z art. 556², fikcję uznania po 14 dniach i pięć lat na stwierdzenie wady. Zapis w umowie, że wady zgłasza się wykonawcy, nie odbiera Ci tych uprawnień. Wobec konsumenta ograniczenie lub wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Gwarancja** może się opłacać, gdy jest dłuższa niż pięć lat (np. wieloletnia gwarancja na pokrycie dachu, do sprawdzenia w dokumencie), gdy obejmuje wady, które ujawnią się w czasie jej trwania, i gdy gwarant ma szybką procedurę serwisową. Po istotnej naprawie termin gwarancji biegnie na nowo od zwrócenia rzeczy naprawionej (art. 581 § 1 k.c.). Gwarancja nie zastępuje rękojmi. Możesz korzystać z obu."
+  ],
+  [
+   "p",
+   "**Dach w budynku wielolokalowym** to nieruchomość wspólna (art. 3 ust. 2 ustawy o własności lokali). Roszczenia z rękojmi mają właściciele poszczególnych lokali. Wspólnota może je dochodzić dopiero po przelewie. Sąd Najwyższy w uchwale 7 sędziów z 29.01.2014, [III CZP 84/13](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=iF0fSZcBZvGrB8P_2_Eu), przyjął, że właściciel lokalu może przenieść na wspólnotę uprawnienia wobec sprzedawcy związane z wadami fizycznymi nieruchomości wspólnej. Zarząd wspólnoty bez umów przelewu nie powinien więc po prostu pozywać. Usunięcia wady można żądać w pełnym zakresie nawet po jednym przelewie (IV CSKP 43/21), ale odszkodowanie w pieniądzu sądy zasądzają proporcjonalnie do udziałów właścicieli, którzy przelali roszczenia (I ACa 509/18). Opisuję to w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel."
+  ],
+  [
+   "p",
+   "**Po pięciu latach** zostaje odszkodowanie za nienależyte wykonanie umowy (art. 471 k.c.). Deweloper odpowiada wtedy jak za własne działanie także za osoby, którym powierzył wykonanie zobowiązania (art. 474 k.c.), czyli również za firmę dekarską. Takie roszczenie przedawnia się co do zasady po sześciu latach, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+  ],
+  [
+   "p",
+   "**Podstęp.** Jeżeli deweloper wadę podstępnie zataił, upływ terminu do stwierdzenia wady nie wyłącza rękojmi (art. 568 § 6 k.c.)."
+  ],
+  [
+   "p",
+   "**Przeciek widać już przy odbiorze.** Wpisz go do protokołu odbioru. Deweloper ma 14 dni na uznanie wad albo odmowę z podaniem przyczyn, a jego milczenie oznacza uznanie. Uznane wady usuwa w 30 dni od podpisania protokołu (art. 41 ust. 3–6 ustawy deweloperskiej)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Deweloper każe zgłosić przeciek do wykonawcy dachu. Czy muszę?"
+  ],
+  [
+   "p",
+   "Nie. Z rękojmi odpowiada sprzedawca, czyli deweloper (art. 556 k.c.). Gwarancja wykonawcy działa niezależnie od rękojmi (art. 579 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy skorzystanie z gwarancji odbiera mi rękojmię?"
+  ],
+  [
+   "p",
+   "Nie. Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy (art. 579 § 2 k.c.). Zawiadom jednak o wadzie dewelopera, bo od tego dnia termin rękojmi jest zawieszony."
+  ],
+  [
+   "h3",
+   "Ile trwa rękojmia za mieszkanie od dewelopera?"
+  ],
+  [
+   "p",
+   "Wadę trzeba stwierdzić przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Gwarancja bez innego zastrzeżenia trwa dwa lata (art. 577 § 4 k.c.)."
+  ],
+  [
+   "h3",
+   "Deweloper nie odpowiedział na moje żądanie. Co to oznacza?"
+  ],
+  [
+   "p",
+   "Jeżeli jesteś konsumentem, zażądałeś usunięcia wady albo obniżenia ceny z podaniem kwoty, a deweloper milczy 14 dni, uważa się, że uznał żądanie (art. 561⁵ k.c.)."
+  ],
+  [
+   "h3",
+   "Przecieka dach całego bloku. Kto może pozwać dewelopera?"
+  ],
+  [
+   "p",
+   "Właściciel lokalu sam albo wspólnota po przelewie roszczeń od właścicieli (SN, III CZP 84/13). Bez przelewu wspólnota nie ma takich roszczeń."
+  ]
+ ]
+},
+{
+ "slug": "wady-czesci-wspolnych-uchwala-wspolnoty-przelew-roszczen",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz uchwałę, zgłoszenia wad i korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wady części wspólnych: uchwała wspólnoty i przelew roszczeń, gdy nie wszyscy chcą",
+ "metaTitle": "Wady części wspólnych: uchwała i przelew roszczeń",
+ "metaDesc": "Deweloper ignoruje wspólnotę, a część właścicieli nie chce przelać roszczeń? Pokazuję, co daje uchwała, co daje przelew i kto płaci za proces.",
+ "excerpt": "Elewacja pęka, strop garażu przecieka, a deweloper mówi wspólnocie, że nie jest stroną umów. Pokazuję, jak uchwała i przelew roszczeń działają, gdy część właścicieli odmawia.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wady części wspólnych",
+  "wspólnota mieszkaniowa",
+  "uchwała wspólnoty",
+  "przelew roszczeń",
+  "cesja",
+  "rękojmia",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-wady-czesci-wspolnych-uchwala-wspolnoty-przelew-roszczen.jpg",
+ "coverAlt": "Okładka wpisu: „Uchwała i cesja – bez wszystkich?”, obok popękana elewacja bloku przy wjeździe do garażu podziemnego",
+ "related": [
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy uchwała wspólnoty zastępuje przelew roszczeń?",
+   "a": "Nie. Uchwała upoważnia zarząd. Roszczenia przechodzą na wspólnotę dopiero przez umowę przelewu z każdym właścicielem z osobna."
+  },
+  {
+   "q": "Czy deweloper musi zgodzić się na przelew?",
+   "a": "Nie. Wierzyciel może przenieść wierzytelność bez zgody dłużnika (art. 509 § 1 k.c.)."
+  },
+  {
+   "q": "Czy wspólnota może żądać całego kosztu naprawy, jeżeli przelewu dokonała większość?",
+   "a": "Przy żądaniu pieniędzy sądy zasądzają tylko część odpowiadającą udziałom cedentów. Przy żądaniu usunięcia wady wspólnota może żądać jej usunięcia w pełnym zakresie, nawet na podstawie jednego przelewu."
+  },
+  {
+   "q": "Kupiłem mieszkanie z drugiej ręki. Czy mogę przelać roszczenia na wspólnotę?",
+   "a": "Co do zasady nie, bo nie zawierałeś umowy z deweloperem i nie masz wobec niego roszczeń. Wyjątek to sytuacja, w której poprzedni właściciel przelał je na Ciebie."
+  },
+  {
+   "q": "Czy po przelewie mogę jeszcze odstąpić od umowy z deweloperem?",
+   "a": "Odstąpienia od umowy nie przelewa się na wspólnotę. To uprawnienie zostaje przy nabywcy lokalu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Elewacja pęka, w garażu podziemnym kapie woda ze stropu, a deweloper odpisuje zarządcy jednym zdaniem: wspólnota nie jest stroną umów i nie ma prawa niczego żądać. Zarząd zwołuje zebranie, uchwała przechodzi, ale część sąsiadów nie chce niczego podpisywać."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Deweloper w pierwszej części ma rację. Wspólnota sama z siebie nie ma roszczeń z tytułu wad. Może je jednak przejąć od właścicieli. Od tego, ilu z nich to zrobi i czego wspólnota zażąda, zależy, ile da się odzyskać. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Budynek ma 60 mieszkań i podziemną halę garażową. Po trzech zimach na elewacji pojawiają się spękania i odpada tynk. Przez strop nad garażem, pod zielonym dziedzińcem, przecieka woda: zacieki, korozja, zalewana instalacja elektryczna. Rzeczoznawca wycenia naprawę na około 900 000 zł."
+  ],
+  [
+   "p",
+   "Zarządca zgłasza wady deweloperowi. Deweloper odpowiada, że wspólnota nie zawierała z nim żadnej umowy."
+  ],
+  [
+   "p",
+   "Zarząd zbiera głosy w trybie indywidualnym. Uchwała przechodzi głosami właścicieli mających około 60% udziałów. Upoważnia zarząd do przyjmowania umów przelewu roszczeń od właścicieli, wezwania dewelopera, zawezwania do próby ugodowej, pozwu i zatrudnienia pełnomocnika. Wprowadza też zaliczkę „na proces” płaconą przez wszystkich właścicieli."
+  ],
+  [
+   "p",
+   "Przelewu dokonują właściciele mający łącznie 70% udziałów. Reszta odmawia. Jeden, z udziałem 2%, kupił mieszkanie z drugiej ręki, ale też podpisuje umowę przelewu. Dwóch „nie chce się procesować”. Właściciel lokalu użytkowego nie przelewa roszczeń i zaskarża uchwałę o zaliczce do sądu."
+  ],
+  [
+   "p",
+   "Wspólnota pozywa dewelopera o zapłatę pełnego kosztu naprawy, czyli 900 000 zł. Twierdzi, że skoro chodzi o cały budynek, może żądać całości."
+  ],
+  [
+   "p",
+   "Wynik jest typowy dla takich spraw. Sąd uznaje, że wady są i obciążają dewelopera. Zasądza jednak tylko 68% kosztu naprawy i ekspertyzy. Przelew od nabywcy z rynku wtórnego okazuje się nieskuteczny, bo ten właściciel nie miał własnych roszczeń wobec dewelopera. W osobnej sprawie sąd uchyla uchwałę o zaliczce od wszystkich, bo obciąża ona także tych, którzy roszczeń nie przelali."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy uchwała wystarczy.** Nie. Uchwała daje zarządowi upoważnienie. Roszczenia przechodzą na wspólnotę dopiero przez umowę przelewu z każdym właścicielem z osobna.",
+    "**Co z właścicielami, którzy odmawiają.** Nie da się ich zmusić do przelewu. Skutek ich odmowy zależy od tego, czego wspólnota żąda: usunięcia wady czy pieniędzy.",
+    "**Kto płaci za proces.** Tu sądy nie są zgodne. Uchwała obciążająca kosztami wszystkich bywa uchylana."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję przelewy w takiej sprawie, zaczynam od listy pierwotnych nabywców i ich udziałów, sprawdzonej w księgach wieczystych i aktach. Właściciel, który kupił lokal na rynku wtórnym, zwykle nie ma czego przelać. Drugi krok to status hali garażowej: czy jest częścią nieruchomości wspólnej, czy odrębnym lokalem we współwłasności."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Nieruchomość wspólną definiuje art. 3 ust. 2 ustawy o własności lokali:"
+  ],
+  [
+   "quote",
+   "„Nieruchomość wspólną stanowi grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali.”"
+  ],
+  [
+   "p",
+   "Elewacja i strop budynku są więc częścią wspólną. Wspólnota może dochodzić roszczeń w sądzie, bo art. 6 u.w.l. stanowi:"
+  ],
+  [
+   "quote",
+   "„Wspólnota mieszkaniowa może nabywać prawa i zaciągać zobowiązania, pozywać i być pozwana.”"
+  ],
+  [
+   "p",
+   "Roszczenia z tytułu wad mają jednak nabywcy lokali, bo to oni zawarli umowy z deweloperem. Do wspólnoty przechodzą przez przelew z art. 509 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Wierzyciel może bez zgody dłużnika przenieść wierzytelność na osobę trzecią (przelew), chyba że sprzeciwiałoby się to ustawie, zastrzeżeniu umownemu albo właściwości zobowiązania.”"
+  ],
+  [
+   "p",
+   "Zgoda dewelopera nie jest potrzebna."
+  ],
+  [
+   "p",
+   "Uchwały zapadają większością głosów liczoną według wielkości udziałów, chyba że postanowiono, że na każdego właściciela przypada jeden głos (art. 23 ust. 2 u.w.l.). Głosy można zbierać na zebraniu, indywidualnie albo w obu trybach naraz (art. 23 ust. 1 u.w.l.). Przykładowy katalog czynności przekraczających zwykły zarząd (art. 22 ust. 3 u.w.l.) nie wymienia wprost przelewu ani pozwu przeciw deweloperowi. W sprawach opisanych niżej wspólnoty i tak podejmowały uchwałę upoważniającą zarząd."
+  ],
+  [
+   "p",
+   "Uchwałę można zaskarżyć do sądu w terminie 6 tygodni od jej podjęcia na zebraniu albo od powiadomienia o jej treści, jeżeli podjęto ją w trybie indywidualnego zbierania głosów (art. 25 ust. 1a u.w.l.)."
+  ],
+  [
+   "p",
+   "Termin rękojmi wynika z art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Obok rękojmi działa odpowiedzialność odszkodowawcza z art. 471 k.c. za nienależyte wykonanie umowy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Przelew na wspólnotę jest dopuszczalny.** Sąd Najwyższy w składzie siedmiu sędziów w [uchwale z 29.01.2014, III CZP 84/13](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=iF0fSZcBZvGrB8P_2_Eu) przyjął, że właściciel lokalu może przelać na wspólnotę uprawnienia wobec sprzedawcy związane z wadami fizycznymi nieruchomości wspólnej. Wyłączył dwa uprawnienia: odstąpienie od umowy i żądanie wymiany lokalu na wolny od wad. Z uzasadnienia: „Nie ma natomiast przeszkód do przelania na wspólnotę mieszkaniową pozostałych uprawnień związanych z wadami fizycznymi nieruchomości wspólnej, przysługujących nabywcy lokalu wobec jego sprzedawcy, z wyłączeniem również - wspominanego wcześniej - uprawnienia do odstąpienia do umowy, stanowiącego prawo kształtujące.”"
+  ],
+  [
+   "p",
+   "W tej sprawie przelewu dokonali właściciele mający łącznie około 48% udziałów. Po uchwale Sąd Najwyższy w [wyroku z 10.07.2014, I CSK 576/12](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=OlugQ5cBZvGrB8P_kIFh) uchylił wyrok oddalający powództwo i przekazał sprawę do ponownego rozpoznania. Sąd apelacyjny miał ocenić, czy wierzytelności były dostatecznie oznaczone w umowach przelewu. To praktyczna wskazówka: umowa musi wskazywać, jakie wady i z jakiej umowy z deweloperem obejmuje."
+  ],
+  [
+   "p",
+   "**Usunięcie wady: wystarczy przelew od jednego właściciela.** Sąd Najwyższy w [wyroku z 7.10.2021, IV CSKP 43/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=q1z1RpcBZvGrB8P_7P2F) rozpoznawał sprawę bardzo podobną do opisanej. W podziemnym garażu strop, odwodnienie, wentylacja i elewacja miały wady wykonawcze, woda zalewała halę. Wspólnota miała uchwałę, ale przelewu dokonał tylko jeden właściciel boksu garażowego. Sąd apelacyjny nakazał deweloperowi usunięcie wad. Sąd Najwyższy potwierdził zasadę: „Wspólnota mieszkaniowa może zatem domagać się usunięcia wady w pełnym zakresie, bez względu na to, czy przelewu dokonali wszyscy współwłaściciele, czy tylko niektórzy.”"
+  ],
+  [
+   "p",
+   "Wyrok uchylił jednak z jednego powodu: nie ustalono, co w hali garażowej jest nieruchomością wspólną, a co odrębnymi lokalami. Ten sam wyrok przypomina regułę: wspólnota „może stać się materialnie legitymowana do ich sądowego dochodzenia dopiero na skutek zawarcia umowy przelewu”. Sprawa dotyczyła umów sprzed 2014 r., ale teza o legitymacji wspólnoty jest nadal aktualna."
+  ],
+  [
+   "p",
+   "**Pieniądze: tylko w proporcji przelanych udziałów.** Sąd Apelacyjny w Poznaniu w [wyroku z 11.07.2024, I ACa 1875/22](https://www.saos.org.pl/judgments/493831) oddalił apelację dewelopera. Chodziło o wady balkonów, tarasów i ścian. Na podstawie uchwały 98 właścicieli przelało roszczenia w części odpowiadającej ich udziałom. Sąd ustalił koszt naprawy i prywatnej ekspertyzy, a zasądził tylko część. Jedna cesja była nieskuteczna, bo lokal kupiono na rynku wtórnym. Z przytoczonego uzasadnienia: „W konsekwencji strona powodowa nabyła roszczenia o naprawienie szkody od właścicieli dysponujących 90,1857 % udziałów, a nie jak wskazała w pozwie 91,6225% .”"
+  ],
+  [
+   "p",
+   "**Koszty procesu: linia rozbieżna.** Sąd Apelacyjny w Krakowie w [wyroku z 26.09.2024, I ACa 835/22](https://www.saos.org.pl/judgments/529418) utrzymał uchylenie uchwały, która tworzyła fundusz „na dochodzenie roszczeń z tytułu rękojmi i obsługę prawną”. Zaliczka wynosiła 0,20 zł/m² od wszystkich lokali i działała wstecz od stycznia. Zaskarżył ją właściciel lokalu użytkowego, który roszczeń nie przelał. Sąd: „Warunkiem który musi być spełniony aby Wspólnota mogła takich roszczeń dochodzić przeciwko wykonawcy / sprzedawcy lokali / jest nabycie w drodze przelewu takich roszczeń ochronnych od każdego z uprawnionych do ich formułowania członków Wspólnoty z osobna.” Skoro nie wszyscy przelali, nie można wszystkich obciążać kosztami."
+  ],
+  [
+   "p",
+   "Inaczej Sąd Okręgowy w Olsztynie w [wyroku z 18.02.2026, I C 140/25](https://www.saos.org.pl/judgments/546085). Oddalił powództwo spółki powiązanej z deweloperem o uchylenie uchwały, w której właściciele upoważnili zarząd do cesji, pozwu i ugody oraz zgodzili się pokryć koszty postępowania. Sąd uznał: „W ocenie sądu, wytoczenie powództwa bądź dochodzenie roszczeń na drodze pozasądowej tytułem wadliwego wykonania budynku przez dewelopera ma charakter zachowawczy, bowiem stanowi wydatek oczywiście związany z utrzymaniem nieruchomości wspólnej w należytym stanie.” W tej sprawie przelewu dokonało około 65% członków, a wspólnota pozwała tylko o część scedowaną, bo zbliżał się termin przedawnienia."
+  ],
+  [
+   "p",
+   "Z tych orzeczeń wynika prosty podział:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Żądanie wspólnoty",
+     "Ile przelewów potrzeba",
+     "Co zasądzi sąd"
+    ],
+    [
+     "usunięcie wady części wspólnej",
+     "choćby jeden",
+     "usunięcie wady w pełnym zakresie"
+    ],
+    [
+     "zapłata kosztu naprawy (odszkodowanie)",
+     "im więcej, tym lepiej",
+     "tylko część odpowiadającą udziałom cedentów"
+    ],
+    [
+     "odstąpienie od umowy, wymiana lokalu",
+     "nie da się przelać",
+     "nic, to uprawnienia właściciela"
+    ]
+   ]
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, kto ma roszczenia.** Zrób listę lokali z udziałami i datami wydania. Zaznacz, kto kupił od dewelopera, a kto na rynku wtórnym. Nabywca z rynku wtórnego co do zasady nie ma roszczeń wobec dewelopera, chyba że sam nabył je przelewem.",
+    "**Ustal status garażu.** Sprawdź w księdze wieczystej, czy hala garażowa jest częścią nieruchomości wspólnej, czy odrębnym lokalem we współwłasności. Od tego zależy, kto musi przelać roszczenia co do wad garażu. Piszę o tym szerzej w tekście Miejsce postojowe i garaż: udział, księga wieczysta, sprzedaż i spory we wspólnocie.",
+    "**Podejmij uchwałę.** Uchwała powinna upoważniać zarząd do zawierania umów przelewu według wzoru w załączniku, wezwania dewelopera, zawezwania do próby ugodowej, pozwu, ugody i zatrudnienia pełnomocnika oraz ekspertów.",
+    "**Przygotuj wzór umowy przelewu.** Umowa wskazuje umowę z deweloperem, lokal, udział i wady części wspólnych, których dotyczy. Ogólne sformułowania to ryzyko sporu o oznaczenie wierzytelności. Odstąpienia od umowy nie wpisuj, bo nie da się go przelać.",
+    "**Wybierz żądanie.** Jeżeli przelewów jest mało, rozważ żądanie usunięcia wady, które sąd może uwzględnić w pełnym zakresie. Jeżeli wspólnota chce pieniędzy na naprawę, żądaj kwoty w proporcji do udziałów cedentów. Żądanie całości przy 70% przelewów oznacza przegraną w pozostałej części i koszty procesu od tej części.",
+    "**Policz opłatę.** Opłata od pozwu powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy 900 000 zł to 45 000 zł, przy 612 000 zł – 30 600 zł.",
+    "**Pilnuj terminów.** Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od dnia wydania lokalu kupującemu, a roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia (art. 568 § 1–2 k.c.). U konsumenta nie wcześniej niż po pięciu latach od wydania. Odszkodowanie z art. 471 k.c. przedawnia się co do zasady po sześciu latach, z końcem roku kalendarzowego (art. 118 k.c.). Każdy nabywca ma własną datę wydania lokalu."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew wspólnoty o wady części wspólnych, wysokość żądania liczę od udziałów z umów przelewu, które sprawdziłem, a nie od listy osób, które obiecały podpisać. Różnica między tymi liczbami w sądzie kosztuje."
+  ],
+  [
+   "p",
+   "O samym podziale ról między wspólnotą a właścicielem piszę w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel."
+  ],
+  [
+   "h2",
+   "6. Koszty i właściciele, którzy odmawiają"
+  ],
+  [
+   "p",
+   "**Zaliczka na proces.** Uchwała obciążająca zaliczką procesową wszystkich właścicieli, także tych bez przelewu, może zostać uchylona (I ACa 835/22). Część sądów takie uchwały utrzymuje (I C 140/25). Bezpieczniej, gdy koszty procesu zaliczkują cedenci albo uchwała wiąże obciążenie z przelewem. W sprawie krakowskiej sąd zakwestionował też zaliczki nałożone z mocą wsteczną (art. 3 k.c.)."
+  ],
+  [
+   "p",
+   "**Ekspertyza.** Ekspertyzę stanu części wspólnych sądy zwykle akceptują jako wydatek z funduszu remontowego. Koszt prywatnej ekspertyzy może wejść do szkody zasądzanej od dewelopera."
+  ],
+  [
+   "p",
+   "**Odmowa przelewu.** Właściciela nie da się zmusić do przelewu ani uchwałą, ani pozwem. Przy żądaniu pieniędzy taki właściciel może dochodzić swojej części sam. Przy usunięciu wady jego odmowa nie blokuje wspólnoty. Na żądanie zarządu musi natomiast zezwolić na wstęp do lokalu, ilekroć jest to niezbędne do przeprowadzenia konserwacji, remontu albo usunięcia awarii w nieruchomości wspólnej (art. 13 ust. 2 u.w.l.)."
+  ],
+  [
+   "p",
+   "**Zaskarżenie uchwały.** Masz 6 tygodni (art. 25 ust. 1a u.w.l.). Sam fakt, że uchwałę zaskarża spółka powiązana z deweloperem, nie wystarcza do jej uchylenia. Liczy się treść uchwały. Jak wygląda zaskarżenie uchwały, opisuję w tekście Wspólnota mieszkaniowa: co to jest, kto decyduje i jak zaskarżyć uchwałę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy uchwała wspólnoty zastępuje przelew roszczeń?"
+  ],
+  [
+   "p",
+   "Nie. Uchwała upoważnia zarząd. Roszczenia przechodzą na wspólnotę dopiero przez umowę przelewu z każdym właścicielem z osobna."
+  ],
+  [
+   "h3",
+   "Czy deweloper musi zgodzić się na przelew?"
+  ],
+  [
+   "p",
+   "Nie. Wierzyciel może przenieść wierzytelność bez zgody dłużnika (art. 509 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może żądać całego kosztu naprawy, jeżeli przelewu dokonała większość?"
+  ],
+  [
+   "p",
+   "Przy żądaniu pieniędzy sądy zasądzają tylko część odpowiadającą udziałom cedentów. Przy żądaniu usunięcia wady wspólnota może żądać jej usunięcia w pełnym zakresie, nawet na podstawie jednego przelewu."
+  ],
+  [
+   "h3",
+   "Kupiłem mieszkanie z drugiej ręki. Czy mogę przelać roszczenia na wspólnotę?"
+  ],
+  [
+   "p",
+   "Co do zasady nie, bo nie zawierałeś umowy z deweloperem i nie masz wobec niego roszczeń. Wyjątek to sytuacja, w której poprzedni właściciel przelał je na Ciebie."
+  ],
+  [
+   "h3",
+   "Czy po przelewie mogę jeszcze odstąpić od umowy z deweloperem?"
+  ],
+  [
+   "p",
+   "Odstąpienia od umowy nie przelewa się na wspólnotę. To uprawnienie zostaje przy nabywcy lokalu."
+  ]
+ ]
+},
+{
+ "slug": "garaz-podziemny-przecieka-deweloper-zla-eksploatacja",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zgłoszenia wad, odpowiedzi dewelopera i zdjęcia przecieków z datami, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Garaż podziemny przecieka, a deweloper mówi o złej eksploatacji. Pozew wspólnoty",
+ "metaTitle": "Garaż podziemny przecieka: deweloper i zła eksploatacja",
+ "metaDesc": "Woda w garażu podziemnym przy każdym deszczu, a deweloper mówi o złej eksploatacji? Pokazuję, co ustala biegły i jak wspólnota pozywa dewelopera.",
+ "excerpt": "Przy każdej ulewie woda wchodzi do garażu podziemnego, a deweloper odpowiada, że to zła eksploatacja. Pokazuję, kiedy ten zarzut przegrywa, a kiedy jest skuteczny.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "garaż podziemny",
+  "przecieki",
+  "hydroizolacja",
+  "wady części wspólnych",
+  "wspólnota mieszkaniowa",
+  "rękojmia",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-garaz-podziemny-przecieka-deweloper-zla-eksploatacja.jpg",
+ "coverAlt": "Okładka wpisu: „Garaż przecieka – zła eksploatacja?”, obok garaż podziemny z kałużami i zaciekami na stropie",
+ "related": [
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może zwolnić się, bo przecieki pojawiły się po roku?",
+   "a": "Nie, jeżeli przyczyna tkwiła w budynku w chwili wydania (art. 559 k.c.). Rozszczelniona hydroizolacja jest taką przyczyną, nawet gdy woda weszła później."
+  },
+  {
+   "q": "Czy wspólnota może pozwać dewelopera bez przelewu roszczeń?",
+   "a": "Wspólnota może pozywać (art. 6 ustawy o własności lokali), ale roszczenia z umów sprzedaży lokali mają właściciele. W sprawie XXV C 1936/18 sąd wskazał, że legitymację daje przelew, a nie uchwała."
+  },
+  {
+   "q": "Deweloper mówi o nawalnych deszczach i wodach gruntowych. Czy to go zwalnia?",
+   "a": "W sprawie XXV C 1936/18 deweloper podniósł ten zarzut, a biegły i tak przypisał wadę hydroizolacji w całości deweloperowi. Izolacja garażu podziemnego ma chronić właśnie przed wodą."
+  },
+  {
+   "q": "Czy mogę sam naprawić garaż i potem żądać zwrotu?",
+   "a": "Naprawa przed opinią biegłego utrudnia dowód przyczyny. W sprawie XXV C 1936/18 sąd nie zwrócił kosztów napraw, które usuwały tylko skutki, bez przyczyny."
+  },
+  {
+   "q": "Kto odpowiada, jeżeli izolację robił podwykonawca?",
+   "a": "Deweloper. W sprawie XXV C 1936/18 sąd przypomniał, że deweloper odpowiada za wykonawcę jak za własne działania."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przy każdej ulewie w garażu podziemnym stoją kałuże. Woda kapie ze stropu na samochody, na ścianach rosną zacieki. Zarządca pisze do dewelopera, a deweloper odpowiada, że to zła eksploatacja: wspólnota nie czyści odwodnienia, a samochody wnoszą śnieg i sól."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Ten zarzut pada w prawie każdej takiej sprawie. Przy przeciekach przez ściany i strop zwykle przegrywa, jeżeli biegły znajdzie przyczynę w hydroizolacji. Przy elementach, które wymagają stałej obsługi, bywa skuteczny. Pokażę na przykładzie, od czego to zależy i jak wspólnota może pozwać dewelopera."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Budynek ma około 80 mieszkań. Pod budynkiem i dziedzińcem jest garaż wielostanowiskowy. To odrębny lokal niemieszkalny, a nabywcy mieszkań kupili w nim udziały odpowiadające miejscom postojowym. Mieszkania wydano jesienią 2021 r."
+  ],
+  [
+   "p",
+   "Drugiej zimy, po roztopach i przy każdej ulewie, woda wchodzi przez ściany fundamentowe i wzdłuż dylatacji (szczelin oddzielających części konstrukcji). Kapie ze stropu przy przejściach rur. Przy kilkunastu stanowiskach stoją kałuże. Na lakierach aut parkujących pod przeciekami pojawiają się białe nacieki, kilku właścicieli zgłasza szkody ubezpieczycielom."
+  ],
+  [
+   "p",
+   "Zarządca zgłasza wady deweloperowi pismem z datą i zdjęciami. Deweloper dwa razy przysyła ekipę, która szpachluje rysy. Potem odpisuje, że przyczyną jest zła eksploatacja: wspólnota nie czyści odwodnienia liniowego i nie uzupełnia wypełnień dylatacji."
+  ],
+  [
+   "p",
+   "Wspólnota zleca ekspertyzę z odkrywką ściany od strony gruntu. Wynik: hydroizolacja rozszczelniona i miejscami uszkodzona, dylatacje bez taśm uszczelniających. Koszt naprawy rzeczoznawca szacuje na około 900 000 zł brutto."
+  ],
+  [
+   "p",
+   "Właściciele podejmują uchwałę i podpisują umowy przelewu na wspólnotę roszczeń za wady nieruchomości wspólnej. Podpisują osobno jako właściciele mieszkań i osobno jako współwłaściciele lokalu garażowego. Przelew obejmuje około 70% udziałów. Przed upływem pięciu lat od wydania lokali wspólnota pozywa dewelopera o nakazanie usunięcia wad hydroizolacji."
+  ],
+  [
+   "p",
+   "Biegły sądowy ustala, że wada hydroizolacji ścian i dylatacji jest wadą wykonawczą. Brak konserwacji nie mógł jej spowodować. Inaczej z kratami wpustów odwodnienia liniowego: skorodowały, bo nikt ich nie konserwował od chwili wybudowania. Sąd nakazuje deweloperowi usunięcie wad hydroizolacji według wskazań biegłego w 6 miesięcy od uprawomocnienia wyroku. Co do krat wpustów powództwo oddala."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są cztery pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy to wada, czy skutek eksploatacji.** Deweloper odpowiada za wadę, której przyczyna tkwiła w budynku w chwili wydania, choćby woda pojawiła się później. Rozstrzyga opinia biegłego.",
+    "**Kto może pozwać.** Wspólnota nie była stroną umów z deweloperem. Roszczenia ma właściciel lokalu. Wspólnota dostaje je przez przelew (cesję).",
+    "**Czy garaż jest częścią wspólną.** Jeżeli garaż jest odrębnym lokalem, przelew muszą podpisać także jego współwłaściciele. Bez tego wspólnota może przegrać co do garażu.",
+    "**Czego żądać.** Nakazu usunięcia wady z rękojmi albo zapłaty kosztu naprawy jako odszkodowania. Od tego wyboru zależy, ile wspólnota realnie dostanie."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw ustalam status garażu. Sprawdzam akty notarialne i księgi wieczyste: czy garaż jest odrębnym lokalem we współwłasności, pomieszczeniem przynależnym do mieszkania, czy częścią nieruchomości wspólnej. Od tego zależy, od kogo potrzebne są przelewy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Do odpowiedzialności dewelopera za wady fizyczne i prawne stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży (art. 41a ustawy deweloperskiej). Wada polega na niezgodności rzeczy sprzedanej z umową (art. 556¹ § 1 k.c.)."
+  ],
+  [
+   "p",
+   "Kluczowy dla zarzutu złej eksploatacji jest art. 559 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny z tytułu rękojmi za wady fizyczne, które istniały w chwili przejścia niebezpieczeństwa na kupującego lub wynikły z przyczyny tkwiącej w rzeczy sprzedanej w tej samej chwili.”"
+  ],
+  [
+   "p",
+   "Rozszczelniona hydroizolacja to przyczyna tkwiąca w budynku od początku. To, że woda weszła do garażu dopiero po roku, nie zwalnia dewelopera. Ciężar dowodu przyczyny co do zasady spoczywa na tym, kto z niej wywodzi skutki prawne (art. 6 k.c.). Dlatego w procesie rozstrzyga biegły."
+  ],
+  [
+   "p",
+   "Termin rękojmi wynika z art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Kupujący może żądać usunięcia wady (art. 561 § 1 k.c.). Koszty naprawy ponosi sprzedawca (art. 561³ k.c.)."
+  ],
+  [
+   "p",
+   "Obok rękojmi działa odpowiedzialność kontraktowa z art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Zarzut złej eksploatacji to w języku ustawy zarzut przyczynienia się poszkodowanego. Art. 362 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Jeżeli poszkodowany przyczynił się do powstania lub zwiększenia szkody, obowiązek jej naprawienia ulega odpowiedniemu zmniejszeniu stosownie do okoliczności, a zwłaszcza do stopnia winy obu stron.”"
+  ],
+  [
+   "p",
+   "Przyczynienie zmniejsza odszkodowanie. Nie wyłącza go."
+  ],
+  [
+   "p",
+   "Status garażu określa ustawa o własności lokali. Do lokalu mogą przynależeć pomieszczenia, w tym garaż, jako „pomieszczenia przynależne” (art. 2 ust. 4). Nieruchomość wspólną stanowią grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali (art. 3 ust. 2). Wspólnota mieszkaniowa może pozywać i być pozwana (art. 6). Wierzyciel może bez zgody dłużnika przenieść wierzytelność na osobę trzecią (art. 509 § 1 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Brak konserwacji nie rozszczelnia hydroizolacji.** Sąd Okręgowy w Warszawie, [wyrok z 9.10.2024, XXV C 1936/18](https://www.saos.org.pl/judgments/522676), rozpoznawał pozew wspólnoty budynku z 96 mieszkaniami i garażem wielostanowiskowym. Od pierwszego roku po oddaniu budynku zarządca zgłaszał przecieki w garażu, spękania posadzki i rysy ścian. Deweloper bronił się m.in. nieprawidłową eksploatacją, brakiem konserwacji i nawalnymi deszczami. Biegły, którego opinię sąd przyjął, ocenił hydroizolację ścian fundamentowych hali garażowej tak: „nawet całkowity brak konserwacji nie mógłby stanowić o przyczynieniu się do powstania stwierdzonych wad i usterek wykonawczych w tym zakresie”. Przyczynienie wspólnoty w tej części wyniosło 0%. Przy posadzce i odwodnieniu liniowym wspólnota odpowiadała za 1%, bo zaniedbała wypełnienia dylatacji. Sąd przesądził też, że sprawy wad izolacji ścian i podłogi hali garażowej mieszczą się w zarządzie nieruchomością wspólną, a nie zarządzie odrębnym lokalem garażowym."
+  ],
+  [
+   "p",
+   "Wynik był jednak częściowy. Pełną szkodę ustalono na ok. 2,5 mln zł, a wspólnota dostała ok. 1,68 mln zł, czyli część odpowiadającą udziałom właścicieli, którzy przelali na nią roszczenia. Sąd stosował dawny, 10-letni termin przedawnienia, bo umowy zawarto w 2008 r."
+  ],
+  [
+   "p",
+   "**Gwarancja to nie rękojmia.** Sąd Okręgowy w Warszawie, [wyrok z 19.02.2026, I C 1058/22](https://www.saos.org.pl/judgments/543637), nakazał deweloperowi usunięcie wad części wspólnych, w tym wypełnienie dylatacji i spękań posadzki garażu podziemnego. Deweloper twierdził, że wady wynikają z niewłaściwej eksploatacji i braku konserwacji. Sąd uznał, że wady „miały charakter pierwotny, a więc nie wynikały - jak postulowała strona pozwana - z niewłaściwej eksploatacji czy też braku wymaganej konserwacji.” O instrukcji użytkowania napisał: „O ile więc nie przestrzeganie zaleceń mogłoby potencjalnie stanowić podstawę do odmowy realizacji roszczeń gwarancyjnych, to z całą pewnością nie może automatycznie (bez wykazania adekwatnego związku przyczynowo skutkowego) przesądzać o odmowie roszczeń z tytułu rękojmi”."
+  ],
+  [
+   "p",
+   "Ten sam wyrok pokazuje linię przeciwną. Żeliwne kraty wpustów liniowych na ciągach jezdnych garażu skorodowały, bo nie malowano ich co roku od chwili wybudowania budynku. Tę część powództwa sąd oddalił jako wadę eksploatacyjną."
+  ],
+  [
+   "p",
+   "**Garaż jako odrębny lokal: bez przelewu od jego współwłaścicieli wspólnota przegrywa.** Sąd Apelacyjny w Warszawie, [wyrok z 19.09.2019, V ACa 296/18](https://www.saos.org.pl/judgments/395171), dotyczył budynku z podziemnym garażem na 242 miejsca, wydzielonym jako odrębny lokal. Po ulewach na posadzce zalegała woda, przeciekał strop. Sąd przyznał, że „zaleganie wody na posadzce garażowej stwarza ryzyko zawilgocenia płyty stropu, co niewątpliwie wbrew ocenie sądu I instancji wiąże się z konstrukcją całego budynku, a nie tylko odrębnego lokalu garażowego”. Wspólnota przegrała jednak co do garażu. Przelewy podpisała część właścicieli mieszkań, ale na liście nie było współwłaścicieli lokalu garażowego. Sąd dodał, że roszczenie o zapłatę odszkodowania, w odróżnieniu od roszczenia o usunięcie wad, nie jest czynnością zachowawczą w rozumieniu art. 209 k.c."
+  ],
+  [
+   "p",
+   "**Przelew od części właścicieli daje część kosztu naprawy.** Sąd Najwyższy, [wyrok z 1.06.2017, I CSK 657/16](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=h1sXRJcBZvGrB8P_-KO0), oddalił skargę kasacyjną dewelopera w sprawie zawilgoconego garażu wielostanowiskowego. Sądy ustaliły, że woda przenikała wzdłuż dylatacji i przy przejściach rur, a usterki wynikały ze złego wykonawstwa, nie z wadliwej eksploatacji. Wspólnota miała przelewy od właścicieli 41 z ponad 140 lokali i prawomocnie dostała 31,04% kosztu napraw. Sąd Najwyższy uznał, że sprawa odrębnego lokalu w budynku jest „również sprawa dotycząca nieruchomości wspólnej”. Przyjął też, że przy zawarciu umów przelewu i wniesieniu pozwu zarząd podejmował czynności zwykłego zarządu."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika prosty podział:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Zarzut złej eksploatacji przegrywa",
+     "Zarzut bywa skuteczny"
+    ],
+    [
+     "hydroizolacja ścian fundamentowych i stropu",
+     "kraty wpustów nieodnawiane od budowy"
+    ],
+    [
+     "dylatacje bez uszczelnień, przejścia rur",
+     "zaniedbane wypełnienia dylatacji (niewielki procent)"
+    ],
+    [
+     "przecieki od pierwszych lat użytkowania",
+     "elementy, które wymagają corocznej obsługi"
+    ],
+    [
+     "biegły wskazuje wadę wykonawczą",
+     "brak dokumentacji przeglądów i konserwacji"
+    ]
+   ]
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal status garażu.** Z aktów notarialnych i ksiąg wieczystych: odrębny lokal we współwłasności, pomieszczenie przynależne czy część nieruchomości wspólnej.",
+    "**Spisz chronologię zgłoszeń.** Każde zgłoszenie wady pismem, z datą i zdjęciami. Termin pięciu lat liczy się od wydania każdego lokalu, więc zapisz daty wydania.",
+    "**Zleć ekspertyzę z odkrywką.** Same oględziny od środka garażu często nie pokażą przyczyny. Odkrywka ściany od strony gruntu pokazuje stan hydroizolacji. Koszt celowej ekspertyzy sądy uznawały za część szkody.",
+    "**Nie naprawiaj skutków na koszt wspólnoty przed opinią.** W sprawie XXV C 1936/18 sąd nie zwrócił wspólnocie kosztu tynków naprawianych bez usunięcia przyczyny, czyli bez nowej izolacji.",
+    "**Dokumentuj konserwację.** Protokoły przeglądów, czyszczenia odwodnienia liniowego i malowania krat wpustów to najlepsza odpowiedź na zarzut złej eksploatacji.",
+    "**Zbierz przelewy od właścicieli mieszkań i od współwłaścicieli garażu.** Bez prawa odstąpienia od umowy, bo tego uprawnienia na wspólnotę przenieść nie można. Uchwała nie jest według Sądu Najwyższego konieczna, ale w praktyce wspólnoty ją podejmują.",
+    "**Wybierz żądanie.** W terminie rękojmi żądanie usunięcia wady może objąć całą wadę. Zapłata kosztu naprawy jako odszkodowanie zwykle tylko w proporcji udziałów osób, które przelały roszczenia.",
+    "**Przed pozwem o zapłatę wyślij wezwanie z kwotą.** W sprawie XXV C 1936/18 wspólnota nie wezwała dewelopera do zapłaty przed procesem, więc odsetki biegły dopiero od miesiąca po doręczeniu pozwu."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew w sprawie przecieków garażu, sprawdzam, czy lista przelewów obejmuje współwłaścicieli lokalu garażowego. To najczęstsza luka, którą deweloper wykorzystuje."
+  ],
+  [
+   "p",
+   "Szerzej o tym, kto dochodzi roszczeń, piszę w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel. O statusie miejsc postojowych piszę w tekście Miejsce postojowe i garaż: udział, księga wieczysta, sprzedaż i spory we wspólnocie."
+  ],
+  [
+   "h2",
+   "6. Terminy, pieniądze i samochody"
+  ],
+  [
+   "ul",
+   [
+    "**5 lat od wydania.** W rękojmi wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.).",
+    "**Rok od stwierdzenia.** Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady. U konsumenta nie może to nastąpić przed upływem pięciu lat od wydania (art. 568 § 2 k.c.).",
+    "**Pozew zawiesza termin.** Dochodzenie przed sądem jednego uprawnienia z rękojmi zawiesza termin na pozostałe do prawomocnego zakończenia postępowania (art. 568 § 4 k.c.).",
+    "**Podstępne zatajenie.** Upływ terminu do stwierdzenia wady nie wyłącza rękojmi, jeżeli sprzedawca wadę podstępnie zataił (art. 568 § 6 k.c.).",
+    "**Po 5 latach zostaje art. 471 k.c.** Sądy przyjmują, że odszkodowania kontraktowego można dochodzić także po upływie rękojmi. Dziś termin przedawnienia wynosi co do zasady sześć lat, a jego koniec przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.).",
+    "**Ile realnie.** Przy zapłacie sąd liczy szkodę dla całego budynku, ale zasądza część odpowiadającą przelanym udziałom. Przy 70% udziałów i koszcie 900 000 zł to około 630 000 zł.",
+    "**Samochody.** Szkoda na aucie nie jest roszczeniem wspólnoty. Dochodzi jej każdy właściciel samochodu osobno. Jeżeli podstawą jest czyn niedozwolony, roszczenie przedawnia się po trzech latach od dowiedzenia się o szkodzie i osobie obowiązanej do jej naprawienia (art. 442¹ § 1 k.c.). Podstawę i termin trzeba ocenić w każdej sprawie osobno."
+   ]
+  ],
+  [
+   "p",
+   "Jak liczyć szkodę, opisuję w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może zwolnić się, bo przecieki pojawiły się po roku?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli przyczyna tkwiła w budynku w chwili wydania (art. 559 k.c.). Rozszczelniona hydroizolacja jest taką przyczyną, nawet gdy woda weszła później."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może pozwać dewelopera bez przelewu roszczeń?"
+  ],
+  [
+   "p",
+   "Wspólnota może pozywać (art. 6 ustawy o własności lokali), ale roszczenia z umów sprzedaży lokali mają właściciele. W sprawie XXV C 1936/18 sąd wskazał, że legitymację daje przelew, a nie uchwała."
+  ],
+  [
+   "h3",
+   "Deweloper mówi o nawalnych deszczach i wodach gruntowych. Czy to go zwalnia?"
+  ],
+  [
+   "p",
+   "W sprawie XXV C 1936/18 deweloper podniósł ten zarzut, a biegły i tak przypisał wadę hydroizolacji w całości deweloperowi. Izolacja garażu podziemnego ma chronić właśnie przed wodą."
+  ],
+  [
+   "h3",
+   "Czy mogę sam naprawić garaż i potem żądać zwrotu?"
+  ],
+  [
+   "p",
+   "Naprawa przed opinią biegłego utrudnia dowód przyczyny. W sprawie XXV C 1936/18 sąd nie zwrócił kosztów napraw, które usuwały tylko skutki, bez przyczyny."
+  ],
+  [
+   "h3",
+   "Kto odpowiada, jeżeli izolację robił podwykonawca?"
+  ],
+  [
+   "p",
+   "Deweloper. W sprawie XXV C 1936/18 sąd przypomniał, że deweloper odpowiada za wykonawcę jak za własne działania."
+  ]
+ ]
+},
+{
+ "slug": "sprzedawca-zatail-zalanie-mieszkania-wady-ukryte-rynek-wtorny",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny, zdjęcia wady i to, co masz od wspólnoty, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wady ukryte mieszkania z rynku wtórnego: sprzedawca zataił zalanie i „nic nie wiedział”",
+ "metaTitle": "Sprzedawca zataił zalanie mieszkania. Co z rękojmią?",
+ "metaDesc": "Po zakupie mieszkania od osoby prywatnej wychodzi grzyb pod świeżą farbą, a sprzedawca mówi, że nic nie wiedział. Pokazuję, jak działa rękojmia.",
+ "excerpt": "Trzy tygodnie po zakupie mieszkania pod sufitem pojawia się mokra plama, a pod farbą grzyb. Sprzedawczyni mówi, że nic nie wiedziała. Pokazuję, dlaczego to jej nie chroni.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wady ukryte",
+  "rękojmia za wady",
+  "rynek wtórny",
+  "podstępne zatajenie wady",
+  "zalanie mieszkania",
+  "odstąpienie od umowy",
+  "obniżenie ceny"
+ ],
+ "cover": "/assets/blog-sprzedawca-zatail-zalanie-mieszkania-wady-ukryte-rynek-wtorny.jpg",
+ "coverAlt": "Okładka wpisu: „Zatajone zalanie – „nic nie wiedziałam”?”, obok narożnik pokoju z mokrą plamą i grzybem prześwitującym przez świeżą farbę",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy rękojmia działa, gdy kupiłem mieszkanie od osoby prywatnej?",
+   "a": "Tak. Art. 556 k.c. obejmuje każdą sprzedaż, także między osobami prywatnymi. Nie działają tylko przepisy chroniące konsumenta, np. domniemanie z art. 556² k.c."
+  },
+  {
+   "q": "Sprzedawca mówi, że nie wiedział o zalaniu. Czy to go zwalnia?",
+   "a": "Co do zasady nie. Rękojmia nie zależy od wiedzy sprzedawcy. Jego wiedza ma znaczenie, gdy w akcie wyłączono rękojmię albo minęło 5 lat od wydania lokalu."
+  },
+  {
+   "q": "W akcie podpisałem, że znam stan techniczny mieszkania. Czy straciłem rękojmię?",
+   "a": "Niekoniecznie. Sąd Okręgowy w Olsztynie uznał taki zapis za potwierdzenie oględzin, a nie wyłączenie rękojmi. Sprzedawca odpowiada za wady, których przy oględzinach nie było widać."
+  },
+  {
+   "q": "Ile mam czasu?",
+   "a": "Wadę trzeba stwierdzić w ciągu 5 lat od wydania lokalu. Oświadczenie o obniżeniu ceny albo odstąpieniu od umowy składasz w ciągu roku od stwierdzenia wady."
+  },
+  {
+   "q": "Czy mogę oddać mieszkanie i odzyskać pieniądze?",
+   "a": "Tak, jeżeli wada jest istotna i sprzedawca jej niezwłocznie nie usunie. W sprawie przed Sądem Apelacyjnym w Katowicach kupujący odzyskali całą cenę mieszkania za zwrotnym przeniesieniem udziałów w lokalu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz mieszkanie od osoby prywatnej. Ściany są świeżo pomalowane, sprzedawca mówi, że „odświeżył mieszkanie przed sprzedażą”. Po trzech tygodniach pod sufitem pojawia się mokra plama, po miesiącu pod farbą wychodzi czarny nalot grzyba."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Dzwonisz do sprzedawcy. Słyszysz: „nic nie wiedziałem, u mnie było sucho”. A notariusz wpisał do aktu, że znasz stan techniczny lokalu i nie wnosisz zastrzeżeń. Pokażę na przykładzie, co to zmienia, a czego nie zmienia."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od osoby prywatnej mieszkanie dwupokojowe na ostatnim piętrze bloku z lat 80. Cena: 420 000 zł. Przy oglądaniu ściany są białe i suche. W akcie notarialnym jest zdanie, że kupujący znają stan techniczny lokalu i nie wnoszą zastrzeżeń. O wyłączeniu rękojmi akt nic nie mówi."
+  ],
+  [
+   "p",
+   "Trzy tygodnie po wydaniu kluczy, po pierwszych roztopach, w narożniku pokoju pod sufitem pojawia się mokra plama. Po miesiącu pod farbą widać grzyb. Sprzedawczyni odpowiada, że nic nie wiedziała, a kupujący widzieli mieszkanie i podpisali, że znają jego stan."
+  ],
+  [
+   "p",
+   "Kupujący idą do zarządcy wspólnoty. Dostają protokół z przeglądu sprzed roku. Wynika z niego, że sprzedawczyni sama zgłaszała zacieki z dachu i była obecna przy oględzinach. Stwierdzono wtedy zawilgocenie i niedrożną wentylację. Zaleceń nie wykonała."
+  ],
+  [
+   "p",
+   "Biegły ustala, że wada istniała przed sprzedażą. Bez przebudowy wentylacji i osuszenia lokal nie nadaje się do zamieszkania. Sprzedawczyni proponuje, że „zamaluje jeszcze raz”."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sprzedawczyni broni się dwoma argumentami. Pierwszy: nie wiedziała o wadzie. Drugi: kupujący znali stan lokalu, bo oświadczyli to w akcie."
+  ],
+  [
+   "p",
+   "Pierwszy argument to najczęstsza obrona sprzedawcy z rynku wtórnego. Zwykle chybiona. Rękojmia nie zależy od tego, czy sprzedawca wiedział o wadzie. Wiedza sprzedawcy ma znaczenie dopiero w dwóch sytuacjach: gdy w akcie wyłączono lub ograniczono rękojmię albo gdy minęło 5 lat od wydania lokalu."
+  ],
+  [
+   "p",
+   "Drugi argument jest poważniejszy. Jeżeli kupujący wiedział o wadzie, rękojmia nie działa. Dlatego w takich sprawach najpierw sprawdzam, co kupujący naprawdę widział przy oglądaniu i co mu powiedziano. Świeża farba to nie jest wiedza o zawilgoceniu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawa jest w art. 556 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Przepis nie różnicuje sprzedawców. Obejmuje każdą sprzedaż, także między dwiema osobami prywatnymi. Nie stawia też warunku, że sprzedawca wiedział o wadzie albo zawinił."
+  ],
+  [
+   "p",
+   "Wadą jest niezgodność rzeczy z umową (art. 556¹ § 1 k.c.), w szczególności gdy rzecz nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na jej przeznaczenie. Mieszkanie, w którym rośnie grzyb, takich właściwości nie ma."
+  ],
+  [
+   "p",
+   "Wyjątek, na który powołuje się sprzedawca, to art. 557 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy.”"
+  ],
+  [
+   "p",
+   "Przepis mówi „wiedział”. Nie mówi „mógł się dowiedzieć”."
+  ],
+  [
+   "p",
+   "Wiedza sprzedawcy pojawia się w dwóch przepisach. Art. 558 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Wyłączenie lub ograniczenie odpowiedzialności z tytułu rękojmi jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym.”"
+  ],
+  [
+   "p",
+   "I art. 568 § 6 k.c.:"
+  ],
+  [
+   "quote",
+   "„Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił.”"
+  ],
+  [
+   "p",
+   "Do tego sprzedawca ma obowiązek udzielić kupującemu „potrzebnych wyjaśnień o stosunkach prawnych i faktycznych dotyczących rzeczy” (art. 546 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "Co możesz żądać. Kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (art. 560 § 1 k.c.). Sprzedawca może temu zapobiec, jeżeli niezwłocznie i bez nadmiernych niedogodności dla kupującego wadę usunie. Od umowy nie można odstąpić, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Obniżona cena ma pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady (art. 560 § 3 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Apelacyjny w Katowicach, wyrok z 28.10.2016, [I ACa 507/16](https://orzeczenia.ms.gov.pl/details/$N/151500000000503_I_ACa_000507_2016_Uz_2016-10-28_002).** Na tej sprawie opieram kazus. Dwoje współwłaścicieli mieszkania na ostatnim piętrze zgłaszało zarządcy pleśń i zacieki. Byli przy kontrolach, które wykazały wadliwą wentylację. Zamiast naprawy zeskrobali farbę, przemalowali ściany i sprzedali lokal, nie mówiąc nic o kontrolach. Tydzień po wydaniu pojawiły się mokre plamy. Kupujący odstąpili od umowy u notariusza po 17 dniach. Sąd utrzymał wyrok nakazujący sprzedawcom zwrot całej ceny mieszkania za jednoczesnym zaofiarowaniem zwrotnego przeniesienia udziałów w lokalu. Sąd napisał: „Na zakwalifikowanie zachowania sprzedawcy jako podstępnego pozwala zaś sam fakt, że wiedząc o istnieniu wady, nie poinformował o niej pozostającego w nieświadomości kupującego.” Sprawa toczyła się na dawnych przepisach (umowa z 2014 r.), ale zasada jest ta sama."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Olsztynie, wyrok z 27.08.2025, [I C 1293/21](https://www.saos.org.pl/judgments/546289).** Kupujący segment oświadczyli w akcie, że znają stan techniczny i „uwag nie wnoszą”. Po kilku miesiącach przeciekał dach. Sąd uznał, że taki zapis „nie był zastrzeżeniem umownym ograniczającym rękojmię jako taką w rozumieniu powołanego przepisu, lecz notarialnym potwierdzeniem faktu dokładnej lustracji nabywanej nieruchomości, również w kontekście jej stanu technicznego.” Zasądził koszt naprawy dachu, ale oddalił żądanie co do wad, które kupujący mogli zobaczyć przy oględzinach. To wyrok pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: gdy sprzedawca naprawdę nie wiedział.** Sąd Okręgowy w Suwałkach, wyrok z 24.09.2020, [I Ca 266/20](https://orzeczenia.ms.gov.pl/details/$N/150520000000503_I_Ca_000266_2020_Uz_2020-09-24_001). Kupująca wykryła wadę wyciszenia stropu po 9 latach, gdy termin rękojmi już minął. Uratować ją mogło tylko podstępne zatajenie. Sąd przypomniał: „Ciężar dowodu w tym zakresie spoczywa na kupującym”. I dodał, że „powódka nie zdołała nawet wykazać, aby pozwany wiedział o wadzie, a tym samym, nie udowodniła, aby wadę podstępnie zataił.” Powództwo oddalono. Sprawa dotyczyła dawnego, 3-letniego terminu i sprzedawcy-spółki, ale mechanizm jest dziś ten sam."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: gdy kupujący wiedział.** Sąd Najwyższy, wyrok z 28.03.2024, [II CSKP 1103/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=m13hR5cBZvGrB8P_9Gi7). Przed sprzedażą domu wilgoć w piwnicy była widoczna i wyczuwalna, a sprzedawca mówił o niej i odpowiadał na pytania. Sądy uznały, że wady nie zatajono. SN uchylił część wyroku korzystną dla kupującej, przekazał sprawę do ponownego rozpoznania i wskazał: „nabywanie rzeczy używanych dotkniętych wadami jest dopuszczalną i powszechną praktyką obrotu cywilnoprawnego, o ile tylko wadliwość ta jest kupującemu znana.”"
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków: argument „nic nie wiedziałem” nie chroni sprzedawcy w terminie rękojmi i bez klauzuli wyłączenia. Chroni go to, co kupujący widział i usłyszał przed podpisaniem aktu."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Udokumentuj wadę od razu.** Zdjęcia i filmy z datą, plama, nalot, miejsce zeskrobanej farby. Nie maluj i nie skuwaj tynku, zanim wadę obejrzy rzeczoznawca.",
+    "**Zbierz dowody, że wada była przed sprzedażą.** Przy zakupie od osoby prywatnej nie działa domniemanie z art. 556² k.c. (ono chroni konsumenta kupującego od przedsiębiorcy). To ty musisz wykazać, że przyczyna wady istniała w chwili wydania lokalu.",
+    "**Idź do zarządcy wspólnoty.** Poproś o protokoły przeglądów dachu i wentylacji, zgłoszenia zalań, korespondencję z poprzednim właścicielem. Zapytaj sąsiadów z piętra i ubezpieczyciela budynku o szkody z ostatnich lat. W takich sprawach najczęściej tam jest dowód wiedzy sprzedawcy.",
+    "**Zamów opinię rzeczoznawcy.** Opinia ma odpowiedzieć na trzy pytania: jaka jest przyczyna, od kiedy istnieje i czy lokal nadaje się do zamieszkania. Od tego zależy, czy wada jest istotna.",
+    "**Wybierz uprawnienie i złóż oświadczenie na piśmie.** Przy wadzie istotnej: odstąpienie od umowy. Przy mniejszej: obniżenie ceny według proporcji z art. 560 § 3 k.c. Przy obniżeniu albo odstąpieniu możesz też żądać naprawienia szkody, m.in. kosztów zawarcia umowy i nakładów (art. 566 § 1 k.c.). Jeżeli sprzedawca proponuje „zamalować”, to nie jest usunięcie wady i nie blokuje odstąpienia.",
+    "**Pilnuj terminów.** Wadę nieruchomości trzeba stwierdzić przed upływem 5 lat od wydania (art. 568 § 1 k.c.). Oświadczenie o obniżeniu ceny albo odstąpieniu składasz w terminie roku od stwierdzenia wady (art. 568 § 2 i 3 k.c.). Przy sprzedaży między osobami prywatnymi ten rok może skończyć się przed upływem 5 lat.",
+    "**Pozew.** Jeżeli sprzedawca nie płaci, zostaje sąd. Opłata od pozwu o zapłatę powyżej 20 000 zł to 5% wartości przedmiotu sporu (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o samych terminach i uprawnieniach piszę w tekście Wady ukryte mieszkania lub domu z rynku wtórnego: rękojmia sprzedawcy, terminy i obniżenie ceny. Porównanie z zakupem od dewelopera znajdziesz w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "6. Gdy w akcie wyłączono rękojmię albo minęło 5 lat"
+  ],
+  [
+   "p",
+   "Między osobami prywatnymi wolno rękojmię wyłączyć lub ograniczyć w umowie (art. 558 § 1 k.c.). Zakaz dotyczy tylko sytuacji, gdy kupującym jest konsument. Kupujący od osoby prywatnej konsumentem w tym znaczeniu nie jest (art. 22¹ k.c.)."
+  ],
+  [
+   "p",
+   "Jeżeli akt zawiera wyłączenie rękojmi albo od wydania minęło 5 lat, „nic nie wiedziałem” zaczyna mieć znaczenie. Wtedy musisz udowodnić, że sprzedawca wadę podstępnie zataił (art. 558 § 2 i art. 568 § 6 k.c.). Sam dowód wiedzy może nie wystarczyć. Najmocniejszy jest dowód działania: zamalowany zaciek, zeskrobana farba, zapewnienie „mieszkanie nigdy nie było zalane”."
+  ],
+  [
+   "p",
+   "Dwie drogi zapasowe:"
+  ],
+  [
+   "ol",
+   [
+    "**Uchylenie się od skutków prawnych oświadczenia woli złożonego pod wpływem błędu wywołanego podstępnie** (czyli od umowy, art. 86 § 1 k.c.). Oświadczenie składasz sprzedawcy na piśmie, w ciągu roku od wykrycia błędu (art. 88 k.c.).",
+    "**Odszkodowanie na zasadach ogólnych** (art. 471 k.c.). Rękojmia go nie wyłącza. Roszczenie przedawnia się z upływem 6 lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Przy zakupie kolejnego mieszkania pomoże lista z tekstu Co sprawdzić przed zakupem działki, domu i mieszkania – lista kontrolna prawnika. Pytanie do zarządcy o zalania z ostatnich lat zajmuje jeden mail."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy rękojmia działa, gdy kupiłem mieszkanie od osoby prywatnej?"
+  ],
+  [
+   "p",
+   "Tak. Art. 556 k.c. obejmuje każdą sprzedaż, także między osobami prywatnymi. Nie działają tylko przepisy chroniące konsumenta, np. domniemanie z art. 556² k.c."
+  ],
+  [
+   "h3",
+   "Sprzedawca mówi, że nie wiedział o zalaniu. Czy to go zwalnia?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Rękojmia nie zależy od wiedzy sprzedawcy. Jego wiedza ma znaczenie, gdy w akcie wyłączono rękojmię albo minęło 5 lat od wydania lokalu."
+  ],
+  [
+   "h3",
+   "W akcie podpisałem, że znam stan techniczny mieszkania. Czy straciłem rękojmię?"
+  ],
+  [
+   "p",
+   "Niekoniecznie. Sąd Okręgowy w Olsztynie uznał taki zapis za potwierdzenie oględzin, a nie wyłączenie rękojmi. Sprzedawca odpowiada za wady, których przy oględzinach nie było widać."
+  ],
+  [
+   "h3",
+   "Ile mam czasu?"
+  ],
+  [
+   "p",
+   "Wadę trzeba stwierdzić w ciągu 5 lat od wydania lokalu. Oświadczenie o obniżeniu ceny albo odstąpieniu od umowy składasz w ciągu roku od stwierdzenia wady."
+  ],
+  [
+   "h3",
+   "Czy mogę oddać mieszkanie i odzyskać pieniądze?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli wada jest istotna i sprzedawca jej niezwłocznie nie usunie. W sprawie przed Sądem Apelacyjnym w Katowicach kupujący odzyskali całą cenę mieszkania za zwrotnym przeniesieniem udziałów w lokalu."
+  ]
+ ]
+},
+{
+ "slug": "wylaczenie-rekojmi-umowa-sprzedazy-domu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny, zdjęcia wady oraz korespondencję ze sprzedającymi, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wyłączenie rękojmi w umowie sprzedaży domu. Kiedy jest nieskuteczne",
+ "metaTitle": "Wyłączenie rękojmi przy sprzedaży domu: kiedy nie działa",
+ "metaDesc": "W akcie wyłączono rękojmię, a po miesiącu wychodzi pęknięty fundament? Pokazuję, kiedy klauzula jest bezskuteczna i jak udowodnić podstępne zatajenie wady.",
+ "excerpt": "W akcie notarialnym wyłączono rękojmię, a miesiąc po przeprowadzce za płytą w piwnicy jest pęknięty fundament. Pokazuję, kiedy taka klauzula nie chroni sprzedającego.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wyłączenie rękojmi",
+  "rękojmia za wady",
+  "sprzedaż domu",
+  "podstępne zatajenie wady",
+  "wady ukryte",
+  "akt notarialny",
+  "obniżenie ceny"
+ ],
+ "cover": "/assets/blog-wylaczenie-rekojmi-umowa-sprzedazy-domu.jpg",
+ "coverAlt": "Okładka wpisu: „Wyłączona rękojmia – a pęknięty fundament?”, obok piwnica domu ze zdjętą płytą gipsową i pękniętą, wilgotną ścianą fundamentową",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy wyłączenie rękojmi w akcie notarialnym jest w ogóle ważne?",
+   "a": "Między osobami prywatnymi tak (art. 558 § 1 k.c.). Wobec konsumenta kupującego od przedsiębiorcy co do zasady nie."
+  },
+  {
+   "q": "Czy wystarczy, że sprzedający na pewno wiedzieli o pęknięciu?",
+   "a": "Zwykle nie. W wyroku II CSKP 887/24 SN wymaga umyślnego działania: maskowania wady albo zapewnienia kupującego. Część orzecznictwa przyjmuje szerszą formułę, ale na niej bym nie polegał."
+  },
+  {
+   "q": "Kto musi udowodnić podstęp?",
+   "a": "Kupujący (art. 6 k.c.). W sprawie I Ca 266/20 kupująca przegrała, bo wykazała wadę, ale nie wiedzę i ukrycie po stronie sprzedawcy."
+  },
+  {
+   "q": "Czy po pięciu latach od zakupu jest jeszcze coś do zrobienia?",
+   "a": "Przy podstępnym zatajeniu upływ terminu do stwierdzenia wady nie wyłącza uprawnień z rękojmi (art. 568 § 6 k.c.). Pozostałe terminy trzeba sprawdzić osobno."
+  },
+  {
+   "q": "Czy mogę unieważnić zakup domu z powodu ukrytej wady?",
+   "a": "Możesz pisemnie uchylić się od skutków umowy z powodu podstępu w ciągu roku od wykrycia błędu (art. 86 § 1, art. 88 k.c.). W sprawie I C 35/16 kupujące odzyskały w ten sposób cenę domu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "W akcie notarialnym jest jedno zdanie: strony wyłączają odpowiedzialność sprzedających z tytułu rękojmi za wady fizyczne. Notariusz je odczytał, podpisałeś. Miesiąc po przeprowadzce instalator zdejmuje płytę w piwnicy, a za nią jest pęknięta, mokra ściana fundamentowa."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Sprzedający odpisują krótko: rękojmia wyłączona, nic nie możemy. To nie zawsze prawda. Klauzula przestaje działać w dwóch sytuacjach: gdy sprzedawca podstępnie zataił wadę albo gdy sprzedawał przedsiębiorca konsumentowi. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od osób prywatnych dom z lat 90. za 650 000 zł. W akcie notarialnym strony wpisują: „Strony wyłączają odpowiedzialność sprzedających z tytułu rękojmi za wady fizyczne”."
+  ],
+  [
+   "p",
+   "Przed oględzinami sprzedający odświeżają piwnicę. Przy jednej ścianie zewnętrznej stawiają nową ściankę z płyt gipsowo-kartonowych, całość malują świeżą farbą. W rozmowie i w SMS-ach zapewniają, że dom jest suchy, a fundamenty bez problemów."
+  ],
+  [
+   "p",
+   "Miesiąc po wydaniu domu instalator montuje piec i zdejmuje fragment płyty. Za nią jest ściana fundamentowa z pionowym pęknięciem, mokra, z rysami zaszpachlowanymi wcześniej. Sąsiad mówi, że ekipa sprzedających robiła tę ściankę tydzień przed oględzinami."
+  ],
+  [
+   "p",
+   "Kupujący robią zdjęcia i zlecają opinię budowlaną. Rzeczoznawca stwierdza, że pęknięcie i zawilgocenie istniały przed sprzedażą, a przyczyną jest brak izolacji. Kupujący składają oświadczenie o obniżeniu ceny. Sprzedający odmawiają: powołują się na klauzulę i twierdzą, że o niczym nie wiedzieli."
+  ],
+  [
+   "p",
+   "Sąd uznaje, że postawienie ścianki przed wadą, zamalowanie rys i zapewnienia o suchym domu to podstępne zatajenie wady. Klauzula wyłączenia rękojmi jest bezskuteczna. Sąd obniża cenę według opinii biegłego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Wyłączenie rękojmi między osobami prywatnymi jest dopuszczalne. Sama klauzula nie jest więc wadliwa. Pytanie brzmi, czy sprzedający może się na nią powołać."
+  ],
+  [
+   "p",
+   "Klauzula nie traci mocy tylko dlatego, że sprzedawca „musiał wiedzieć”. Przepis wymaga podstępnego zatajenia. Według nowszego orzecznictwa samo milczenie o wadzie zwykle nie wystarcza. Potrzebne jest umyślne działanie: zamaskowanie wady albo zapewnienie kupującego. I to kupujący musi to udowodnić."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech pytań, zawsze w tej kolejności:"
+  ],
+  [
+   "ol",
+   [
+    "**Kto sprzedawał.** Osoba prywatna czy przedsiębiorca (deweloper, firma, która remontuje i sprzedaje domy w ramach działalności).",
+    "**Co dokładnie wpisano w akcie.** Czy to wyłączenie rękojmi, czy tylko oświadczenie, że kupujący obejrzał dom.",
+    "**Jakie są dowody ukrycia.** Ślady świeżych prac przy wadzie, świadkowie, korespondencja z zapewnieniami."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 558 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„§ 1. Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć. Jeżeli kupującym jest konsument, ograniczenie lub wyłączenie odpowiedzialności z tytułu rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych. § 2. Wyłączenie lub ograniczenie odpowiedzialności z tytułu rękojmi jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym.”"
+  ],
+  [
+   "p",
+   "Drugi przepis działa w przeciwną stronę. Art. 557 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy.”"
+  ],
+  [
+   "p",
+   "Dlatego tak ważne jest, że w naszej sprawie pęknięcie było za płytą. Kupujący nie mogli go zobaczyć przy oględzinach."
+  ],
+  [
+   "p",
+   "Podstęp przesuwa też termin. Co do zasady wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.). Art. 568 § 6 k.c. dodaje:"
+  ],
+  [
+   "quote",
+   "„Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił.”"
+  ],
+  [
+   "p",
+   "Obok rękojmi jest druga droga: uchylenie się od skutków umowy z powodu podstępu. Art. 86 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli błąd wywołała druga strona podstępnie, uchylenie się od skutków prawnych oświadczenia woli złożonego pod wpływem błędu może nastąpić także wtedy, gdy błąd nie był istotny, jak również wtedy, gdy nie dotyczył treści czynności prawnej.”"
+  ],
+  [
+   "p",
+   "Oświadczenie składa się sprzedającemu na piśmie (art. 88 § 1 k.c.). Uprawnienie wygasa z upływem roku od wykrycia błędu (art. 88 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Ciężar dowodu określa art. 6 k.c.: „Ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne.” Podstęp twierdzi kupujący, więc on go dowodzi."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sama wiedza sprzedawcy to za mało.** Sąd Najwyższy w [wyroku z 29.05.2025, II CSKP 887/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=wl2eSJcBZvGrB8P_0b7C), oddalił skargę kasacyjną zamawiających, którzy powoływali się na podstępne zatajenie wad drzwi w budynku wielorodzinnym. SN wskazał, że „do przyjęcia podstępnego zatajenia wady nie wystarczy wiedza sprzedawcy o wadzie i niepoinformowanie o tym kupującego. Podstępne zatajenie wady w rozumieniu art. 568 § 2 k.c. wymaga umyślności, działania sprzedawcy, które może przejawiać się w maskowaniu wady lub udzieleniu kupującemu zapewniania”. Wyrok dotyczył dawnego brzmienia art. 568, ale pojęcie podstępnego zatajenia jest to samo w obecnym art. 568 § 6 i w art. 558 § 2."
+  ],
+  [
+   "p",
+   "**Kupujący musi udowodnić ukrycie.** W [wyroku z 24.09.2020, I Ca 266/20](https://www.saos.org.pl/judgments/425678), Sąd Okręgowy w Suwałkach oddalił apelację kupującej mieszkanie w wyremontowanym budynku. Po latach w stropie znalazła styropian zamiast wełny mineralnej z projektu, przykryty deskami i płytą. Wada istniała, ale kupująca nie wykazała, że sprzedawca o niej wiedział i ją ukrył. Sąd wyjaśnił: „Podstępne zatajenie wady, w rozumieniu art. 558 § 2 k.c., to takie umyślne działanie sprzedawcy, które ma na celu utrudnienie wykrycia wady przez kupującego. Będzie to zatem np. umyślne ukrycie lub zamaskowanie wadliwości”. Sądy przyjęły, że ciężar dowodu spoczywa na kupującym, a sam fakt sprzedaży rzeczy z wadą nie dowodzi wiedzy sprzedawcy."
+  ],
+  [
+   "p",
+   "**Ścianka przed mokrą ścianą to maskowanie.** W sprawach zakończonych [wyrokiem z 1.06.2017, I C 35/16](https://www.saos.org.pl/judgments/291007), Sądu Okręgowego w Olsztynie, kupujące nabyły od firmy budowlanej dom w zabudowie szeregowej. Po zdjęciu kratki wentylacyjnej odkryły, że ściana w najniższej kondygnacji stoi za ścianką z płyt gipsowo-kartonowych, jest mokra i zagrzybiona. Sąsiadka widziała ekipę sprzedawcy wnoszącą płyty przed wydaniem domu. Sąd ustalił, że „zawilgocenie jako skutek uprzednio wykonanej wadliwej izolacji maskowano zamontowaniem ściany gipsowej i zainstalowano w niej wentylację zapobiegającą wilgoceniu”. Kupujące skutecznie uchyliły się od skutków umowy z powodu podstępu i odzyskały cenę. W tej sprawie w akcie nie było klauzuli wyłączenia rękojmi, ale fakty pokazują, jak wygląda podstęp, który sąd uznaje."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** W tym samym akapicie wyroku II CSKP 887/24 SN przywołuje też szerszą formułę z wcześniejszego orzecznictwa: podstępem jest „a co najmniej sytuacja, w której sprzedawca, wiedząc o istnieniu wady, nie poinformował o niej kupującego”. Część sądów stosuje więc łagodniejszy standard. Nie opierałbym jednak sprawy tylko na nim. Najmocniejsze są dowody aktywnego ukrycia albo zapewnienia. Samo „musieli wiedzieć” zwykle przegrywa."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Nie naprawiaj od razu.** Zostaw odkrywkę, zrób zdjęcia i film z datą. Jeżeli płyta była przykręcona do ściany z wadą, zachowaj ją.",
+    "**Zleć opinię budowlaną w miarę szybko.** Gdy sprzedawała osoba prywatna, nie działa domniemanie, że wada istniała przy wydaniu. Trzeba wykazać, że wada albo jej przyczyna istniała w chwili wydania domu. Opinia powinna to wprost datować.",
+    "**Zbierz dowody ukrycia.** Świadkowie prac przed sprzedażą (sąsiad, ekipa), ogłoszenie sprzedaży, SMS-y i maile z zapewnieniami, zdjęcia z oględzin.",
+    "**Przeczytaj akt notarialny.** Sprawdź, czy to wyłączenie rękojmi, czy tylko oświadczenie o obejrzeniu domu. Ustal też, kto sprzedawał i w jakim charakterze.",
+    "**Wybierz uprawnienie.** Z rękojmi: obniżenie ceny albo odstąpienie od umowy (art. 560 § 1 k.c.). Obniżona cena ma pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość domu z wadą pozostaje do wartości domu bez wady (art. 560 § 3 k.c.). Odstąpić nie można, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Po złożeniu oświadczenia możesz żądać naprawienia szkody poniesionej przez to, że zawarłeś umowę, nie wiedząc o wadzie (art. 566 § 1 k.c.).",
+    "**Rozważ uchylenie się od umowy.** Przy podstępie możesz pisemnie uchylić się od skutków umowy (art. 86 § 1, art. 88 § 1 k.c.) i żądać zwrotu ceny. Masz na to rok od wykrycia błędu.",
+    "**Pilnuj terminów.** Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady, a w tych samych terminach składa się oświadczenie o obniżeniu ceny albo odstąpieniu (art. 568 § 2 i 3 k.c.). Bezpieczniej liczyć rok od dnia, w którym zobaczyłeś pęknięcie.",
+    "**Policz koszty pozwu.** Przy wartości przedmiotu sporu ponad 20 000 zł opłata od pozwu wynosi 5% tej wartości (art. 13 ust. 2 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o terminach i obniżeniu ceny piszę w tekście Wady ukryte mieszkania lub domu z rynku wtórnego: rękojmia sprzedawcy, terminy i obniżenie ceny. O tym, co sprawdzić w akcie przed podpisaniem, piszę w tekście Akt notarialny kupna sprzedaży nieruchomości: co zawiera, jak wygląda podpisanie i co sprawdzić przed wizytą u notariusza."
+  ],
+  [
+   "h2",
+   "6. Gdy sprzedawcą był przedsiębiorca"
+  ],
+  [
+   "p",
+   "Jeżeli kupiłeś dom jako konsument od przedsiębiorcy, sprawa jest prostsza. Konsumentem jest osoba fizyczna dokonująca z przedsiębiorcą czynności prawnej niezwiązanej bezpośrednio z jej działalnością gospodarczą lub zawodową (art. 22¹ k.c.). Wobec konsumenta wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych (art. 558 § 1 zdanie drugie k.c.). Podstępu nie trzeba wtedy dowodzić."
+  ],
+  [
+   "p",
+   "Sąd Rejonowy w Tczewie w [wyroku z 7.10.2022, I C 104/22](https://www.saos.org.pl/judgments/495261), rozpoznał sprawę małżonków, którzy kupili dom w zabudowie bliźniaczej od dewelopera. Część ogrodzenia stała na działce sąsiada. Sąd uznał umowny miesięczny termin na zgłoszenie wady za bezskuteczny i obniżył cenę. Wskazał, że ograniczenie rękojmi jest „niedopuszczalne w sytuacji, w której kupujący jest konsumentem (art. 558 § 1 zdanie drugie)”."
+  ],
+  [
+   "p",
+   "Konsument kupujący od przedsiębiorcy ma też domniemanie: jeżeli wada została stwierdzona przed upływem roku od wydania, przyjmuje się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego (art. 556² k.c.). Pęknięcie wykryte po miesiącu mieści się w tym terminie."
+  ],
+  [
+   "p",
+   "Dwie uwagi:"
+  ],
+  [
+   "ul",
+   [
+    "Osoba fizyczna kupująca dom w związku z działalnością, bez zawodowego charakteru tej umowy, ma część ochrony konsumenckiej, ale nie tę z art. 558 § 1 zdanie drugie (art. 556⁴ § 1 k.c.). Wtedy zostaje droga przez podstęp.",
+    "Przepisy ustawy o prawach konsumenta o niezgodności towaru z umową nie dotyczą domu. Towarem jest tam rzecz ruchoma (art. 2 pkt 4a). Dom podlega rękojmi z Kodeksu cywilnego."
+   ]
+  ],
+  [
+   "p",
+   "Różnice między rynkiem pierwotnym i wtórnym opisuję w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wyłączenie rękojmi w akcie notarialnym jest w ogóle ważne?"
+  ],
+  [
+   "p",
+   "Między osobami prywatnymi tak (art. 558 § 1 k.c.). Wobec konsumenta kupującego od przedsiębiorcy co do zasady nie."
+  ],
+  [
+   "h3",
+   "Czy wystarczy, że sprzedający na pewno wiedzieli o pęknięciu?"
+  ],
+  [
+   "p",
+   "Zwykle nie. W wyroku II CSKP 887/24 SN wymaga umyślnego działania: maskowania wady albo zapewnienia kupującego. Część orzecznictwa przyjmuje szerszą formułę, ale na niej bym nie polegał."
+  ],
+  [
+   "h3",
+   "Kto musi udowodnić podstęp?"
+  ],
+  [
+   "p",
+   "Kupujący (art. 6 k.c.). W sprawie I Ca 266/20 kupująca przegrała, bo wykazała wadę, ale nie wiedzę i ukrycie po stronie sprzedawcy."
+  ],
+  [
+   "h3",
+   "Czy po pięciu latach od zakupu jest jeszcze coś do zrobienia?"
+  ],
+  [
+   "p",
+   "Przy podstępnym zatajeniu upływ terminu do stwierdzenia wady nie wyłącza uprawnień z rękojmi (art. 568 § 6 k.c.). Pozostałe terminy trzeba sprawdzić osobno."
+  ],
+  [
+   "h3",
+   "Czy mogę unieważnić zakup domu z powodu ukrytej wady?"
+  ],
+  [
+   "p",
+   "Możesz pisemnie uchylić się od skutków umowy z powodu podstępu w ciągu roku od wykrycia błędu (art. 86 § 1, art. 88 k.c.). W sprawie I C 35/16 kupujące odzyskały w ten sposób cenę domu."
+  ]
+ ]
+},
+{
+ "slug": "wady-dachu-dom-od-dewelopera-opinia-prywatna",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, opinię rzeczoznawcy, zdjęcia przecieków z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wady dachu w domu od dewelopera. Jak opinia prywatna pomaga w procesie",
+ "metaTitle": "Wady dachu w domu od dewelopera: opinia prywatna i biegły",
+ "metaDesc": "Przecieka dach w domu od dewelopera, a on kwestionuje naprawę? Pokazuję, co daje opinia prywatna, po co biegły sądowy i jak sąd liczy obniżenie ceny.",
+ "excerpt": "Deweloper twierdzi, że przecieki to kwestia konserwacji. Pokazuję, do czego służy opinia prywatna rzeczoznawcy, dlaczego nie zastąpi biegłego i jak ją wykorzystać.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wady dachu",
+  "deweloper",
+  "rękojmia",
+  "opinia prywatna",
+  "biegły sądowy",
+  "obniżenie ceny"
+ ],
+ "cover": "/assets/blog-wady-dachu-dom-od-dewelopera-opinia-prywatna.jpg",
+ "coverAlt": "Okładka wpisu: „Wady dachu – opinia czy biegły?”, obok odkryty fragment dachu domu szeregowego z rozerwaną membraną przy kominie",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy prywatna opinia rzeczoznawcy wystarczy, żeby wygrać z deweloperem?",
+   "a": "Co do zasady nie. Sąd traktuje ją jak stanowisko strony, a o wadach rozstrzyga na podstawie opinii biegłego sądowego (SN, II CSK 352/18). Opinia prywatna pomaga sformułować żądanie i pytania do biegłego."
+  },
+  {
+   "q": "Po co w takim razie zamawiać opinię prywatną?",
+   "a": "Daje konkretną kwotę do oświadczenia o obniżeniu ceny, bez której nie działa 14-dniowa fikcja uznania (art. 561⁵ k.c.). Daje też tezy dla biegłego i argumenty do kontroli jego opinii."
+  },
+  {
+   "q": "Deweloper twierdzi, że przecieki to brak konserwacji. Kto musi to udowodnić?",
+   "a": "Jeżeli wadę stwierdzono w ciągu roku od wydania, domniemywa się, że istniała już wtedy (art. 556² k.c.). Jeżeli deweloper nie odpowiedział w 14 dni na oświadczenie z kwotą, to on musi wykazać, że wady nie było."
+  },
+  {
+   "q": "Czy sąd zasądzi mi koszt naprawy z opinii?",
+   "a": "Przy obniżeniu ceny sąd zasądza kwotę liczoną proporcją wartości (art. 560 § 3 k.c.), często w oparciu o koszt naprawy wyliczony przez biegłego. Zakres naprawy kończy się na standardzie z umowy i projektu."
+  },
+  {
+   "q": "Czy odzyskam pieniądze wydane na opinię prywatną?",
+   "a": "Może tak być, jeżeli opinia była potrzebna do przygotowania roszczenia (SR Szczecin-Centrum, III C 198/21). Sądy oceniają to jednak różnie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pierwsza jesień w nowym domu i na poddaszu pojawia się zaciek. Deweloper przysyła dekarza, ten uszczelnia obróbki silikonem. Po kolejnym deszczu woda wraca. Na Twoje pismo deweloper odpowiada, że to „kwestia konserwacji”, a zakres naprawy, który wskazał rzeczoznawca, jest przesadzony."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "W takiej sprawie opinia prywatna rzeczoznawcy jest bardzo przydatna. Tylko że w sądzie działa inaczej, niż większość osób się spodziewa. Nie zastępuje biegłego sądowego. Pokazuję na przykładzie, w czym naprawdę pomaga."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera segment w zabudowie szeregowej za 690 000 zł. Już pierwszej jesieni na poddaszu pojawiają się zacieki przy oknie dachowym i przy kominie. Potem mokra wełna mineralna i plamy na suficie."
+  ],
+  [
+   "p",
+   "Deweloper dwa razy wysyła dekarza. Ten uszczelnia obróbki silikonem. Przecieki wracają."
+  ],
+  [
+   "p",
+   "Nabywcy zamawiają prywatną opinię rzeczoznawcy budowlanego z odkrywką (czyli z odsłonięciem fragmentu pokrycia). Rzeczoznawca stwierdza, że membrana dachowa jest nieciągła wokół okien i komina, zakłady membrany nie są sklejone, blacha jest przykręcona na sztywno, a obróbki nie mają kompensacji. Naprawę wycenia na 58 000 zł: zdjęcie pokrycia, nowa membrana, nowe obróbki, wymiana zawilgoconej wełny."
+  ],
+  [
+   "p",
+   "Nabywcy składają deweloperowi oświadczenie o obniżeniu ceny o 58 000 zł i dołączają opinię. Deweloper odpowiada po trzech tygodniach. Pisze, że to kwestia konserwacji, i kwestionuje zakres napraw."
+  ],
+  [
+   "p",
+   "W procesie nabywcy powołują się na opinię prywatną jako na swoje stanowisko. Od razu wnoszą jednak o dowód z opinii biegłego z zakresu budownictwa. Pytania do biegłego biorą z opinii prywatnej. Biegły po oględzinach potwierdza wady membrany i obróbek. Odrzuca jedną pozycję: pełne deskowanie dachu, którego nie było w projekcie. Spadek wartości domu wylicza metodą kosztów naprawy na 48 000 zł."
+  ],
+  [
+   "p",
+   "W sprawach o takim przebiegu sąd zasądza obniżenie ceny w kwocie z opinii biegłego, a nie z opinii prywatnej. Czyli mniej, niż żądali nabywcy, ale z odsetkami."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W tej sprawie są trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Czy opinia prywatna rzeczoznawcy jest dowodem wad w sądzie?",
+    "Kto musi udowodnić, że wada istniała przy wydaniu domu?",
+    "O jaką kwotę można wygrać: koszt naprawy z opinii czy coś innego?"
+   ]
+  ],
+  [
+   "p",
+   "Kiedy dostaję do analizy taką opinię przed procesem, najpierw sprawdzam trzy rzeczy. Czy opinia ustala przyczynę przecieku, a nie tylko jego skutki. Czy zakres naprawy mieści się w projekcie i umowie. I czy w oświadczeniu do dewelopera była konkretna kwota. Od tych trzech punktów zależy, jak prowadzić dalej sprawę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Rękojmia.** Podstawa jest w art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Wada polega na niezgodności rzeczy sprzedanej z umową (art. 556¹ § 1 k.c.). Dach, przez który leje się woda, nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na przeznaczenie."
+  ],
+  [
+   "p",
+   "**Kto udowadnia.** Co do zasady ciężar udowodnienia faktu spoczywa na tym, kto z faktu wywodzi skutki prawne (art. 6 k.c.). Konsument ma jednak dwa ułatwienia. Pierwsze to art. 556² k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupującym jest konsument, a wada została stwierdzona przed upływem roku od dnia wydania rzeczy sprzedanej, domniemywa się, że wada lub jej przyczyna istniała w chwili przejścia niebezpieczeństwa na kupującego.”"
+  ],
+  [
+   "p",
+   "Drugie to art. 561⁵ k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupujący będący konsumentem zażądał wymiany rzeczy lub usunięcia wady albo złożył oświadczenie o obniżeniu ceny, określając kwotę, o którą cena ma być obniżona, a sprzedawca nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione.”"
+  ],
+  [
+   "p",
+   "Tu opinia prywatna pomaga po raz pierwszy. Daje kwotę, którą wpisujesz do oświadczenia. Bez kwoty fikcja uznania nie działa."
+  ],
+  [
+   "p",
+   "**Jak liczy się obniżenie ceny.** Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady (art. 560 § 3 k.c.). To nie jest automatycznie koszt naprawy. Koszt naprawy ponosi sprzedawca, jeżeli żądasz usunięcia wady (art. 561 § 1 i art. 561³ k.c.)."
+  ],
+  [
+   "p",
+   "**Opinia prywatna to dokument prywatny.** Art. 245 k.p.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Dokument prywatny sporządzony w formie pisemnej albo elektronicznej stanowi dowód tego, że osoba, która go podpisała, złożyła oświadczenie zawarte w dokumencie.”"
+  ],
+  [
+   "p",
+   "**Biegły sądowy.** Art. 278 § 1 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„W wypadkach wymagających wiadomości specjalnych sąd po wysłuchaniu wniosków stron co do liczby biegłych i ich wyboru może wezwać jednego lub kilku biegłych w celu zasięgnięcia ich opinii.”"
+  ],
+  [
+   "p",
+   "Przyczyna przecieku, data powstania wady i koszt naprawy dachu to wiadomości specjalne. Opinię z innego postępowania sąd może dopuścić tylko wtedy, gdy sporządzono ją na zlecenie organu władzy publicznej (art. 278¹ k.p.c.). Opinia zamówiona przez nabywcę takiej podstawy nie ma."
+  ],
+  [
+   "p",
+   "Gdy opinia biegłego budzi wątpliwości, sąd może zażądać jej ustnego lub pisemnego uzupełnienia, wyjaśnienia, a także dodatkowej opinii od tych samych lub innych biegłych (art. 286 k.p.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Opinia prywatna nie zastępuje biegłego, ale sąd musi się do niej odnieść.** Sąd Najwyższy w wyroku z 9.08.2019, [II CSK 352/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=rFvdRJcBZvGrB8P_yfsu), rozpatrywał sprawę o błędy przy porodzie, w której powód przedstawił w apelacji prywatną opinię lekarską. Teza jest ogólna i dotyczy każdej sprawy z biegłym:"
+  ],
+  [
+   "quote",
+   "„Opinia przedkładana przez stronę nie może zastąpić opinii biegłego sądowego ani stanowić wyłącznej podstawy do podzielenia stanowiska strony przedstawiającej taką opinię wbrew opinii biegłego powołanego przez sąd; może jednak - jak konsekwentnie przyjmuje się w judykaturze - stanowić okoliczność uzasadniającą dopuszczenie przez sąd dodatkowej opinii ze strony tych samych lub innych biegłych (art. 286 k.p.c.).”"
+  ],
+  [
+   "p",
+   "SN uchylił wyrok sądu apelacyjnego i przekazał sprawę do ponownego rozpoznania, bo nie wyjaśniono rozbieżności w opiniach biegłych."
+  ],
+  [
+   "p",
+   "**Dach od dewelopera: ekspertyza, potem biegły, potem obniżenie ceny.** Sąd Okręgowy w Sieradzu w wyroku z 3.10.2023, [I C 155/21](https://www.saos.org.pl/judgments/496095), rozpatrywał sprawę lokali w budynkach w zabudowie bliźniaczej. Po wydaniu ujawniły się wady pokrycia z blachy przykręconej na sztywno, nieszczelne obróbki i za niskie kominy. Zamówiono prywatną ekspertyzę, złożono deweloperowi oświadczenie o obniżeniu ceny o wyliczoną kwotę, a deweloper odpowiedział po 14 dniach i twierdził, że to skutek złego utrzymania. Sąd powołał biegłego, który po oględzinach potwierdził wady. Ponieważ deweloper nie odpowiedział w terminie, sąd przyjął:"
+  ],
+  [
+   "quote",
+   "„W konsekwencji, na pozwanym spoczywał dowód wykazania, że w dacie sprzedaży zgłoszone mu przez kupującego wady nie istniały.”"
+  ],
+  [
+   "p",
+   "Sąd zasądził całą żądaną kwotę obniżenia ceny z odsetkami. Odrzucił jednak pozycje biegłego wykraczające poza projekt, bo:"
+  ],
+  [
+   "quote",
+   "„Z tego względu brak podstaw do żądania od sprzedawcy (dewelopera) ulepszenia budynku do poziomu którego umowa sprzedaży nie przewidywała.”"
+  ],
+  [
+   "p",
+   "Zwrotu kosztu ekspertyzy sąd nie przyznał. Zleciła ją i opłaciła wspólnota, zanim nabywcy przelali na nią roszczenia. To wyrok sądu pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Koszt opinii prywatnej jako szkoda.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w wyroku z 5.03.2024, [III C 198/21](https://www.saos.org.pl/judgments/505302), rozpatrywał sprawę małżonków, którzy kupili lokal od dewelopera. Ujawniły się zawilgocenia, zacieki z dachu i przy kominach, mostki termiczne na poddaszu. Nabywcy zamówili prywatne opinie techniczne. Sąd i tak powołał biegłego, bo ustalenie zakresu wad, kosztu ich usunięcia i spadku wartości lokalu wymagało wiadomości specjalnych. O kosztach opinii prywatnych napisał:"
+  ],
+  [
+   "quote",
+   "„W zakresie tego kosztu Sąd stoi na stanowisku, że koszty opinii prywatnych, bez których niemożliwe jest merytoryczne przygotowanie się do procesu i zweryfikowanie swoich roszczeń, wchodzą w zakres szkody wyrządzonej powodom.”"
+  ],
+  [
+   "p",
+   "Nabywcy wygrali jednak tylko około 35% żądania. Sąd zaznaczył też, że koszty usunięcia wady nie równają się kwocie obniżenia ceny, ale mogą pomóc w weryfikacji żądania. To również wyrok sądu pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: gdy biegły nie potwierdzi opinii prywatnej.** Sąd Apelacyjny w Szczecinie w wyroku z 22.10.2020, [I ACa 271/18](https://www.saos.org.pl/judgments/430799), rozpatrywał roszczenie wspólnoty wobec dewelopera o przeciek przy styku dachu z kominem i nieszczelne przewody kominowe. Roszczenie oparto na dwóch prywatnych ekspertyzach. Biegli sądowi uznali kominy za wykonane prawidłowo, a nieszczelności za skutek późniejszych ingerencji lokatorów. Sąd stwierdził:"
+  ],
+  [
+   "quote",
+   "„Zatem sama okoliczność, iż osoba sporządzająca prywatną ekspertyzę stwierdziła nieszczelność kominów nie jest dostateczną do zakwestionowania wniosków poczynionych przez biegłego sądowego na potrzeby wydawanej opinii.”"
+  ],
+  [
+   "p",
+   "Wspólnota żądała ostatecznie około 133 700 zł, a uzyskała około 16 000 zł. Wnioski o przesłuchanie autorów prywatnych opinii sąd uznał za spóźnione (według dawnych przepisów procesowych). Teza o mocy opinii prywatnej pozostaje aktualna."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zamów opinię przed naprawą i zadbaj o dowody.** Opinia z odkrywką, zdjęcia z datami, cała korespondencja z deweloperem. Jeżeli dach trzeba naprawić od razu, a jego stan jest kluczowy dla sprawy, można złożyć wniosek o zabezpieczenie dowodu jeszcze przed procesem (art. 310 k.p.c.).",
+    "**Opinię zamawia i płaci ten, kto ma roszczenie.** Czyli nabywca domu. W sprawie z Sieradza zwrotu kosztu nie przyznano, bo ekspertyzę zlecił inny podmiot.",
+    "**Oświadczenie z kwotą.** Złóż deweloperowi oświadczenie o obniżeniu ceny z konkretną kwotą z opinii albo żądanie usunięcia wady. Zapisz datę doręczenia i licz 14 dni (art. 561⁵ k.c.).",
+    "**Zwróć uwagę na wcześniejsze naprawy.** Deweloper może zablokować obniżenie ceny niezwłoczną naprawą, ale nie wtedy, gdy rzecz była już naprawiana (art. 560 § 1 k.c.). Dwie wizyty dekarza z silikonem to właśnie wcześniejsza naprawa.",
+    "**W pozwie wniosek o biegłego.** Nie opieraj się na samej opinii prywatnej. Wnieś o dowód z opinii biegłego z zakresu budownictwa i podaj tezy: przyczyna przecieków, czy wada istniała przy wydaniu, zakres i koszt naprawy według projektu, spadek wartości domu. Pytania najlepiej wziąć z opinii prywatnej. Wszystkie wnioski dowodowe zgłoś od początku.",
+    "**Zapłać zaliczkę na biegłego.** Przewodniczący wyznacza termin nie dłuższy niż dwa tygodnie. W razie nieuiszczenia zaliczki sąd pominie czynność połączoną z wydatkami (art. 130⁴ § 2 i 5 k.p.c.).",
+    "**Pilnuj protokołu.** Jeżeli sąd pominie wniosek o biegłego, zgłoś zastrzeżenie do protokołu najpóźniej na kolejnym posiedzeniu. Strona zastępowana przez adwokata lub radcę prawnego, która tego nie zrobi, nie może się na to uchybienie powoływać w dalszym toku postępowania (art. 162 § 1–2 k.p.c.).",
+    "**Kontroluj opinię biegłego z pomocą rzeczoznawcy.** Opinia biegłego powinna zawierać uzasadnienie (art. 285 § 1 k.p.c.). Jeżeli biegły pomija ustalenia z odkrywki, opinia prywatna daje argumenty do zarzutów i wniosku o opinię uzupełniającą albo opinię innego biegłego (art. 286 k.p.c.)."
+   ]
+  ],
+  [
+   "p",
+   "O całym katalogu uprawnień piszę szerzej w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i terminy"
+  ],
+  [
+   "p",
+   "**Sąd pójdzie za biegłym.** Jeżeli biegły sądowy nie potwierdzi wniosków opinii prywatnej, sama opinia prywatna sprawy nie wygra. Dlatego przed procesem sprawdź, czy opinia ustala przyczynę wady, a nie tylko opisuje zacieki."
+  ],
+  [
+   "p",
+   "**Nie dostaniesz lepszego dachu, niż kupiłeś.** Zakres naprawy kończy się na standardzie z umowy i projektu. Elementy, których projekt nie przewidywał, sąd potraktuje jak ulepszenie."
+  ],
+  [
+   "p",
+   "**Obniżenie ceny to nie zawsze pełny koszt naprawy.** Biegli często liczą spadek wartości metodą kosztów naprawy, ale sąd może zasądzić mniej, niż wyliczył rzeczoznawca."
+  ],
+  [
+   "p",
+   "**Koszt opinii prywatnej.** Sąd może go zasądzić jako szkodę, jeżeli bez opinii nie dało się przygotować roszczenia. Sądy oceniają ten koszt różnie, więc nie zakładaj, że wróci."
+  ],
+  [
+   "p",
+   "**Terminy.** Przy nieruchomości sprzedawca odpowiada, jeżeli wada zostanie stwierdzona przed upływem pięciu lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady, ale u konsumenta nie wcześniej niż z końcem tych pięciu lat (art. 568 § 2 k.c.). W tych samych terminach składasz oświadczenie o obniżeniu ceny (art. 568 § 3 k.c.)."
+  ],
+  [
+   "p",
+   "**Wykonanie zastępcze.** Jeżeli deweloper zwleka z naprawą, można żądać upoważnienia przez sąd do wykonania czynności na koszt dłużnika (art. 480 § 1 k.c.). W wypadkach nagłych także bez upoważnienia sądu (art. 480 § 3 k.c.). Przed taką naprawą zadbaj o dowód stanu dachu."
+  ],
+  [
+   "p",
+   "Gdy deweloper w ogóle nie reaguje na zgłoszenia, zobacz tekst Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy prywatna opinia rzeczoznawcy wystarczy, żeby wygrać z deweloperem?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd traktuje ją jak stanowisko strony, a o wadach rozstrzyga na podstawie opinii biegłego sądowego (SN, II CSK 352/18). Opinia prywatna pomaga sformułować żądanie i pytania do biegłego."
+  ],
+  [
+   "h3",
+   "Po co w takim razie zamawiać opinię prywatną?"
+  ],
+  [
+   "p",
+   "Daje konkretną kwotę do oświadczenia o obniżeniu ceny, bez której nie działa 14-dniowa fikcja uznania (art. 561⁵ k.c.). Daje też tezy dla biegłego i argumenty do kontroli jego opinii."
+  ],
+  [
+   "h3",
+   "Deweloper twierdzi, że przecieki to brak konserwacji. Kto musi to udowodnić?"
+  ],
+  [
+   "p",
+   "Jeżeli wadę stwierdzono w ciągu roku od wydania, domniemywa się, że istniała już wtedy (art. 556² k.c.). Jeżeli deweloper nie odpowiedział w 14 dni na oświadczenie z kwotą, to on musi wykazać, że wady nie było."
+  ],
+  [
+   "h3",
+   "Czy sąd zasądzi mi koszt naprawy z opinii?"
+  ],
+  [
+   "p",
+   "Przy obniżeniu ceny sąd zasądza kwotę liczoną proporcją wartości (art. 560 § 3 k.c.), często w oparciu o koszt naprawy wyliczony przez biegłego. Zakres naprawy kończy się na standardzie z umowy i projektu."
+  ],
+  [
+   "h3",
+   "Czy odzyskam pieniądze wydane na opinię prywatną?"
+  ],
+  [
+   "p",
+   "Może tak być, jeżeli opinia była potrzebna do przygotowania roszczenia (SR Szczecin-Centrum, III C 198/21). Sądy oceniają to jednak różnie."
+  ]
+ ]
+},
+{
+ "slug": "ogrzewanie-podlogowe-wada-deweloper-17-stopni",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz pomiary temperatur oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Ogrzewanie podłogowe nie grzeje w nowym mieszkaniu: wada czy zła regulacja?",
+ "metaTitle": "Ogrzewanie podłogowe nie grzeje: wada od dewelopera?",
+ "metaDesc": "W pokojach 17°C, a deweloper mówi o ustawieniach? Pokazuję, co mówią przepisy o 20°C, jak sądy oceniają takie spory i jak zebrać dowody zimą.",
+ "excerpt": "Pierwsza zima w nowym mieszkaniu, w pokojach 17°C, a deweloper twierdzi, że to kwestia ustawień sterownika. Pokazuję, kiedy to wada lokalu i jak to udowodnić.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "wady mieszkania",
+  "ogrzewanie podłogowe",
+  "instalacja grzewcza",
+  "biegły",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-ogrzewanie-podlogowe-wada-deweloper-17-stopni.jpg",
+ "coverAlt": "Okładka wpisu: „17°C w salonie – to ustawienia?”, obok rozdzielacz ogrzewania podłogowego w nowym mieszkaniu zimą",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy 17°C w pokoju to już wada mieszkania?",
+   "a": "Warunki techniczne każą projektować instalację tak, aby w pokoju było 20°C przy obliczeniowej temperaturze zewnętrznej. Jeżeli przy łagodniejszym mrozie i otwartych pętlach jest 17°C, to mocny sygnał wady. Rozstrzyga biegły."
+  },
+  {
+   "q": "Deweloper mówi, że wystarczy 16°C. Ma rację?",
+   "a": "Nie. 16°C to dolna granica, do której użytkownik musi móc obniżyć temperaturę regulatorem (§ 134 ust. 6 warunków technicznych). To nie standard ogrzewania."
+  },
+  {
+   "q": "Nie wpisałem wady ogrzewania do protokołu odbioru. Straciłem prawa?",
+   "a": "Nie. Wady ujawnione po odbiorze zgłaszasz z rękojmi przez 5 lat od wydania lokalu. Sądy odrzucają argument, że wszystko trzeba było wpisać do protokołu."
+  },
+  {
+   "q": "Kto płaci za ponowną regulację instalacji?",
+   "a": "Deweloper. Art. 561³ k.c. obejmuje koszty robocizny, materiałów oraz ponownego zamontowania i uruchomienia."
+  },
+  {
+   "q": "Kiedy najlepiej zebrać dowody?",
+   "a": "Zimą, w sezonie grzewczym. Latem pomiar nic nie pokaże. Jeżeli spór jest poważny, wniosek o zabezpieczenie dowodu z opinii biegłego składa się w trakcie sezonu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pierwsza zima w nowym mieszkaniu. Sterownik ustawiony na 22°C, pętle otwarte, a w salonie i sypialni 17°C. Piszesz do dewelopera. Odpowiedź: instalacja jest zgodna z projektem, problem to ustawienia, dywan i puste mieszkanie piętro niżej."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czasem deweloper ma rację. Czasem „ustawienia” to zasłona dla instalacji, która nie ma mocy, jaką powinna mieć. Pokażę na przykładzie, jak wygląda taki spór, co mówią przepisy i od czego zależy wynik."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera mieszkanie o powierzchni około 70 m² w nowym bloku. Odbiór jest w maju. Ogrzewanie nie działa, więc w protokole nie ma uwag do instalacji."
+  ],
+  [
+   "p",
+   "W grudniu, przy kilku stopniach mrozu, w salonie i sypialni jest 17°C, w łazience 20°C. Wszystkie pętle ogrzewania podłogowego są otwarte, sterownik ustawiony na 22°C."
+  ],
+  [
+   "p",
+   "Nabywcy zgłaszają wadę mailem. Deweloper odpisuje, że instalację wykonano zgodnie z projektem. Przyczyną mają być nastawy sterownika, dywan w salonie i niezamieszkany lokal pod spodem. Przysyła serwisanta, który zmienia nastawy. Temperatura rośnie o pół stopnia."
+  ],
+  [
+   "p",
+   "Nabywcy zwijają dywan i przez trzy tygodnie mierzą temperatury rejestratorem w każdym pokoju, razem z temperaturą na zewnątrz. Żądają na piśmie projektu instalacji c.o. i protokołu regulacji. Składają pisemne żądanie usunięcia wady. Deweloper nie odpowiada merytorycznie."
+  ],
+  [
+   "p",
+   "Sprawa trafia do sądu. Biegły z zakresu instalacji sanitarnych sprawdza projekt i wykonanie. W takich sprawach typowe ustalenia to: rury przy oknach ułożone rzadziej niż w projekcie, brak równoważenia hydraulicznego pętli (czyli rozdzielenia przepływu tak, żeby każdy pokój dostał właściwą ilość ciepła), za niska temperatura zasilania ustawiona przy uruchomieniu. Wniosek: przy obliczeniowej temperaturze zewnętrznej instalacja nie da 20°C w pokojach."
+  ],
+  [
+   "p",
+   "Sąd uznaje to za wadę fizyczną lokalu. Zarzut dywanu i pustego mieszkania obok nie przechodzi, bo pomiary bez dywanu dały ten sam wynik. Deweloper wykonuje naprawę na swój koszt: dodatkowy grzejnik w strefie okna i ponowną regulację."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper mówi „to kwestia ustawień”. Brzmi jak zarzut wobec Ciebie. W praktyce to pytanie o przyczynę niedogrzania. Możliwe są cztery:"
+  ],
+  [
+   "ol",
+   [
+    "**Projekt.** Za mała moc instalacji albo za rzadko ułożone pętle.",
+    "**Wykonanie i uruchomienie.** Brak równoważenia hydraulicznego, zapowietrzenie, błędne nastawy rozdzielacza, zamknięty zawór.",
+    "**Budynek.** Mostki termiczne, słaba izolacja, nieogrzewane sąsiedztwo.",
+    "**Użytkownik.** Dywany i zabudowy na podłodze, własne zmiany w instalacji."
+   ]
+  ],
+  [
+   "p",
+   "Rękojmia obejmuje pierwsze trzy. Czwartej nie. Spór sądowy jest więc sporem o to, która przyczyna działa w Twoim mieszkaniu. Rozstrzygają go pomiary zimą i opinia biegłego, a nie samo zdanie „jest zimno”."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech dokumentów: projektu instalacji c.o. z obliczeniami zapotrzebowania na ciepło, protokołu uruchomienia i regulacji oraz pisemnej odpowiedzi dewelopera na zgłoszenie. Ta ostatnia bywa najcenniejsza."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest rękojmia z Kodeksu cywilnego. Od 9.09.2025 art. 41a ustawy deweloperskiej wprost odsyła do przepisów k.c. o rękojmi przy sprzedaży."
+  ],
+  [
+   "p",
+   "Art. 556¹ § 1 pkt 1 k.c. mówi, kiedy rzecz jest niezgodna z umową:"
+  ],
+  [
+   "quote",
+   "„nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia”"
+  ],
+  [
+   "p",
+   "Mieszkanie służy do mieszkania. Jakie temperatury powinno dać się w nim uzyskać, mówią warunki techniczne. § 134 ust. 2 rozporządzenia z 2002 r. wymaga, aby moc instalacji liczyć dla temperatury obliczeniowej pomieszczeń:"
+  ],
+  [
+   "quote",
+   "„+20°C – przeznaczone na stały pobyt ludzi bez okryć zewnętrznych, niewykonujących w sposób ciągły pracy fizycznej – pokoje mieszkalne, przedpokoje, kuchnie indywidualne (…)”"
+  ],
+  [
+   "p",
+   "Dla łazienki to +24°C. Moc instalacji ustala się przy temperaturze zewnętrznej z Polskiej Normy (§ 134 ust. 1 i 2). Jeżeli przy łagodniejszym mrozie i otwartych pętlach w pokoju jest 17°C, instalacja nie ma mocy, jaką powinna mieć."
+  ],
+  [
+   "p",
+   "Deweloperzy powołują się czasem na liczbę 16°C. § 134 ust. 6 dotyczy czegoś innego:"
+  ],
+  [
+   "quote",
+   "„Urządzenia, o których mowa w ust. 5, powinny umożliwiać użytkownikom uzyskanie w pomieszczeniach temperatury niższej od obliczeniowej, przy czym nie niższej niż 16°C w pomieszczeniach o temperaturze obliczeniowej 20°C i wyższej.”"
+  ],
+  [
+   "p",
+   "To dolna granica, do której Ty możesz obniżyć temperaturę regulatorem. Nie standard ogrzewania."
+  ],
+  [
+   "p",
+   "Od 1.12.2026 obowiązują nowe warunki techniczne (Dz.U. 2026 poz. 1579). Dla budynków, dla których wniosek o pozwolenie na budowę złożono wcześniej, § 394 ust. 1 każe stosować rozporządzenie z 2002 r. Bloki oddawane teraz projektowano więc według starych przepisów. Spór o to, które warunki techniczne stosować, nie ma tu znaczenia: § 133 nowego rozporządzenia przewiduje te same 20°C i 24°C."
+  ],
+  [
+   "p",
+   "Na argument „to tylko ustawienia” odpowiada art. 556¹ § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„Rzecz sprzedana ma wadę także w razie nieprawidłowego jej zamontowania i uruchomienia, jeżeli czynności te zostały wykonane przez sprzedawcę lub osobę trzecią, za którą sprzedawca ponosi odpowiedzialność (…)”"
+  ],
+  [
+   "p",
+   "Jeżeli instalację uruchamiał i regulował wykonawca dewelopera, błędne nastawy są jego problemem. To argument z brzmienia przepisu. Nie znalazłem orzeczenia, które stosowałoby go wprost do instalacji w lokalu od dewelopera. Pewniejszą podstawą zostaje § 1 pkt 1."
+  ],
+  [
+   "p",
+   "Dwa przepisy pomagają w dowodzeniu i kosztach. Art. 556² k.c.: jeżeli kupującym jest konsument, a wadę stwierdzono przed upływem roku od wydania, domniemywa się, że istniała już przy wydaniu. Art. 561³ k.c.: koszty naprawy ponosi sprzedawca, w tym robocizna, materiały oraz „ponownego zamontowania i uruchomienia”."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W publicznych bazach orzeczeń nie ma wyroku, w którym jedynym sporem byłoby niedogrzanie przez ogrzewanie podłogowe w lokalu od dewelopera. Niedogrzanie pojawia się obok innych wad. Trzy wyroki pokazują jednak, jak sądy podchodzą do takich zarzutów."
+  ],
+  [
+   "p",
+   "**SA w Poznaniu, wyrok z 7.10.2019, [I ACa 932/18](https://orzeczenia.ms.gov.pl/details/$N/153500000000503_I_ACa_000932_2018_Uz_2019-10-07_001).** Lokal z ogrzewaniem podłogowym, w mroźną zimę około 17°C. Inwestorzy tłumaczyli, że winne są meble i puste mieszkania obok. Sąd przyjął temperaturę za ustaloną m.in. dlatego, że inwestorzy sami potwierdzili problem na piśmie:"
+  ],
+  [
+   "quote",
+   "„Twierdzenie to znalazło odzwierciedlenie w piśmie pozwanych z dnia 23 stycznia 2010r. w którym wskazali oni, że przyczyną trudności w dogrzaniu mieszkania jest m. in. nieodpowiednie ustawienie mebli, które zasłaniają źródła ciepła z ogrzewania podłogowego, jak również fakt pustostanów panujących w sąsiednich lokalach, który powoduje utratę ciepła na rzecz tych lokali.”"
+  ],
+  [
+   "p",
+   "Sąd uznał odstąpienie od umowy za skuteczne i zasądził zwrot ceny. Uczciwie: przesądziły głównie wady wentylacji, dachu, komina i okien. Biegły budowlany nie wypowiedział się kategorycznie o wydajności podłogówki, bo nie miał kwalifikacji z instalacji, a w aktach brakowało dokumentacji systemu grzewczego. Umowa była z 2008 r., więc rękojmia w dawnym brzmieniu. Lekcja dowodowa jest aktualna."
+  ],
+  [
+   "p",
+   "**SO Warszawa-Praga w Warszawie, wyrok z 16.02.2022, [II C 581/18](https://orzeczenia.ms.gov.pl/details/$N/154510000001003_II_C_000581_2018_Uz_2022-07-22_001).** Nabywcy po odbiorze zgłaszali kolejne wady, m.in. nieprawidłowo wykonane ogrzewanie podłogowe, nieszczelną wentylację i złą izolację termiczną. Deweloper twierdził, że wszystko trzeba było wpisać do protokołu odbioru. Sąd odpowiedział:"
+  ],
+  [
+   "quote",
+   "„Nie zasługują na uwzględnienie twierdzenia pozwanej jakoby wszelkie wady zgłoszone przez nabywców powinny znaleźć się od samego początku w owym protokole i niemożliwe jest późniejsze powoływanie się powodów na kolejne ujawnione wady.”"
+  ],
+  [
+   "p",
+   "Biegły ustalił wykonanie niezgodne z projektem i warunkami technicznymi. Wśród niezbędnych robót wskazał naprawę ogrzewania podłogowego. Sąd zasądził od dewelopera obniżenie ceny i odszkodowanie. Ogrzewanie było jednym z wielu zarzutów, nie jedynym."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: SA w Białymstoku, wyrok z 3.03.2016, [I ACa 982/15](https://www.saos.org.pl/judgments/215098).** Nabywca lokalu na ostatnim piętrze nie mógł uzyskać więcej niż 18°C. Deweloper odpowiedział, że na życzenie nabywcy zrezygnowano z głowic termostatycznych, a sterowanie miał zapewnić system zamontowany przez samego nabywcę. Wskazał też zamknięty zawór powrotny w rozdzielaczu. Instytut badawczy mierzył temperatury przez miesiąc zimą i uznał dobór grzejników za poprawny, a część problemów powiązał ze zmianami zleconymi przez nabywcę. Sąd oddalił żądanie obniżenia ceny, aprobując ocenę sądu pierwszej instancji:"
+  ],
+  [
+   "quote",
+   "„W ocenie Sądu Okręgowego powód nie może więc obecnie zasadnie domagać się obniżenia ceny lokalu mieszkalnego skoro sam zdecydował o rozwiązaniach, które obecnie wpływają na komfort cieplny w lokalu mieszkalnym i piwnicach.”"
+  ],
+  [
+   "p",
+   "Ten sam wyrok przypomina, że obniżenie ceny liczy się proporcją wartości lokalu z wadą i bez wady, a nie kosztem modernizacji instalacji. Sąd ocenił też, że prywatne opinie oparte na normach nowszych niż obowiązujące w dacie budowy niewiele wnoszą do sprawy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Mierz temperatury w sezonie grzewczym.** Rejestrator w każdym pokoju, kilka tygodni, z temperaturą na zewnątrz. Zrób zdjęcia sterownika i rozdzielacza z otwartymi pętlami.",
+    "**Usuń dywany i zabudowy przed pomiarem.** Odbierasz deweloperowi najprostszy argument.",
+    "**Zażądaj dokumentów na piśmie.** Projekt instalacji c.o., obliczenia zapotrzebowania na ciepło, protokół uruchomienia i regulacji (nastawy rozdzielacza), instrukcja sterowania.",
+    "**Jeżeli deweloper mówi o ustawieniach, poproś o prawidłowe nastawy na piśmie.** Jeżeli po ich zastosowaniu nadal jest 17°C, argument upada.",
+    "**Złóż pisemne żądanie usunięcia wady** (art. 561 § 1 k.c.). Powołaj 20°C z § 134 ust. 2 warunków technicznych. Zachowaj dowód doręczenia. Jeżeli deweloper w 14 dni nie ustosunkuje się do żądania konsumenta, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Zachowaj całą korespondencję.** Tłumaczenia dewelopera mogą potwierdzać problem, jak w sprawie z Poznania.",
+    "**Zabezpiecz dowód zimą.** Pomiary ma sens robić tylko w sezonie grzewczym. Art. 310 k.p.c. pozwala jeszcze przed procesem złożyć wniosek o zabezpieczenie dowodu, m.in. gdy zachodzi potrzeba stwierdzenia istniejącego stanu rzeczy. To sposób na opinię biegłego, zanim deweloper przereguluje instalację albo przyjdzie wiosna.",
+    "**Wnioskuj o właściwego biegłego.** Z zakresu instalacji sanitarnych lub ciepłownictwa, nie tylko budowlanego. Sprawa z Poznania pokazuje, co się dzieje, gdy biegły nie ma takich kwalifikacji."
+   ]
+  ],
+  [
+   "p",
+   "Terminy. Deweloper odpowiada, jeżeli wadę stwierdzisz przed upływem 5 lat od wydania lokalu (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż po tych 5 latach (art. 568 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Tryb z protokołu odbioru (art. 41 ustawy deweloperskiej: 14 dni na odpowiedź, 30 dni na usunięcie wad uznanych) dotyczy wad wpisanych przy odbiorze. Niedogrzanie zwykle ujawnia się dopiero w pierwszym sezonie grzewczym. Wtedy działasz z rękojmi k.c."
+  ],
+  [
+   "p",
+   "Piszę o różnicach między tymi trybami szerzej w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Gdy deweloper zwleka z naprawą, przyda się też tekst Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i ograniczenia"
+  ],
+  [
+   "p",
+   "**Twoje zmiany lokatorskie.** Jeżeli zrezygnowałeś z elementów instalacji albo zleciłeś własne sterowanie, rękojmia może nie pomóc. Tak skończyła się sprawa w Białymstoku."
+  ],
+  [
+   "p",
+   "**Moc samej podłogówki.** Dopuszczalna temperatura posadzki z normy ogranicza moc ogrzewania podłogowego. Przy dużych przeszkleniach projektant musi to policzyć i czasem przewidzieć dodatkowy grzejnik. Jeżeli tego nie zrobił, to błąd projektu, za który odpowiada deweloper."
+  ],
+  [
+   "p",
+   "**Obniżenie ceny wymaga wyceny.** Kwotę wylicza się proporcją wartości lokalu z wadą do wartości bez wady (art. 560 § 3 k.c.). Potrzebny jest rzeczoznawca albo biegły od wartości."
+  ],
+  [
+   "p",
+   "**Odstąpienie od umowy to wyjątek.** Przy wadzie nieistotnej nie można odstąpić (art. 560 § 4 k.c.). Deweloper może też zapobiec obniżeniu ceny lub odstąpieniu, jeżeli niezwłocznie usunie wadę (art. 560 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Opłata od pozwu.** Do 20 000 zł opłata jest stała, np. przy wartości od 15 000 do 20 000 zł wynosi 1000 zł. Powyżej 20 000 zł to 5% wartości przedmiotu sporu (art. 13 ust. 2 u.k.s.c.)."
+  ],
+  [
+   "p",
+   "O tym, czym gwarancja różni się od rękojmi i z której drogi skorzystać, piszę w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy 17°C w pokoju to już wada mieszkania?"
+  ],
+  [
+   "p",
+   "Warunki techniczne każą projektować instalację tak, aby w pokoju było 20°C przy obliczeniowej temperaturze zewnętrznej. Jeżeli przy łagodniejszym mrozie i otwartych pętlach jest 17°C, to mocny sygnał wady. Rozstrzyga biegły."
+  ],
+  [
+   "h3",
+   "Deweloper mówi, że wystarczy 16°C. Ma rację?"
+  ],
+  [
+   "p",
+   "Nie. 16°C to dolna granica, do której użytkownik musi móc obniżyć temperaturę regulatorem (§ 134 ust. 6 warunków technicznych). To nie standard ogrzewania."
+  ],
+  [
+   "h3",
+   "Nie wpisałem wady ogrzewania do protokołu odbioru. Straciłem prawa?"
+  ],
+  [
+   "p",
+   "Nie. Wady ujawnione po odbiorze zgłaszasz z rękojmi przez 5 lat od wydania lokalu. Sądy odrzucają argument, że wszystko trzeba było wpisać do protokołu."
+  ],
+  [
+   "h3",
+   "Kto płaci za ponowną regulację instalacji?"
+  ],
+  [
+   "p",
+   "Deweloper. Art. 561³ k.c. obejmuje koszty robocizny, materiałów oraz ponownego zamontowania i uruchomienia."
+  ],
+  [
+   "h3",
+   "Kiedy najlepiej zebrać dowody?"
+  ],
+  [
+   "p",
+   "Zimą, w sezonie grzewczym. Latem pomiar nic nie pokaże. Jeżeli spór jest poważny, wniosek o zabezpieczenie dowodu z opinii biegłego składa się w trakcie sezonu."
+  ]
+ ]
+},
+{
+ "slug": "nieszczelne-okna-nowe-mieszkanie-termin-naprawy-deweloper",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zgłoszenie wady, odpowiedź dewelopera i zdjęcia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Nieszczelne okna w nowym mieszkaniu. Ile czasu ma deweloper na naprawę?",
+ "metaTitle": "Nieszczelne okna w nowym mieszkaniu: termin naprawy",
+ "metaDesc": "Woda wchodzi przez okno, a deweloper chce naprawiać za 4 miesiące? Pokazuję, jak sądy liczą rozsądny czas naprawy i co napisać w wezwaniu.",
+ "excerpt": "Kodeks nie podaje liczby dni na naprawę okien. Deweloper nie wybiera jednak terminu dowolnie. Pokazuję, jak sądy oceniają rozsądny czas i jakie kroki podjąć.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "nieszczelne okna",
+  "rękojmia",
+  "reklamacja",
+  "deweloper",
+  "termin naprawy",
+  "odszkodowanie"
+ ],
+ "cover": "/assets/blog-nieszczelne-okna-nowe-mieszkanie-termin-naprawy-deweloper.jpg",
+ "coverAlt": "Okładka wpisu: „Nieszczelne okna – za 4 miesiące?”, obok drzwi balkonowe w nowym mieszkaniu z wodą na progu",
+ "related": [
+  "usuniecie-wad-protokol",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Ile dni ma deweloper na naprawę okien po akcie notarialnym?",
+   "a": "Ustawa nie podaje liczby dni. Wymaga naprawy w rozsądnym czasie bez nadmiernych niedogodności dla kupującego (art. 561 § 2 k.c.). Sądy oceniają to według czasu technicznie potrzebnego na skuteczną naprawę."
+  },
+  {
+   "q": "Czy mogę sam wymienić okna i obciążyć dewelopera kosztami?",
+   "a": "Co do zasady potrzebujesz upoważnienia sądu (art. 480 § 1 k.c.). Bez niego tylko w wypadku nagłym, na własne ryzyko, bo nagłość musisz udowodnić."
+  },
+  {
+   "q": "Czy deweloper może odmówić wymiany okien?",
+   "a": "Może odmówić sposobu naprawy, który jest niemożliwy albo wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). Przy oknach chodzi np. o regulację i wymianę uszczelek zamiast wymiany całej stolarki."
+  },
+  {
+   "q": "Czy mogę żądać obniżenia ceny zamiast naprawy?",
+   "a": "Tak, jeżeli deweloper nie usuwa wady niezwłocznie i bez nadmiernych niedogodności (art. 560 § 1 k.c.). Odstąpienie od umowy przy wadzie nieistotnej jest wyłączone."
+  },
+  {
+   "q": "Czy rękojmia obejmuje mieszkanie, skoro zmieniły się przepisy konsumenckie?",
+   "a": "Tak. Przepisy ustawy o prawach konsumenta dotyczą towaru, czyli rzeczy ruchomej. Przy mieszkaniu stosuje się rękojmię z Kodeksu cywilnego. Więcej piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pierwsza jesienna wichura i woda wchodzi pod próg drzwi balkonowych. Zgłaszasz reklamację, a deweloper odpisuje: wymienimy na wiosnę, za 4 miesiące. Do tego czasu panele mają się podnosić, a ściana wilgotnieć?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Kodeks cywilny nie podaje liczby dni na naprawę. To nie znaczy, że deweloper wybiera termin dowolnie. Pokażę na przykładzie, jak sądy liczą „rozsądny czas” i co zrobić, zanim woda zniszczy podłogę."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje od dewelopera mieszkanie na trzecim piętrze. Akt notarialny i wydanie kluczy są w maju. W październiku, przy pierwszych wichurach, woda wchodzi pod próg drzwi balkonowych w salonie i spływa po ościeżu okna w sypialni. Po dwóch tygodniach panele przy drzwiach zaczynają się podnosić, a w narożniku okna pojawia się wilgotna plama."
+  ],
+  [
+   "p",
+   "Nabywcy zgłaszają wadę mailem, ze zdjęciami i filmem. Powołują się na rękojmię i żądają usunięcia wady. Serwis dewelopera przyjeżdża po trzech tygodniach. Stwierdza nieszczelne osadzenie i uszkodzoną uszczelkę skrzydła. Deweloper odpisuje na piśmie, że okna wymieni w lutym albo marcu, bo montażysta ma zapełniony grafik. Czyli za około 4 miesiące."
+  ],
+  [
+   "p",
+   "Nabywcy wysyłają wezwanie: usunięcie wady i doraźne zabezpieczenie w 14 dni, bo woda niszczy podłogę i ściany. Udostępniają lokal w każdym zaproponowanym terminie. Deweloper w tym czasie tylko reguluje okucia. Przy kolejnym wietrze woda znów wchodzi. Nabywcy zlecają rzeczoznawcy ocenę przyczyny: wadliwy montaż. Pełną naprawę deweloper wykonuje dopiero w marcu."
+  ],
+  [
+   "p",
+   "Nabywcy pozywają dewelopera o 18 400 zł odszkodowania: wymiana paneli, malowanie, osuszanie, rzeczoznawca, pomoc prawna na etapie reklamacji i kwota za utratę komfortu. Sąd z pomocą biegłego ustala, że uszczelnienie i poprawienie montażu dało się wykonać w kilka tygodni od zgłoszenia. Odroczenie do wiosny nie było rozsądnym czasem. Sąd zasądza 9 600 zł: panele, malowanie, rzeczoznawcę i pomoc prawną. Pozycje bez dowodów oddala. Przyczynienia się nabywcom nie przypisuje, bo reagowali od razu i wpuszczali ekipę."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper nie odmówił naprawy. Uznał wadę i podał termin. Spór dotyczy jednego pytania: czy 4 miesiące to jeszcze „rozsądny czas”."
+  ],
+  [
+   "p",
+   "Nie pomoże tu 14 dni z art. 561⁵ k.c. To termin na odpowiedź na żądanie konsumenta, a nie na naprawę. Deweloper odpowiedział, więc żądanie nie zostało uznane z mocy ustawy."
+  ],
+  [
+   "p",
+   "Nie działa też 30 dni z ustawy deweloperskiej. Ten termin dotyczy wad zgłoszonych w protokole odbioru albo między odbiorem a aktem notarialnym. Wada wyszła po akcie, więc zostaje Kodeks cywilny."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od dwóch dat: podpisania aktu i zgłoszenia wady. Od nich zależy, który przepis liczy czas naprawy. Potem czytam, czym deweloper uzasadnia termin. Przeszkoda techniczna to argument. Grafik ekipy to zwykle za mało."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 561 Kodeksu cywilnego mówi:"
+  ],
+  [
+   "quote",
+   "„§ 1. Jeżeli rzecz sprzedana ma wadę, kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady. § 2. Sprzedawca jest obowiązany wymienić rzecz wadliwą na wolną od wad lub usunąć wadę w rozsądnym czasie bez nadmiernych niedogodności dla kupującego.”"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje liczby dni. Są dwa kryteria: rozsądny czas i brak nadmiernych niedogodności dla kupującego. Woda wchodząca do pokoju przy każdym wietrze to duża niedogodność i ryzyko dalszej szkody."
+  ],
+  [
+   "p",
+   "Koszty naprawy ponosi sprzedawca. Obejmuje to w szczególności demontaż, robociznę, materiały i ponowne zamontowanie (art. 561³ k.c.)."
+  ],
+  [
+   "p",
+   "Drugi ważny przepis to art. 560 § 1 k.c. Kupujący może złożyć oświadczenie o obniżeniu ceny,"
+  ],
+  [
+   "quote",
+   "„chyba że sprzedawca niezwłocznie i bez nadmiernych niedogodności dla kupującego wymieni rzecz wadliwą na wolną od wad albo wadę usunie.”"
+  ],
+  [
+   "p",
+   "Naprawa za 4 miesiące to nie jest „niezwłocznie”. Deweloper nie zablokuje więc obniżenia ceny odległym terminem. Odstąpienie od umowy jest wyłączone, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Nieszczelne okna to zwykle wada usuwalna, więc realnie zostaje obniżenie ceny."
+  ],
+  [
+   "p",
+   "Co, jeżeli deweloper zwleka? Art. 480 k.c. przewiduje wykonanie zastępcze (naprawę przez inną firmę na koszt dłużnika). Co do zasady potrzebne jest upoważnienie sądu (§ 1). Bez niego tylko:"
+  ],
+  [
+   "quote",
+   "„§ 3. W wypadkach nagłych wierzyciel może, zachowując roszczenie o naprawienie szkody, wykonać bez upoważnienia sądu czynność na koszt dłużnika (...)”"
+  ],
+  [
+   "p",
+   "Częsty mit: ustawa o prawach konsumenta wyłączyła rękojmię z Kodeksu cywilnego. Nie przy mieszkaniu. Te przepisy dotyczą „towaru”, czyli rzeczy ruchomej (art. 2 pkt 4a i art. 43a ust. 1 ustawy o prawach konsumenta). Lokal to nieruchomość, więc obowiązuje rękojmia z art. 556 i n. k.c."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Rozsądny czas to czas potrzebny technicznie.** Sąd Rejonowy w Gdyni w [wyroku z 10.10.2024, I C 530/22](https://www.saos.org.pl/judgments/523510), zasądził od dewelopera ok. 30 tys. zł z ok. 72 tys. zł żądania (art. 471 k.c.). Nabywcy zgłosili kruszącą się posadzkę miesiąc po odbiorze. Deweloper przez pół roku podważał ich ekspertyzę i próbował napraw cząstkowych. Posadzkę wymienił w całości dopiero po ok. 7,5 miesiąca. Sąd napisał: „Jak wskazuje się w doktrynie termin „rozsądny termin” należy utożsamiać z określeniem \"niezwłocznie\".” I dalej: „Jak wynika z opinii biegłej sądowej w niniejszym przypadku proces reklamacyjny winien był zamknąć się w okresie miesiąca od dnia zgłoszenia wady.” Zasądził najem zastępczy, rzeczoznawcę, pomoc prawną i dojazdy. Oddalił opłaty na wspólnotę i nieudowodniony wzrost cen wykończenia. Nie wiem, czy wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Wada blokująca codzienne korzystanie – bez zwłoki.** Sąd Rejonowy dla Łodzi-Widzewa w Łodzi w [wyroku z 27.07.2018, VIII C 340/17](https://www.saos.org.pl/judgments/360973), uwzględnił w całości powództwo nabywców mieszkania od dewelopera. Drzwi wejściowe przestały się zamykać przez wadliwie osadzony zawias. Deweloper obejrzał drzwi, obiecał szybkie działanie i nic nie zrobił. Nabywca wyznaczył mailem termin, a po jego upływie sam wymienił drzwi i udokumentował stan zdjęciami. Sąd uznał, że taka wada „powinna być usunięta bez nieuzasadnionej zwłoki, jako uniemożliwiająca normalne codzienne korzystanie z mieszkania.” Zwrot kosztów sąd oparł na przepisie o rzeczy zamontowanej (art. 561¹ k.c.). Przy oknach w lokalu ta podstawa jest dyskusyjna. Liczy się schemat: wezwanie, termin, dokumentacja."
+  ],
+  [
+   "p",
+   "**Naprawa bez sądu – na ryzyko nabywcy.** Sąd Najwyższy w [wyroku z 10.06.2021, II CSKP 36/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=L1zjRZcBZvGrB8P_W31o), uchylił wyrok oddalający zwrot kosztów naprawy nieszczelnego kadłuba łodzi. Uznał, że zachodził wypadek nagły, bo wyłączona łódź groziła degradacją przez zawilgocenie. SN wyjaśnił, że chodzi o zdarzenia, „w których niepodjęcie wymaganych czynności będzie groziło niebezpieczeństwem zwiększenia rozmiaru lub nawet powstania nowej szkody.” Wierzyciel musi jednak udowodnić nagły charakter sytuacji. To spór między firmami, z gwarancji. Teza o art. 480 § 3 k.c. jest ogólna."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: bierność nabywcy obniża odszkodowanie.** Sąd Apelacyjny w Warszawie w [wyroku z 13.07.2017, I ACa 615/16](https://www.saos.org.pl/judgments/294850), oddalił apelację nabywcy, który żądał 78 300 zł za wynajem innego mieszkania przez ponad dwa lata. Były przecieki i pleśń, ale deweloper proponował naprawy, a dostęp ekip był ograniczony. Sąd potwierdził, że art. 480 k.c. „znajduje zastosowanie także, gdy sprzedawca popadnie w zwłokę z naprawą rzeczy na podstawie art. 561 § 2 KC.” Bierność wierzyciela może jednak zostać uznana za przyczynienie się do szkody (art. 362 k.c.). Wniosek: nie czekaj miesiącami i nie blokuj ekipie wejścia."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Udokumentuj wadę przy wietrze i deszczu.** Zdjęcia i film z datą: woda na progu, zacieki, podniesione panele.",
+    "**Zgłoś wadę na piśmie albo mailem.** Powołaj się na rękojmię i zażądaj usunięcia wady (art. 561 § 1 k.c.). Zachowaj dowód wysłania.",
+    "**Pilnuj 14 dni na odpowiedź.** Jeżeli deweloper nie ustosunkuje się do żądania konsumenta w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Wyślij wezwanie z konkretnym terminem.** Termin nie wynika z umowy, więc świadczenie ma być spełnione niezwłocznie po wezwaniu (art. 455 k.c.). Po jego upływie deweloper jest w zwłoce (art. 476 k.c.). W wezwaniu żądaj też doraźnego zabezpieczenia przed wodą. Kiedy przygotowuję takie wezwanie, termin dobieram do zakresu prac i opisuję skutki wady: co już się zniszczyło i co niszczy się dalej.",
+    "**Wpuszczaj ekipę dewelopera.** Zapisuj każdą wizytę: data, kto przyszedł, co zrobił. Blokowanie dostępu obniża roszczenie.",
+    "**Ograniczaj szkodę.** Folia, osuszanie, przesunięcie mebli. Zachowaj rachunki.",
+    "**Zleć niezależną diagnozę.** Rzeczoznawca, termowizja, próba szczelności. Deweloper może odmówić sposobu naprawy, który wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). Diagnoza pokaże, czy wystarczy regulacja i uszczelki, czy potrzebna jest wymiana albo nowy montaż.",
+    "**Wybierz drogę, jeżeli termin minie.** Do wyboru: wniosek do sądu o upoważnienie do naprawy na koszt dewelopera (art. 480 § 1 k.c.), naprawa bez sądu tylko w wypadku nagłym i po uprzedzeniu dewelopera (art. 480 § 3 k.c.), koszt naprawy i szkód jako odszkodowanie (art. 471 k.c.) albo oświadczenie o obniżeniu ceny (art. 560 § 1 k.c.).",
+    "**Licz koszty pozwu.** Opłata od pozwu o zapłatę 18 400 zł to 1 000 zł (art. 13 ust. 1 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o tym szerzej w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Terminy, których nie wolno przegapić"
+  ],
+  [
+   "p",
+   "Przy nieruchomości sprzedawca odpowiada za wadę fizyczną stwierdzoną przed upływem 5 lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia. U konsumenta nie może się to stać przed upływem tych 5 lat (art. 568 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Jeżeli żądałeś naprawy, termin na obniżenie ceny biegnie od bezskutecznego upływu terminu do usunięcia wady (art. 568 § 3 k.c.). To kolejny powód, żeby w wezwaniu wpisać konkretną datę."
+  ],
+  [
+   "p",
+   "Jeżeli wada wyszła w ciągu roku od wydania mieszkania, domniemywa się, że istniała już w chwili przejścia niebezpieczeństwa na kupującego (art. 556² k.c.). Wykazanie, że było inaczej, obciąża dewelopera."
+  ],
+  [
+   "p",
+   "Inaczej jest, gdy nieszczelność wpisano do protokołu odbioru albo zgłoszono między odbiorem a aktem notarialnym. Wtedy działa art. 41 ustawy deweloperskiej. Deweloper ma 14 dni na stanowisko i 30 dni na usunięcie uznanych wad (ust. 4 i 6). Dłuższy termin może wskazać tylko z uzasadnieniem:"
+  ],
+  [
+   "quote",
+   "„7. Jeżeli deweloper, mimo zachowania należytej staranności, nie usunie wad w terminie, o którym mowa w ust. 6, wskazuje inny termin usunięcia wad wraz z uzasadnieniem opóźnienia. Termin ten nie może powodować nadmiernych niedogodności dla nabywcy.”"
+  ],
+  [
+   "p",
+   "Jeżeli nie usunie wad i w tym terminie, nabywca wyznacza nowy termin. Po jego bezskutecznym upływie może usunąć wady na koszt dewelopera, bez sądu (art. 41 ust. 8). Postanowienia umowy mniej korzystne dla nabywcy niż ustawa są nieważne (art. 42). Jak wpisać wady do protokołu, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile dni ma deweloper na naprawę okien po akcie notarialnym?"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje liczby dni. Wymaga naprawy w rozsądnym czasie bez nadmiernych niedogodności dla kupującego (art. 561 § 2 k.c.). Sądy oceniają to według czasu technicznie potrzebnego na skuteczną naprawę."
+  ],
+  [
+   "h3",
+   "Czy mogę sam wymienić okna i obciążyć dewelopera kosztami?"
+  ],
+  [
+   "p",
+   "Co do zasady potrzebujesz upoważnienia sądu (art. 480 § 1 k.c.). Bez niego tylko w wypadku nagłym, na własne ryzyko, bo nagłość musisz udowodnić."
+  ],
+  [
+   "h3",
+   "Czy deweloper może odmówić wymiany okien?"
+  ],
+  [
+   "p",
+   "Może odmówić sposobu naprawy, który jest niemożliwy albo wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). Przy oknach chodzi np. o regulację i wymianę uszczelek zamiast wymiany całej stolarki."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać obniżenia ceny zamiast naprawy?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli deweloper nie usuwa wady niezwłocznie i bez nadmiernych niedogodności (art. 560 § 1 k.c.). Odstąpienie od umowy przy wadzie nieistotnej jest wyłączone."
+  ],
+  [
+   "h3",
+   "Czy rękojmia obejmuje mieszkanie, skoro zmieniły się przepisy konsumenckie?"
+  ],
+  [
+   "p",
+   "Tak. Przepisy ustawy o prawach konsumenta dotyczą towaru, czyli rzeczy ruchomej. Przy mieszkaniu stosuje się rękojmię z Kodeksu cywilnego. Więcej piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ]
+ ]
+},
+{
+ "slug": "zalanie-mieszkania-wadliwa-instalacja-deweloper-ubezpieczyciel",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół zalania, zdjęcia, faktury i odpowiedź dewelopera albo ubezpieczyciela, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zalanie mieszkania przez wadliwą instalację. Deweloper odsyła do ubezpieczyciela",
+ "metaTitle": "Zalanie mieszkania przez wadę instalacji: kto płaci",
+ "metaDesc": "Pękła złączka, woda zniszczyła podłogę i meble, a deweloper odsyła do ubezpieczyciela? Pokazuję, kto odpowiada wobec Ciebie i wobec sąsiada z dołu.",
+ "excerpt": "Przy zalaniu z wadliwej instalacji są trzy osobne rachunki: naprawa wady, Twoja szkoda i szkoda sąsiada. Pokazuję, kto za co odpowiada i co zrobić po kolei.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "zalanie mieszkania",
+  "wada instalacji",
+  "rękojmia",
+  "deweloper",
+  "ubezpieczyciel OC",
+  "odszkodowanie",
+  "sąsiad z dołu"
+ ],
+ "cover": "/assets/blog-zalanie-mieszkania-wadliwa-instalacja-deweloper-ubezpieczyciel.jpg",
+ "coverAlt": "Okładka wpisu: „Zalanie mieszkania – kto płaci?”, obok zalana podłoga i odkryta instalacja w ścianie nowego mieszkania",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może odesłać mnie do ubezpieczyciela wykonawcy?",
+   "a": "Może to zaproponować. Bezpośrednie roszczenie do ubezpieczyciela to Twoje uprawnienie, nie obowiązek (art. 822 § 4 k.c.). Wobec Ciebie deweloper odpowiada z umowy, także za podwykonawcę (art. 471 i 474 k.c.)."
+  },
+  {
+   "q": "Ubezpieczyciel wypłacił część. Czy mogę żądać reszty?",
+   "a": "Tak, jeżeli wydatki były celowe i ekonomicznie uzasadnione. Sąd może zasądzić różnicę, ale obniży zawyżone stawki robót."
+  },
+  {
+   "q": "Czy odpowiadam wobec sąsiada z dołu, skoro woda wyszła z mojego mieszkania?",
+   "a": "Co do zasady nie, jeżeli niczego nie zawiniłeś. Sąd Najwyższy wyłączył przy zalaniu lokalu niżej odpowiedzialność na zasadzie ryzyka z art. 433 k.c. Sąsiad musi wykazać winę konkretnej osoby (art. 415 k.c.)."
+  },
+  {
+   "q": "Czy dostanę zadośćuczynienie za stres po zalaniu?",
+   "a": "Nie zakładaj tego. W sprawie z Sopotu sąd oddalił zadośćuczynienie, bo biegła psycholog nie stwierdziła rozstroju zdrowia."
+  },
+  {
+   "q": "Czy zwrot obejmuje najem innego mieszkania na czas remontu?",
+   "a": "Może obejmować. Niemożność korzystania z mieszkania przy rozległym zalaniu, wymagającym osuszenia i remontu, sąd może uznać za normalne następstwo szkody (art. 361 § 1 k.c.). Zachowaj umowę najmu i potwierdzenia przelewów."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kilka miesięcy po odbiorze kluczy w ścianie łazienki pęka złączka. Woda zalewa podłogę, zabudowę kuchni i sufit sąsiada z dołu. Dzwonisz do dewelopera i słyszysz: proszę zgłosić szkodę do ubezpieczyciela wykonawcy. Ubezpieczyciel wypłaca część kosztów, a sąsiad pisze, że to Twoja woda, więc Ty płacisz."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy osobne rachunki: naprawa wady, Twoja szkoda w mieszkaniu i szkoda sąsiada. Każdy ma inną podstawę prawną i inny termin. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni odbiera od dewelopera mieszkanie na trzecim piętrze. Urządza je: panele, zabudowa kuchenna, szafy wnękowe. Po 10 miesiącach w ścianie łazienki pęka złączka instalacji ciepłej wody. Kilkaset litrów wody zalewa łazienkę, korytarz i pokój. Przez strop woda przechodzi do mieszkania niżej i niszczy sufit, podłogę i komodę sąsiada."
+  ],
+  [
+   "p",
+   "Zarządca wskazuje dewelopera. Deweloper wskazuje podwykonawcę, który kładł instalację, i odpisuje jednym zdaniem: proszę zgłosić szkodę do ubezpieczyciela wykonawcy. Mieszkanie trzeba osuszyć i wyremontować. Przez dwa miesiące nabywczyni wynajmuje inny lokal."
+  ],
+  [
+   "p",
+   "Na remont, materiały i najem wydaje 33 000 zł. Przed remontem zleca prywatną wycenę szkody. Ubezpieczyciel OC wykonawcy wypłaca 18 000 zł według własnego kosztorysu. Odmawia zwrotu demontażu i ponownego montażu zabudów meblowych, drugiego miesiąca najmu i kosztu wyceny."
+  ],
+  [
+   "p",
+   "Nabywczyni pozywa ubezpieczyciela bezpośrednio o 19 000 zł: 15 000 zł różnicy kosztów i 4 000 zł zadośćuczynienia za stres. Sąd z pomocą biegłego zasądza 12 600 zł. Uznaje materiały, robociznę, demontaż i montaż zabudów, drugi miesiąc najmu i koszt wyceny. Obniża zawyżone stawki części robót. Zadośćuczynienie oddala, bo biegła psycholog nie stwierdziła rozstroju zdrowia."
+  ],
+  [
+   "p",
+   "W tym samym czasie sąsiad z dołu pisze do nabywczyni, że woda wyszła z jej mieszkania i to ona ma zapłacić za jego remont."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper nie zaprzecza, że instalacja była wadliwa. Przerzuca tylko sprawę na ubezpieczyciela. Ubezpieczyciel płaci według własnego kosztorysu, a nie według faktur. Sąsiad szuka winnego najbliżej, piętro wyżej."
+  ],
+  [
+   "p",
+   "Trzeba odpowiedzieć na trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Kto naprawia samą instalację i ścianę?",
+    "Kto płaci za zniszczoną podłogę, meble i najem zastępczy?",
+    "Czy nabywczyni odpowiada wobec sąsiada z dołu?"
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam, czy pęknięta złączka jest częścią instalacji lokalu (za zaworem lub licznikiem lokalowym), czy częścią pionu. Jeżeli to pion, w grę wchodzi część wspólna budynku i roszczenia o naprawę może prowadzić wspólnota. Piszę o tym w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel. Potem ustalam dwie daty: wydania lokalu i zalania. Od nich zależą terminy i domniemania."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Naprawa wady: rękojmia.** Po przeniesieniu własności lokalu do odpowiedzialności dewelopera za wady stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży (art. 41a ustawy deweloperskiej). Sprzedawca odpowiada, jeżeli rzecz sprzedana ma wadę (art. 556 k.c.). Art. 561 § 1 k.c. mówi:"
+  ],
+  [
+   "quote",
+   "„Jeżeli rzecz sprzedana ma wadę, kupujący może żądać wymiany rzeczy na wolną od wad albo usunięcia wady.”"
+  ],
+  [
+   "p",
+   "Koszty naprawy ponosi sprzedawca, w tym koszty demontażu, robocizny, materiałów oraz ponownego zamontowania i uruchomienia (art. 561³ k.c.). Wada wyszła po 10 miesiącach, więc działa domniemanie z art. 556² k.c.: przy kupującym konsumencie i wadzie stwierdzonej przed upływem roku od wydania domniemywa się, że wada lub jej przyczyna istniała już wtedy."
+  ],
+  [
+   "p",
+   "**Szkoda w mieszkaniu: zasady ogólne.** Wiele osób szuka podstawy w art. 566 k.c. Jego pierwsze zdanie dotyczy jednak szkody poniesionej „przez to, że zawarł umowę” (np. koszty zawarcia umowy). Ważniejsze jest zdanie drugie:"
+  ],
+  [
+   "quote",
+   "„Nie uchybia to przepisom o obowiązku naprawienia szkody na zasadach ogólnych.”"
+  ],
+  [
+   "p",
+   "Zniszczona podłoga, zabudowy, osuszanie i najem zastępczy to szkoda następcza (czyli szkoda wyrządzona przez wadę w innych rzeczach). Podstawą jest art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "To deweloper musi wykazać, że za wadę nie odpowiada. Za podwykonawcę odpowiada jak za siebie. Art. 474 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik odpowiedzialny jest jak za własne działanie lub zaniechanie za działania i zaniechania osób, z których pomocą zobowiązanie wykonywa, jak również osób, którym wykonanie zobowiązania powierza.”"
+  ],
+  [
+   "p",
+   "Odszkodowanie obejmuje normalne następstwa zdarzenia (art. 361 § 1 k.c.). Poszkodowany wybiera, czy chce przywrócenia stanu poprzedniego, czy zapłaty (art. 363 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Ubezpieczyciel: możliwość, nie obowiązek.** Art. 822 § 4 k.c.:"
+  ],
+  [
+   "quote",
+   "„Uprawniony do odszkodowania w związku ze zdarzeniem objętym umową ubezpieczenia odpowiedzialności cywilnej może dochodzić roszczenia bezpośrednio od ubezpieczyciela.”"
+  ],
+  [
+   "p",
+   "Przepis mówi „może”. Odesłanie do ubezpieczyciela nie zwalnia dewelopera z odpowiedzialności z umowy. Ubezpieczyciel OC płaci za szkody, za które odpowiada jego ubezpieczony (art. 822 § 1 k.c.), czyli tu wykonawca instalacji."
+  ],
+  [
+   "p",
+   "**Sąsiad z dołu: czyn niedozwolony.** Sąsiad nie ma umowy z deweloperem (chyba że sam kupił od niego lokal). Zostaje mu art. 415 k.c.:"
+  ],
+  [
+   "quote",
+   "„Kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia.”"
+  ],
+  [
+   "p",
+   "Art. 433 k.c. przewiduje odpowiedzialność zajmującego pomieszczenie za szkodę wyrządzoną m.in. wylaniem przedmiotu z pomieszczenia. Sąd Najwyższy wyłączył jednak ten przepis przy zalaniu lokalu niżej (patrz niżej). Jeżeli deweloper powierzył instalację firmie, która zawodowo trudni się takimi pracami, może próbować bronić się art. 429 k.c. Wtedy wobec sąsiada zostaje wykonawca instalacji (art. 415 k.c.) i jego ubezpieczyciel OC (art. 822 § 4 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Ubezpieczyciel płaci za celowe wydatki, nie według swojego kosztorysu.** Sąd Rejonowy w Sopocie w [wyroku z 11.01.2021, I C 585/17](https://orzeczenia.ms.gov.pl/details/$N/151015350000503_I_C_000585_2017_Uz_2021-01-11_002), rozpoznał sprawę nowego mieszkania od dewelopera. Kilka miesięcy po odbiorze pękł trójnik instalacji c.o. w posadzce. Zarządca wskazał dewelopera, deweloper podwykonawcę, a ubezpieczyciel OC podwykonawcy wypłacił ok. 19,7 tys. zł i odmówił reszty. Właścicielka pozwała ubezpieczyciela bezpośrednio. Sąd zasądził ok. 21,5 tys. zł, w tym demontaż i ponowny montaż zabudów meblowych, drugi miesiąc najmu zastępczego i koszt prywatnego operatu. Napisał: „Osoba odpowiedzialna jest zobowiązana zwrócić poszkodowanemu wszelkie celowe i ekonomicznie uzasadnione wydatki poniesione w celu przywrócenia poprzedniego stanu mieszkania, do których należą koszty materiałów, robocizny, mebli.” Najem zastępczy sąd uznał za normalne następstwo rozległego zalania. Oddalił zadośćuczynienie i obniżył zawyżone, nawet pięciokrotnie, ceny jednostkowe części robót. Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Szkody następcze obok rękojmi.** Sąd Najwyższy w [wyroku z 25.09.2014, II CSK 795/13](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=rVuiQ5cBZvGrB8P_DYFj), uchylił wyrok oddalający żądanie nabywców lokali użytkowych i przekazał sprawę do ponownego rozpoznania. SN wskazał, że „nawet w przypadku żądania naprawienia rzeczy nadal pozostaje aktualne żądanie odszkodowania wynikającego ze szkód następczych w stosunku do wady.” Wyrok dotyczył dawnego brzmienia art. 566 k.c. Obecny przepis wprost zastrzega zasady ogólne, więc teza o art. 471 k.c. pozostaje aktualna."
+  ],
+  [
+   "p",
+   "**Deweloper, który odmówił, nie podważy potem zakresu naprawy.** Sąd Najwyższy w [wyroku z 22.11.2024, II CSKP 1947/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=5V1USJcBZvGrB8P_QZmC), oddalił skargę kasacyjną dewelopera. Woda gruntowa zalewała piwnice i garaż budynku. Wspólnota przesłała deweloperowi ekspertyzę i wezwała do naprawy pod rygorem wykonania zastępczego. Deweloper odmówił, wspólnota zrobiła drenaż i izolację, a sąd zasądził 460 251,50 zł. SN napisał: „Takie zachowanie pozwanej jako podmiotu odpowiedzialnego za wadliwe wykonanie budynku nie może dawać jej podstaw do następczego kwestionowania zakresu prac podjętych przez powódkę celem usunięcia wad budynku”. Warunek: naprawa zlecona z należytą starannością."
+  ],
+  [
+   "p",
+   "**Sąsiad z dołu musi wykazać winę.** Sąd Najwyższy w składzie 7 sędziów w [uchwale z 19.02.2013, III CZP 63/12](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=Ul3cSJcBZvGrB8P_K9U9), przyjął: „Przepis art. 433 k.c. nie ma zastosowania do odpowiedzialności za szkodę polegającą na zalaniu lokalu położonego niżej z lokalu znajdującego się na wyższej kondygnacji.” Podstawą jest art. 415 k.c., czyli odpowiedzialność na zasadzie winy. Uchwała zapadła przy rozbieżnych poglądach, bo część prawników opowiadała się za art. 433 k.c. Od 2013 r. sądy idą za uchwałą. Wniosek dla kazusu: właścicielka lokalu z góry, która niczego nie zawiniła, co do zasady nie odpowiada wobec sąsiada. Sąsiad musi wskazać winnego. Pozew przeciwko niewłaściwej osobie przegrywa."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zatrzymaj wodę i zacznij osuszanie od razu.** Jeżeli osuszanie ruszy po dwóch miesiącach, sąd może uznać, że poszkodowany przyczynił się do szkody, i część kosztów oddalić.",
+    "**Zabezpiecz dowody.** Zdjęcia i film z datą, protokół zarządcy, pęknięta złączka (nie wyrzucaj jej). Odkrywkę ściany fotografuj przed naprawą.",
+    "**Zleć wycenę szkody przed remontem, nie po.** Koszt wyceny sprzed procesu, zrobionej po to, by wykazać szkodę, sąd może zwrócić. Koszt kosztorysu sporządzonego dopiero po remoncie sąd może uznać za niezwiązany ze szkodą.",
+    "**Napisz do dewelopera jedno pismo z dwoma żądaniami.** Usunięcie wady instalacji i ściany w ramach rękojmi (art. 561 k.c.) oraz zapłata odszkodowania za szkody w mieszkaniu (art. 471 i 474 k.c.) z konkretnym terminem. Kiedy przygotowuję takie pismo, wypisuję każdą pozycję szkody z kwotą i fakturą, a obok przyczynę z protokołu.",
+    "**Pilnuj 14 dni na odpowiedź.** Jeżeli deweloper nie ustosunkuje się do żądania konsumenta usunięcia wady w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Równolegle zgłoś szkodę ubezpieczycielowi OC wykonawcy.** To nie wyklucza roszczenia wobec dewelopera. Za tę samą szkodę nie dostaniesz jednak dwa razy. Wypłata ubezpieczyciela zmniejsza roszczenie wobec sprawcy.",
+    "**Nie przyjmuj kosztorysu ubezpieczyciela jako ostatniego słowa.** Porównaj go z fakturami i wyceną. Różnicę da się dochodzić. Licz ceny rynkowe: zawyżone stawki sąd obetnie.",
+    "**Jeżeli deweloper odmawia naprawy, wezwij go z terminem pod rygorem wykonania zastępczego.** Po odmowie koszt naprawy możesz dochodzić jako odszkodowanie (art. 471 k.c.). Deweloper, który odmówił, nie podważy potem zakresu prac. Wybieraj rozsądne oferty i zachowaj dokumenty.",
+    "**Odpowiedz sąsiadowi na piśmie, bez uznawania odpowiedzialności.** Wskaż przyczynę, dewelopera, wykonawcę i jego ubezpieczyciela OC. Sprawdź, czy masz własne OC w życiu prywatnym i co mówią jego warunki.",
+    "**Licz koszty pozwu.** Opłata od pozwu o zapłatę 19 000 zł to 1 000 zł (art. 13 ust. 1 ustawy o kosztach sądowych w sprawach cywilnych). Powyżej 20 000 zł opłata wynosi 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 ust. 2)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o samej reklamacji piszę w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Terminy, których nie wolno przegapić"
+  ],
+  [
+   "p",
+   "Każde roszczenie ma swój termin:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Roszczenie",
+     "Termin",
+     "Przepis"
+    ],
+    [
+     "Rękojmia za wadę lokalu",
+     "wada stwierdzona przed upływem 5 lat od wydania",
+     "art. 568 § 1 k.c."
+    ],
+    [
+     "Żądanie usunięcia wady",
+     "przedawnia się po roku od stwierdzenia wady, u konsumenta nie wcześniej niż po 5 latach od wydania",
+     "art. 568 § 2 k.c."
+    ],
+    [
+     "Odszkodowanie z umowy (szkoda nabywcy)",
+     "co do zasady 6 lat, koniec w ostatnim dniu roku kalendarzowego",
+     "art. 118 k.c."
+    ],
+    [
+     "Odszkodowanie z czynu niedozwolonego (sąsiad)",
+     "3 lata od dowiedzenia się o szkodzie i osobie obowiązanej, nie dłużej niż 10 lat od zdarzenia",
+     "art. 442¹ § 1 k.c."
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli sąsiad ma ubezpieczenie mieszkania i ubezpieczyciel mu zapłaci, roszczenie przechodzi na ubezpieczyciela do wysokości wypłaty (art. 828 § 1 k.c.). Wtedy to ubezpieczyciel sąsiada będzie szukał sprawcy."
+  ],
+  [
+   "p",
+   "Więcej o terminach i uprawnieniach z rękojmi piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może odesłać mnie do ubezpieczyciela wykonawcy?"
+  ],
+  [
+   "p",
+   "Może to zaproponować. Bezpośrednie roszczenie do ubezpieczyciela to Twoje uprawnienie, nie obowiązek (art. 822 § 4 k.c.). Wobec Ciebie deweloper odpowiada z umowy, także za podwykonawcę (art. 471 i 474 k.c.)."
+  ],
+  [
+   "h3",
+   "Ubezpieczyciel wypłacił część. Czy mogę żądać reszty?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli wydatki były celowe i ekonomicznie uzasadnione. Sąd może zasądzić różnicę, ale obniży zawyżone stawki robót."
+  ],
+  [
+   "h3",
+   "Czy odpowiadam wobec sąsiada z dołu, skoro woda wyszła z mojego mieszkania?"
+  ],
+  [
+   "p",
+   "Co do zasady nie, jeżeli niczego nie zawiniłeś. Sąd Najwyższy wyłączył przy zalaniu lokalu niżej odpowiedzialność na zasadzie ryzyka z art. 433 k.c. Sąsiad musi wykazać winę konkretnej osoby (art. 415 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy dostanę zadośćuczynienie za stres po zalaniu?"
+  ],
+  [
+   "p",
+   "Nie zakładaj tego. W sprawie z Sopotu sąd oddalił zadośćuczynienie, bo biegła psycholog nie stwierdziła rozstroju zdrowia."
+  ],
+  [
+   "h3",
+   "Czy zwrot obejmuje najem innego mieszkania na czas remontu?"
+  ],
+  [
+   "p",
+   "Może obejmować. Niemożność korzystania z mieszkania przy rozległym zalaniu, wymagającym osuszenia i remontu, sąd może uznać za normalne następstwo szkody (art. 361 § 1 k.c.). Zachowaj umowę najmu i potwierdzenia przelewów."
+  ]
+ ]
+},
+{
+ "slug": "rekojmia-dom-zbudowany-przez-firme-na-dzialce-inwestora",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę z wykonawcą, protokół odbioru oraz zdjęcia wad, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rękojmia za dom zbudowany przez firmę na Twojej działce. Umowa o roboty czy sprzedaż?",
+ "metaTitle": "Rękojmia za dom zbudowany przez firmę: terminy i kroki",
+ "metaDesc": "Firma zbudowała dom na Twojej działce i pojawiły się wady? Pokazuję, skąd bierze się rękojmia, ile trwa, co z protokołem odbioru i co zrobić.",
+ "excerpt": "Dom budowała firma na działce inwestora, po zimie wyszły wady, a protokół odbioru podpisano bez uwag. Wyjaśniam, dlaczego to nie sprzedaż, ile trwa rękojmia i co zrobić.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "umowa o roboty budowlane",
+  "wady domu",
+  "protokół odbioru",
+  "wykonawca"
+ ],
+ "cover": "/assets/blog-rekojmia-dom-zbudowany-przez-firme-na-dzialce-inwestora.jpg",
+ "coverAlt": "Okładka wpisu: „Wady domu od wykonawcy”, obok nowo wybudowany dom jednorodzinny na podmiejskiej działce",
+ "related": [
+  "spory-z-wykonawca"
+ ],
+ "faq": [
+  {
+   "q": "Ile trwa rękojmia za dom zbudowany przez firmę?",
+   "a": "Wada musi zostać stwierdzona przed upływem 5 lat od odbioru domu (art. 568 § 1 w zw. z art. 638 i 656 k.c.). Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż po 5 latach."
+  },
+  {
+   "q": "Podpisałem protokół odbioru bez uwag. Straciłem rękojmię?",
+   "a": "Co do zasady nie. Sądy nie traktują takiego podpisu jako zrzeczenia się rękojmi za wady ujawnione później. Wykonawca musiałby wykazać, że o wadzie wiedziałeś."
+  },
+  {
+   "q": "Czy mogę wstrzymać ostatnią ratę, gdy dom ma wady?",
+   "a": "W sprawie z Bydgoszczy sąd uznał, że przy wadach istotnych wynagrodzenie nie stało się wymagalne. Wstrzymanie zapłaty bez opinii o wadach i bez pisemnego zgłoszenia to jednak ryzyko procesu o zapłatę."
+  },
+  {
+   "q": "Wykonawca zapisał w umowie krótszą rękojmię. Czy to wiąże?",
+   "a": "Wobec konsumenta ograniczenie rękojmi jest dopuszczalne tylko w przypadkach z przepisów szczególnych (art. 558 § 1 k.c.). Zapis skracający termin rękojmi Cię nie ogranicza."
+  },
+  {
+   "q": "Kupiłem gotowy dom od osoby, która go budowała. Mogę pozwać wykonawcę?",
+   "a": "Z wykonawcą nie łączy Cię umowa. Rękojmia przysługuje Ci wobec sprzedawcy, na zasadach sprzedaży (SN, II CSKP 598/22)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Działka jest Twoja. Firma budowlana postawiła na niej dom według projektu, za ryczałt. Po pierwszej zimie ściany „pracują”, drzwi się nie domykają, a firma pisze, że wad nie ma, i żąda ostatniej raty. W internecie czytasz o rękojmi przy zakupie mieszkania od dewelopera i nie wiesz, czy to dotyczy Ciebie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Dotyczy, ale z innej podstawy. Rękojmia za dom budowany przez firmę na Twojej działce wynika z umowy o roboty budowlane, nie ze sprzedaży. Od tego zależy, od kiedy liczysz termin, jak zgłaszasz wady i czego możesz żądać. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie mają działkę pod miastem. Zamawiają u firmy budowlanej dom z drewnianą konstrukcją według projektu, zgodnie z normami, za ryczałt 260 000 zł. Płatność w trzech częściach: 30% zaliczki, 60% po dostawie konstrukcji, 10% po montażu."
+  ],
+  [
+   "p",
+   "Firma kończy montaż jesienią. Sama spisuje protokół odbioru końcowego, bez udziału inwestorów, i przysyła go mailem do podpisu. Inwestorzy podpisują. Wkrótce zgłaszają drobne usterki i firma zgadza się obniżyć cenę o 10 000 zł."
+  ],
+  [
+   "p",
+   "Po zimie pojawiają się szpary w ścianach, drzwi i okna się nie domykają, strop się ugina. Inwestorzy zgłaszają wady kolejnymi mailami. Firma przysyła pracownika, który stwierdza „brak wad”, i żąda zapłaty reszty wynagrodzenia. Inwestorzy wstrzymują płatność."
+  ],
+  [
+   "p",
+   "Rzeczoznawca, a później biegły sądowy ustalają, że dach wykonano ze spadkiem mniejszym niż w projekcie i niż wymaga norma. Dach jest do ponownego wykonania, podciąg osłabiony. Koszt poprawek biegły wycenia na ok. 45% wynagrodzenia. Niespełna dwa lata po odbiorze inwestorzy składają oświadczenie o odstąpieniu od umowy. Firma pozywa ich o resztę wynagrodzenia, 172 000 zł."
+  ],
+  [
+   "p",
+   "W sprawie o bardzo podobnych faktach (opisuję ją w punkcie 4) sąd oddalił powództwo firmy w całości i obciążył ją kosztami procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw ustalam, jaka to umowa. Od tego zależy, które przepisy stosuję."
+  ],
+  [
+   "ol",
+   [
+    "**Firma zbudowała dom na Twojej działce.** To umowa o roboty budowlane (art. 647 k.c.). Nie kupujesz domu, tylko zlecasz jego wykonanie. Rękojmia działa przez dwa odesłania: z robót budowlanych do przepisów o dziele, a z dzieła do przepisów o rękojmi przy sprzedaży.",
+    "**Firma zbudowała dom na swojej działce i sprzedała go z gruntem.** To sprzedaż (art. 535 k.c.) albo umowa objęta ustawą deweloperską (art. 2 ust. 1 pkt 4 i 5 tej ustawy). Wtedy rękojmia wynika wprost z przepisów o sprzedaży, a przed przeniesieniem własności jest odbiór domu według art. 41 ustawy deweloperskiej.",
+    "**Kupujesz gotowy dom od osoby, która zleciła jego budowę.** Masz rękojmię wobec sprzedawcy. Z wykonawcą nie łączy Cię żadna umowa."
+   ]
+  ],
+  [
+   "p",
+   "Terminy rękojmi za wady budynku są w pierwszych dwóch przypadkach takie same: 5 lat. Różnice leżą gdzie indziej. Przy umowie o roboty nie ma procedury odbioru z ustawy deweloperskiej (deweloper ma tam 14 dni na ustosunkowanie się do wad i 30 dni na ich usunięcie). Jest za to możliwość wezwania wykonawcy do zmiany sposobu wykonania jeszcze w toku budowy. Wykonawca nie odpowiada też za wadę, która powstała z przyczyny tkwiącej w materiale dostarczonym przez inwestora."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 656 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Do skutków opóźnienia się przez wykonawcę z rozpoczęciem robót lub wykończeniem obiektu albo wykonywania przez wykonawcę robót w sposób wadliwy lub sprzeczny z umową, do rękojmi za wady wykonanego obiektu, jak również do uprawnienia inwestora do odstąpienia od umowy przed ukończeniem obiektu stosuje się odpowiednio przepisy o umowie o dzieło.”"
+  ],
+  [
+   "p",
+   "Art. 638 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Do odpowiedzialności za wady dzieła stosuje się odpowiednio przepisy o rękojmi przy sprzedaży. Odpowiedzialność przyjmującego zamówienie jest wyłączona, jeżeli wada dzieła powstała z przyczyny tkwiącej w materiale dostarczonym przez zamawiającego.”"
+  ],
+  [
+   "p",
+   "Termin wynika z art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Przy robotach budowlanych „wydanie rzeczy” stosuje się odpowiednio, w praktyce chodzi o odbiór (oddanie) domu. Dalsze zasady z art. 568 k.c.:"
+  ],
+  [
+   "ul",
+   [
+    "roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż przed upływem 5 lat (§ 2);",
+    "w tych samych terminach składasz oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (§ 3);",
+    "gdy dochodzisz w sądzie jednego uprawnienia, termin do pozostałych ulega zawieszeniu do prawomocnego końca sprawy (§ 4);",
+    "jeżeli wykonawca wadę podstępnie zataił, upływ 5 lat nie wyłącza rękojmi (§ 6)."
+   ]
+  ],
+  [
+   "p",
+   "Uprawnienia są cztery: usunięcie wady albo wymiana (art. 561 k.c.), obniżenie ceny (czyli tu wynagrodzenia) albo odstąpienie od umowy (art. 560 k.c.). Obniżenie liczy się proporcjonalnie: cena obniżona ma się tak do umówionej, jak wartość rzeczy z wadą do wartości rzeczy bez wady (art. 560 § 3). Od umowy nie odstąpisz, „jeżeli wada jest nieistotna” (art. 560 § 4)."
+  ],
+  [
+   "p",
+   "Jeżeli jesteś konsumentem, umowa nie może ograniczyć ani wyłączyć rękojmi poza przypadkami z przepisów szczególnych (art. 558 § 1 k.c.). Obowiązek zbadania rzeczy i niezwłocznego zawiadomienia o wadzie (art. 563 § 1 k.c.) dotyczy tylko przedsiębiorców między sobą."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Podpisany protokół odbioru nie zamyka rękojmi.** Sąd Rejonowy w Bydgoszczy w [wyroku z 12.04.2024, VIII GC 147/21](https://orzeczenia.ms.gov.pl/details/$N/151005050004027_VIII_GC_000147_2021_Uz_2024-04-12_003), oddalił w całości powództwo firmy, która wzniosła na działce konsumentki konstrukcję domu z drewna klejonego i domagała się reszty wynagrodzenia. Biegli stwierdzili zbyt mały kąt połaci dachu, niezgodny z projektem i normą. Sąd wskazał, że przy wadach istotnych wynagrodzenie nie stało się wymagalne. Niezależnie uznał skuteczne odstąpienie od umowy z rękojmi, złożone w terminie z art. 568 § 1 k.c. Sąd przypomniał: „Zgodnie z art. 638 § 1 k.c., który na podstawie art.656 k.c. stosuje się do umowy o roboty budowlane, do odpowiedzialności za wady dzieła stosuje się odpowiednio przepisy o rękojmi przy sprzedaży.” O protokole, który firma sama sporządziła i przysłała do podpisu, napisał: „W ocenie Sądu nie przesądza o tym protokół odbioru końcowego”. Wcześniejsze porozumienie o obniżeniu ceny nie pozbawiło inwestorki rękojmi za wady ujawnione później. Wyrok jest prawomocny."
+  ],
+  [
+   "p",
+   "**Po utracie rękojmi zostaje odszkodowanie.** Sąd Apelacyjny w Gdańsku w [wyroku z 19.12.2019, V ACa 576/19](https://orzeczenia.ms.gov.pl/details/$N/151000000002503_V_ACa_000576_2019_Uz_2019-12-19_001), oddalił apelację wykonawcy i utrzymał 122 000 zł odszkodowania (art. 471 k.c.) dla właściciela domu po wadliwej przebudowie i rozbudowie. Wady ujawniały się latami. Wykonawca twierdził, że to nie roboty budowlane i że roszczenie przedawniło się po 3 latach. Sąd się z tym nie zgodził. Przytoczył Sąd Najwyższy: „Utrata przez wierzyciela uprawnień z tytułu rękojmi za wady budynku wzniesionego przez dłużnika (…) nie stanowi więc przeszkody do domagania się przez wierzyciela od dłużnika odszkodowania za nienależyte wykonanie umowy o roboty budowlane”. Prace wykonano w latach 2011–2012, gdy ogólny termin przedawnienia wynosił 10 lat. Dziś jest to 6 lat."
+  ],
+  [
+   "p",
+   "**Kupujący gotowy dom ma rękojmię wobec sprzedawcy.** Sąd Najwyższy w [wyroku z 3.11.2022, II CSKP 598/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=Sl37RpcBZvGrB8P_4QBp), oddalił skargę kasacyjną sprzedawcy. Inwestor zlecił budowę domu z bali, wykonawca budował wadliwie, a inwestor sprzedał nieruchomość w stanie surowym zamkniętym, nie mówiąc kupującym o wadach. Kupujący obniżyli cenę o 200 000 zł i to obniżenie się utrzymało. Sąd wskazał, że wybór obniżenia ceny jest „prawem kształtującym”, a istotne było, czy oświadczenie złożono „w terminie przewidzianym w art. 568 § 1 k.c.”. Umowę zawarto w 2013 r., więc sąd oceniał ją według dawnego brzmienia przepisów. Teza o charakterze obniżenia ceny odpowiada obecnemu art. 560 § 1 k.c."
+  ],
+  [
+   "p",
+   "**Kwalifikacja umowy bywa sporna.** Sąd Najwyższy w [postanowieniu z 28.05.2026, I CSK 1249/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=XuVSK58Bw1HnVDW6Mph6), odmówił przyjęcia skargi kasacyjnej zamawiającego. Firma wykonała konstrukcję domu do montażu na działce, ale w dacie umowy nie było projektu budowlanego ani przekazania terenu budowy. Sądy uznały to za umowę o dzieło. Odstąpienie było nieskuteczne, bo zamawiający nie wyznaczył dodatkowego terminu, a roszczenie się przedawniło. SN zauważył, że rozgraniczenie umowy o dzieło i umowy o roboty budowlane „od lat stanowi przedmiot wypowiedzi orzecznictwa i doktryny, odwołujących się do szeregu kryteriów ocennych”. W sprawie z Bydgoszczy podobną konstrukcję sąd uznał za roboty budowlane."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, jaką umowę masz.** Sprawdź, czy był projekt, przekazanie terenu budowy, nadzór budowlany i odbiór. Sąd w Gdańsku wskazał, że kwalifikacja zależy od tego, czy prace „wymagały opracowania dla niej dokumentacji projektowej, odpowiedniego zabezpieczenia terenu wykonania robót, przekazania go wykonawcy, wykonywania nadzoru budowlanego i dokonania odbioru robót”. Piszę o tym szerzej w tekście Umowa o roboty budowlane: co to jest i co musi zawierać, żeby chroniła inwestora.",
+    "**Zapisz datę odbioru.** Od niej liczysz 5 lat na stwierdzenie wady.",
+    "**Zgłaszaj każdą wadę na piśmie, z datą i zdjęciami.** Zachowaj dowód doręczenia. Wskaż, czego żądasz: usunięcia wady, obniżenia wynagrodzenia o konkretną kwotę albo odstąpienia.",
+    "**Pilnuj roku na roszczenie o usunięcie wady.** Biegnie od stwierdzenia wady. Jako konsument nie stracisz go przed upływem 5 lat od odbioru.",
+    "**Zamów opinię rzeczoznawcy przed sporem.** Opinia pokazuje, czy wada jest istotna, ile kosztuje poprawka i o ile spadła wartość domu. Sądy liczą obniżenie różnie: proporcjonalnie do spadku wartości (art. 560 § 3 k.c.) albo o koszt usunięcia wad.",
+    "**W toku budowy działaj od razu.** Jeżeli wykonawca buduje wadliwie, wezwij go do zmiany sposobu wykonania i wyznacz odpowiedni termin. Po jego bezskutecznym upływie możesz odstąpić od umowy albo powierzyć poprawki innej firmie na koszt wykonawcy (art. 636 § 1 w zw. z art. 656 § 1 k.c.). O tym, jak to zrobić, piszę w tekście Odstąpienie od umowy z wykonawcą: kiedy możesz, jak to zrobić i co z zapłatą.",
+    "**Jeżeli minęło 5 lat, sprawdź odszkodowanie.** Roszczenie z art. 471 k.c. przedawnia się po 6 latach, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Przy konsumenckiej sprzedaży brak odpowiedzi sprzedawcy na żądanie w ciągu 14 dni oznacza, że uznał je za uzasadnione (art. 561⁵ k.c.). Przez art. 638 k.c. przepis ten stosuje się odpowiednio, ale orzeczenia, które przenosiłoby go wprost na roboty budowlane, nie znalazłem. Nie opieraj na nim całej strategii."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "ul",
+   [
+    "**Wiedza o wadzie.** Wykonawca może bronić się art. 557 § 1 k.c.: sprzedawca jest zwolniony z rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy. Sam podpis pod protokołem bez uwag tego nie dowodzi.",
+    "**Materiał inwestora.** Jeżeli sam kupiłeś okna albo więźbę i wada tkwi w tym materiale, wykonawca za nią nie odpowiada (art. 638 § 1 zd. 2 k.c.).",
+    "**Gwarancja to coś innego.** Przysługuje tylko wtedy, gdy ją udzielono. W braku innego terminu trwa 2 lata (art. 577 § 4 w zw. z art. 638 § 2 k.c.). Zapis „rękojmia równa się gwarancji 24 miesiące” wobec konsumenta nie skraca 5 lat rękojmi (art. 558 § 1 k.c.).",
+    "**Wybór podstawy w pozwie.** Rękojmia i odszkodowanie z art. 471 k.c. to różne podstawy, z innymi terminami. Wybierz ją świadomie już w pozwie."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli dom kupiłeś od poprzedniego właściciela, przeczytaj tekst Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile trwa rękojmia za dom zbudowany przez firmę?"
+  ],
+  [
+   "p",
+   "Wada musi zostać stwierdzona przed upływem 5 lat od odbioru domu (art. 568 § 1 w zw. z art. 638 i 656 k.c.). Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż po 5 latach."
+  ],
+  [
+   "h3",
+   "Podpisałem protokół odbioru bez uwag. Straciłem rękojmię?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sądy nie traktują takiego podpisu jako zrzeczenia się rękojmi za wady ujawnione później. Wykonawca musiałby wykazać, że o wadzie wiedziałeś."
+  ],
+  [
+   "h3",
+   "Czy mogę wstrzymać ostatnią ratę, gdy dom ma wady?"
+  ],
+  [
+   "p",
+   "W sprawie z Bydgoszczy sąd uznał, że przy wadach istotnych wynagrodzenie nie stało się wymagalne. Wstrzymanie zapłaty bez opinii o wadach i bez pisemnego zgłoszenia to jednak ryzyko procesu o zapłatę."
+  ],
+  [
+   "h3",
+   "Wykonawca zapisał w umowie krótszą rękojmię. Czy to wiąże?"
+  ],
+  [
+   "p",
+   "Wobec konsumenta ograniczenie rękojmi jest dopuszczalne tylko w przypadkach z przepisów szczególnych (art. 558 § 1 k.c.). Zapis skracający termin rękojmi Cię nie ogranicza."
+  ],
+  [
+   "h3",
+   "Kupiłem gotowy dom od osoby, która go budowała. Mogę pozwać wykonawcę?"
+  ],
+  [
+   "p",
+   "Z wykonawcą nie łączy Cię umowa. Rękojmia przysługuje Ci wobec sprzedawcy, na zasadach sprzedaży (SN, II CSKP 598/22)."
+  ]
+ ]
+},
+{
+ "slug": "odpowiedzialnosc-posrednika-wady-nieruchomosci-biuro",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę pośrednictwa, ogłoszenie, korespondencję z biurem i zdjęcia wady, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Biuro nieruchomości zapewniało, że dom jest bez wad. Kiedy pośrednik odpowiada?",
+ "metaTitle": "Odpowiedzialność pośrednika za wady nieruchomości",
+ "metaDesc": "Pośrednik zapewniał, że dom jest bez wad, a po zakupie wyszła wada? Pokazuję, kiedy biuro nieruchomości odpowiada, kiedy sądy oddalają pozew i co z OC.",
+ "excerpt": "Agentka mówiła, że dom jest bez niespodzianek, a po zakupie wyszła wada. Pokazuję, kiedy biuro nieruchomości płaci odszkodowanie, a kiedy zostaje rękojmia wobec sprzedającego.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "pośrednik w obrocie nieruchomościami",
+  "biuro nieruchomości",
+  "umowa pośrednictwa",
+  "OC pośrednika",
+  "rękojmia",
+  "rynek wtórny",
+  "odszkodowanie"
+ ],
+ "cover": "/assets/blog-odpowiedzialnosc-posrednika-wady-nieruchomosci-biuro.jpg",
+ "coverAlt": "Okładka wpisu: „Dom bez wad – a pośrednik?”, obok dom jednorodzinny z ogrodem i ogrodzeniem przy granicy działki",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy pośrednik odpowiada z rękojmi za wady domu?",
+   "a": "Nie. Rękojmia obciąża sprzedawcę (art. 556 k.c.). Pośrednik odpowiada za nienależyte wykonanie swojej usługi albo za czyn niedozwolony."
+  },
+  {
+   "q": "Czy mogę pozwać od razu ubezpieczyciela biura?",
+   "a": "Tak, art. 822 § 4 k.c. na to pozwala. Ubezpieczyciel zapłaci jednak tylko wtedy, gdy pośrednik ponosi winę za szkodę."
+  },
+  {
+   "q": "Biuro pracowało dla sprzedającego, a ja nie podpisałem z nim umowy. Czy coś mi przysługuje?",
+   "a": "Możesz powołać się na art. 415 k.c., jeżeli pośrednik z winy przekazał Ci nieprawdziwą informację. Termin przedawnienia to 3 lata od dowiedzenia się o szkodzie i osobie obowiązanej do jej naprawienia."
+  },
+  {
+   "q": "Biuro nie dało mi kopii polisy OC. Co mogę zrobić?",
+   "a": "Wezwij je na piśmie do jej przedłożenia w ciągu 7 dni. Jeżeli tego nie zrobi, możesz wypowiedzieć umowę pośrednictwa ze skutkiem natychmiastowym (art. 181 ust. 3b u.g.n.)."
+  },
+  {
+   "q": "Co jeśli w umowie biuro wyłączyło odpowiedzialność za wady?",
+   "a": "Liczy się, co biuro miało zrobić według umowy i jak to zrobiło. W sprawie V ACa 1226/17 umowa zawierała takie wyłączenie, a pośrednik przekazał odpis księgi wieczystej z wpisem o egzekucji, więc pozew oddalono."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz dom z rynku wtórnego przez biuro nieruchomości. Agentka oprowadza Cię po domu i mówi: „bez niespodzianek”. Płacisz prowizję, podpisujesz akt. Kilka miesięcy później okazuje się, że coś jest nie tak. Biuro odpowiada krótko: za wady odpowiada sprzedający, nie my."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czasem to prawda. Czasem nie. Odpowiedzialność pośrednika za wady nieruchomości to nie rękojmia, tylko odszkodowanie za źle wykonaną usługę. Pokażę na przykładzie, od czego zależy wynik takiej sprawy."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo szuka domu z ogrodem na obrzeżach miasta. Podpisuje z biurem nieruchomości pisemną umowę pośrednictwa w kupnie. Prowizja: 2% ceny. Biuro zobowiązuje się pokazać nieruchomość, zebrać dokumenty o jej stanie prawnym i przekazać rzetelne informacje o nieruchomości."
+  ],
+  [
+   "p",
+   "Agentka biura pokazuje dom. Na pytanie o ogród odpowiada: „Wszystko, co jest w ogrodzeniu, jest wasze”. W teczce biura leży wyrys z mapy ewidencyjnej. Kupujący podpisują akt notarialny i płacą prowizję."
+  ],
+  [
+   "p",
+   "Po kilku miesiącach dostają pismo od spółdzielni mieszkaniowej z sąsiedztwa. Ogrodzenie wychodzi poza granicę działki. Pas ogrodu za płotem, ok. 60 m², to grunt spółdzielni. Spółdzielnia żąda czynszu dzierżawnego. Kupujący płacą, bo nie chcą przesuwać płotu i tracić części ogrodu."
+  ],
+  [
+   "p",
+   "Biuro odmawia zapłaty odszkodowania. Twierdzi, że bez geodety nie dało się tego zauważyć, a za stan nieruchomości odpowiada sprzedający."
+  ],
+  [
+   "p",
+   "Sąd przeprowadza oględziny. Przebieg płotu wyraźnie odbiega od wyrysu, który biuro samo miało w teczce. Widać to bez pomiarów. Sąd zasądza od biura odszkodowanie: czynsz już zapłacony i czynsz za kilka lat naprzód."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Kupujący ma tu dwie różne drogi i nie wolno ich mylić."
+  ],
+  [
+   "ol",
+   [
+    "**Sprzedający** odpowiada z rękojmi za wady rzeczy. Nie trzeba wykazywać jego winy.",
+    "**Pośrednik** nie jest sprzedawcą. Nie odpowiada z rękojmi. Odpowiada za to, jak wykonał swoją usługę: czy sprawdził to, co powinien sprawdzić, i czy nie przekazał nieprawdziwych informacji."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od jednego pytania: kto podpisał umowę pośrednictwa z biurem. Jeżeli umowę podpisał kupujący, biuro odpowiada wobec niego za nienależyte wykonanie umowy. Jeżeli biuro działało tylko dla sprzedającego, kupujący może powołać się wyłącznie na czyn niedozwolony. Wtedy dowód jest trudniejszy, a termin przedawnienia krótszy."
+  ],
+  [
+   "p",
+   "Drugie pytanie: czy wadę dało się zobaczyć przy zwykłej staranności zawodowego pośrednika. Pośrednik nie jest geodetą ani rzeczoznawcą budowlanym. Odpowiada za to, co widział albo mógł zobaczyć, i za konkretne zapewnienia złożone bez sprawdzenia."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Ustawa o gospodarce nieruchomościami definiuje pośrednika i wymaga formy umowy:"
+  ],
+  [
+   "quote",
+   "Art. 179a. Pośrednik w obrocie nieruchomościami to przedsiębiorca prowadzący działalność gospodarczą z zakresu pośrednictwa w obrocie nieruchomościami."
+  ],
+  [
+   "quote",
+   "Art. 180. 3. Zakres czynności pośrednictwa w obrocie nieruchomościami określa umowa pośrednictwa. Umowa wymaga formy pisemnej lub elektronicznej pod rygorem nieważności."
+  ],
+  [
+   "p",
+   "Od 1.01.2014 ustawa nie zawiera już ani licencji pośredników, ani ustawowego obowiązku „szczególnej staranności”. Nie ma w niej też szczególnej podstawy odpowiedzialności pośrednika za wady. Tę podstawę daje kodeks cywilny. Umowa pośrednictwa to umowa o świadczenie usług (art. 750 k.c.)."
+  ],
+  [
+   "p",
+   "Gdy kupujący sam podpisał umowę z biurem, stosuje się art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "Art. 471. Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi."
+  ],
+  [
+   "p",
+   "Miarę staranności wyznacza art. 355 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "§ 2. Należytą staranność dłużnika w zakresie prowadzonej przez niego działalności gospodarczej określa się przy uwzględnieniu zawodowego charakteru tej działalności."
+  ],
+  [
+   "p",
+   "Za agenta, który oprowadzał po domu, biuro odpowiada jak za siebie (art. 474 k.c.). Gdy kupujący nie miał umowy z biurem, zostaje art. 415 k.c. („Kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia.”) i odpowiedzialność za podwładnych z art. 430 k.c."
+  ],
+  [
+   "p",
+   "Pośrednik musi mieć obowiązkowe ubezpieczenie OC:"
+  ],
+  [
+   "quote",
+   "Art. 181. 3. Pośrednik w obrocie nieruchomościami podlega obowiązkowemu ubezpieczeniu odpowiedzialności cywilnej za szkody wyrządzone w związku z pośrednictwem w obrocie nieruchomościami."
+  ],
+  [
+   "p",
+   "Kopia polisy aktualnej na dzień zawarcia umowy jest załącznikiem do umowy pośrednictwa (art. 181 ust. 3a u.g.n.). Minimalna suma gwarancyjna to równowartość 25 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia (§ 4 rozporządzenia z 26.04.2019). Ubezpieczyciela można pozwać bezpośrednio:"
+  ],
+  [
+   "quote",
+   "Art. 822. § 4. Uprawniony do odszkodowania w związku ze zdarzeniem objętym umową ubezpieczenia odpowiedzialności cywilnej może dochodzić roszczenia bezpośrednio od ubezpieczyciela."
+  ],
+  [
+   "p",
+   "Rękojmia dotyczy tylko sprzedawcy:"
+  ],
+  [
+   "quote",
+   "Art. 556. Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wada widoczna bez geodety obciąża pośrednika.** Sąd Rejonowy dla Warszawy-Mokotowa w Warszawie, [wyrok z 12.04.2024, I C 3264/21](https://www.saos.org.pl/judgments/554794) (nieprawomocny), rozpoznał pozew kupującej przeciwko biuru nieruchomości. Kupiła dom z ogródkiem przez biuro, z którym miała pisemną umowę pośrednictwa w kupnie. Okazało się, że ok. 69 m² ogródka za ogrodzeniem to grunt spółdzielni, za który musi płacić dzierżawę. Biuro twierdziło, że bez geodety nie mogło tego wykryć. Sąd uznał, że pośrednik „zobowiązany był do należytego ustalenia stanu faktycznego oraz prawnego nieruchomości, która miała być przedmiotem danej transakcji”. Po oględzinach dodał: „Okoliczność ta była widoczna nawet bez pomocy specjalisty z zakresu geodezji.” Zasądził 75 000 zł: zapłacony czynsz i czynsz na 10 lat naprzód. Podstawą był art. 471 w zw. z art. 355 § 2 k.c. Sąd wskazał też, że odpowiedzialność sprzedawcy za wadę to odrębna podstawa i kupujący może wybrać, kogo pozywa."
+  ],
+  [
+   "p",
+   "**Pośrednik, który dał dokumenty, nie musi odradzać zakupu.** Sąd Apelacyjny w Warszawie, [wyrok z 18.10.2018, V ACa 1226/17](https://orzeczenia.ms.gov.pl/details/$N/154500000002503_V_ACa_001226_2017_Uz_2018-10-18_002), oddalił apelację kupującego. Kupujący miał z biurem umowę o wyszukanie mieszkania i ustalenie stanu prawnego lokalu. Dał 63 000 zł zadatku, a bank odmówił kredytu z powodu egzekucji wpisanej w księdze wieczystej. Pośrednik przekazał mu wcześniej aktualny odpis księgi z tym wpisem. Sąd uznał, że umowa została wykonana należycie: „skoro umowa pośrednictwa nie była rozszerzona o doradztwo prawne, to pośrednik nie miał obowiązku odradzać powodowi zakup nieruchomości (…)”. Szkodę spowodował sprzedający, który nie oddał zadatku. Pozew przeciwko ubezpieczycielowi OC też przegrał. Sąd Apelacyjny zaaprobował stanowisko sądu okręgowego, że odpowiedzialność ubezpieczyciela „jest uzależniona od wystąpienia przesłanki zawinionego spowodowania szkód przez pośrednika”. Sąd stosował dawne brzmienie u.g.n., ale dziś ten sam wzorzec staranności wynika z art. 355 § 2 k.c."
+  ],
+  [
+   "p",
+   "**Zaniedbanie to za mało, trzeba wykazać szkodę.** Sąd Okręgowy w Szczecinie, [wyrok z 27.02.2014, II Ca 142/14](https://orzeczenia.ms.gov.pl/details/$N/155515000001003_II_Ca_000142_2014_Uz_2014-02-27_001), oddalił apelację kupującego, który żądał zwrotu prowizji. W mieszkaniu łazienkę wydzielono z kuchni, czego nie było w księdze wieczystej. Kupujący twierdził, że pośrednik zapewniał o braku wad. Sąd rejonowy uznał, że pośrednik nie zbadał sprawy łazienki i wykonał umowę nienależycie. Przypomniał, że „pośrednik nie może poprzestać na stworzeniu osobie na rzecz której działa, możliwości zapoznania się ze stanem faktycznym lokalu i treścią dotyczących go dokumentów.” Powództwo i tak oddalono, bo kupujący nie wykazał, że z tego powodu zrezygnował z zakupu i poniósł szkodę. Wyrok dotyczy stanu prawnego sprzed 2014 r., ale zasada dowodu szkody (art. 6 i 361 k.c.) jest aktualna."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika prosty podział:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Pośrednik odpowiada",
+     "Pośrednik zwykle nie odpowiada"
+    ],
+    [
+     "wada była widoczna dla zawodowca przy oglądaniu",
+     "wadę wykryłby tylko specjalista"
+    ],
+    [
+     "konkretne zapewnienie złożone bez sprawdzenia",
+     "pośrednik przekazał dokument, który pokazywał problem"
+    ],
+    [
+     "dokument w teczce biura przeczył zapewnieniu",
+     "umowa nie obejmowała doradztwa"
+    ],
+    [
+     "szkoda wynika z błędnej informacji",
+     "szkodę spowodował sprzedający"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Piszę o samej umowie z biurem szerzej w tekście Umowa pośrednictwa w sprzedaży nieruchomości: prowizja, wyłączność i kiedy nie musisz płacić."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, z kim biuro miało umowę.** Umowa pośrednictwa wymaga formy pisemnej lub elektronicznej (art. 180 ust. 3 u.g.n.). Jeżeli podpisałeś ją Ty, podstawą jest art. 471 k.c. Jeżeli tylko sprzedający, art. 415 k.c.",
+    "**Zabezpiecz dowody zapewnień.** Ogłoszenie (zrzut ekranu z datą), maile, SMS-y, notatki z oglądania, dokumenty z teczki biura. Słowa agenta bez śladu na piśmie trudno udowodnić.",
+    "**Nie odpuszczaj sprzedającego.** Zawiadom go o wadzie i złóż oświadczenie z rękojmi w terminach z art. 568 k.c. Rękojmia za wady nieruchomości obejmuje wady stwierdzone przed upływem 5 lat od wydania. Wobec sprzedającego nie musisz wykazywać winy.",
+    "**Zleć opinię przed pozwem.** Geodeta przy granicy, rzeczoznawca budowlany przy wadzie technicznej. Opinia pokaże, czy wadę dało się zobaczyć przy oglądaniu.",
+    "**Wezwij biuro do zapłaty i do wskazania ubezpieczyciela.** Kopia polisy OC powinna być załącznikiem do Twojej umowy (art. 181 ust. 3a u.g.n.).",
+    "**Zgłoś szkodę ubezpieczycielowi albo pozwij go bezpośrednio** (art. 822 § 4 k.c.). Pamiętaj, że ubezpieczyciel płaci tylko wtedy, gdy odpowiada pośrednik.",
+    "**Policz terminy.** Roszczenie z umowy: 6 lat, z końcem roku kalendarzowego (art. 118 k.c.). Roszczenie z czynu niedozwolonego: 3 lata od dowiedzenia się o szkodzie i osobie obowiązanej do jej naprawienia, nie dłużej niż 10 lat od zdarzenia (art. 442¹ § 1 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Opłata od pozwu o kwotę powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu. Przy kwotach do 20 000 zł obowiązują opłaty stałe od 30 do 1000 zł (art. 13 ust. 1–2 ustawy o kosztach sądowych w sprawach cywilnych)."
+  ],
+  [
+   "h2",
+   "6. Wady techniczne: wilgoć, dach, instalacja"
+  ],
+  [
+   "p",
+   "Przy wadach technicznych pozew przeciwko pośrednikowi jest trudniejszy. Pośrednik nie jest rzeczoznawcą budowlanym. Zawilgocona ściana pod nową farbą albo nieszczelna izolacja fundamentów to zwykle wada, której przy oglądaniu nie widać. Wtedy pierwsza i mocniejsza droga to rękojmia wobec sprzedającego. Szerzej opisuję ją w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "p",
+   "Inaczej jest, gdy pośrednik złożył konkretne zapewnienie, np. „dach wymieniony w zeszłym roku” albo „piwnica sucha”, i nie miał na to podstaw. Ogólne hasło „dom bez wad” trudniej przełożyć na winę i związek przyczynowy niż takie zdanie."
+  ],
+  [
+   "p",
+   "Takie zapewnienie może mieć znaczenie także wobec sprzedającego. Art. 556¹ § 1 pkt 2 k.c. mówi o rzeczy, która „nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego”. Przepis mówi o zapewnieniu sprzedawcy. Czy obejmuje zapewnienie pośrednika, zależy od okoliczności sprawy."
+  ],
+  [
+   "p",
+   "Dwa ryzyka po stronie kupującego:"
+  ],
+  [
+   "ol",
+   [
+    "**Wiedza o wadzie.** Sprzedawca nie odpowiada z rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy (art. 557 § 1 k.c.).",
+    "**Przyczynienie się.** Jeżeli kupujący nie obejrzał domu albo nie przeczytał dokumentu, który dostał, odszkodowanie może zostać obniżone (art. 362 k.c.)."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy pośrednik odpowiada z rękojmi za wady domu?"
+  ],
+  [
+   "p",
+   "Nie. Rękojmia obciąża sprzedawcę (art. 556 k.c.). Pośrednik odpowiada za nienależyte wykonanie swojej usługi albo za czyn niedozwolony."
+  ],
+  [
+   "h3",
+   "Czy mogę pozwać od razu ubezpieczyciela biura?"
+  ],
+  [
+   "p",
+   "Tak, art. 822 § 4 k.c. na to pozwala. Ubezpieczyciel zapłaci jednak tylko wtedy, gdy pośrednik ponosi winę za szkodę."
+  ],
+  [
+   "h3",
+   "Biuro pracowało dla sprzedającego, a ja nie podpisałem z nim umowy. Czy coś mi przysługuje?"
+  ],
+  [
+   "p",
+   "Możesz powołać się na art. 415 k.c., jeżeli pośrednik z winy przekazał Ci nieprawdziwą informację. Termin przedawnienia to 3 lata od dowiedzenia się o szkodzie i osobie obowiązanej do jej naprawienia."
+  ],
+  [
+   "h3",
+   "Biuro nie dało mi kopii polisy OC. Co mogę zrobić?"
+  ],
+  [
+   "p",
+   "Wezwij je na piśmie do jej przedłożenia w ciągu 7 dni. Jeżeli tego nie zrobi, możesz wypowiedzieć umowę pośrednictwa ze skutkiem natychmiastowym (art. 181 ust. 3b u.g.n.)."
+  ],
+  [
+   "h3",
+   "Co jeśli w umowie biuro wyłączyło odpowiedzialność za wady?"
+  ],
+  [
+   "p",
+   "Liczy się, co biuro miało zrobić według umowy i jak to zrobiło. W sprawie V ACa 1226/17 umowa zawierała takie wyłączenie, a pośrednik przekazał odpis księgi wieczystej z wpisem o egzekucji, więc pozew oddalono."
+  ]
+ ]
+},
+{
+ "slug": "wada-prawna-dzialki-zasiedzenie-sluzebnosci-drogi-roszczenia-kupujacego",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny zakupu, odpis księgi wieczystej oraz wniosek sąsiada, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wada prawna działki: służebność drogi, której nie było w księdze. Roszczenia kupującego",
+ "metaTitle": "Wada prawna działki: służebność spoza księgi wieczystej",
+ "metaDesc": "Sąsiad zasiedział przejazd przez kupioną działkę, a księga była czysta? Pokazuję, kiedy sprzedawca odpowiada z rękojmi i jak obniżyć cenę w ciągu roku.",
+ "excerpt": "Po zakupie działki sąsiad wykazuje zasiedzenie służebności drogi, której nie było w księdze wieczystej. Pokazuję, czy czysta księga chroni i co można odzyskać od sprzedawcy.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wada prawna",
+  "rękojmia",
+  "służebność drogi",
+  "zasiedzenie służebności",
+  "księga wieczysta",
+  "obniżenie ceny",
+  "zakup działki"
+ ],
+ "cover": "/assets/blog-wada-prawna-dzialki-zasiedzenie-sluzebnosci-drogi-roszczenia-kupujacego.jpg",
+ "coverAlt": "Okładka wpisu: „Służebność spoza księgi – kto zapłaci?”, obok utwardzony przejazd wzdłuż działki prowadzący do bramy sąsiada",
+ "related": [
+  "audyt-stanu-prawnego-nieruchomosci"
+ ],
+ "faq": [
+  {
+   "q": "Czy czysta księga wieczysta chroni mnie przed służebnością sąsiada?",
+   "a": "Zwykle nie. Według przeważającego orzecznictwa Sądu Najwyższego służebność nabyta przez zasiedzenie obciąża nieruchomość z mocy ustawy i rękojmia księgi przeciwko niej nie działa (art. 7 pkt 1 u.k.w.h.)."
+  },
+  {
+   "q": "Czy zasiedzianą służebność drogi można uznać za wadę prawną działki?",
+   "a": "Tak, jeżeli termin zasiedzenia upłynął przed sprzedażą. Działka była wtedy obciążona prawem osoby trzeciej (art. 556³ k.c.)."
+  },
+  {
+   "q": "Ile mam czasu na obniżenie ceny?",
+   "a": "Rok od dnia, w którym dowiedziałeś się o wadzie, a jeżeli dowiedziałeś się o niej na skutek powództwa osoby trzeciej, rok od uprawomocnienia orzeczenia w sporze z nią (art. 576 k.c.). Bezpieczniej liczyć od dnia, w którym dowiedziałeś się o roszczeniu sąsiada."
+  },
+  {
+   "q": "O ile można obniżyć cenę?",
+   "a": "Proporcjonalnie. Obniżona cena ma się tak do ceny z umowy, jak wartość działki ze służebnością do wartości bez niej (art. 560 § 3 k.c.). Potrzebny jest operat rzeczoznawcy."
+  },
+  {
+   "q": "Co, jeżeli nie zawiadomię sprzedawcy o sprawie z sąsiadem?",
+   "a": "Sprzedawca może się zwolnić z rękojmi w takim zakresie, w jakim jego udział był potrzebny do wykazania, że roszczenia sąsiada były bezzasadne (art. 573 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz działkę. Księga wieczysta czysta, dział III pusty. Wzdłuż granicy biegnie utwardzony pas, którym sąsiad z tyłu dojeżdża do domu. Sprzedawca mówi, że sąsiad „czasem przejeżdża, po znajomości”. Po zakupie stawiasz płot, a sąsiad składa w sądzie wniosek o stwierdzenie zasiedzenia służebności."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Pierwsze pytanie brzmi: czy czysta księga Cię chroni. Zwykle nie. Drugie: czy możesz coś odzyskać od sprzedawcy. Często tak, ale wszystko zależy od jednej daty. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "W 2022 r. kupujący nabywa od osoby prywatnej działkę budowlaną o powierzchni ok. 1500 m². Odpis księgi wieczystej nie pokazuje żadnych obciążeń. Wzdłuż jednej granicy biegnie pas szerokości ok. 4 m utwardzony tłuczniem. Kończy się bramą wjazdową na posesję sąsiada."
+  ],
+  [
+   "p",
+   "Sąsiad utwardził ten pas w 1991 r. i od tego czasu nim jeździ. Umowy nigdy nie było. W akcie notarialnym jest zdanie: „kupujący zna stan faktyczny nieruchomości”. O przejazd kupujący pytał. Usłyszał, że sąsiad jeździ grzecznościowo, „po znajomości”."
+  ],
+  [
+   "p",
+   "Kilka miesięcy po zakupie kupujący stawia ogrodzenie w poprzek pasa. Sąsiad składa wniosek o stwierdzenie zasiedzenia służebności przejazdu."
+  ],
+  [
+   "p",
+   "Kupujący broni się księgą wieczystą. Kupił od właściciela ujawnionego w księdze, a służebności tam nie było. Sąd ten argument odrzuca. Ustala, że sąsiad od 1991 r. korzystał z trwałego i widocznego urządzenia, czyli utwardzonej drogi z bramą. Nawet przy złej wierze 30 lat upłynęło w 2021 r., a więc przed sprzedażą. Służebność obciążała działkę z mocy ustawy, zanim kupujący ją nabył. Sąd stwierdza zasiedzenie."
+  ],
+  [
+   "p",
+   "W trakcie postępowania kupujący zawiadamia sprzedawcę i wzywa go do udziału w sprawie. Po uprawomocnieniu postanowienia zamawia operat. Rzeczoznawca ustala, że służebność obniża wartość działki o 12%. Kupujący składa sprzedawcy oświadczenie o obniżeniu ceny i żąda zwrotu różnicy oraz kosztów."
+  ],
+  [
+   "p",
+   "Sprzedawca odpowiada, że kupujący widział drogę, więc wiedział o wadzie. Ta część sporu jest otwarta. Zależy od tego, co kupujący wiedział o charakterze przejazdu. Zapewnienie „po znajomości” może tu działać na jego korzyść."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwa spory, a nie jeden."
+  ],
+  [
+   "ol",
+   [
+    "**Kupujący przeciwko sąsiadowi.** Czy czysta księga wieczysta chroni nabywcę przed służebnością, której w niej nie wpisano.",
+    "**Kupujący przeciwko sprzedawcy.** Czy sprzedawca odpowiada za to, że sprzedał działkę obciążoną cudzym prawem, i ile musi oddać."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw ustalam, kiedy upłynął termin zasiedzenia: przed zakupem czy po nim. Od tej daty zależy, czy jest kogo pozywać."
+  ],
+  [
+   "p",
+   "Jeżeli termin upłynął przed sprzedażą, działka w chwili sprzedaży była już obciążona prawem osoby trzeciej. To wada prawna. Jeżeli upłynął dopiero po zakupie, w chwili sprzedaży obciążenia jeszcze nie było. Trudno wtedy mówić o wadzie prawnej sprzedanej działki, a przerwać bieg zasiedzenia mógł już sam kupujący. Sprzedaż działki nie przerywa biegu zasiedzenia. Przerywa go czynność przed sądem (art. 175 w zw. z art. 123 § 1 pkt 1 k.c.)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Zasiedzenie służebności.** Art. 292 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Służebność gruntowa może być nabyta przez zasiedzenie tylko w wypadku, gdy polega na korzystaniu z trwałego i widocznego urządzenia. Przepisy o nabyciu własności nieruchomości przez zasiedzenie stosuje się odpowiednio.”"
+  ],
+  [
+   "p",
+   "Terminy wynikają z art. 172 k.c.: 20 lat przy dobrej wierze, 30 lat przy złej wierze. Utwardzona droga z bramą to typowe trwałe i widoczne urządzenie."
+  ],
+  [
+   "p",
+   "**Rękojmia wiary publicznej ksiąg wieczystych.** Art. 5 ustawy o księgach wieczystych i hipotece:"
+  ],
+  [
+   "quote",
+   "„W razie niezgodności między stanem prawnym nieruchomości ujawnionym w księdze wieczystej a rzeczywistym stanem prawnym treść księgi rozstrzyga na korzyść tego, kto przez czynność prawną z osobą uprawnioną według treści księgi nabył własność lub inne prawo rzeczowe (rękojmia wiary publicznej ksiąg wieczystych).”"
+  ],
+  [
+   "p",
+   "Ta ochrona ma dwa ograniczenia. Pierwsze to zła wiara nabywcy (art. 6 ust. 2):"
+  ],
+  [
+   "quote",
+   "„W złej wierze jest ten, kto wie, że treść księgi wieczystej jest niezgodna z rzeczywistym stanem prawnym, albo ten, kto z łatwością mógł się o tym dowiedzieć.”"
+  ],
+  [
+   "p",
+   "Drugie to prawa, przeciwko którym rękojmia w ogóle nie działa. Art. 7 pkt 1 wymienia:"
+  ],
+  [
+   "quote",
+   "„prawom obciążającym nieruchomość z mocy ustawy, niezależnie od wpisu”"
+  ],
+  [
+   "p",
+   "**Rękojmia sprzedawcy za wadę prawną.** Art. 556³ k.c.:"
+  ],
+  [
+   "quote",
+   "„Rzecz dotknięta jest wadą prawną, jeżeli stanowi własność osoby trzeciej, jest obciążona prawem osoby trzeciej albo ograniczenie w korzystaniu lub rozporządzaniu rzeczą wynika z decyzji lub orzeczenia właściwego organu.”"
+  ],
+  [
+   "p",
+   "Kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (art. 560 § 1 k.c.). Od umowy nie odstąpi, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Jak liczyć obniżenie, mówi art. 560 § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady.”"
+  ],
+  [
+   "p",
+   "Gdy osoba trzecia dochodzi roszczeń, kupujący ma obowiązek z art. 573 k.c.:"
+  ],
+  [
+   "quote",
+   "„Kupujący, przeciwko któremu osoba trzecia dochodzi roszczeń dotyczących rzeczy sprzedanej, obowiązany jest niezwłocznie zawiadomić o tym sprzedawcę i wezwać go do wzięcia udziału w sprawie.”"
+  ],
+  [
+   "p",
+   "Jeżeli tego zaniecha, a osoba trzecia wygra, sprzedawca zostaje zwolniony z rękojmi w takim zakresie, w jakim jego udział był potrzebny do wykazania, że roszczenia były bezzasadne."
+  ],
+  [
+   "p",
+   "Termin określa art. 576 k.c. Odsyła do art. 568 § 2–5 k.c. (roczny termin), z tym że:"
+  ],
+  [
+   "quote",
+   "„bieg terminu, o którym mowa w art. 568 § 2, rozpoczyna się od dnia, w którym kupujący dowiedział się o istnieniu wady, a jeżeli kupujący dowiedział się o istnieniu wady dopiero na skutek powództwa osoby trzeciej – od dnia, w którym orzeczenie wydane w sporze z osobą trzecią stało się prawomocne.”"
+  ],
+  [
+   "p",
+   "Po obniżeniu ceny kupujący może też żądać naprawienia szkody, którą poniósł, bo zawarł umowę, nie wiedząc o wadzie (art. 574 § 1 k.c.). Przepis wymienia m.in. koszty zawarcia umowy, nakłady i koszty procesu. Odpowiedzialność ta nie zależy od winy sprzedawcy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Czysta księga nie chroni przed zasiedzianą służebnością.** Sąd Najwyższy, [postanowienie z 28.03.2017, II CSK 462/16](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=M1sORJcBZvGrB8P_76Fg), rozpoznał sprawę właściciela gruntu rolnego kupionego w 1999 r. Od 1970 r. biegła przez niego linia 220 kV, a księga wieczysta nie ujawniała służebności. Zasiedzenie nastąpiło w 1990 r., czyli przed zakupem. Właściciel powoływał się na rękojmię wiary publicznej księgi. Sąd Najwyższy oddalił jego skargę kasacyjną. Wyjaśnił, że art. 7 pkt 1 u.k.w.h. stosuje się do służebności gruntowej i służebności przesyłu nabytych przez zasiedzenie. Dodał: „Dodać należy że ochrona praw uprzywilejowanych na podstawie art. 7 u.k.w.h. następuje bez względu na dobrą wiarę nabywcy.”"
+  ],
+  [
+   "p",
+   "**Linia jest ustabilizowana.** Sąd Najwyższy, [postanowienie z 9.01.2018, V CSK 367/17](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=f1zoRJcBZvGrB8P_ywBT), odmówił przyjęcia skargi kasacyjnej właścicielki działki. Pytała, czy rękojmia księgi chroni nabywcę przed zasiedzianą, nieujawnioną służebnością. Sąd Najwyższy uznał, że to zagadnienie jest już rozstrzygnięte. Według tego poglądu „w interesie publicznym rękojmia nie działa przeciwko uprzywilejowanym prawom, nie ujawnionym w księdze wieczystej, lecz obciążającym nieruchomość z mocy prawa (…), do których zalicza się również służebność gruntowa nabyta w drodze zasiedzenia”. To postanowienie wydano na etapie przedsądu, a nie po merytorycznym rozpoznaniu skargi."
+  ],
+  [
+   "p",
+   "**Linia odmienna: ochrona tylko w dobrej wierze.** Sąd Najwyższy, [postanowienie z 12.02.2015, IV CSK 280/14](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=tluyQ5cBZvGrB8P_a4bo), przyjął inne założenie. Wskazał: „Obecnie obowiązujące przepisy rozstrzygają kolizję pomiędzy prawem nabytym w drodze zasiedzenia, a prawem nabytym w wyniku rękojmi na korzyść tego ostatniego”. W tej sprawie poprzednicy właścicieli kupili grunt pod liniami już po dacie zasiedzenia, a księga była czysta. Mimo to właściciele przegrali. Sądy uznały ich poprzedników za nabywców w złej wierze, bo słupy były wyraźnie widoczne. Sąd Najwyższy tę ocenę podzielił i oddalił skargę kasacyjną właścicieli."
+  ],
+  [
+   "p",
+   "Dla kupującego działkę z widoczną drogą obie linie prowadzą zwykle do tego samego wyniku. Według pierwszej rękojmia księgi w ogóle nie działa. Według drugiej działa tylko przy dobrej wierze, a utwardzona droga z bramą zwykle oznacza, że kupujący „z łatwością mógł się dowiedzieć”. Ochrona przed sąsiadem jest możliwa tylko wtedy, gdy urządzenie nie sugerowało cudzego prawa. To trzeba ocenić w konkretnej sprawie."
+  ],
+  [
+   "p",
+   "Orzeczenia o sporze kupującego ze sprzedawcą o taką służebność w publicznych bazach nie znalazłem. Ta część opiera się na przepisach o rękojmi."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal daty.** Kiedy sąsiad zaczął jeździć, kiedy utwardził pas, kiedy postawił bramę. Pomagają historyczne ortofotomapy z geoportalu (pokazują drogę w kolejnych latach), stare zdjęcia i zeznania sąsiadów. Sąsiad przedstawi podobne dowody. Lepiej znać je przed rozprawą.",
+    "**Przeczytaj akt notarialny i odpis zupełny księgi.** Szukasz zapisu o wyłączeniu rękojmi, zapewnień sprzedawcy o braku obciążeń i zdań w rodzaju „kupujący zna stan faktyczny”.",
+    "**Zawiadom sprzedawcę od razu.** Gdy tylko dostaniesz wniosek sąsiada, wyślij sprzedawcy pismo za potwierdzeniem odbioru. Wezwij go do udziału w sprawie (art. 573 k.c.). W procesie służy do tego przypozwanie (art. 84–85 k.p.c.), w postępowaniu nieprocesowym stosuje się je odpowiednio (art. 13 § 2 k.p.c.).",
+    "**Pilnuj terminu.** Na obniżenie ceny masz rok (art. 576 k.c.). Czy wniosek sąsiada o stwierdzenie zasiedzenia to „powództwo” w rozumieniu tego przepisu, ustawa wprost nie mówi. Bezpieczniej liczyć rok od dnia, w którym dowiedziałeś się o roszczeniu sąsiada.",
+    "**Zamów operat.** Rzeczoznawca wycenia działkę w dwóch wariantach: bez służebności i ze służebnością. Bez tych dwóch liczb nie policzysz obniżenia.",
+    "**Złóż oświadczenie o obniżeniu ceny.** Na piśmie, do sprzedawcy. Wskaż wadę, postanowienie o zasiedzeniu, operat i kwotę. Osobno zażądaj kosztów z art. 574 k.c.: kosztów aktu notarialnego, nakładów i kosztów postępowania z sąsiadem.",
+    "**Jeżeli sprzedawca nie zapłaci, złóż pozew o zapłatę.** Do 20 000 zł opłata sądowa jest stała i wynosi od 30 do 1000 zł. Powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu (art. 13 ust. 1–2 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "**Przykład liczenia.** Cena z umowy: 320 000 zł. Wartość działki bez służebności według operatu: 340 000 zł. Wartość ze służebnością: 299 200 zł, czyli o 12% mniej. Obniżona cena to 320 000 zł × 299 200 / 340 000 = 281 600 zł. Sprzedawca powinien zwrócić 38 400 zł plus koszty z art. 574 k.c. Opłata od pozwu o 38 400 zł wyniesie 1920 zł."
+  ],
+  [
+   "p",
+   "To nie jest „wartość służebności” ani wynagrodzenie, które sąsiad płaciłby za przejazd. Obniżenie ceny liczy się proporcją, o tyle procent, o ile służebność obniża wartość działki."
+  ],
+  [
+   "h2",
+   "6. Na co uważać"
+  ],
+  [
+   "ul",
+   [
+    "**Wiedza kupującego.** Sprzedawca jest zwolniony z rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy (art. 557 § 1 k.c.). Sprzedawca będzie twierdził, że widoczna droga to wiedza o służebności. Czy samo widzenie drogi wystarcza, zależy od okoliczności. Zbierz dowód zapewnienia sprzedawcy, że przejazd jest grzecznościowy: korespondencję albo świadków.",
+    "**Wyłączenie rękojmi w akcie.** Strony mogą rękojmię ograniczyć albo wyłączyć (art. 558 § 1 k.c.). Jeżeli kupującym jest konsument, jest to dopuszczalne tylko w przypadkach określonych w przepisach szczególnych. Wyłączenie jest bezskuteczne, jeżeli sprzedawca zataił podstępnie wadę przed kupującym (art. 558 § 2 k.c.).",
+    "**Sprzedawca może usunąć wadę.** Jeżeli niezwłocznie i bez nadmiernych niedogodności dla kupującego usunie wadę, obniżenie ceny odpada (art. 560 § 1 k.c.). Przykład: sprzedawca dogada się z sąsiadem, żeby ten zrzekł się służebności.",
+    "**Brak pięciu lat.** Pięcioletni termin z art. 568 § 1 k.c. dotyczy wad fizycznych. Przy wadzie prawnej obowiązuje roczny termin z art. 576 k.c.",
+    "**Zasiedzenie po zakupie.** Jeżeli termin upłynął dopiero po zakupie, rękojmia sprzedawcy zwykle odpada. Zostaje wtedy spór z sąsiadem o samo zasiedzenie."
+   ]
+  ],
+  [
+   "p",
+   "O tym, kiedy sąsiad w ogóle może zasiedzieć przejazd, piszę w tekście Zasiedzenie służebności drogi: czy można przejąć prawo przejazdu po 30 latach? Rękojmię za wady fizyczne przy zakupie z rynku wtórnego opisuję w tekście Wady ukryte mieszkania lub domu z rynku wtórnego: rękojmia sprzedawcy, terminy i obniżenie ceny. Jak uniknąć takiej sytuacji przed zakupem, pokazuję w tekście Co sprawdzić przed zakupem działki, domu i mieszkania – lista kontrolna prawnika."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy czysta księga wieczysta chroni mnie przed służebnością sąsiada?"
+  ],
+  [
+   "p",
+   "Zwykle nie. Według przeważającego orzecznictwa Sądu Najwyższego służebność nabyta przez zasiedzenie obciąża nieruchomość z mocy ustawy i rękojmia księgi przeciwko niej nie działa (art. 7 pkt 1 u.k.w.h.)."
+  ],
+  [
+   "h3",
+   "Czy zasiedzianą służebność drogi można uznać za wadę prawną działki?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli termin zasiedzenia upłynął przed sprzedażą. Działka była wtedy obciążona prawem osoby trzeciej (art. 556³ k.c.)."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na obniżenie ceny?"
+  ],
+  [
+   "p",
+   "Rok od dnia, w którym dowiedziałeś się o wadzie, a jeżeli dowiedziałeś się o niej na skutek powództwa osoby trzeciej, rok od uprawomocnienia orzeczenia w sporze z nią (art. 576 k.c.). Bezpieczniej liczyć od dnia, w którym dowiedziałeś się o roszczeniu sąsiada."
+  ],
+  [
+   "h3",
+   "O ile można obniżyć cenę?"
+  ],
+  [
+   "p",
+   "Proporcjonalnie. Obniżona cena ma się tak do ceny z umowy, jak wartość działki ze służebnością do wartości bez niej (art. 560 § 3 k.c.). Potrzebny jest operat rzeczoznawcy."
+  ],
+  [
+   "h3",
+   "Co, jeżeli nie zawiadomię sprzedawcy o sprawie z sąsiadem?"
+  ],
+  [
+   "p",
+   "Sprzedawca może się zwolnić z rękojmi w takim zakresie, w jakim jego udział był potrzebny do wykazania, że roszczenia sąsiada były bezzasadne (art. 573 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "wysokosc-pomieszczen-wada-mieszkania-od-dewelopera",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, kartę lokalu lub prospekt, protokół odbioru oraz wyniki pomiarów, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wysokość pomieszczeń jako wada mieszkania: 2,45 m zamiast 2,60 m i „tolerancja” dewelopera",
+ "metaTitle": "Wysokość pomieszczeń a wada mieszkania od dewelopera",
+ "metaDesc": "Salon ma 2,45 m, a w karcie lokalu było 2,60 m? Pokazuję, kiedy niski sufit jest wadą, co z „tolerancją wykonawczą” i jak obniżyć cenę.",
+ "excerpt": "Deweloper zapewnił o 2,60 m, a salon ma 2,45 m. Wyjaśniam, kiedy wysokość pomieszczeń jest wadą mieszkania, dlaczego „tolerancja” nie wystarczy i co zrobić.",
+ "date": "25 grudnia 2026",
+ "iso": "2026-12-25",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wysokość pomieszczeń",
+  "rękojmia",
+  "wada mieszkania",
+  "warunki techniczne",
+  "deweloper",
+  "obniżenie ceny",
+  "odbiór mieszkania"
+ ],
+ "cover": "/assets/blog-wysokosc-pomieszczen-wada-mieszkania-od-dewelopera.jpg",
+ "coverAlt": "Okładka wpisu: „Za niski sufit – czy to wada?”, obok pusty salon w nowym mieszkaniu i dalmierz laserowy mierzący wysokość do sufitu",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest minimalna wysokość pokoju w mieszkaniu?",
+   "a": "2,5 m w świetle. Tak stanowi § 72 ust. 1 dawnych warunków technicznych, a od 1.12.2026 § 67 ust. 1 nowych. Wymóg się nie zmienił."
+  },
+  {
+   "q": "Czy deweloper może się zasłonić tolerancją wykonawczą?",
+   "a": "Nie ma przepisu, który dawałby deweloperowi 15 cm. Próg 2% z Prawa budowlanego dotyczy wysokości budynku wobec urzędu. W jednej ze spraw sąd uznał za bez znaczenia odstępstwa kilkumilimetrowe, nie centymetrowe."
+  },
+  {
+   "q": "Położyłam panele. Czy deweloper powie, że to moja wina?",
+   "a": "Prawdopodobnie tak. Dlatego liczy się pomiar od wylewki do stropu. Jeżeli już tam jest poniżej 2,5 m albo poniżej obiecanej wysokości, panele nie zmieniają oceny."
+  },
+  {
+   "q": "Czy muszę zgłosić wadę niezwłocznie po jej zauważeniu?",
+   "a": "Obowiązek niezwłocznego zawiadomienia dotyczy sprzedaży między przedsiębiorcami (art. 563 § 1 k.c.). Konsumenta nie dotyczy. Pilnujesz terminów z art. 568 k.c."
+  },
+  {
+   "q": "Czy mogę żądać podniesienia sufitu?",
+   "a": "Możesz żądać usunięcia wady (art. 561 § 1 k.c.). Sprzedawca może odmówić sposobu wybranego przez kupującego, jeżeli jest niemożliwy albo wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). W bloku zwykle realne jest obniżenie ceny."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wprowadzasz się do nowego mieszkania i salon wydaje się niski. Bierzesz dalmierz: 2,45 m. W karcie lokalu stało 2,60 m. Piszesz do dewelopera, a on odpowiada jednym zdaniem: „mieści się w tolerancji wykonawczej, a wysokość obniżyła Pani podłoga”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Czy 15 cm to wada, czy drobiazg? W takiej sprawie rozstrzygają trzy rzeczy: co deweloper zapisał w dokumentach, ile wynosi minimum z warunków technicznych i co wiedziałaś przy odbiorze. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupiła od dewelopera mieszkanie trzypokojowe w bloku. Pozwolenie na budowę wydano przed 1.12.2026. W prospekcie i w karcie lokalu dołączonej do umowy deweloperskiej zapisano: „wysokość pomieszczeń w świetle 2,60 m”. Lokal miał być oddany w standardzie deweloperskim, bez podłóg."
+  ],
+  [
+   "p",
+   "Przy odbiorze nikt nie mierzył wysokości. W protokole wpisano tylko rysy na ścianie i regulację okien. Po akcie notarialnym nabywczyni położyła panele. Dopiero wtedy zmierzyła salon: 2,45 m."
+  ],
+  [
+   "p",
+   "Deweloper odpisał, że to „tolerancja wykonawcza”, a resztę wysokości zabrała podłoga ułożona przez nabywczynię. Naprawy nie zaproponował."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper broni się dwoma argumentami. Pierwszy: istnieje jakaś tolerancja, w której 15 cm się mieści. Drugi: to nie on obniżył pokój, tylko nabywczyni."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od rachunku. 2,60 m minus 2,45 m to 0,15 m, czyli 5,8% mniej niż w karcie lokalu. To także 5 cm poniżej minimum, jakie przepisy techniczne wymagają dla pokoju w budynku mieszkalnym. Wada jest więc podwójna: niezgodność z zapewnieniem dewelopera i niezgodność z przepisami."
+  ],
+  [
+   "p",
+   "Potem szukam odpowiedzi na pytanie o podłogę. Wysokość w świetle mierzy się po wykończeniu, a każda warstwa ją obniża. Dlatego trzeba ustalić, ile było od wylewki do stropu, zanim pojawiły się panele."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Rękojmię przy sprzedaży reguluje Kodeks cywilny. Art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Art. 556¹ § 1 k.c. mówi, na czym polega wada:"
+  ],
+  [
+   "quote",
+   "„Wada polega na niezgodności rzeczy sprzedanej z umową. W szczególności rzecz sprzedana jest niezgodna z umową, jeżeli: 1) nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia; 2) nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym przedstawiając próbkę lub wzór; (…)”"
+  ],
+  [
+   "p",
+   "Po przeniesieniu własności do odpowiedzialności dewelopera za wady stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży. Tak stanowi art. 41a ustawy deweloperskiej, obowiązujący od 9.09.2025."
+  ],
+  [
+   "p",
+   "Minimalną wysokość pokoju wyznaczają warunki techniczne. Do bloków z pozwoleniem albo wnioskiem o pozwolenie sprzed 1.12.2026 stosuje się nadal rozporządzenie z 2002 r. w brzmieniu z 20.09.2026 (§ 394 ust. 1 nowych warunków technicznych). Jego § 72 ust. 1 przewiduje dla pokoi w budynkach mieszkalnych minimalną wysokość w świetle 2,5 m. Nowe warunki techniczne (Dz.U. 2026 poz. 1579, w życie od 1.12.2026) w § 67 ust. 1 utrzymują to samo minimum dla pomieszczenia mieszkalnego w budynku mieszkalnym: 2,5 m. Przy stropie pochyłym liczy się wysokość średnia, ale nie niższa niż 1,9 m."
+  ],
+  [
+   "p",
+   "Ustawa deweloperska nie każe wpisywać wysokości pomieszczeń do umowy. Art. 35 ust. 1 pkt 6 wymaga określenia powierzchni użytkowej, powierzchni i układu pomieszczeń oraz zakresu i standardu prac wykończeniowych. Wysokość trafia więc zwykle do prospektu, karty lokalu albo opisu standardu. To tam jej szukam."
+  ],
+  [
+   "p",
+   "A „tolerancja”? Prawo budowlane zna próg 2% dla wysokości, ale w art. 36a ust. 5 pkt 2 lit. b dotyczy on wysokości całego obiektu i tego, czy odstąpienie od projektu jest istotne wobec urzędu. Nie mówi nic o wysokości pokoju ani o tym, co nabywca dostał od dewelopera. Nawet liczone tą miarą 15 cm na 2,60 m to 5,8%, nie 2%."
+  ],
+  [
+   "p",
+   "Jeżeli umowa zawiera własną klauzulę „tolerancji”, pamiętaj o art. 558 § 1 k.c. Gdy kupującym jest konsument, ograniczenie lub wyłączenie rękojmi jest dopuszczalne tylko w przypadkach określonych w przepisach szczególnych."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W bazach publicznych nie znalazłem wyroku z ostatnich lat o samej wysokości pokoi w mieszkaniu od dewelopera. Są za to orzeczenia, które wyznaczają zasady."
+  ],
+  [
+   "p",
+   "**Parametr z umowy i normy techniczne.** Sąd Najwyższy w [wyroku z 25.02.2022, II CSKP 109/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=ZVwgRpcBZvGrB8P_4Jnv), rozpoznawał sprawę wykończonego lokalu użytkowego kupionego za 700 000 zł netto. W umowie wpisano 87,80 m², a pomiar wykazał 64,90 m². Sądy niższych instancji uznały, że to nie wada, bo lokal nadal nadaje się do działalności. SN uchylił wyrok i przekazał sprawę do ponownego rozpoznania. Napisał: „Z drugiej strony, rzecz jako przedmiot sprzedaży, musi być takiej jakości, jak umówiły się strony, nadawać się do umówionego użytku, odpowiadać normom technicznym.” Spór dotyczył powierzchni, nie wysokości, i dawnego brzmienia art. 556 k.c. Zasada jest jednak ogólna: argument „przecież da się w tym mieszkać” nie wystarcza."
+  ],
+  [
+   "p",
+   "**Pokoje poniżej 2,5 m to wada do usunięcia.** Sąd Apelacyjny w Katowicach, [wyrok z 23.01.2014, I ACa 1045/13](https://www.saos.org.pl/judgments/38371), oddalił apelację wykonawcy, który budował dla inwestorki dwa domy. Biegły stwierdził liczne wady, a wśród wad do usunięcia „w związku z przepisami techniczno-budowlanymi” wymienił „niewłaściwa wysokość pomieszczeń parteru (wynosi 233 do 242 cm, a powinna 250 cm)”. Sąd okręgowy zasądził dla inwestorki 219 889,91 zł odszkodowania, a sąd apelacyjny ten wyrok utrzymał. To była umowa o roboty budowlane, nie sprzedaż, a stropy były drewniane, więc dało się je podnieść."
+  ],
+  [
+   "p",
+   "**Wysokość mierzy się po wykończeniu.** Sąd Okręgowy w Poznaniu, [wyrok z 25.07.2014, XV Ca 541/14](https://www.saos.org.pl/judgments/68505), utrzymał wyrok przeciwko firmie remontowej. Po montażu sufitów podwieszanych i paneli pokoje miały 2,36–2,39 m, a biegły uznał to za niezgodne z § 72 warunków technicznych. Firma broniła się, że klientka sama zaproponowała takie rozwiązanie. Sąd odpowiedział: „Pozwany, powodując obniżenie wysokości mieszkania poniżej dopuszczalnego przepisami prawa poziomu, postąpił wadliwie.” Z tej sprawy wynika też ostrzeżenie dla nabywcy. Jeżeli to Twoje wykończenie zeszło poniżej 2,5 m, deweloper za to nie odpowiada."
+  ],
+  [
+   "p",
+   "**Linia ostrzegawcza: wiedza kupującego i drobne odstępstwa.** Sąd Okręgowy w Szczecinie (wyrok z 19.01.2018, I C 430/15) rozpoznawał sprawę domu kupionego w 2011 r. za 400 000 zł od spółki, która budowała osiedle. Poddasze opisane w projekcie jako „użytkowe” miało ok. 2 m wysokości, a umowa nie odsyłała do projektu. Kupujący przed umową oglądał dom i wiedział, że poddasze jest w praktyce strychem. W tym zakresie sąd odmówił rękojmi. O schodach, które odbiegały od warunków technicznych o kilka milimetrów, napisał: „Ewentualne odstępstwa, nawet jeśli obniżają komfort korzystania ze schodów ze względu na ich rozmiary, nie powinny więc mieć żadnego znaczenia dla przyjęcia odpowiedzialności z rękojmi.” Z żądanych 83 976,83 zł obniżenia ceny zasądził 4 760,33 zł. Sąd Apelacyjny w Szczecinie [wyrokiem z 26.04.2019, I ACa 558/18](https://www.saos.org.pl/judgments/388199), ten wyrok utrzymał."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika jedna praktyczna reguła. Argument „tolerancji” ma sens przy milimetrach. Wysokość poniżej 2,5 m sądy w opisanych sprawach traktowały jako wadę. Rękojmię może natomiast odebrać wiedza nabywcy o wadzie i brak parametru w dokumentach."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zmierz wysokość przy odbiorze.** W kilku punktach każdego pokoju, dalmierzem, ze zdjęciami. Wynik poniżej zapewnionego wpisz do protokołu odbioru jako wadę (art. 41 ust. 3 ustawy deweloperskiej).",
+    "**Pilnuj 14 dni.** Deweloper ma 14 dni od podpisania protokołu na uznanie wad albo odmowę z podaniem przyczyn. Jeżeli milczy, uważa się, że wady uznał (art. 41 ust. 4–5). Uznane wady usuwa w 30 dni (art. 41 ust. 6).",
+    "**Rozważ odmowę odbioru.** Przy wadzie istotnej, której deweloper nie uzna w protokole, możesz odmówić odbioru (art. 41 ust. 9). Wadę zauważoną między odbiorem a aktem notarialnym też zgłaszasz, a terminy 14 i 30 dni liczą się od zgłoszenia (art. 41 ust. 19).",
+    "**Zbierz dokumenty z parametrem.** Prospekt, karta lokalu, opis standardu, załączniki do umowy. Sprawdź, czy wysokość podano „w świetle” i w jakim stanie wykończenia.",
+    "**Ustal wysokość od wylewki do stropu.** Najlepiej pomiarem rzeczoznawcy budowlanego. Jeżeli już na wylewce jest poniżej 2,5 m, argument o podłodze upada. Przyczynę ostatecznie ustala biegły.",
+    "**Zamów wycenę lokalu z wadą i bez wady.** Obniżona cena ma pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość lokalu z wadą pozostaje do wartości lokalu bez wady (art. 560 § 3 k.c.). Liczy to rzeczoznawca majątkowy.",
+    "**Złóż oświadczenie o obniżeniu ceny z konkretną kwotą.** Na piśmie, za potwierdzeniem odbioru. Jeżeli jesteś konsumentem, a deweloper nie ustosunkuje się w 14 dni, uważa się, że uznał żądanie za uzasadnione (art. 561⁵ k.c.).",
+    "**Jeżeli deweloper odmówi, pozew o zwrot części ceny.** W procesie potrzebny jest biegły budowlany (wysokość, przyczyna, możliwość naprawy) i biegły od wyceny. Opłata od pozwu przy wartości sporu powyżej 20 000 zł wynosi 5% tej wartości (art. 13 ustawy o kosztach sądowych w sprawach cywilnych). Przy żądaniu 30 000 zł to 1 500 zł."
+   ]
+  ],
+  [
+   "p",
+   "Przykład proporcji, na liczbach wymyślonych: cena z umowy 600 000 zł, wartość lokalu bez wady 640 000 zł, z wadą 620 000 zł. Proporcja 620 000 ÷ 640 000 daje obniżoną cenę 581 250 zł, czyli zwrot 18 750 zł. Obniżka zależy od opinii i bywa niższa, niż oczekuje nabywca."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję oświadczenie o obniżeniu ceny w takiej sprawie, najpierw sprawdzam, czy deweloper może je zablokować naprawą. Może to zrobić tylko wtedy, gdy niezwłocznie i bez nadmiernych niedogodności dla kupującego usunie wadę (art. 560 § 1 k.c.). W bloku z żelbetowymi stropami podniesienie stropu jest moim zdaniem w praktyce niewykonalne albo nadmiernie kosztowne. Zostaje obniżenie ceny."
+  ],
+  [
+   "p",
+   "Jak wygląda cały odbiór i co wpisać do protokołu, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy. Gdy problemem jest metraż, a nie wysokość, przeczytaj tekst Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię."
+  ],
+  [
+   "h2",
+   "6. Dwa progi, terminy i ryzyka"
+  ],
+  [
+   "p",
+   "**Dwa różne progi wady.** Poniżej 2,5 m pokój nie ma właściwości, które pokój mieszkalny powinien mieć (art. 556¹ § 1 pkt 1 k.c.). Powyżej 2,5 m, ale poniżej obiecanej wysokości, na przykład 2,52 m zamiast 2,60 m, wada istnieje tylko wtedy, gdy deweloper zapewnił o 2,60 m (art. 556¹ § 1 pkt 2 k.c.). W naszym kazusie przekroczone są oba progi."
+  ],
+  [
+   "p",
+   "**Wiedza przy wydaniu.** Przy rzeczy, która ma dopiero powstać, sprzedawca jest zwolniony z rękojmi, jeżeli kupujący wiedział o wadzie w chwili wydania (art. 557 § 2 k.c.). Kto zmierzył niski sufit przy odbiorze i nic nie wpisał, daje deweloperowi argument."
+  ],
+  [
+   "p",
+   "**Terminy.** Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Oświadczenie o obniżeniu ceny albo odstąpieniu składa się w terminie roku od stwierdzenia wady. U konsumenta bieg tego terminu nie może zakończyć się przed upływem pięciu lat od wydania (art. 568 § 2–3 k.c.)."
+  ],
+  [
+   "p",
+   "**Odstąpienie od umowy.** Nie odstąpisz, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Czy 5 cm poniżej normy w jednym pokoju to wada istotna, wymaga oceny w konkretnej sprawie. Nie znam orzeczenia, które by to rozstrzygało, więc traktuję odstąpienie jako opcję do analizy, nie jako punkt wyjścia."
+  ],
+  [
+   "p",
+   "**Odszkodowanie.** Obok rękojmi możliwe jest odszkodowanie z art. 471 k.c., ale trzeba wykazać szkodę, na przykład utratę wartości lokalu."
+  ],
+  [
+   "p",
+   "O wszystkich uprawnieniach z rękojmi piszę szerzej w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Jaka jest minimalna wysokość pokoju w mieszkaniu?"
+  ],
+  [
+   "p",
+   "2,5 m w świetle. Tak stanowi § 72 ust. 1 dawnych warunków technicznych, a od 1.12.2026 § 67 ust. 1 nowych. Wymóg się nie zmienił."
+  ],
+  [
+   "h3",
+   "Czy deweloper może się zasłonić tolerancją wykonawczą?"
+  ],
+  [
+   "p",
+   "Nie ma przepisu, który dawałby deweloperowi 15 cm. Próg 2% z Prawa budowlanego dotyczy wysokości budynku wobec urzędu. W jednej ze spraw sąd uznał za bez znaczenia odstępstwa kilkumilimetrowe, nie centymetrowe."
+  ],
+  [
+   "h3",
+   "Położyłam panele. Czy deweloper powie, że to moja wina?"
+  ],
+  [
+   "p",
+   "Prawdopodobnie tak. Dlatego liczy się pomiar od wylewki do stropu. Jeżeli już tam jest poniżej 2,5 m albo poniżej obiecanej wysokości, panele nie zmieniają oceny."
+  ],
+  [
+   "h3",
+   "Czy muszę zgłosić wadę niezwłocznie po jej zauważeniu?"
+  ],
+  [
+   "p",
+   "Obowiązek niezwłocznego zawiadomienia dotyczy sprzedaży między przedsiębiorcami (art. 563 § 1 k.c.). Konsumenta nie dotyczy. Pilnujesz terminów z art. 568 k.c."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać podniesienia sufitu?"
+  ],
+  [
+   "p",
+   "Możesz żądać usunięcia wady (art. 561 § 1 k.c.). Sprzedawca może odmówić sposobu wybranego przez kupującego, jeżeli jest niemożliwy albo wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). W bloku zwykle realne jest obniżenie ceny."
   ]
  ]
 }
