@@ -28090,6 +28090,2317 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "dom-szeregowy-od-dewelopera-mniejsza-dzialka-ogrodzenie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską z rysunkiem zagospodarowania, protokół odbioru oraz projekt aktu notarialnego, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Dom szeregowy od dewelopera – spór o działkę: ogród mniejszy niż na rysunku",
+ "metaTitle": "Dom szeregowy od dewelopera: spór o działkę i płot",
+ "metaDesc": "Działka przy szeregówce mniejsza niż na rysunku z umowy? Pokazuję, co wpisać do protokołu odbioru, co zrobić przed aktem i jak sąd liczy obniżenie ceny.",
+ "excerpt": "Płot stoi półtora metra bliżej domu, a w projekcie aktu działka ma 248 m² zamiast ok. 300 m². Pokazuję, co zrobić przy odbiorze, przed aktem i po nim.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "dom szeregowy",
+  "umowa deweloperska",
+  "protokół odbioru",
+  "rękojmia",
+  "obniżenie ceny",
+  "podział działki"
+ ],
+ "cover": "/assets/blog-dom-szeregowy-od-dewelopera-mniejsza-dzialka-ogrodzenie.jpg",
+ "coverAlt": "Okładka wpisu: „Mniejsza działka – przy szeregówce?”, obok nowe domy szeregowe z ogródkami, płotem i altaną śmietnikową przy skrajnym segmencie",
+ "related": [
+  "spory-o-metraz"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper musi podać w umowie powierzchnię działki pod moim segmentem?",
+   "a": "Wprost nie. Ustawa wymaga powierzchni działki pod całym przedsięwzięciem (art. 35 ust. 1 pkt 3), a działka segmentu jest zwykle w załączniku graficznym."
+  },
+  {
+   "q": "Czy mogę odstąpić od umowy deweloperskiej, bo działka jest mniejsza?",
+   "a": "Tylko w 30 dni od zawarcia umowy i według stanu z dnia umowy (art. 43 ust. 1 pkt 2 i 4). Potem zostaje żądanie wykonania umowy, odszkodowanie i rękojmia."
+  },
+  {
+   "q": "Czy podpisanie aktu z nową powierzchnią odbiera mi rękojmię?",
+   "a": "Jest takie ryzyko, bo art. 557 § 1 k.c. zwalnia sprzedawcę, gdy kupujący wiedział o wadzie. Dlatego przed aktem najlepiej uzgodnić obniżkę albo zapis w akcie podpisany także przez dewelopera."
+  },
+  {
+   "q": "Ile mam czasu na roszczenia z rękojmi?",
+   "a": "Wadę fizyczną nieruchomości trzeba stwierdzić w pięć lat od wydania (art. 568 § 1 k.c.). Przy wadzie prawnej termin biegnie od dowiedzenia się o niej (art. 576 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz skrajny segment w szeregowcu, bo ma ogród z trzech stron. Na odbiorze widzisz, że płot stoi bliżej domu, niż pokazywał rysunek. W projekcie aktu działka ma o kilkadziesiąt metrów mniej. Tak zaczyna się typowy dom szeregowy od dewelopera – spór o działkę i płot."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Deweloper mówi, że „granice są zgodne z mapą”. Taki spór rozstrzyga się w dużej mierze przed aktem notarialnym, nie po nim."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo podpisuje umowę deweloperską na skrajny segment w szeregu czterech domów. Rysunek zagospodarowania przy umowie pokazuje ogród z trzech stron, razem ok. 300 m² działki. Cena domu z działką: 780 000 zł."
+  ],
+  [
+   "p",
+   "Na odbiorze płot stoi półtora metra bliżej domu, niż na rysunku. Za płotem jest pas z altaną śmietnikową i dojściem do drogi wewnętrznej. W projekcie aktu działka ma nowy numer i 248 m², do tego udział w działce drogowej (czyli część wspólnej drogi osiedla)."
+  ],
+  [
+   "p",
+   "Nabywcy wpisują do protokołu odbioru niezgodność działki i płotu z umową. Zlecają geodecie wznowienie punktów granicznych (geodeta odtwarza w terenie znaki granicy z dokumentacji). Płatności nie wstrzymują. Deweloper odmawia uznania wad i proponuje symboliczny upust."
+  ],
+  [
+   "p",
+   "Do aktu się stawiają, bo po dwóch wezwaniach deweloper mógłby odstąpić od umowy. Zamawiają operat (pisemną wycenę) rzeczoznawcy majątkowego: mniejsza działka obniża wartość całej nieruchomości o 7%. Z operatem i wyrokiem, w którym sąd obniżył cenę działki taką proporcją wartości, wracają do dewelopera. Deweloper zgadza się obniżyć cenę o 54 600 zł. Strony wpisują to do aktu i spór kończy się bez pozwu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Mniejsza działka przy szeregówce to zwykle nie pomyłka geodety, tylko zmiana podziału osiedla: droga wewnętrzna, śmietnik albo pas pod sieci."
+  ],
+  [
+   "p",
+   "Trzeba ustalić, co działa przed aktem, a co po nim, czy akt nie odbierze rękojmi i jak policzyć kwotę."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam cztery dokumenty:"
+  ],
+  [
+   "ol",
+   [
+    "umowę deweloperską z załącznikami: co mówią o działce segmentu,",
+    "prospekt informacyjny z załącznikiem „Szkic koncepcji zagospodarowania terenu inwestycji”,",
+    "decyzję zatwierdzającą podział z mapą,",
+    "projekt aktu: numer działki, powierzchnię i udział w drodze."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Umowa deweloperska.** Sprawę reguluje ustawa z 20.05.2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Art. 35 ust. 1 pkt 3 wymaga, by umowa zawierała:"
+  ],
+  [
+   "quote",
+   "3) informację o nieruchomości, na której ma być przeprowadzone przedsięwzięcie deweloperskie lub zadanie inwestycyjne, obejmującą informację o powierzchni działki, stanie prawnym nieruchomości (…)"
+  ],
+  [
+   "p",
+   "To powierzchnia działki pod całym osiedlem, często przed podziałem. Ustawa nie wymaga wprost podania powierzchni działki pod segmentem. Ta informacja jest zwykle w załączniku graficznym albo w opisie przedmiotu umowy, a rysunek ogródka w prospekcie to najczęściej załącznik 3 („Szkic koncepcji zagospodarowania terenu inwestycji…”)."
+  ],
+  [
+   "p",
+   "**Zmiany przed umową.** Art. 43 ust. 1 pkt 2 i 4 daje prawo odstąpienia, gdy umowa jest niezgodna z prospektem (z wyjątkiem zmian wyraźnie podkreślonych w umowie, art. 35 ust. 2) albo prospekt jest niezgodny ze stanem faktycznym lub prawnym w dniu zawarcia umowy. Termin to 30 dni od zawarcia umowy (art. 43 ust. 2). Jeżeli deweloper zmienił podział po podpisaniu umowy, te przepisy nie pomogą."
+  ],
+  [
+   "p",
+   "**Odbiór.** Wady wpisuje się do protokołu odbioru (art. 41 ust. 3). Art. 41 ust. 5:"
+  ],
+  [
+   "quote",
+   "5. Jeżeli deweloper nie poinformuje nabywcy o uznaniu wad albo o odmowie uznania wad oraz jej przyczynach w terminie, o którym mowa w ust. 4, uważa się, że uznał wady."
+  ],
+  [
+   "p",
+   "Ten termin to 14 dni od podpisania protokołu (art. 41 ust. 4). Wadę zauważoną po odbiorze, a przed aktem, też można zgłosić (art. 41 ust. 19). Art. 41 mówi jednak o wadach „domu jednorodzinnego”. Nie znalazłem orzeczenia, które przesądza, czy mniejsza działka to taka wada."
+  ],
+  [
+   "p",
+   "**Odpowiedzialność za umowę.** Deweloper, który nie wykonał umowy albo wykonał ją nienależycie, naprawia szkodę, chyba że to następstwo okoliczności, za które odpowiedzialności nie ponosi (art. 471 k.c.)."
+  ],
+  [
+   "p",
+   "**Rękojmia po akcie.** Rzecz sprzedana jest niezgodna z umową, czyli wadliwa, m.in. wtedy, gdy (art. 556¹ § 1 k.c.):"
+  ],
+  [
+   "quote",
+   "2) nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym przedstawiając próbkę lub wzór;"
+  ],
+  [
+   "p",
+   "Mniej gruntu, niż zapewniono, to co do zasady wada fizyczna (rzecz ma gorsze cechy, niż obiecano). Wada prawna (art. 556³ k.c.) wchodzi w grę, gdy Twoja działka jest obciążona prawem osoby trzeciej, o którym nie było mowy, np. służebnością przejścia dla sąsiednich segmentów albo służebnością przesyłu."
+  ],
+  [
+   "p",
+   "Obniżona cena powinna pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady (art. 560 § 3 k.c.)."
+  ],
+  [
+   "p",
+   "Najważniejsze ograniczenie to art. 557 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "§ 1. Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy."
+  ],
+  [
+   "p",
+   "Strony mogą jednak rękojmię umownie rozszerzyć (art. 558 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Podział pod szeregówkę.** Nowe działki muszą mieć dostęp do drogi publicznej, np. przez wydzieloną drogę wewnętrzną (art. 93 ust. 3 u.g.n.). Stąd droga, która „zjada” część ogrodów."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W bazach publicznych nie znalazłem wyroku w sporze nabywcy segmentu z deweloperem o mniejszą działkę. Pomagają trzy inne orzeczenia."
+  ],
+  [
+   "p",
+   "**Powierzchnia w umowie to zapewnienie sprzedawcy.** Sąd Okręgowy w Krakowie w [wyroku z 14.05.2014 r., II Ca 242/14](https://www.saos.org.pl/judgments/51406), oddalił apelację sprzedających. Kupujący chciał dużej działki pod budowę, w umowie opisanej jako 24,73 ara. Biegła geodeta po wznowieniu znaków granicznych ustaliła ok. 1/6 mniej, choć granice w terenie się nie zmieniły. Rzeczoznawca wyliczył spadek wartości o 17,41%, sąd utrzymał obniżenie ceny o 14,80%:"
+  ],
+  [
+   "quote",
+   "„Deklarowana przez pozwanych w umowach powierzchnia i dostęp do drogi publicznej były właściwościami, o istnieniu których powód był zapewniany.”"
+  ],
+  [
+   "p",
+   "Była to sprzedaż między osobami fizycznymi, na tle dawnego art. 556 § 1 k.c. Ta przesłanka jest dziś w art. 556¹ § 1 pkt 2 k.c."
+  ],
+  [
+   "p",
+   "**Obniżka to proporcja wartości, nie sam koszt naprawy.** Sąd Okręgowy w Lublinie w [wyroku z 4.01.2022 r., II Ca 1363/19](https://www.saos.org.pl/judgments/479395), rozpoznał apelację dewelopera w sprawie domu w zabudowie szeregowej. Nabywcy zgłaszali m.in. „ogrodzenie ogrodu niezgodne z projektem, prospektem informacyjnym i umową”. Sąd rejonowy zasądził 75 000 zł, czyli koszt usunięcia wad. Sąd Okręgowy uchylił wyrok i przekazał sprawę do ponownego rozpoznania:"
+  ],
+  [
+   "quote",
+   "„W rzeczywistości zatem nie wiadomo czy i o jaką kwotę może być obniżona umówiona cena sprzedaży.”"
+  ],
+  [
+   "p",
+   "Trzeba ustalić wartość domu bez wad i z wadami, a proporcję odnieść do ceny. Koszt napraw nie może być samodzielną miarą obniżki. Końcowego wyniku sprawy nie znam. Wyrok dotyczył art. 560 § 3 k.c. sprzed 25.12.2014 r., ale obecny przepis ma tę samą regułę proporcji."
+  ],
+  [
+   "p",
+   "**Linia ograniczająca: sama zmiana w ewidencji to nie wada.** Sąd Okręgowy we Wrocławiu w [wyroku z 5.04.2023 r., II Ca 304/22](https://www.saos.org.pl/judgments/501899), oddalił apelację kupującego działkę rolną o powierzchni ponad 7 ha. Po modernizacji ewidencji działka straciła ok. 0,26 ha, a granice w terenie się nie zmieniły:"
+  ],
+  [
+   "quote",
+   "„Zapisy w ewidencji gruntów mają natomiast wyłącznie charakter techniczno-deklaratoryjny.”"
+  ],
+  [
+   "p",
+   "Deweloper może się na to powołać. Ale w Krakowie granice też się nie zmieniły, a wynik był odwrotny. Różnicę zrobiły cel zakupu (działka pod dom wobec pola uprawianego od lat) i skala ubytku (ok. 1/6 wobec kilku procent). Sąd we Wrocławiu zaznaczył, że przy nieruchomościach mieszkaniowych dokładna powierzchnia waży więcej."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Przy odbiorze:**"
+  ],
+  [
+   "ol",
+   [
+    "**Wpisz do protokołu niezgodność działki i płotu z umową.** W metrach, z odesłaniem do rysunku z umowy. Deweloper ma 14 dni na odpowiedź (art. 41 ust. 4).",
+    "**Zleć geodecie wznowienie punktów granicznych.** Zobaczysz, czy płot stoi na granicy, czy na cudzym gruncie. Piszę o tym szerzej w tekście Wznowienie granic działki czy rozgraniczenie: co wybrać, gdy sąsiad przesunął płot.",
+    "**Nie wstrzymuj płatności na własną rękę.** Po pisemnym wezwaniu z 30-dniowym terminem deweloper może odstąpić od umowy (art. 43 ust. 7)."
+   ]
+  ],
+  [
+   "p",
+   "Więcej o samym odbiorze piszę w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "p",
+   "**Przed aktem notarialnym:**"
+  ],
+  [
+   "ol",
+   [
+    "**Nie odmawiaj podpisania aktu bez planu.** Deweloper może odstąpić od umowy, jeżeli nabywca nie stawi się do aktu mimo dwukrotnego pisemnego wezwania w odstępie co najmniej 60 dni (art. 43 ust. 8).",
+    "**Zamów operat rzeczoznawcy majątkowego.** Bez wyceny obniżki nie da się policzyć.",
+    "**Negocjuj obniżenie ceny w samym akcie.** To zamyka spór.",
+    "**Bez porozumienia: zapis w akcie podpisany przez obie strony,** że rozliczą brak powierzchni, a nabywca zachowuje roszczenia z rękojmi i z umowy deweloperskiej (art. 558 § 1 k.c.). Jednostronne zastrzeżenie nabywcy może nie wystarczyć wobec art. 557 § 1 k.c. Orzeczenia o takim zapisie nie znalazłem."
+   ]
+  ],
+  [
+   "p",
+   "**Po akcie:**"
+  ],
+  [
+   "ol",
+   [
+    "**Złóż oświadczenie o obniżeniu ceny.** Kwota z proporcji (art. 560 § 3 k.c.), w terminach z art. 568 k.c.",
+    "**Rozważ odszkodowanie.** Jeżeli akt opisuje działkę 248 m², deweloper powie, że sprzedał to, co opisano. Pewniejszą podstawą bywa wtedy niewykonanie umowy deweloperskiej (art. 471 k.c.).",
+    "**Pozew.** Opłata od pozwu o zapłatę ponad 20 000 zł to 5% wartości sporu (art. 13 ust. 2 u.k.s.c.). Przy 54 600 zł: 2730 zł."
+   ]
+  ],
+  [
+   "p",
+   "Podobny spór o metry, ale w mieszkaniu, opisuję w tekście Metraż mieszkania inny niż w umowie: dopłata do dewelopera, zwrot ceny i jak zmierzyć powierzchnię."
+  ],
+  [
+   "h2",
+   "6. Dom szeregowy od dewelopera – spór o działkę czy o płot"
+  ],
+  [
+   "ol",
+   [
+    "**Płot stoi w złym miejscu.** Jeżeli płot stoi na Twoim gruncie, możesz żądać wydania pasa i usunięcia płotu (art. 222 § 1 i 2 k.c.). Jeżeli pas należy do działki drogowej, to nie jest wada Twojej działki, tylko niezgodność z umową deweloperską (art. 471 k.c.).",
+    "**Płot jest gorszy niż w umowie.** To wada fizyczna. Koszt wymiany płotu nie jest sam w sobie miarą obniżki (II Ca 1363/19), ale można go dochodzić jako odszkodowania (art. 471 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Z rękojmi nie odstąpisz od umowy, jeżeli wada jest nieistotna (art. 560 § 4 k.c.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper musi podać w umowie powierzchnię działki pod moim segmentem?"
+  ],
+  [
+   "p",
+   "Wprost nie. Ustawa wymaga powierzchni działki pod całym przedsięwzięciem (art. 35 ust. 1 pkt 3), a działka segmentu jest zwykle w załączniku graficznym."
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy deweloperskiej, bo działka jest mniejsza?"
+  ],
+  [
+   "p",
+   "Tylko w 30 dni od zawarcia umowy i według stanu z dnia umowy (art. 43 ust. 1 pkt 2 i 4). Potem zostaje żądanie wykonania umowy, odszkodowanie i rękojmia."
+  ],
+  [
+   "h3",
+   "Czy podpisanie aktu z nową powierzchnią odbiera mi rękojmię?"
+  ],
+  [
+   "p",
+   "Jest takie ryzyko, bo art. 557 § 1 k.c. zwalnia sprzedawcę, gdy kupujący wiedział o wadzie. Dlatego przed aktem najlepiej uzgodnić obniżkę albo zapis w akcie podpisany także przez dewelopera."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na roszczenia z rękojmi?"
+  ],
+  [
+   "p",
+   "Wadę fizyczną nieruchomości trzeba stwierdzić w pięć lat od wydania (art. 568 § 1 k.c.). Przy wadzie prawnej termin biegnie od dowiedzenia się o niej (art. 576 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "przedawnienie-kary-umownej-od-dewelopera",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, akt przeniesienia własności oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Przedawnienie roszczeń wobec dewelopera o kary umowne. Ile lat masz na pozew?",
+ "metaTitle": "Przedawnienie roszczeń wobec dewelopera o kary umowne",
+ "metaDesc": "Deweloper twierdzi, że kara za opóźnienie się przedawniła? Pokazuję, kiedy termin wynosi 6 lat, kiedy 3 lata i co naprawdę przerywa jego bieg.",
+ "excerpt": "Opóźnienie było trzy lata temu, a deweloper odpisuje, że kara umowna się przedawniła. Pokazuję, jak liczyć termin dla każdej części kary i co go przerywa.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "kara umowna",
+  "przedawnienie",
+  "umowa deweloperska",
+  "opóźnienie dewelopera",
+  "zawezwanie do próby ugodowej",
+  "pozew"
+ ],
+ "cover": "/assets/blog-przedawnienie-kary-umownej-od-dewelopera.jpg",
+ "coverAlt": "Okładka wpisu: „Kara przedawniona – po 3 latach?”, obok nowy budynek wielorodzinny z balkonami",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Ile lat mam na pozew o karę umowną od dewelopera?",
+   "a": "Jeżeli kupiłeś mieszkanie prywatnie, 6 lat, a koniec terminu przypada na 31 grudnia (art. 118 k.c.). Jeżeli kupiłeś w ramach działalności gospodarczej, 3 lata, też z końcem roku."
+  },
+  {
+   "q": "Od kiedy liczy się przedawnienie kary za każdy dzień opóźnienia?",
+   "a": "Każda część kary osobno, od dnia, w którym zapłata byłaby wymagalna, gdybyś wezwał dewelopera najwcześniej, jak to możliwe (art. 120 § 1 zd. 2 i art. 455 k.c., SN II CSK 41/18). Nie od dnia, w którym faktycznie wysłałeś wezwanie."
+  },
+  {
+   "q": "Czy wezwanie do zapłaty przerywa przedawnienie?",
+   "a": "Nie. Przerywa je pozew lub inna czynność przed sądem albo uznanie roszczenia przez dewelopera (art. 123 § 1 k.c.)."
+  },
+  {
+   "q": "Czy zawezwanie do próby ugodowej przerywa przedawnienie?",
+   "a": "Od 30.06.2022 nie przerywa, tylko zawiesza bieg na czas postępowania pojednawczego (art. 121 pkt 6 k.c.). Po jego zakończeniu termin biegnie dalej."
+  },
+  {
+   "q": "Czy w umowie z deweloperem można przedłużyć termin przedawnienia?",
+   "a": "Nie. Terminy przedawnienia nie mogą być skracane ani przedłużane przez czynność prawną (art. 119 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Deweloper spóźnił się z mieszkaniem osiem miesięcy. Obiecał, że „rozliczy się przy wspólnocie”, więc czekałeś. Po prawie trzech latach wysyłasz wezwanie do zapłaty kary umownej. W odpowiedzi jedno zdanie: roszczenie się przedawniło. Tak zaczyna się wiele sporów o przedawnienie roszczeń wobec dewelopera o kary umowne."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pytania są trzy. Ile lat masz na pozew? Od kiedy liczyć ten termin? Co go przerywa, a co nie? Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera mieszkanie za 720 000 zł. Umowa deweloperska przewiduje karę 0,01% ceny za każdy dzień zwłoki w przeniesieniu własności. Akt miał być podpisany do 30.06.2023. Podpisano go 29.02.2024. Od 1.07.2023 do dnia aktu to 244 dni (czy dzień aktu jest dniem zwłoki, zależy od brzmienia klauzuli)."
+  ],
+  [
+   "p",
+   "Kara wynosi 72 zł za dzień, razem 17 568 zł. Mieszkanie jest kupione na wynajem. Mąż prowadzi jednoosobową firmę w zupełnie innej branży, usługi księgowe."
+  ],
+  [
+   "p",
+   "Przez prawie trzy lata nabywcy nic nie robią. W grudniu 2026 r. wysyłają wezwanie na 17 568 zł. Deweloper odpisuje, że roszczenie się przedawniło. Podaje trzy powody: minęły 3 lata, kara liczona za dni to „świadczenie okresowe” (czyli płacone regularnie, jak czynsz albo raty), a nabywcy są przedsiębiorcami."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper wrzucił do jednego pisma trzy argumenty, które trzeba rozdzielić: długość terminu (3 czy 6 lat), charakter kary (jedno roszczenie czy świadczenie okresowe) i status nabywcy (czy kupił mieszkanie w ramach działalności gospodarczej)."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taki zarzut, zaczynam od dwóch dokumentów: umowy deweloperskiej (klauzula o karze i strony umowy) oraz aktu przeniesienia własności z datą. Potem liczę przedawnienie osobno dla każdej części kary. Przy karze za dni nie ma jednej daty przedawnienia."
+  ],
+  [
+   "p",
+   "Tu stawka jest konkretna. Przy terminie 6-letnim cała kara jest bezpieczna jeszcze przez kilka lat. Przy terminie 3-letnim prawie cała część za 2023 r. (do 13 248 zł) jest od 1.01.2027 zagrożona zarzutem przedawnienia. Wezwanie wysłane w grudniu tego nie zmieniło."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kara umowna to umowne naprawienie szkody za niewykonanie lub nienależyte wykonanie zobowiązania niepieniężnego (art. 483 § 1 k.c.). W umowie deweloperskiej strony określają wysokość kar umownych, „jeżeli strony to przewidziały” (art. 35 ust. 1 pkt 14 ustawy deweloperskiej). Ustawa deweloperska nie ma własnego terminu przedawnienia. Stosuje się Kodeks cywilny."
+  ],
+  [
+   "p",
+   "Podstawowy przepis to art. 118 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia wynosi sześć lat, a dla roszczeń o świadczenia okresowe oraz roszczeń związanych z prowadzeniem działalności gospodarczej – trzy lata. Jednakże koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego, chyba że termin przedawnienia jest krótszy niż dwa lata.”"
+  ],
+  [
+   "p",
+   "Strony nie mogą tego zmienić umową. Art. 119 k.c.: „Terminy przedawnienia nie mogą być skracane ani przedłużane przez czynność prawną.”"
+  ],
+  [
+   "p",
+   "Początek biegu określa art. 120 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Bieg przedawnienia rozpoczyna się od dnia, w którym roszczenie stało się wymagalne. Jeżeli wymagalność roszczenia zależy od podjęcia określonej czynności przez uprawnionego, bieg terminu rozpoczyna się od dnia, w którym roszczenie stałoby się wymagalne, gdyby uprawniony podjął czynność w najwcześniej możliwym terminie.”"
+  ],
+  [
+   "p",
+   "Wymagalne znaczy: od tego dnia możesz żądać zapłaty. Umowy zwykle nie podają terminu zapłaty kary. Wtedy działa art. 455 k.c.: świadczenie „powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania”. Bieg przedawnienia nie czeka więc, aż wyślesz wezwanie."
+  ],
+  [
+   "p",
+   "Co przerywa bieg, mówi art. 123 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Bieg przedawnienia przerywa się: 1) przez każdą czynność przed sądem (…) przedsięwziętą bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia; 2) przez uznanie roszczenia przez osobę, przeciwko której roszczenie przysługuje”"
+  ],
+  [
+   "p",
+   "Uznanie to przyznanie przez dewelopera, że kara się należy, np. w mailu. Po przerwaniu przedawnienie biegnie na nowo, a przy sprawie w sądzie dopiero po zakończeniu postępowania (art. 124 k.c.)."
+  ],
+  [
+   "p",
+   "Osobno działa zawieszenie. Zawezwanie do próby ugodowej to wniosek do sądu rejonowego o posiedzenie, na którym strony mogą zawrzeć ugodę. Od 30.06.2022 bieg przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu „co do roszczeń objętych wnioskiem o zawezwanie do próby ugodowej – przez czas trwania postępowania pojednawczego” (art. 121 pkt 6 k.c.). Tak samo jest przy mediacji (art. 121 pkt 5 k.c.)."
+  ],
+  [
+   "p",
+   "Skutek upływu terminu opisuje art. 117 § 2 k.c.: dłużnik „może uchylić się od jego zaspokojenia, chyba że zrzeka się korzystania z zarzutu przedawnienia”. Roszczenie nie znika, ale deweloper może odmówić zapłaty."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Kara za dni przedawnia się częściami.** Sąd Najwyższy w [wyroku z 5.03.2019, II CSK 41/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=KludRJcBZvGrB8P_Ptk0), zaaprobował ustalenie, że kara za każdy dzień zwłoki stawała się wymagalna i przedawniała się kolejno. Wyjaśnił: „Roszczenie takie staje się zatem wymagalne w dniu, w którym świadczenie powinno być spełnione, gdyby wierzyciel wezwał dłużnika do wykonania zobowiązania w najwcześniej możliwym terminie (art. 120 § 1 zd. 2 w zw. z art. 455 k.c.).” W tamtej sprawie kara za dni od 31 grudnia do 14 stycznia stawała się wymagalna kolejno od 16 do 30 stycznia, czyli ok. dwa tygodnie po każdym dniu zwłoki. Wyrok SN uchylił z innego powodu (potrącenie). Spór toczył się między firmami, w stanie prawnym sprzed zasady końca roku."
+  ],
+  [
+   "p",
+   "**Koniec roku dotyczy też kary naliczanej dziennie.** W [wyroku z 12.12.2023, II CSKP 1917/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=Yl2uR5cBZvGrB8P_K1Jw), Sąd Najwyższy uchylił w części wyrok, w którym sąd apelacyjny policzył kary za dni zwłoki 3 lata wstecz od dnia pozwu. SN wskazał, że sąd pominął art. 118 zd. 2 k.c. i przepis przejściowy: „Zatem z uwagi na nowe zasady określenia końca terminu przedawnienia, bieg tego terminu skończył się z końcem 2020 r.” Nie liczysz więc „6 lat od dziś wstecz”, tylko do 31 grudnia odpowiedniego roku."
+  ],
+  [
+   "p",
+   "**Kara umowna to nie świadczenie okresowe.** Sąd Najwyższy w [wyroku z 13.12.2006, II CSK 291/06](https://www.saos.org.pl/judgments/164781), odrzucił pogląd, że do kary umownej stosuje się termin dla świadczeń okresowych: „Roszczenie o zapłatę kary umownej nie dotyczy przecież świadczenia okresowego. Sposób liczenia kary umownej nie zmienia charakteru prawnego tego świadczenia.” Sprawa dotyczyła umowy o dzieło z 2-letnim terminem (art. 646 k.c.) i dawnego stanu prawnego, ale teza dotyczy samej kary. Kara to więc jedno roszczenie, a jej części za kolejne dni stają się wymagalne kolejno i przedawniają się w różnych datach."
+  ],
+  [
+   "p",
+   "**Liczy się, kto i w jakim celu zawarł umowę.** Sąd Apelacyjny w Szczecinie w [wyroku z 24.04.2014, I ACa 26/14](https://www.saos.org.pl/judgments/47950), oddalił apelację wykonawcy i utrzymał zasądzenie kary umownej za ponad 4 lata opóźnienia w budowie budynku, którego lokale inwestorzy chcieli wynajmować. Inwestorzy prowadzili kantor. Sąd uznał, że nie ujawniono okoliczności, by zawarli umowę „w ramach prowadzonej przez nich działalności gospodarczej”. Dodał: „Sąd Apelacyjny stwierdza, że świadczenie z tytułu kary umownej jest świadczeniem jednorazowym i nie ma charakteru periodycznego.” Wyrok zapadł, gdy ogólny termin wynosił 10 lat. Obie tezy pozostają aktualne."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Deweloper ma na czym oprzeć swoje pismo. W [uchwale z 9.12.2021, III CZP 16/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=yFzLRZcBZvGrB8P_k3IT), Sąd Najwyższy rozstrzygał, czy kara za każdy dzień zwłoki bez górnego limitu jest dopuszczalna (uznał, że tak). Przy okazji napisał: „Niezależnie od tego, czy kara umowna jest wówczas rzeczywiście płacona periodycznie, świadczenie ma charakter okresowy.” SN nie rozstrzygał w tej uchwale terminu przedawnienia. Zdanie służyło porównaniu z odsetkami. Deweloper może jednak na nim budować argument o 3 latach."
+  ],
+  [
+   "p",
+   "Nie znalazłem uchwały Sądu Najwyższego, która wprost rozstrzyga termin przedawnienia kary za opóźnienie dewelopera. W powołanych wyrokach sądy przyjęły, że kara nie jest świadczeniem okresowym, a 3 lata dotyczą wierzyciela, który zawarł umowę w ramach działalności. Ryzyko innej oceny w konkretnym sądzie istnieje."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, czy kupiłeś jako konsument.** Sprawdź, kto jest stroną umowy i czy w umowie lub przy zakupie pojawia się firma. Jeżeli kupiłeś prywatnie, termin wynosi 6 lat. Jeżeli kupiła spółka albo kupiłeś w ramach działalności, licz 3 lata. Sam wynajem własnego mieszkania nie oznacza jeszcze zakupu w ramach działalności gospodarczej. Liczy się, kto zawarł umowę i w jakim celu.",
+    "**Rozpisz karę na lata.** W kazusie kara za dni z 2023 r. przedawnia się co do zasady 31.12.2029, a za dni z 2024 r. 31.12.2030. W wariancie 3-letnim część za 2023 r. (184 dni, do 13 248 zł) jest od 1.01.2027 zagrożona zarzutem przedawnienia, a część za 2024 r. (60 dni, 4 320 zł) przedawni się 31.12.2027. Uwaga na koniec grudnia: część kary za dany dzień staje się wymagalna dopiero po krótkim terminie na zapłatę (w sprawie II CSK 41/18 ok. dwa tygodnie). Kara za ostatnie dni 2023 r. może więc przedawnić się rok później. Tej części nie odpuszczaj bez przeliczenia.",
+    "**Nie licz na samo wezwanie.** List, mail czy wezwanie przedsądowe nie przerywają ani nie zawieszają biegu. Wezwanie ustala tylko termin zapłaty i odsetki.",
+    "**Gdy termin jest blisko, złóż pozew przed 31 grudnia.** Pozew, także z wnioskiem o nakaz zapłaty, przerywa bieg (art. 123 § 1 pkt 1 k.c.). Opłata od pozwu przy kwocie ponad 15 000 zł do 20 000 zł wynosi 1000 zł. Powyżej 20 000 zł to 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 u.k.s.c.). W elektronicznym postępowaniu upominawczym (e-sąd) pobiera się czwartą część opłaty (art. 19 ust. 2 pkt 2 u.k.s.c.).",
+    "**Zawezwanie do próby ugodowej traktuj jako zawieszenie, nie przerwę.** Opłata wynosi 120 zł do 20 000 zł albo 300 zł powyżej (art. 23a u.k.s.c.). Od 30.06.2022 zawezwanie wstrzymuje bieg tylko na czas postępowania pojednawczego. Po nim termin biegnie dalej, a nie od nowa. Starsze poradniki piszą, że zawezwanie przerywa bieg. Dawne zasady stosuje się już tylko do postępowań pojednawczych i mediacji wszczętych i niezakończonych przed 30.06.2022 (art. 8 ustawy z 2.12.2021).",
+    "**Zachowaj korespondencję z deweloperem.** Uznanie roszczenia przez dewelopera przerywa bieg (art. 123 § 1 pkt 2 k.c.). Obietnica jak w kazusie może być uznaniem, jeżeli deweloper przyznał w niej, że kara się należy. Czy konkretny mail jest uznaniem, zależy od jego treści. To oceniam na podstawie całej korespondencji.",
+    "**Sprawdź samą klauzulę o karze.** Czy mówi o zwłoce czy o opóźnieniu, od czego liczy procent i czy ogranicza wysokość kary. Więcej o tym w tekście Kara umowna za opóźnienie dewelopera to nie wszystko. Przełomowa uchwała Sądu Najwyższego. O tym, czego poza karą możesz żądać, piszę w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy."
+   ]
+  ],
+  [
+   "p",
+   "W kazusie z punktu 1 zarzut dewelopera ma słabe podstawy. Umowę zawarli małżonkowie prywatnie, a firma męża działa w innej branży. Zamiar wynajmu tego nie zmienia. W sprawie szczecińskiej inwestorzy też budowali lokale na wynajem, a sąd apelacyjny utrzymał zasądzenie kary za opóźnienie budowy niemal w całości, z odsetkami. Kara nie jest świadczeniem okresowym, choć jej części za kolejne dni stają się wymagalne osobno. Wyniku nie da się obiecać. Przy terminie 6-letnim pozew w 2027 r. mieści się w terminie dla całej kary."
+  ],
+  [
+   "h2",
+   "6. Przedawnienie roszczeń wobec dewelopera o kary umowne: ryzyka i starsze umowy"
+  ],
+  [
+   "p",
+   "**Obniżenie kary.** Przedawnienie to nie jedyna obrona dewelopera. Może żądać zmniejszenia kary, jeżeli zobowiązanie zostało w znacznej części wykonane albo kara jest rażąco wygórowana (art. 484 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "**Umowy sprzed 9.07.2018.** Do roszczeń konsumenta powstałych przed tą datą i wtedy nieprzedawnionych stosuje się dawne przepisy: 10 lat, bez zasady końca roku (art. 5 ust. 3 ustawy z 13.04.2018). Przy opóźnieniu z 2023 r. to nie ma znaczenia."
+  ],
+  [
+   "p",
+   "**Zrzeczenie się zarzutu.** Deweloper może po upływie terminu zrzec się zarzutu przedawnienia. Zrzeczenie się przed upływem terminu jest nieważne (art. 117 § 2 k.c.). Pismo z obietnicą „nie będziemy się powoływać na przedawnienie” może jednak być uznaniem roszczenia, które przerywa bieg. Nie polegaj na tym i pilnuj terminu."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile lat mam na pozew o karę umowną od dewelopera?"
+  ],
+  [
+   "p",
+   "Jeżeli kupiłeś mieszkanie prywatnie, 6 lat, a koniec terminu przypada na 31 grudnia (art. 118 k.c.). Jeżeli kupiłeś w ramach działalności gospodarczej, 3 lata, też z końcem roku."
+  ],
+  [
+   "h3",
+   "Od kiedy liczy się przedawnienie kary za każdy dzień opóźnienia?"
+  ],
+  [
+   "p",
+   "Każda część kary osobno, od dnia, w którym zapłata byłaby wymagalna, gdybyś wezwał dewelopera najwcześniej, jak to możliwe (art. 120 § 1 zd. 2 i art. 455 k.c., SN II CSK 41/18). Nie od dnia, w którym faktycznie wysłałeś wezwanie."
+  ],
+  [
+   "h3",
+   "Czy wezwanie do zapłaty przerywa przedawnienie?"
+  ],
+  [
+   "p",
+   "Nie. Przerywa je pozew lub inna czynność przed sądem albo uznanie roszczenia przez dewelopera (art. 123 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy zawezwanie do próby ugodowej przerywa przedawnienie?"
+  ],
+  [
+   "p",
+   "Od 30.06.2022 nie przerywa, tylko zawiesza bieg na czas postępowania pojednawczego (art. 121 pkt 6 k.c.). Po jego zakończeniu termin biegnie dalej."
+  ],
+  [
+   "h3",
+   "Czy w umowie z deweloperem można przedłużyć termin przedawnienia?"
+  ],
+  [
+   "p",
+   "Nie. Terminy przedawnienia nie mogą być skracane ani przedłużane przez czynność prawną (art. 119 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "ugoda-z-deweloperem-mediacja-kara-umowna",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, akt przeniesienia własności, wezwanie i propozycję dewelopera, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Ugoda z deweloperem i mediacja zamiast procesu. Kiedy opłaca się przyjąć ofertę",
+ "metaTitle": "Ugoda z deweloperem i mediacja: kiedy przyjąć ofertę",
+ "metaDesc": "Deweloper oferuje 10 tys. zł zamiast 32 tys. zł kary? Pokazuję, jak policzyć ugodę z deweloperem, co daje mediacja i czego nie podpisywać.",
+ "excerpt": "Deweloper proponuje część kary i rabat w zamian za zrzeczenie się roszczeń. Pokazuję, jak policzyć taką ofertę i kiedy mediacja ma sens.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "ugoda z deweloperem",
+  "mediacja",
+  "kara umowna",
+  "opóźnienie dewelopera",
+  "zrzeczenie się roszczeń",
+  "koszty procesu",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-ugoda-z-deweloperem-mediacja-kara-umowna.jpg",
+ "coverAlt": "Okładka wpisu: „Ugoda z deweloperem – przyjąć czy nie?”, obok stół z dokumentami i kalkulatorem na tle nowego bloku mieszkalnego",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper musi zgodzić się na mediację?",
+   "a": "Nie. Mediacja jest dobrowolna (art. 183¹ § 1 k.p.c.). Od 1.03.2026 odmowa bez uzasadnionej przyczyny może jednak kosztować w procesie (art. 103 § 3 pkt 1¹ k.p.c.)."
+  },
+  {
+   "q": "Czy deweloper może w sądzie powołać się na to, że w mediacji zgodziłem się na niższą kwotę?",
+   "a": "Nie. Powoływanie się w sądzie na propozycje ugodowe i oświadczenia z mediacji jest bezskuteczne (art. 183⁴ § 3 k.p.c.)."
+  },
+  {
+   "q": "Ile kosztuje mediacja z deweloperem?",
+   "a": "Gdy kieruje sąd, przy sporze o 32 000 zł wynagrodzenie mediatora to 640 zł plus ewentualny VAT i wydatki. W mediacji umownej wynagrodzenie ustala się z mediatorem."
+  },
+  {
+   "q": "Co daje ugoda zawarta przed mediatorem?",
+   "a": "Po zatwierdzeniu przez sąd ma moc ugody sądowej, a z klauzulą wykonalności jest tytułem wykonawczym. Jeżeli deweloper nie zapłaci, możesz iść do komornika bez procesu."
+  },
+  {
+   "q": "Czy mogę wycofać się z ugody, jeżeli po podpisaniu znajdę nowe dowody?",
+   "a": "Co do zasady nie. Odnalezienie dowodów nie pozwala uchylić się od skutków ugody, chyba że zawarto ją w złej wierze (art. 918 § 2 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Deweloper spóźnił się z przeniesieniem własności mieszkania o prawie rok. Z umowy wychodzi Ci 32 tys. zł kary. Wysyłasz wezwanie, a w odpowiedzi dostajesz propozycję: 10 tys. zł i rabat na komórkę lokatorską, w zamian za zrzeczenie się dalszych roszczeń. Przyjąć ugodę z deweloperem, iść do mediacji czy do sądu?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Jednej odpowiedzi nie ma, jest za to rachunek do zrobienia przed podpisem. Pokażę go na przykładzie sprawy, w której jedno zdanie w akcie notarialnym zamknęło spór o karę, zanim nabywcy zaczęli liczyć."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para kupuje od dewelopera mieszkanie za 350 tys. zł. Umowa deweloperska przewiduje przeniesienie własności do końca roku. Kara umowna to odsetki ustawowe od ceny za każdy dzień opóźnienia „z przyczyn leżących po stronie dewelopera”."
+  ],
+  [
+   "p",
+   "Budynek jest gotowy, ale operator sieci spóźnia się z przyłączem prądu o prawie rok."
+  ],
+  [
+   "p",
+   "Po około 300 dniach opóźnienia dochodzi do aktu przeniesienia własności. W akcie jest jedno zdanie: umowa wyczerpuje roszczenia stron z umowy deweloperskiej, z wyjątkiem rękojmi. Nabywcy nie proszą wcześniej o projekt aktu i nie pytają notariusza o ten zapis. Inni nabywcy z tej samej inwestycji ten zapis zmieniali albo usuwali."
+  ],
+  [
+   "p",
+   "Miesiąc później nabywcy wzywają dewelopera do zapłaty 32 tys. zł kary, a potem wnoszą pozew. Po około 10 miesiącach sąd oddala powództwo. Uznaje zdanie z aktu za skuteczne zrzeczenie się kary, uzgodnione indywidualnie i jednoznaczne. Dodaje, że opóźnienie wynikało z przyczyn niezależnych od dewelopera, a kara była zastrzeżona tylko za przyczyny po jego stronie. Nabywcy zwracają deweloperowi 3617 zł kosztów procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Po pierwsze, ugoda z deweloperem bywa ukryta w akcie notarialnym: jedno zdanie zamyka spór o kilkadziesiąt tysięcy złotych. Propozycja 10 tys. zł działa tak samo: kwota w zamian za zrzeczenie się reszty. Po drugie, wartość roszczenia o karę nie jest równa kwocie z umowy. Zależy od czterech elementów:"
+  ],
+  [
+   "ol",
+   [
+    "brzmienia klauzuli kary (każde opóźnienie czy tylko opóźnienie „z przyczyn leżących po stronie dewelopera”),",
+    "przyczyn opóźnienia i dowodów na nie,",
+    "tego, czego już się zrzekłeś albo masz się zrzec,",
+    "kondycji dewelopera, czyli tego, czy wyrok da się wyegzekwować."
+   ]
+  ],
+  [
+   "p",
+   "Dlatego propozycji „10 tys. zł i rabat na komórkę” nie oceniam, dopóki nie przeczytam umowy deweloperskiej, aktu i korespondencji. Kiedy wyceniam taką ofertę, zaczynam od klauzuli kary i projektu aktu. Pieniądze liczę na końcu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Ugoda.** Art. 917 kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Przez ugodę strony czynią sobie wzajemne ustępstwa w zakresie istniejącego między nimi stosunku prawnego w tym celu, aby uchylić niepewność co do roszczeń wynikających z tego stosunku lub zapewnić ich wykonanie albo by uchylić spór istniejący lub mogący powstać.”"
+  ],
+  [
+   "p",
+   "Od ugody trudno się potem uwolnić. Uchylenie się od jej skutków z powodu błędu jest dopuszczalne tylko wtedy, gdy błąd dotyczy stanu faktycznego, który według treści ugody obie strony uważały za niewątpliwy, a spór albo niepewność nie byłyby powstały, gdyby w chwili zawarcia ugody strony wiedziały o prawdziwym stanie rzeczy (art. 918 § 1 k.c.). Odnalezienie nowych dowodów nie wystarcza, chyba że ugodę zawarto w złej wierze (art. 918 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "**Mediacja.** Kodeks postępowania cywilnego:"
+  ],
+  [
+   "quote",
+   "„Art. 183¹. § 1. Mediacja jest dobrowolna. (…) § 4. Mediację prowadzi się przed wszczęciem postępowania, a za zgodą stron także w toku sprawy.”"
+  ],
+  [
+   "p",
+   "Możesz ją zaproponować przed pozwem, a sąd może skierować strony do mediacji na każdym etapie postępowania (art. 183⁸ § 1 k.p.c.)."
+  ],
+  [
+   "p",
+   "Dla obu stron ważny jest art. 183⁴ § 3 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„Bezskuteczne jest powoływanie się w toku postępowania przed sądem lub sądem polubownym na propozycje ugodowe, propozycje wzajemnych ustępstw lub inne oświadczenia składane w postępowaniu mediacyjnym.”"
+  ],
+  [
+   "p",
+   "Ugoda zawarta przed mediatorem i zatwierdzona przez sąd ma moc prawną ugody zawartej przed sądem (art. 183¹⁵ § 1 k.p.c.). Roszczenie nią stwierdzone przedawnia się z upływem sześciu lat (art. 125 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Kara umowna.** Kara należy się w zastrzeżonej wysokości bez względu na wysokość szkody (art. 484 § 1 k.c.). Deweloper może jednak żądać jej obniżenia:"
+  ],
+  [
+   "quote",
+   "„Jeżeli zobowiązanie zostało w znacznej części wykonane, dłużnik może żądać zmniejszenia kary umownej; to samo dotyczy wypadku, gdy kara umowna jest rażąco wygórowana.” (art. 484 § 2 k.c.)"
+  ],
+  [
+   "p",
+   "**Odmowa mediacji.** Od 1.03.2026 sąd może, niezależnie od wyniku sprawy, obciążyć kosztami w części wyższej albo nawet w całości stronę, która „bez uzasadnionej przyczyny odmówiła poddania się mediacji” (art. 103 § 3 pkt 1¹ k.p.c.). W sprawach wszczętych przed 1.03.2026 stosuje się art. 103 w dawnym brzmieniu. Pozew musi zawierać informację, czy strony podjęły próbę mediacji, a jeśli nie, wyjaśnienie przyczyn (art. 187 § 1 pkt 3 k.p.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Postępowanie mediacyjne nie jest jawne (art. 183⁴ § 1 k.p.c.), więc do baz orzeczeń trafiają wyroki z procesów o karę, a nie ugody. To z nimi porównujesz ofertę."
+  ],
+  [
+   "p",
+   "**Zrzeczenie się kary w akcie.** Sąd Rejonowy dla Łodzi-Widzewa w Łodzi, wyrok z 11.10.2023 r., VIII C 717/22 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/152510150004003_VIII_C_000717_2022_Uz_2023-10-31_001)). Na tym wyroku oparty jest kazus. Nabywczynie żądały ponad 30 tys. zł kary. Powództwo oddalono:"
+  ],
+  [
+   "quote",
+   "„Na gruncie umowy deweloperskiej, ale także umowy przeniesienia powódki dysponowały roszczeniem o zapłatę kary umownej, jednak dobrowolnie zrzekły się jego dochodzenia.”"
+  ],
+  [
+   "p",
+   "Sąd oparł to na faktach: inni nabywcy zapis negocjowali, a powódki podpisały go bez pytań. Zaznaczył, że wyłączenie kary już w umowie deweloperskiej należałoby uznać za niedozwolone."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: zapis o wyczerpaniu roszczeń niedozwolony.** Sąd Rejonowy w Kielcach, wyrok z 27.04.2023 r., I C 289/22 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/152005150000503_I_C_000289_2022_Uz_2023-04-27_002)). W akcie był zapis: „Niniejsza umowa wyczerpuje w całości roszczenia Nabywcy wynikające z umowy deweloperskiej”. Sąd uznał go za klauzulę niedozwoloną (art. 385¹ i 385³ k.c.) i dodał, że to nie jest oświadczenie o zrzeczeniu się roszczeń. Nabywcy wcześniej wynegocjowali wykreślenie innego, wyraźnego zrzeczenia. Dostali karę za okres opóźnienia zawinionego przez dewelopera. Wynik zależy więc od brzmienia zapisu i od tego, czy był negocjowany. Podpisany akt nie zawsze zamyka sprawę."
+  ],
+  [
+   "p",
+   "**Kara obniżona, koszty na dewelopera.** Sąd Okręgowy w Gliwicach, wyrok z 28.02.2025 r., I C 1191/23 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/151515000000503_I_C_001191_2023_Uz_2025-04-11_001)). Kara wynosiła 0,1% ceny za każdy dzień opóźnienia. Nabywca żądał 142 797,90 zł za 363 dni opóźnienia w przeniesieniu własności i 303 dni opóźnienia w wydaniu lokalu. Deweloper tłumaczył się m.in. decyzjami administracyjnymi i COVID-19, ale świadkowie wykazali, że jego wnioski do urzędów były niekompletne. Sąd zasądził połowę, 71 399 zł, bo kara stanowiła ponad 58% wartości lokalu, a nabywca wcześniej miał do niego dostęp:"
+  ],
+  [
+   "quote",
+   "„Tak znaczna kara umowna, w relacji do wartości lokalu, zdaniem sądu prowadziłaby do nadmiernego obciążenia pozwanej i byłaby niewspółmierna do stopnia naruszenia zobowiązania.”"
+  ],
+  [
+   "p",
+   "Mimo obniżenia kary całe koszty procesu, 12 557 zł, poniósł deweloper (art. 100 zd. 2 k.p.c.). Sąd wskazał, że pozwana „odmówiła spełnienia świadczenia nawet w części oraz nie zaproponowała polubownego rozwiązania sporu.”"
+  ],
+  [
+   "p",
+   "W kazusie kara to około 9% ceny, więc większym ryzykiem niż obniżenie są przyczyny zewnętrzne opóźnienia i zrzeczenie się roszczeń."
+  ],
+  [
+   "p",
+   "**Odmowa mediacji może kosztować.** Sąd Okręgowy w Łodzi, wyrok z 22.05.2025 r., XIII Ga 872/24 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/152510000006527_XIII_Ga_000872_2024_Uz_2025-06-12_001)). To sprawa gospodarcza, nie deweloperska. Pozwana od początku proponowała mediację i raty, a powód odmówił mediacji, do której skierował sąd. Pozwana spłaciła 45 000 zł w toku sprawy, ale powód nie dostał zwrotu kosztów pierwszej instancji. Sąd drugiej instancji uznał, że gołosłowna odmowa mediacji, mimo skierowania przez sąd i wyznaczenia mediatora, „musi wiązać się z przewidzianymi w tym przepisie sankcjami procesowymi.”"
+  ],
+  [
+   "p",
+   "Wyrok zapadł na art. 103 k.p.c. w brzmieniu sprzed 1.03.2026 („oczywiście nieuzasadnionej odmowy”). Obecny przepis mówi o odmowie „bez uzasadnionej przyczyny”."
+  ],
+  [
+   "p",
+   "Sankcja nie jest jednak automatyczna. Sąd „może” obciążyć kosztami, a odmowa mediacji przy mocnym stanowisku może mieć uzasadnioną przyczynę."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: jak policzyć ofertę dewelopera"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj klauzulę kary.** Jeżeli kara należy się tylko za opóźnienie z przyczyn leżących po stronie dewelopera, sprawdź, czym deweloper tłumaczy opóźnienie i czy ma dowody.",
+    "**Sprawdź, czego się zrzekasz.** Przed aktem przeniesienia własności poproś notariusza o projekt aktu. Jeżeli jest w nim zapis o wyczerpaniu roszczeń, zapytaj o niego przy notariuszu albo żądaj jego zmiany. W ugodzie zrzeczenie ogranicz do kary za opóźnienie i wyłącz z niego rękojmię.",
+    "**Zrób rachunek.** Poniżej przykład wyliczenia. To ilustracja metody, nie wynik sprawy.",
+    "**Wyceń rabat na komórkę.** Ma wartość tylko wtedy, gdy i tak chcesz kupić komórkę. Ugoda musi wskazać kwotę rabatu i umowę, w której zostanie zastosowany. Zatwierdzenie ugody przez sąd nie zastępuje formy aktu notarialnego (art. 183¹⁵ § 2 k.p.c.). Bez tego rabatu nie wyegzekwujesz.",
+    "**Zaproponuj mediację na piśmie.** Wniosek musi m.in. dokładnie określać żądanie i okoliczności, które je uzasadniają (art. 183⁷ k.p.c.). Doręczasz go mediatorowi z dowodem doręczenia odpisu deweloperowi (art. 183⁶ § 1 k.p.c.). Jeżeli deweloper się nie zgodzi albo nie odpowie, a pozew złożysz w ciągu 3 miesięcy, zachowujesz skutki przewidziane dla czasu trwania mediacji (art. 183⁶ § 3 k.p.c.). Jeżeli przed pozwem weźmiesz udział w mediacji prowadzonej na podstawie umowy o mediację, opłata od pozwu maleje o dwie trzecie, najwyżej o 400 zł (art. 13e ustawy o kosztach sądowych w sprawach cywilnych). Przy 32 000 zł to 1200 zł zamiast 1600 zł.",
+    "**Pilnuj przedawnienia.** Roszczenie konsumenta o karę przedawnia się co do zasady po 6 latach, z końcem roku kalendarzowego (art. 118 k.c.). Co do roszczeń objętych umową o mediację bieg przedawnienia ulega zawieszeniu przez czas trwania mediacji (art. 121 pkt 5 k.c.).",
+    "**Dopilnuj treści ugody.** Kwota, termin zapłaty, zakres zrzeczenia i rabat. Sąd odmawia zatwierdzenia ugody, która jest niezrozumiała lub zawiera sprzeczności (art. 183¹⁴ § 3 k.p.c.)."
+   ]
+  ],
+  [
+   "p",
+   "**Przykład wyliczenia.** Żądanie wynosi 32 000 zł. Załóżmy, że po przeczytaniu umowy i korespondencji szanse na wygraną w całości ocenione zostały na 70%."
+  ],
+  [
+   "ul",
+   [
+    "Wygrana: 32 000 zł kary z odsetkami. Opłatę od pozwu i koszty zastępstwa w wysokości stawki minimalnej zwraca deweloper.",
+    "Przegrana: 0 zł kary, 1600 zł opłaty od pozwu (5% wartości sporu, art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych) i 3617 zł kosztów zastępstwa dewelopera (stawka minimalna 3600 zł plus 17 zł opłaty skarbowej od pełnomocnictwa). Razem 5217 zł straty, nie licząc własnego pełnomocnika.",
+    "Wartość oczekiwana (średni wynik ważony szansami): 0,7 × 32 000 zł − 0,3 × 5217 zł = 22 400 zł − 1565 zł = 20 835 zł."
+   ]
+  ],
+  [
+   "p",
+   "Około 21 tys. zł to punkt wyjścia. Odejmujesz od niego czas i ryzyko, że deweloper nie zapłaci. W powołanych sprawach od pozwu lub wezwania do wyroku pierwszej instancji mijało od około 10 miesięcy do ponad półtora roku. Dodajesz odsetki. Przy szansach ocenionych na 50% ten sam rachunek daje około 13,4 tys. zł. Oferta 10 tys. zł jest w obu wariantach poniżej rachunku, a kontrpropozycja około 21 tys. zł ma uzasadnienie w liczbach."
+  ],
+  [
+   "p",
+   "**Jeżeli pozew już złożono.** Ugoda nadal może się opłacać, także w opłacie sądowej. Przy 1600 zł opłaty od pozwu sąd zwraca: 1570 zł, gdy ugodę zawarto przed rozpoczęciem rozprawy; 1170 zł, gdy zawarto ugodę przed mediatorem po rozpoczęciu rozprawy; 770 zł przy ugodzie sądowej po rozpoczęciu rozprawy (art. 79 ust. 1 i 3 ustawy o kosztach sądowych w sprawach cywilnych)."
+  ],
+  [
+   "p",
+   "O samej karze i odsetkach piszę szerzej w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy. Gdy zapis o zrzeczeniu się roszczeń pojawia się już w umowie deweloperskiej, przeczytaj też Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić."
+  ],
+  [
+   "h2",
+   "6. Ugoda z deweloperem i mediacja: kiedy się nie spieszyć"
+  ],
+  [
+   "p",
+   "Ugoda zamyka spór na stałe. Niska oferta zwykle nie ma uzasadnienia, gdy kara należy się za każde opóźnienie, deweloper nie ma dowodów na przyczyny zewnętrzne, a kara jest niewielka w relacji do ceny."
+  ],
+  [
+   "p",
+   "W drugą stronę: jeżeli klauzula kary jest wąska, deweloper ma dowody na przyczyny zewnętrzne albo jego kondycja budzi wątpliwości, pewna kwota płatna w określonym terminie może być więcej warta niż wyższy wyrok za dwa lata."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper musi zgodzić się na mediację?"
+  ],
+  [
+   "p",
+   "Nie. Mediacja jest dobrowolna (art. 183¹ § 1 k.p.c.). Od 1.03.2026 odmowa bez uzasadnionej przyczyny może jednak kosztować w procesie (art. 103 § 3 pkt 1¹ k.p.c.)."
+  ],
+  [
+   "h3",
+   "Czy deweloper może w sądzie powołać się na to, że w mediacji zgodziłem się na niższą kwotę?"
+  ],
+  [
+   "p",
+   "Nie. Powoływanie się w sądzie na propozycje ugodowe i oświadczenia z mediacji jest bezskuteczne (art. 183⁴ § 3 k.p.c.)."
+  ],
+  [
+   "h3",
+   "Ile kosztuje mediacja z deweloperem?"
+  ],
+  [
+   "p",
+   "Gdy kieruje sąd, przy sporze o 32 000 zł wynagrodzenie mediatora to 640 zł plus ewentualny VAT i wydatki. W mediacji umownej wynagrodzenie ustala się z mediatorem."
+  ],
+  [
+   "h3",
+   "Co daje ugoda zawarta przed mediatorem?"
+  ],
+  [
+   "p",
+   "Po zatwierdzeniu przez sąd ma moc ugody sądowej, a z klauzulą wykonalności jest tytułem wykonawczym. Jeżeli deweloper nie zapłaci, możesz iść do komornika bez procesu."
+  ],
+  [
+   "h3",
+   "Czy mogę wycofać się z ugody, jeżeli po podpisaniu znajdę nowe dowody?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Odnalezienie dowodów nie pozwala uchylić się od skutków ugody, chyba że zawarto ją w złej wierze (art. 918 § 2 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "odmowa-odbioru-mieszkania-usterki-kara-umowna",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, protokół albo notatki z odbioru oraz notę z karą, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odmowa odbioru mieszkania przez usterki. Czy deweloper może naliczyć karę?",
+ "metaTitle": "Odmowa odbioru mieszkania przez usterki a kara umowna",
+ "metaDesc": "Odmówiłeś odbioru mieszkania przez usterki, a deweloper nalicza karę? Pokazuję, kiedy odmowa jest zgodna z ustawą, a kiedy kara może być należna.",
+ "excerpt": "40 usterek, brak podpisu pod protokołem i nota z karą umowną. Pokazuję, kiedy ustawa pozwala odmówić odbioru mieszkania i kiedy kara dewelopera jest nienależna.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "odbiór mieszkania",
+  "odmowa odbioru",
+  "kara umowna",
+  "wada istotna",
+  "ustawa deweloperska",
+  "protokół odbioru"
+ ],
+ "cover": "/assets/blog-odmowa-odbioru-mieszkania-usterki-kara-umowna.jpg",
+ "coverAlt": "Okładka wpisu: „Kara za odmowę odbioru?”, obok puste nowe mieszkanie z zawilgoconą ścianą przy drzwiach balkonowych i kartką protokołu na podłodze",
+ "related": [
+  "usuniecie-wad-protokol"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę odmówić odbioru mieszkania, bo jest dużo usterek?",
+   "a": "Nie z samego tego powodu. Ustawa pozwala odmówić odbioru, gdy jest wada istotna, a deweloper odmówi jej uznania w protokole (art. 41 ust. 9). Zwykłe usterki wpisuje się do protokołu i odbiera lokal."
+  },
+  {
+   "q": "Czy deweloper może nie wpisać usterek do protokołu?",
+   "a": "Nie. Nabywca może zgłosić wady do protokołu (art. 41 ust. 3). Sąd Okręgowy we Wrocławiu w sprawie I C 938/15 uznał, że deweloper nie może odmówić wpisania uwag, nawet jeżeli uważa, że wad nie ma."
+  },
+  {
+   "q": "Czy deweloper może naliczyć mi karę za odmowę odbioru?",
+   "a": "Tylko jeżeli kara jest w umowie (art. 35 ust. 1 pkt 14) i odmowa była nieuzasadniona. Jeżeli to deweloper zablokował protokół albo odmówiłeś zgodnie z art. 41 ust. 9, kara nie powinna się należeć."
+  },
+  {
+   "q": "Czy deweloper może odstąpić od umowy, bo nie odebrałem mieszkania?",
+   "a": "Z powodu odbioru tylko wtedy, gdy nie stawiłeś się „mimo dwukrotnego doręczenia wezwania w formie pisemnej w odstępie co najmniej 60 dni” (art. 43 ust. 8). Osobną podstawą jest niezapłacona cena po 30-dniowym wezwaniu (art. 43 ust. 7)."
+  },
+  {
+   "q": "Kto płaci za rzeczoznawcę przy powtórnym odbiorze?",
+   "a": "Jeżeli rzeczoznawca stwierdzi wadę istotną, deweloper. Jeżeli nie stwierdzi, nabywca w całości (art. 41 ust. 16–17)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przychodzisz na odbiór mieszkania z inżynierem. Spisujecie 40 usterek. Przedstawiciel dewelopera mówi, że „to drobiazgi”, i nie chce ich wpisać do protokołu. Nie podpisujesz protokołu, czyli odmawiasz odbioru mieszkania z powodu usterek. Dwa tygodnie później przychodzi nota: kara umowna za każdy dzień „zwłoki w odbiorze” i zapowiedź odstąpienia od umowy."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy deweloper może tak zrobić? Odpowiedź nie zależy od liczby usterek. Zależy od tego, czy wśród nich jest wada istotna i kto zablokował protokół. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera trzypokojowe mieszkanie w nowym bloku. Umowę deweloperską zawiera w 2024 r., sprzedaż w tej inwestycji ruszyła w 2023 r. Cała cena jest zapłacona. W umowie jest kara umowna dla nabywcy: 0,1% ceny za każdy dzień zwłoki w odbiorze."
+  ],
+  [
+   "p",
+   "Po uprawomocnieniu się decyzji o pozwoleniu na użytkowanie (art. 41 ust. 1) nabywcy przychodzą na odbiór. Razem z inżynierem spisują 40 usterek. Są wśród nich porysowane ramy okien, krzywo położone płytki w łazience, brak listew, niedziałająca wentylacja w kuchni i nierówne tynki. Jest też przeciekająca obróbka balkonu. Po każdym deszczu mokra jest ściana w sypialni."
+  ],
+  [
+   "p",
+   "Przedstawiciel dewelopera odmawia wpisania usterek do protokołu. Proponuje podpisanie protokołu „bez uwag” i osobną listę mailem. Nabywcy nie podpisują. Po dwóch tygodniach dostają notę z karą umowną i zapowiedzią odstąpienia od umowy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Nabywcy są przekonani, że przy 40 usterkach mogli odmówić odbioru. Deweloper jest przekonany, że nabywcy odmówili bez powodu, więc kara się należy. Obie strony mylą się w części."
+  ],
+  [
+   "p",
+   "Ustawa nie daje prawa odmowy odbioru z powodu samej liczby usterek. Nie pozwala też deweloperowi odmówić wpisania wad do protokołu. To, kto pierwszy złamał reguły odbioru, decyduje o karze."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam protokół i korespondencję: kto i dlaczego nie podpisał. Potem umowę: czy w ogóle przewiduje karę dla nabywcy, za co i w jakiej wysokości. Dopiero potem kwalifikuję usterki: które z nich mogą być wadą istotną."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 41 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: ustawa deweloperska). Odbiór zawsze kończy się protokołem:"
+  ],
+  [
+   "quote",
+   "„Z odbioru, o którym mowa w ust. 1, sporządza się protokół, do którego nabywca może zgłosić wady lokalu mieszkalnego albo domu jednorodzinnego. W protokole odnotowuje się również odmowę dokonania odbioru przez nabywcę w przypadku stwierdzenia wady istotnej, uznanie wady istotnej przez dewelopera albo odmowę uznania wady istotnej przez dewelopera.” (art. 41 ust. 3)"
+  ],
+  [
+   "p",
+   "Prawo odmowy odbioru ma dwie przesłanki, które muszą wystąpić łącznie:"
+  ],
+  [
+   "quote",
+   "„Nabywca może odmówić dokonania odbioru w przypadku stwierdzenia podczas odbioru, że lokal mieszkalny albo dom jednorodzinny posiada wadę istotną i jednocześnie deweloper odmówi uznania jej w protokole, o którym mowa w ust. 3.” (art. 41 ust. 9)"
+  ],
+  [
+   "p",
+   "Jeżeli deweloper uzna wadę istotną w protokole, prawo odmowy odbioru nie powstaje. Deweloper usuwa wtedy wadę w terminach jak przy zwykłych wadach (art. 41 ust. 6–8). Gdy nie usunie jej w terminie, nabywca może odstąpić od umowy (art. 41 ust. 11, art. 43 ust. 1 pkt 10)."
+  ],
+  [
+   "p",
+   "Po takiej odmowie strony ustalają nowy termin odbioru, żeby deweloper mógł usunąć wadę (art. 41 ust. 12). Przy powtórnym odbiorze odmowa jest trudniejsza:"
+  ],
+  [
+   "quote",
+   "„Odmowa dokonania odbioru ze względu na wadę istotną w ramach powtórnego odbioru wymaga przedstawienia przez nabywcę opinii rzeczoznawcy budowlanego. Nabywca występuje z wnioskiem o wydanie opinii przez rzeczoznawcę budowlanego w terminie miesiąca od dnia odmowy.” (art. 41 ust. 13)"
+  ],
+  [
+   "p",
+   "Jeżeli rzeczoznawca potwierdzi wadę istotną, nabywca może odstąpić od umowy (art. 43 ust. 1 pkt 11), a koszt opinii ponosi deweloper. Jeżeli nie potwierdzi, koszt opinii obciąża w całości nabywcę (art. 41 ust. 15–17)."
+  ],
+  [
+   "p",
+   "Przy zwykłych usterkach ustawa przewiduje inny tryb: odbiór z wpisaniem wad do protokołu. Deweloper ma 14 dni od podpisania protokołu na odpowiedź „na papierze lub innym trwałym nośniku”. Jeżeli milczy, „uważa się, że uznał wady”. Uznane wady usuwa w 30 dni od podpisania protokołu (art. 41 ust. 4–6). Jeżeli mimo należytej staranności nie zdąży, wskazuje inny termin i uzasadnia opóźnienie (art. 41 ust. 7)."
+  ],
+  [
+   "p",
+   "Ustawa nie definiuje „wady istotnej”. Kara umowna dla nabywcy jest dopuszczalna, ale tylko wtedy, gdy strony wpisały ją do umowy (art. 35 ust. 1 pkt 14). Do tego art. 42:"
+  ],
+  [
+   "quote",
+   "„Postanowienia umowy deweloperskiej (…) mniej korzystne dla nabywców niż przepisy ustawy są nieważne, a w ich miejsce stosuje się odpowiednie przepisy ustawy.”"
+  ],
+  [
+   "p",
+   "Z tego brzmienia wynika, że kara za skorzystanie z prawa odmowy z art. 41 ust. 9 byłaby postanowieniem mniej korzystnym niż ustawa. Wyroku, który by to przesądzał, nie znalazłem."
+  ],
+  [
+   "p",
+   "Kodeks cywilny dokłada dwie zasady. Wierzyciel (tu nabywca) powinien współdziałać przy wykonaniu zobowiązania (art. 354 § 2 k.c.). W zwłokę popada dopiero wtedy, gdy „bez uzasadnionego powodu” uchyla się od przyjęcia świadczenia albo odmawia czynności, bez której świadczenie nie może być spełnione (art. 486 § 2 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Najpierw zastrzeżenie. W publicznych bazach orzeczeń nie znalazłem wyroku, który stosowałby art. 41 ust. 9–17 ustawy deweloperskiej. Poniższe wyroki dotyczą dawnej ustawy z 2011 r. albo Kodeksu cywilnego. Dawna ustawa nie przewidywała prawa odmowy odbioru ani trybu z rzeczoznawcą. Logika sądów co do protokołu i ciężaru dowodu pozostaje jednak aktualna."
+  ],
+  [
+   "p",
+   "**SO we Wrocławiu, wyrok z 28.01.2016, I C 938/15** ([saos.org.pl](https://www.saos.org.pl/judgments/224287)). Nabywczyni zapłaciła całą cenę. Na dwóch spotkaniach zgłaszała wady. Strony nie doszły do porozumienia co do zakresu i kwalifikacji usterek i nie podpisały protokołu. Nabywczyni twierdziła, że deweloper uzależniał protokół od zrzeczenia się przez nią zgłoszonych wad. Sąd nakazał deweloperowi zawarcie umowy przenoszącej własność. Z uzasadnienia: „Deweloper nie może odmówić ujęcia w protokole odbioru zgłaszanych przez nabywcę uwag, nawet jeżeli jego zdaniem, wady nie występują.” I dalej: „Jeżeli więc odbiór nie zostaje skutecznie przeprowadzony i to nie z powodu niestawiennictwa nabywcy, to z odmową jego dokonania nie mogą łączyć się niekorzystne dla nabywcy skutki.” Ten sam sąd wskazał drugą stronę: przy wadach, które nie powodują istotnego odstępstwa od umowy, „nabywca powinien dokonać odbioru, jednakże ma prawo zgłosić te wady w protokole”."
+  ],
+  [
+   "p",
+   "**SR w Gdyni, wyrok z 17.04.2024, I C 280/23** ([saos.org.pl](https://www.saos.org.pl/judgments/524466)). Deweloper bronił się przed karami za opóźnienie zarzutem, że to nabywcy odmówili odbioru. Sąd uznał, że wcześniejsze spotkanie było tylko „przedodbiorem”, a deweloper nie udowodnił odmowy. Zasądził od niego 70 946,42 zł (kary umowne z odsetkami). Sąd przytoczył pogląd z komentarza: „W każdym przypadku aby nabywca mógł odmówić dokonania odbioru, wady muszą mieć – obiektywnie rzecz biorąc – charakter istotny.” Jako przykłady wad istotnych wymienił m.in. znaczną, co najmniej 2% różnicę powierzchni, inny układ pomieszczeń, brak balkonu albo okna i poważne zawilgocenie ścian."
+  ],
+  [
+   "p",
+   "**SA w Gdańsku, wyrok z 19.09.2022, V ACa 58/22** ([saos.org.pl](https://www.saos.org.pl/judgments/509829)). Chodziło o umowę przedwstępną sprzedaży lokalu, nie o umowę deweloperską. Nabywca stawił się na dwa odbiory i zgłosił usterki, których nie wpisano do protokołu. Sprzedawca odstąpił od umowy i potrącił karę 12 800 zł, czyli odliczył ją od kwoty do zwrotu. Sądy uznały odstąpienie za bezskuteczne, bo wezwanie z ostatecznym terminem nie doszło do nabywcy tak, jak wymagała umowa. Wtedy, jak wskazał SA, „oświadczenie pozwanego o odstąpieniu od umowy oraz nałożenie na powoda kary umownej w wysokości 12.800 zł zostanie zniweczone”, czyli traci skutek. Sąd nie przesądził, czy usterki były istotne. Żaden z sądów nie badał też wysokości kary."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: SA w Szczecinie, wyrok z 21.05.2024, I ACa 61/23** ([saos.org.pl](https://www.saos.org.pl/judgments/519162)). Nabywczyni przez lata odmawiała odbioru, powołując się na wady okien, wentylacji i płytek. Wstrzymała też zapłatę ostatniej części ceny, około 406 tys. zł. Deweloper wezwał ją na piśmie do zapłaty w 30 dni, a potem odstąpił od umowy. Sądy uznały odstąpienie za skuteczne i nie badały już, czy wady były istotne. SA wyjaśnił, że zarzuty co do wykonania umowy świadczą „co najwyżej co do ewentualności jego wadliwości, to zaś nie uzasadnia wstrzymania się ze świadczeniem wzajemnym”. Nabywczyni straciła mieszkanie. Spór o wady nie chroni przed odstąpieniem za niezapłaconą cenę."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy po odmowie odbioru mieszkania przez usterki przychodzi kara"
+  ],
+  [
+   "p",
+   "W opisanej sprawie kara za okres, w którym deweloper odmawiał wpisania usterek, co do zasady nie jest należna. To deweloper uniemożliwił prawidłowy odbiór, więc nabywcy nie odmawiali „bez uzasadnionego powodu”. Zapowiedź odstąpienia jest na razie bez podstaw, bo nabywcy się stawili (art. 43 ust. 8). Większość z 40 usterek to jednak zwykle wady nieistotne. Z ich powodu lokal trzeba odebrać. Przeciek jest najmocniejszym kandydatem na wadę istotną."
+  ],
+  [
+   "ol",
+   [
+    "**Odpowiedz na notę na piśmie.** Listem poleconym za potwierdzeniem odbioru i mailem. Napisz, że stawiliście się na odbiór, zgłosiliście wady, a deweloper odmówił ich wpisania do protokołu wbrew art. 41 ust. 3. Zakwestionuj karę w całości.",
+    "**Zażądaj nowego terminu odbioru.** Wskaż, że protokół ma zawierać wszystkie zgłoszone wady.",
+    "**Nazwij wadę istotną.** Wskaż przeciek obróbki balkonu i zawilgocenie ściany jako wadę istotną. Zażądaj, żeby deweloper zajął wobec niej stanowisko w protokole: uznaje albo odmawia uznania.",
+    "**Zbierz dowody.** Zdjęcia każdej usterki z datą, zdjęcia mokrej ściany po deszczu, notatkę inżyniera z pierwszego odbioru, całą korespondencję z deweloperem.",
+    "**Na nowym odbiorze działaj według reakcji dewelopera.** - Jeżeli deweloper wpisze usterki i uzna przeciek za wadę istotną, odbierz lokal. Biegnie 14 dni na odpowiedź co do pozostałych wad i 30 dni na usunięcie uznanych (art. 41 ust. 4–6). Jeżeli przeciek nie zostanie usunięty w terminie, możesz odstąpić od umowy (art. 41 ust. 11). - Jeżeli odmówi uznania przecieku, możesz odmówić odbioru (art. 41 ust. 9). Odmowa musi być odnotowana w protokole. - Deweloper może twierdzić, że nowy termin to już powtórny odbiór. Wtedy odmowa wymaga opinii rzeczoznawcy budowlanego. Wniosek o opinię składasz w miesiąc od dnia odmowy (art. 41 ust. 13). Dla bezpieczeństwa złóż go od razu.",
+    "**Płać raty w terminie.** W opisanej sprawie cena jest zapłacona. Jeżeli w Twojej sprawie część ceny jest jeszcze do zapłaty, spór o wady nie zwalnia z zapłaty. Brak zapłaty mimo pisemnego wezwania z 30-dniowym terminem daje deweloperowi prawo odstąpienia (art. 43 ust. 7)."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję takie pismo, zestawiam daty: wyznaczony odbiór, stawiennictwo, odmowa wpisania wad, nota z karą. O tym, czy kara się należy, rozstrzyga ta oś czasu."
+  ],
+  [
+   "p",
+   "Sam przebieg odbioru opisuję szerzej w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy. O zapisach umowy, które mogą nie wiązać nabywcy, piszę w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić."
+  ],
+  [
+   "h2",
+   "6. Kiedy kara może być należna"
+  ],
+  [
+   "p",
+   "**Odmowa z powodu drobnych usterek.** Jeżeli deweloper wpisuje usterki do protokołu, a nabywca mimo to odmawia odbioru z powodu wad nieistotnych, odmowa nie jest objęta art. 41 ust. 9. Nabywca ryzykuje wtedy zarzut zwłoki, czyli uchylania się od odbioru bez uzasadnionego powodu (art. 486 § 2 k.c.), i karę z umowy, jeżeli umowa ją przewiduje."
+  ],
+  [
+   "p",
+   "**Obrona przy wygórowanej karze.** Sąd może zmniejszyć karę umowną, gdy zobowiązanie zostało w znacznej części wykonane albo gdy kara jest rażąco wygórowana (art. 484 § 2 k.c.). Nabywca jest konsumentem. Jeżeli klauzula nie została uzgodniona indywidualnie, można ją badać jako niedozwoloną (art. 385¹ § 1 k.c.). W razie wątpliwości niedozwolone jest postanowienie nakładające na konsumenta obowiązek zapłaty „rażąco wygórowanej kary umownej” (art. 385³ pkt 17 k.c.)."
+  ],
+  [
+   "p",
+   "**Stara inwestycja.** Ustawa deweloperska weszła w życie 1.07.2022. Jeżeli sprzedaż w inwestycji ruszyła przed tym dniem, do umowy mogą mieć zastosowanie przepisy dawnej ustawy (art. 76). Dawna ustawa nie przewidywała prawa odmowy odbioru. Odmowę ocenia się wtedy tylko na podstawie umowy i Kodeksu cywilnego."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę odmówić odbioru mieszkania, bo jest dużo usterek?"
+  ],
+  [
+   "p",
+   "Nie z samego tego powodu. Ustawa pozwala odmówić odbioru, gdy jest wada istotna, a deweloper odmówi jej uznania w protokole (art. 41 ust. 9). Zwykłe usterki wpisuje się do protokołu i odbiera lokal."
+  ],
+  [
+   "h3",
+   "Czy deweloper może nie wpisać usterek do protokołu?"
+  ],
+  [
+   "p",
+   "Nie. Nabywca może zgłosić wady do protokołu (art. 41 ust. 3). Sąd Okręgowy we Wrocławiu w sprawie I C 938/15 uznał, że deweloper nie może odmówić wpisania uwag, nawet jeżeli uważa, że wad nie ma."
+  ],
+  [
+   "h3",
+   "Czy deweloper może naliczyć mi karę za odmowę odbioru?"
+  ],
+  [
+   "p",
+   "Tylko jeżeli kara jest w umowie (art. 35 ust. 1 pkt 14) i odmowa była nieuzasadniona. Jeżeli to deweloper zablokował protokół albo odmówiłeś zgodnie z art. 41 ust. 9, kara nie powinna się należeć."
+  ],
+  [
+   "h3",
+   "Czy deweloper może odstąpić od umowy, bo nie odebrałem mieszkania?"
+  ],
+  [
+   "p",
+   "Z powodu odbioru tylko wtedy, gdy nie stawiłeś się „mimo dwukrotnego doręczenia wezwania w formie pisemnej w odstępie co najmniej 60 dni” (art. 43 ust. 8). Osobną podstawą jest niezapłacona cena po 30-dniowym wezwaniu (art. 43 ust. 7)."
+  ],
+  [
+   "h3",
+   "Kto płaci za rzeczoznawcę przy powtórnym odbiorze?"
+  ],
+  [
+   "p",
+   "Jeżeli rzeczoznawca stwierdzi wadę istotną, deweloper. Jeżeli nie stwierdzi, nabywca w całości (art. 41 ust. 16–17)."
+  ]
+ ]
+},
+{
+ "slug": "lokal-uslugowy-od-dewelopera-ustawa-deweloperska-przedsiebiorca",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę przedwstępną, akt notarialny, korespondencję z deweloperem i zdjęcia wad, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Lokal usługowy od dewelopera. Czy ustawa deweloperska chroni przedsiębiorcę?",
+ "metaTitle": "Lokal usługowy od dewelopera: jaka ochrona przedsiębiorcy",
+ "metaDesc": "Ustawa deweloperska nie chroni przedsiębiorcy, który kupuje lokal usługowy. Pokazuję, co daje mu rękojmia z k.c. i jakich terminów pilnować.",
+ "excerpt": "Deweloper pisze, że ustawa deweloperska nie obejmuje lokalu usługowego. Co do zasady ma rację. Wyjaśniam, jaka ochrona zostaje przedsiębiorcy i jak z niej skorzystać.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "lokal usługowy",
+  "lokal użytkowy",
+  "ustawa deweloperska",
+  "rękojmia",
+  "przedsiębiorca",
+  "odstąpienie od umowy",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-lokal-uslugowy-od-dewelopera-ustawa-deweloperska-przedsiebiorca.jpg",
+ "coverAlt": "Okładka wpisu: „Lokal usługowy – bez ustawy?”, obok parter nowego bloku z pustym lokalem usługowym i kałużą przy progu po deszczu",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy ustawa deweloperska chroni przedsiębiorcę, który kupuje lokal usługowy?",
+   "a": "Nie. Ustawa chroni tylko nabywcę, czyli osobę fizyczną działającą w celu niezwiązanym bezpośrednio z działalnością gospodarczą lub zawodową (art. 5 pkt 5). Samodzielny lokal użytkowy jest poza ustawą."
+  },
+  {
+   "q": "Czy w takim razie nie mam żadnej rękojmi?",
+   "a": "Masz rękojmię z kodeksu cywilnego (art. 556 i n. k.c.), chyba że umowa ją wyłączyła lub ograniczyła. Wyłączenie jest bezskuteczne, jeżeli deweloper podstępnie zataił wadę."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie wady lokalu usługowego?",
+   "a": "Spółka i osoba, dla której umowa ma charakter zawodowy, zawiadamiają niezwłocznie po stwierdzeniu wady (art. 563 k.c.). Każdy powinien zgłosić wadę od razu. Wadę trzeba stwierdzić w ciągu 5 lat od wydania, a od jej stwierdzenia masz rok na odstąpienie, obniżenie ceny albo pozew o usunięcie wady (art. 568 k.c.)."
+  },
+  {
+   "q": "Czy mogę odstąpić od umowy i odzyskać cenę?",
+   "a": "Tak, jeżeli wada jest istotna, a deweloper nie usunął jej niezwłocznie (art. 560 § 1 i 4 k.c.). Po odstąpieniu deweloper zwraca cenę, a Ty zwracasz lokal. Koszty aktu i nakłady odzyskasz na podstawie art. 494 § 1 i art. 566 § 1 k.c."
+  },
+  {
+   "q": "Czy moje wpłaty na lokal usługowy w budowie są zabezpieczone?",
+   "a": "Ustawa deweloperska tego nie wymaga. Nie ma obowiązkowego rachunku powierniczego ani ochrony z Deweloperskiego Funduszu Gwarancyjnego. Zabezpieczenie trzeba uzgodnić w umowie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz lokal usługowy od dewelopera na parterze nowego bloku. Chcesz tam prowadzić gabinet, biuro albo sklep. Po pierwszych ulewach woda wchodzi przez próg. Zgłaszasz wadę i dostajesz odpowiedź: „ustawa deweloperska dotyczy mieszkań, lokalu usługowego nie obejmuje, więc nie obowiązują nas żadne ustawowe terminy”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Krótka odpowiedź: co do ustawy deweloper zwykle ma rację. To nie znaczy, że jesteś bez ochrony. Zostaje kodeks cywilny i umowa. Pokażę to na przykładzie sprawy, w której ochrona z k.c. skończyła się zwrotem ceny."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Fizjoterapeutka prowadzi jednoosobową działalność gospodarczą. Kupuje od spółki deweloperskiej lokal usługowy o powierzchni 30 m² na parterze nowego budynku mieszkalnego, za 260 tys. zł, na gabinet. Najpierw podpisuje umowę przedwstępną. Po zakończeniu budowy zawiera akt notarialny ustanowienia odrębnej własności lokalu i sprzedaży. W akcie nie ma wyłączenia rękojmi."
+  ],
+  [
+   "p",
+   "Po pierwszych ulewach woda wchodzi pod posadzkę i przez próg. Ściany wilgotnieją, pojawia się pleśń. Kupująca od razu zgłasza to mailem i pismem."
+  ],
+  [
+   "p",
+   "Deweloper odpowiada dwoma argumentami. Po pierwsze, ustawa deweloperska nie obejmuje lokalu usługowego. Po drugie, zalania to wina gminnej kanalizacji deszczowej. Kupująca wzywa do usunięcia wady w terminie 30 dni. Deweloper nic nie robi. Kupująca składa oświadczenie o odstąpieniu od umowy z powodu wady istotnej i żąda zwrotu ceny, kosztów aktu notarialnego i nakładów (czyli wydatków) na wykończenie gabinetu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwa pytania i łatwo je pomylić."
+  ],
+  [
+   "ol",
+   [
+    "Czy do umowy stosuje się ustawę deweloperską (prospekt, rachunek powierniczy, ustawowa procedura odbioru)?",
+    "Czy kupującemu w ogóle przysługuje rękojmia za wady i prawo odstąpienia od umowy?"
+   ]
+  ],
+  [
+   "p",
+   "Deweloper odpowiada na pierwsze pytanie, a sugeruje, że odpowiedział na drugie. Kiedy analizuję taką korespondencję, zaczynam od rozdzielenia tych dwóch pytań. Potem czytam akt notarialny, a nie ustawę deweloperską."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Ustawa deweloperska.** Art. 2 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym obejmuje umowy o lokal mieszkalny albo dom jednorodzinny. Lokal użytkowy pojawia się dopiero w ust. 2:"
+  ],
+  [
+   "quote",
+   "„Przepisy ustawy stosuje się również do umów zawartych między nabywcą a deweloperem, w których deweloper zobowiązuje się do: 1) wybudowania budynku i przeniesienia własności lokalu użytkowego, 2) przeniesienia własności lokalu użytkowego, (…) – w przypadku gdy umowy te są zawierane wraz z jedną z umów, o których mowa w ust. 1, i dotyczą tego samego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego.”"
+  ],
+  [
+   "p",
+   "Czyli lokal użytkowy jest objęty ustawą tylko wtedy, gdy kupujesz go razem z mieszkaniem albo domem w tej samej inwestycji (np. udział w hali garażowej do mieszkania)."
+  ],
+  [
+   "p",
+   "Drugi warunek dotyczy osoby kupującego. Art. 5 pkt 5 ustawy definiuje nabywcę jako:"
+  ],
+  [
+   "quote",
+   "„osobę fizyczną, która w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową zawiera z: a) deweloperem jedną z umów, o których mowa w art. 2 albo art. 3 (…)”"
+  ],
+  [
+   "p",
+   "Przedsiębiorca, który kupuje lokal na swój gabinet, nie jest więc nabywcą w rozumieniu ustawy. Spółka nie jest nim nigdy, bo nie jest osobą fizyczną. W tym kazusie ustawa odpada z dwóch powodów: przedmiot (samodzielny lokal usługowy) i osoba (zakup na działalność). Skutek: nie obowiązuje ustawowa procedura odbioru z art. 41 ustawy (14 dni na stanowisko dewelopera co do wad, 30 dni na usunięcie wad uznanych). Nie ma też obowiązku rachunku powierniczego ani ochrony z Deweloperskiego Funduszu Gwarancyjnego."
+  ],
+  [
+   "p",
+   "**Kodeks cywilny.** Tu zaczyna się ochrona, która zostaje. Art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Wada to niezgodność rzeczy z umową, w szczególności gdy rzecz „nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia” (art. 556¹ § 1 pkt 1 k.c.). Lokal usługowy, do którego wchodzi woda, nie nadaje się do prowadzenia gabinetu."
+  ],
+  [
+   "p",
+   "Przy wadzie kupujący może złożyć oświadczenie o obniżeniu ceny albo odstąpieniu od umowy (art. 560 § 1 k.c.). Nie zrobi tego, jeżeli deweloper niezwłocznie i bez nadmiernych niedogodności usunie wadę. To ograniczenie odpada, gdy deweloper wady nie usunął. Od umowy kupujący nie odstąpi, jeżeli wada jest nieistotna (art. 560 § 4 k.c.)."
+  ],
+  [
+   "p",
+   "Są jednak trzy przepisy, które trzeba znać, gdy kupujesz na działalność:"
+  ],
+  [
+   "ol",
+   [
+    "**Art. 558 § 1 k.c.** Strony mogą rękojmię rozszerzyć, ograniczyć lub wyłączyć. Ograniczenie jest bezskuteczne, jeżeli sprzedawca podstępnie zataił wadę (art. 558 § 2 k.c.).",
+    "**Art. 563 § 1 k.c.** Przy sprzedaży między przedsiębiorcami kupujący traci uprawnienia z rękojmi, jeżeli nie zbadał rzeczy w czasie i w sposób przyjęty przy rzeczach tego rodzaju i nie zawiadomił niezwłocznie sprzedawcy o wadzie. Gdy wada wyszła na jaw później, zawiadamia niezwłocznie po jej stwierdzeniu. Ten przepis dotyczy zawsze spółki. Osoby z jednoosobową działalnością dotyczy tylko wtedy, gdy umowa ma dla niej charakter zawodowy (o tym w sekcji 6).",
+    "**Art. 568 k.c.** Przy nieruchomości wadę trzeba stwierdzić przed upływem 5 lat od wydania. Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia. W tym samym terminie składasz oświadczenie o odstąpieniu albo obniżeniu ceny. Jeżeli najpierw żądałeś usunięcia wady, ten termin biegnie od bezskutecznego upływu terminu na jej usunięcie (art. 568 § 2–3 k.c.)."
+   ]
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Ustawa deweloperska nie obejmuje lokali użytkowych.** Sąd Okręgowy w Warszawie – Sąd Ochrony Konkurencji i Konsumentów rozpatrywał odwołanie dewelopera od decyzji Prezesa UOKiK. Deweloper sprzedawał lokale użytkowe na wynajem i reklamował je jako bezpieczną inwestycję. Budowę finansował w praktyce z wpłat nabywców, bez rachunku powierniczego. Sąd przyznał deweloperowi rację co do zakresu ustawy, ale odwołanie oddalił, bo reklama „bezpieczeństwa” wprowadzała w błąd. Wyrok z 12.08.2024 r., XVII AmA 33/23 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/154505000005127_XVII_AmA_000033_2023_Uz_2024-09-11_001)):"
+  ],
+  [
+   "quote",
+   "„Owszem rację ma skarżąca wskazując, że do lokali użytkowych nie ma zastosowania ustawa o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym z dnia 20 maja 2021 r.”"
+  ],
+  [
+   "p",
+   "**Rękojmia z k.c. działa.** Sąd Apelacyjny w Krakowie, wyrok z 3.06.2024 r., I AGa 53/24 ([Portal Orzeczeń](https://orzeczenia.ms.gov.pl/details/$N/152000000000503_I_AGa_000053_2024_Uz_2024-06-03_003)). Kupujący nabyli od dewelopera samodzielny lokal niemieszkalny na parterze. Po opadach lokal był zalewany, bo budynek posadowiono za nisko, drenaż był niewystarczający, a izolacja nie zabezpieczała progów. Po bezskutecznym wezwaniu do usunięcia wad kupujący odstąpili od umowy. Sąd okręgowy oddalił powództwo, bo uznał umowę z deweloperem za umowę o świadczenie usług, a nie sprzedaż. To pokazuje ryzyko: kupujący przegrali w pierwszej instancji. Sąd apelacyjny zmienił wyrok i zasądził zwrot ceny, kosztów aktu notarialnego i nakładów na wykończenie, z odsetkami. Warunek: kupujący jednocześnie oddadzą deweloperowi własność lokalu. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Utrwalone zaś jest w orzecznictwie, że nabywcy takiego lokalu przysługują uprawnienia z tytułu rękojmi za wady budynku, w którym lokal jest położony, w szczególności gdy wady te uzewnętrzniają się jako wada lokalu np. zawilgocenie wskutek wad projektowych czy też nieprawidłowych izolacji poziomych i pionowych”"
+  ],
+  [
+   "p",
+   "oraz:"
+  ],
+  [
+   "quote",
+   "„W konsekwencji do stosunku łączącego strony mają zastosowanie przepisy o sprzedaży a nie przepisy o zleceniu.”"
+  ],
+  [
+   "p",
+   "Sąd uznał też, że kupujący nie stracili uprawnień na podstawie art. 563 k.c. Wyrok zapadł na przepisach k.c. w brzmieniu z daty umowy (2017 r.), ale zasady rękojmi przy sprzedaży lokalu są w tym zakresie nadal aktualne."
+  ],
+  [
+   "p",
+   "**Wynik kazusu.** Odpowiada temu rozstrzygnięciu. Biegły potwierdza wadę budynku, a wada jest istotna. Zawiadomienie poszło niezwłocznie po pierwszych opadach, więc spór o art. 563 k.c. nie ma znaczenia. Kupująca odzyskuje cenę, koszty aktu i nakłady na gabinet z odsetkami od dnia po terminie zapłaty wskazanym w wezwaniu do zwrotu ceny. W zamian zwraca deweloperowi własność lokalu."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: ochrona przy lokalu usługowym od dewelopera"
+  ],
+  [
+   "p",
+   "Gdy deweloper zasłania się ustawą:"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj akt notarialny.** Sprawdź, czy rękojmia nie została wyłączona albo ograniczona (art. 558 § 1 k.c.), jaka jest gwarancja i czy umowa przewiduje kary umowne. W sprawach o lokale usługowe od tego zaczynam, bo tu zwykle leży odpowiedź.",
+    "**Zawiadom dewelopera o wadzie od razu i na piśmie.** Art. 563 k.c. dotyczy zawsze spółki, a osoby z jednoosobową działalnością wtedy, gdy umowa ma dla niej charakter zawodowy (art. 556⁵ § 1 k.c.). Niezależnie od tego zgłaszaj wadę od razu. Opisz wadę, datę jej stwierdzenia, dołącz zdjęcia. Zachowaj dowód nadania.",
+    "**Wezwij do usunięcia wady z konkretnym terminem**, np. 30 dni. Bez tego trudniej potem odstąpić od umowy.",
+    "**Policz terminy.** 5 lat od wydania lokalu na stwierdzenie wady. Rok od stwierdzenia wady na pozew o jej usunięcie albo na oświadczenie o odstąpieniu lub obniżeniu ceny (art. 568 k.c.). Samo pismo z żądaniem usunięcia wady nie przerywa przedawnienia (art. 123 § 1 k.c.).",
+    "**Zamów opinię techniczną przed pozwem.** Deweloper zwykle wskazuje inną przyczynę, np. gminną kanalizację. Opinia pokazuje, czy wada tkwi w budynku.",
+    "**Wybierz uprawnienie.** Obniżenie ceny, gdy wadę da się znieść. Odstąpienie, gdy wada jest istotna. Po odstąpieniu możesz żądać zwrotu ceny i naprawienia szkody (art. 494 § 1 k.c.). Koszty aktu i nakłady, z których nie masz już korzyści, odzyskasz też na podstawie art. 566 § 1 k.c., nawet gdy deweloper nie ponosi winy.",
+    "**Policz opłatę od pozwu.** To 5% wartości sporu, przy 290 000 zł – 14 500 zł (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "O terminach rękojmi przy mieszkaniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Terminy z art. 568 k.c. liczy się tak samo, z jednym wyjątkiem. Konsumenta chroni art. 568 § 2 zd. 2 k.c.: przedawnienie nie kończy się przed upływem 5 lat od wydania. Przedsiębiorca tej ochrony nie ma, chyba że umowa nie ma dla niego charakteru zawodowego."
+  ],
+  [
+   "h2",
+   "6. Zanim kupisz lokal usługowy w budowie"
+  ],
+  [
+   "p",
+   "Największe ryzyko nie dotyczy wad, tylko pieniędzy wpłaconych w trakcie budowy. Przy samodzielnym lokalu usługowym deweloper nie musi prowadzić rachunku powierniczego, a wpłaty nie są objęte Deweloperskim Funduszem Gwarancyjnym."
+  ],
+  [
+   "p",
+   "Kiedy sprawdzam umowę na lokal usługowy przed podpisaniem, pytam o cztery rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "**Jak zabezpieczone są wpłaty** i czy można zapłacić większość ceny dopiero przy akcie przenoszącym własność.",
+    "**Jaka jest forma umowy przedwstępnej.** Umowa przedwstępna w zwykłej formie pisemnej daje tylko odszkodowanie (art. 390 § 1 k.c.). W formie aktu notarialnego możesz żądać zawarcia umowy przyrzeczonej (art. 390 § 2 k.c.).",
+    "**Czy umowa ogranicza rękojmię.** Przy zakupie na działalność takie postanowienie jest co do zasady dopuszczalne (art. 558 § 1 k.c.). O jego treść trzeba negocjować przed aktem, a nie po pierwszej ulewie.",
+    "**Jaki jest termin odbioru i co się dzieje przy wadach.** Ustawowej procedury odbioru nie ma, więc procedura musi być wpisana w umowę."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o tym, co sprawdzić w umowie z deweloperem, piszę w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem."
+  ],
+  [
+   "p",
+   "**Osoba fizyczna prowadząca działalność.** Jeżeli kupujesz jako osoba fizyczna, sprawdź, czy umowa ma dla Ciebie charakter zawodowy. Ocenia się to przede wszystkim według działalności wpisanej do CEIDG. Kupno lokalu na gabinet przez fizjoterapeutkę zwykle nie ma takiego charakteru, ale to ocena konkretnej umowy. Jeżeli umowa nie ma dla Ciebie charakteru zawodowego, k.c. stosuje do Ciebie część przepisów o konsumencie. Chodzi o niedozwolone postanowienia umowne (art. 385⁵ § 1 k.c.) i przepisy o rękojmi (art. 556⁴ § 1 k.c.). Nie obowiązuje Cię wtedy art. 563 k.c. (art. 556⁵ § 1 k.c.). Rękojmię nadal można jednak w umowie ograniczyć. Spółka z tej ochrony nie korzysta."
+  ],
+  [
+   "p",
+   "Jeżeli z umowy nie wynika, czy ma ona dla Ciebie charakter zawodowy, możesz najpóźniej przy akcie złożyć oświadczenie, że takiego charakteru nie ma. Deweloper nie może uzależnić zawarcia umowy od takiego oświadczenia (art. 385⁵ § 1¹, art. 556⁴ § 2 i art. 556⁵ § 2 k.c.). Przed aktem sprawdzam, czy umowa o tym mówi."
+  ],
+  [
+   "p",
+   "**Mieszkanie razem z lokalem użytkowym.** Jeżeli prywatnie kupujesz mieszkanie razem z udziałem w hali garażowej w tej samej inwestycji, ustawa deweloperska obejmuje także lokal użytkowy (art. 2 ust. 2 ustawy). Zmiany ustawy wchodzące w życie w 2027 r. (Portal DOM) nie zmieniają art. 2 ani art. 5."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy ustawa deweloperska chroni przedsiębiorcę, który kupuje lokal usługowy?"
+  ],
+  [
+   "p",
+   "Nie. Ustawa chroni tylko nabywcę, czyli osobę fizyczną działającą w celu niezwiązanym bezpośrednio z działalnością gospodarczą lub zawodową (art. 5 pkt 5). Samodzielny lokal użytkowy jest poza ustawą."
+  ],
+  [
+   "h3",
+   "Czy w takim razie nie mam żadnej rękojmi?"
+  ],
+  [
+   "p",
+   "Masz rękojmię z kodeksu cywilnego (art. 556 i n. k.c.), chyba że umowa ją wyłączyła lub ograniczyła. Wyłączenie jest bezskuteczne, jeżeli deweloper podstępnie zataił wadę."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie wady lokalu usługowego?"
+  ],
+  [
+   "p",
+   "Spółka i osoba, dla której umowa ma charakter zawodowy, zawiadamiają niezwłocznie po stwierdzeniu wady (art. 563 k.c.). Każdy powinien zgłosić wadę od razu. Wadę trzeba stwierdzić w ciągu 5 lat od wydania, a od jej stwierdzenia masz rok na odstąpienie, obniżenie ceny albo pozew o usunięcie wady (art. 568 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy mogę odstąpić od umowy i odzyskać cenę?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli wada jest istotna, a deweloper nie usunął jej niezwłocznie (art. 560 § 1 i 4 k.c.). Po odstąpieniu deweloper zwraca cenę, a Ty zwracasz lokal. Koszty aktu i nakłady odzyskasz na podstawie art. 494 § 1 i art. 566 § 1 k.c."
+  ],
+  [
+   "h3",
+   "Czy moje wpłaty na lokal usługowy w budowie są zabezpieczone?"
+  ],
+  [
+   "p",
+   "Ustawa deweloperska tego nie wymaga. Nie ma obowiązkowego rachunku powierniczego ani ochrony z Deweloperskiego Funduszu Gwarancyjnego. Zabezpieczenie trzeba uzgodnić w umowie."
+  ]
+ ]
+},
+{
+ "slug": "przedsprzedaz-mieszkan-bez-pozwolenia-na-budowe",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę rezerwacyjną, prospekt informacyjny i potwierdzenie przelewu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Przedsprzedaż mieszkań bez pozwolenia na budowę. Ile wolno zapłacić za rezerwację",
+ "metaTitle": "Przedsprzedaż mieszkań bez pozwolenia na budowę",
+ "metaDesc": "Deweloper zbiera rezerwacje, zanim ma pozwolenie na budowę? Pokazuję, ile wolno mu pobrać, kiedy odzyskasz opłatę i co sprawdzić przed przelewem.",
+ "excerpt": "Osiedle jest na wizualizacjach, pozwolenia nie ma, a rezerwacja kosztuje 20 000 zł. Pokazuję, co w takiej przedsprzedaży jest legalne i jak odzyskać pieniądze.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "przedsprzedaż",
+  "umowa rezerwacyjna",
+  "opłata rezerwacyjna",
+  "pozwolenie na budowę",
+  "prospekt informacyjny",
+  "ustawa deweloperska"
+ ],
+ "cover": "/assets/blog-przedsprzedaz-mieszkan-bez-pozwolenia-na-budowe.jpg",
+ "coverAlt": "Okładka wpisu: „Rezerwacja bez pozwolenia – 20 tys. zł?”, obok ogrodzona pusta działka z banerem dewelopera, na której budowa jeszcze się nie zaczęła",
+ "related": [
+  "sprawdzenie-umowy-rezerwacyjnej",
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może sprzedawać mieszkania bez pozwolenia na budowę?",
+   "a": "Może zawierać umowy rezerwacyjne, jeżeli w prospekcie ujawni, że pozwolenia nie ma. Umowy deweloperskiej bez pozwolenia albo zgłoszenia poprawnie nie zawrze (art. 35 ust. 1 pkt 11 ustawy deweloperskiej)."
+  },
+  {
+   "q": "Ile może wynosić opłata rezerwacyjna?",
+   "a": "Najwyżej 1% ceny lokalu z prospektu informacyjnego (art. 32 ust. 2 ustawy deweloperskiej)."
+  },
+  {
+   "q": "Zapłaciłem więcej niż 1%. Czy cała umowa rezerwacyjna jest nieważna?",
+   "a": "Moim zdaniem nie. Nieważne jest postanowienie o opłacie w części ponad limit, a nadwyżkę można odzyskać jako świadczenie nienależne. Opublikowanego wyroku w tej kwestii nie znalazłem."
+  },
+  {
+   "q": "Czy po braku pozwolenia dostanę opłatę w podwójnej wysokości?",
+   "a": "Moim zdaniem tylko wtedy, gdy przewiduje to umowa (zadatek, kara umowna) albo gdy deweloper nie wykonuje zobowiązania z rezerwacji, np. sprzedał zarezerwowany lokal innemu. Bez takiej podstawy zwrot jest co do zasady pojedynczy."
+  },
+  {
+   "q": "Czy opłata rezerwacyjna jest chroniona rachunkiem powierniczym?",
+   "a": "Nie. Deweloper przekazuje ją na mieszkaniowy rachunek powierniczy najpóźniej w 7 dni od zawarcia umowy deweloperskiej."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Osiedle istnieje na razie na wizualizacjach. Deweloper nie ma jeszcze pozwolenia na budowę, a biuro sprzedaży już działa. Tak wygląda przedsprzedaż mieszkań bez pozwolenia na budowę: handlowiec mówi, że decyzja będzie „za dwa miesiące”, a rezerwacja mieszkania kosztuje 20 000 zł."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Mijają miesiące, pozwolenia dalej nie ma, a deweloper proponuje „czekać dalej”. Pokazuję, ile deweloper w ogóle mógł pobrać i jak odzyskać pieniądze."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo wybiera mieszkanie trzypokojowe w inwestycji, której budowy jeszcze nie zaczęto. Cena w prospekcie informacyjnym: 620 000 zł. Przy pytaniu „Czy jest pozwolenie na budowę” zaznaczono „nie”. Handlowiec zapewnia, że decyzja będzie za dwa miesiące."
+  ],
+  [
+   "p",
+   "Podpisują umowę rezerwacyjną na 4 miesiące. Przelewają 20 000 zł „kaucji rezerwacyjnej” na zwykły rachunek spółki."
+  ],
+  [
+   "p",
+   "W umowie są trzy zapisy o pieniądzach:"
+  ],
+  [
+   "ol",
+   [
+    "deweloper może przedłużyć rezerwację o 60 dni, jeżeli urząd przedłuża wydanie pozwolenia;",
+    "jeżeli do końca rezerwacji nie dojdzie do umowy deweloperskiej z przyczyn leżących po stronie dewelopera, deweloper zwróci kaucję i drugie tyle jako karę umowną;",
+    "w innych przypadkach kaucja przepada."
+   ]
+  ],
+  [
+   "p",
+   "Po 4 miesiącach pozwolenia nie ma. W ostatnim dniu rezerwacji deweloper wysyła maila, że „procedura się przedłuża”. Proponuje trzy wyjścia: czekać dalej, zamienić mieszkanie na lokal w innym budynku albo zrezygnować „ze zwrotem kaucji bez odsetek”. Małżonkowie odpisują, że termin rezerwacji minął, odmawiają dalszego czekania i żądają 40 000 zł."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper odpisuje, że zwłoka urzędu to nie jego wina, więc odda tylko 20 000 zł. Kupujący chcą kaucji i kary umownej (kwoty z góry ustalonej w umowie na wypadek niewykonania zobowiązania). Obie strony pomijają pytanie, od którego zaczynam analizę takiej umowy: ile deweloper w ogóle mógł pobrać."
+  ],
+  [
+   "p",
+   "Kiedy dostaję do sprawdzenia umowę rezerwacyjną z inwestycji bez pozwolenia na budowę, sprawdzam po kolei:"
+  ],
+  [
+   "ol",
+   [
+    "co prospekt informacyjny mówi o pozwoleniu na budowę;",
+    "ile wynosi 1% ceny z prospektu i ile faktycznie wpłacono;",
+    "do kiedy trwa rezerwacja, jak działa klauzula przedłużenia i czy deweloper z niej skutecznie skorzystał;",
+    "komu umowa przypisuje ryzyko braku pozwolenia i jaki zwrot przewiduje."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Rezerwacja przed pozwoleniem jest legalna.** Wzór prospektu informacyjnego (załącznik do ustawy deweloperskiej) ma rubrykę „Czy jest pozwolenie na budowę” z odpowiedziami „tak” i „nie”. Ustawa przewiduje więc sprzedaż przed pozwoleniem, ale deweloper musi to ujawnić. Prospekt z załącznikami doręcza przed umową rezerwacyjną, nieodpłatnie, na trwałym nośniku, np. na papierze albo w pliku PDF (art. 21 ust. 1 i 2 ustawy deweloperskiej)."
+  ],
+  [
+   "p",
+   "**Umowa rezerwacyjna nie jest umową kupna.** Zgodnie z art. 29 ust. 2 ustawy deweloperskiej jej przedmiotem jest:"
+  ],
+  [
+   "quote",
+   "„zobowiązanie do czasowego wyłączenia z oferty sprzedaży lokalu mieszkalnego albo domu jednorodzinnego wybranego przez rezerwującego.”"
+  ],
+  [
+   "p",
+   "Umowę zawiera się w formie pisemnej pod rygorem nieważności (art. 30 ust. 1) i zawsze na czas określony (art. 31)."
+  ],
+  [
+   "p",
+   "**Opłata ma ustawowy limit.** Art. 32 ust. 2 ustawy deweloperskiej stanowi:"
+  ],
+  [
+   "quote",
+   "„Wysokość opłaty rezerwacyjnej nie może przekraczać 1 % ceny lokalu mieszkalnego albo domu jednorodzinnego określonej w prospekcie informacyjnym.”"
+  ],
+  [
+   "p",
+   "W tej sprawie 1% z 620 000 zł to 6 200 zł. Deweloper pobrał 20 000 zł, czyli 13 800 zł ponad limit."
+  ],
+  [
+   "p",
+   "**Zwrot opłaty.** Art. 34 ust. 1 stanowi, że opłata rezerwacyjna „jest niezwłocznie zwracana rezerwującemu” m.in. wtedy, gdy deweloper „nie wykonuje zobowiązania wynikającego z umowy rezerwacyjnej” (pkt 2). W tym przypadku opłata jest zwracana w podwójnej wysokości (art. 34 ust. 3)."
+  ],
+  [
+   "p",
+   "**Pozwolenie wraca przy umowie deweloperskiej.** Art. 35 ust. 1 pkt 11 wymaga, aby umowa deweloperska zawierała:"
+  ],
+  [
+   "quote",
+   "„numer pozwolenia na budowę, oznaczenie organu, który je wydał, oraz informację, czy jest ostateczne lub czy zostało zaskarżone, albo numer zgłoszenia budowy (…)”"
+  ],
+  [
+   "p",
+   "Bez pozwolenia (albo skutecznego zgłoszenia) deweloper nie zawrze więc poprawnej umowy deweloperskiej. Ustawę stosuje się również do umowy, w której deweloper zobowiązuje się zawrzeć umowę deweloperską (art. 2 ust. 3), czyli do umowy przedwstępnej. Moim zdaniem przed pozwoleniem jedyną bezpieczną dla nabywcy formą przedsprzedaży jest umowa rezerwacyjna z opłatą do 1% ceny."
+  ],
+  [
+   "p",
+   "**Co z nadwyżką ponad 1%.** Ustawa nie mówi tego wprost, a art. 42 ustawy deweloperskiej (nieważność postanowień mniej korzystnych dla nabywcy) nie obejmuje umowy rezerwacyjnej. Moim zdaniem postanowienie o opłacie jest nieważne w części przekraczającej limit (art. 58 § 1 i § 3 k.c.), a reszta umowy zostaje w mocy. Nadwyżka jest świadczeniem nienależnym, czyli zapłatą bez podstawy prawnej, którą trzeba oddać (art. 410 § 2 k.c.). Opublikowanego wyroku o skutku przekroczenia limitu w umowie zawartej po 1.07.2022 nie znalazłem. To wykładnia przepisów, nie utrwalona linia orzecznicza."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Opublikowane wyroki o zwrocie opłat rezerwacyjnych dotyczą na razie umów sprzed 1.07.2022, czyli sprzed ustawy deweloperskiej. Sądy różnie je oceniają: część stosuje do nich art. 29–34 nowej ustawy (Gdynia, Brodnica), a Sąd Apelacyjny w Krakowie uznał, że limit 1% takich umów nie obejmuje. Tezy o tym, kto ponosi ryzyko braku pozwolenia, pozostają aktualne."
+  ],
+  [
+   "p",
+   "**[Sąd Rejonowy w Gdyni, wyrok z 26.04.2024, I C 381/23](https://www.saos.org.pl/judgments/536846).** Rezerwujący wpłacili 20 000 zł „kaucji rezerwacyjnej” za połowę bliźniaka. Umowa pozwalała deweloperowi przedłużyć rezerwację o 60 dni przy dłuższej procedurze pozwolenia. Ostatniego dnia deweloper przesłał mailem pozwolenie z wezwaniem do wpłaty, a rezerwujący następnego dnia wypowiedzieli umowę. Sąd zasądził zwrot kaucji i karę umowną, razem 40 000 zł (art. 34 ust. 1 pkt 2 ustawy deweloperskiej i art. 483 § 1 k.c.). Wskazał, że ten mail „nie zawierał oświadczenia o wydłużeniu trwania umowy rezerwacyjnej, ani nie wskazywał nowego terminu na zawarcie umowy deweloperskiej (…)”. Deweloper nie wykazał też, że klauzula przedłużenia nadal obowiązywała po aneksie."
+  ],
+  [
+   "p",
+   "**[Sąd Rejonowy w Brodnicy, wyrok z 15.12.2025, I C 232/24](https://www.saos.org.pl/judgments/547024).** Rezerwujący wpłacili 7 000 zł za kawalerkę, a po ich oświadczeniu o zamiarze kupna opłata stała się zadatkiem. Deweloper nie uzyskał pozwolenia i zaproponował czekanie, inny lokal albo odstąpienie ze zwrotem pojedynczej kwoty. Rezerwujący odstąpili i zażądali podwójnego zadatku. Sąd zastosował art. 29–34 nowej ustawy, choć umowę zawarto w 2021 r., zasądził 14 000 zł i wskazał: „Po stronie dewelopera spoczywa m.in. obowiązek pozyskania pozwolenia na budowę i niewątpliwie to on ponosi ryzyko związane z ewentualnym nieuzyskaniem takowego.”"
+  ],
+  [
+   "p",
+   "**[Sąd Rejonowy w Kętrzynie, wyrok z 2.03.2023, I C 604/22](https://www.saos.org.pl/judgments/498836)** pokazuje skutek rozwiązania umowy za zgodą sprzedawcy. Chodziło o umowę przedwstępną z 2021 r., spod rządów dawnej ustawy: 10 000 zł zadatku i 50 000 zł zaliczki. Budowa opóźniła się przez przebudowę sieci energetycznej, a nie przez brak pozwolenia. Po zapowiedzi podwyżki ceny nabywczyni odstąpiła, a sprzedawca oddał tylko zaliczkę. Nabywczyni żądała zwrotu pojedynczego zadatku. Sąd go zasądził, bo sprzedawca zaakceptował odstąpienie, a wtedy stosuje się art. 394 § 3 k.c., „zgodnie z którym, w razie rozwiązania umowy zadatek powinien być zwrócony, a obowiązek zapłaty sumy dwukrotnie wyższej odpada.”"
+  ],
+  [
+   "p",
+   "**[Sąd Apelacyjny w Krakowie, wyrok z 26.10.2023, I ACa 1889/22](https://orzeczenia.ms.gov.pl/details/$N/152000000000503_I_ACa_001889_2022_Uz_2023-10-26_003)** pokazuje, jak długo pieniądze mogą leżeć u dewelopera. Nabywca wpłacił w 2019 r. do kasy dewelopera 100 000 zł opłaty rezerwacyjnej przy cenie 343 780 zł. Inwestycja miała pozwolenie, ale zablokował ją nadzór budowlany. Nabywca ponad dwa lata sam utrzymywał rezerwację, a opłata wróciła od innej spółki dopiero w toku procesu, prawie trzy lata po wpłacie. Sąd nie uznał opłaty (ok. 29% ceny) za niedozwoloną i zaznaczył, że limit 1% tej umowy nie obejmował: „Umowy tej nie dotyczył zatem nowy przepis tej ustawy, a mianowicie art. 32 ust. 2 (…)”."
+  ],
+  [
+   "p",
+   "**Co z tego wynika dla sprawy z pkt 1.** Umowę zawarto już pod rządami ustawy deweloperskiej, więc limit 1% działa."
+  ],
+  [
+   "ol",
+   [
+    "Moim zdaniem 13 800 zł ponad limit podlega zwrotowi w każdym scenariuszu, jako świadczenie nienależne.",
+    "Opłata w granicach limitu (6 200 zł) także wraca, jeżeli rezerwacja wygasła, a do umowy deweloperskiej nie doszło z przyczyny po stronie dewelopera. To on ponosi ryzyko pozwolenia (Brodnica). Kluczowe jest, czy mail „procedura się przedłuża” skutecznie przedłużył rezerwację. Zależy to od jego treści i warunków klauzuli: formy, przyczyny po stronie urzędu, długości i chwili złożenia oświadczenia. W Gdyni mail bez oświadczenia o przedłużeniu i bez nowego terminu rezerwacji jej nie przedłużył. Jeżeli przedłużenie było skuteczne, odmowa czekania przed jego końcem może uruchomić zapis o przepadku kaucji.",
+    "Drugie tyle jako kara umowna należy się z umowy, jeżeli przyczyna leżała po stronie dewelopera (Gdynia, Brodnica). Otwarte pozostaje, czy obroni się kara liczona także od kwoty ponad limit.",
+    "Ostrożnie z propozycją „rezygnacji ze zwrotem kaucji”. Jeżeli strony rozwiążą umowę za zgodą, zadatek wraca w pojedynczej wysokości (art. 394 § 3 k.c.; Kętrzyn), a deweloper będzie twierdził, że kara umowna przepadła.",
+    "Sam brak pozwolenia nie oznacza, moim zdaniem, że deweloper „nie wykonuje zobowiązania wynikającego z umowy rezerwacyjnej”, bo to zobowiązanie polega na trzymaniu lokalu poza ofertą. Podwójny zwrot z art. 34 ust. 3 wchodzi w grę np. wtedy, gdy deweloper sprzeda zarezerwowane mieszkanie komuś innemu."
+   ]
+  ],
+  [
+   "p",
+   "W takim układzie moim zdaniem do odzyskania jest co najmniej 13 800 zł, a jeżeli rezerwacja nie została skutecznie przedłużona, całe 20 000 zł. Spór dotyczy wtedy głównie kary umownej."
+  ],
+  [
+   "p",
+   "Różnicę między zadatkiem, zaliczką i opłatą opisuję w tekście Zadatek a zaliczka: czym się różnią i kiedy odzyskasz pieniądze (podwójny zadatek)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Przed przelewem:**"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj rubrykę o pozwoleniu w prospekcie.** Czy jest pozwolenie, czy jest ostateczne, numer i organ, planowany termin robót. Co jeszcze sprawdzić, opisuję w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę.",
+    "**Zażądaj wglądu w dokumenty.** Na podstawie art. 26 ust. 1 ustawy deweloperskiej deweloper musi na żądanie pokazać m.in. księgę wieczystą, pozwolenie na budowę albo zgłoszenie, sprawozdanie finansowe i projekt budowlany. W takich sprawach sprawdzam też, na jakiej podstawie planistycznej deweloper ma budować (plan miejscowy czy WZ) i czy ta podstawa jest ostateczna.",
+    "**Policz 1% ceny z prospektu.** Tyle wynosi najwyższa dopuszczalna opłata rezerwacyjna.",
+    "**Sprawdź termin i klauzulę przedłużenia.** Kto przedłuża rezerwację, w jakiej formie, na ile dni i ile razy.",
+    "**Sprawdź zapis o zwrocie.** Co dostajesz, jeżeli pozwolenia nie będzie: zwrot pojedynczy, podwójny czy karę umowną.",
+    "**Nie płać nic ponad opłatę rezerwacyjną przed umową deweloperską.** Żądanie kolejnych wpłat przed pozwoleniem to sygnał ostrzegawczy."
+   ]
+  ],
+  [
+   "p",
+   "Pełną listę zapisów, które powinny się znaleźć w umowie, omawiam w tekście Umowa rezerwacyjna mieszkania: co powinna zawierać (wzór zapisów) i kiedy odzyskasz opłatę."
+  ],
+  [
+   "p",
+   "**Gdy pozwolenia nie ma, a deweloper nie oddaje pieniędzy:**"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy i kiedy deweloper złożył oświadczenie o przedłużeniu rezerwacji**, w jakiej formie i z jakim nowym terminem. Zanim odmówisz dalszego czekania, upewnij się, że rezerwacja naprawdę wygasła.",
+    "**Wyślij pisemne wezwanie do zapłaty z terminem**, np. 7 dni. Rozdziel w nim kwoty: nadwyżka ponad 1% (art. 32 ust. 2 ustawy deweloperskiej, art. 410 § 2 k.c.), opłata w granicach limitu (umowa, art. 34 ustawy deweloperskiej) i kara umowna albo podwójny zadatek, jeżeli umowa je przewiduje.",
+    "**Dołącz dowody:** umowę, prospekt, potwierdzenie przelewu i korespondencję o „przedłużającej się procedurze”.",
+    "**Po bezskutecznym terminie złóż pozew.** Opłata sądowa od pozwu o 13 800 zł wynosi 750 zł, o 20 000 zł – 1 000 zł, a o 40 000 zł – 5% wartości, czyli 2 000 zł (art. 13 ust. 1 i 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Przedsprzedaż mieszkań bez pozwolenia na budowę: ryzyka"
+  ],
+  [
+   "ol",
+   [
+    "**Opłata nie jest na rachunku powierniczym.** Deweloper przekazuje ją na mieszkaniowy rachunek powierniczy najpóźniej w 7 dni od zawarcia umowy deweloperskiej (art. 32 ust. 4). Do tego czasu leży na jego zwykłym rachunku. Dopiero po umowie deweloperskiej nabywca wpłaca na rachunek powierniczy (art. 8 ust. 1), a bank przed wypłatą sprawdza m.in. pozwolenie na budowę albo zgłoszenie (art. 17 ust. 4 pkt 1 lit. c).",
+    "**„Rezerwacja”, która jest umową przedwstępną.** Od 1.07.2022 ustawa deweloperska obejmuje także umowę przedwstępną z deweloperem (art. 2 ust. 3). Jeżeli dokument nazwany rezerwacją przewiduje zadatek i zaliczki na poczet ceny wpłacane poza rachunkiem powierniczym, to sygnał ostrzegawczy, że deweloper może omijać ustawę.",
+    "**Nieprawda w prospekcie to przestępstwo.** Podanie w prospekcie nieprawdziwych informacji albo zatajenie prawdziwych zagrożone jest karą do 2 lat pozbawienia wolności (art. 59), a brak prospektu grzywną (art. 58).",
+    "**Stare umowy.** Limit 1% obejmuje co do zasady umowy rezerwacyjne zawarte od 1.07.2022. Przy inwestycjach, w których sprzedaż ruszyła wcześniej, przez 2 lata stosowano dawne przepisy (art. 76 ust. 1). Do umów wcześniejszych sądy podchodzą różnie (pkt 4)."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może sprzedawać mieszkania bez pozwolenia na budowę?"
+  ],
+  [
+   "p",
+   "Może zawierać umowy rezerwacyjne, jeżeli w prospekcie ujawni, że pozwolenia nie ma. Umowy deweloperskiej bez pozwolenia albo zgłoszenia poprawnie nie zawrze (art. 35 ust. 1 pkt 11 ustawy deweloperskiej)."
+  ],
+  [
+   "h3",
+   "Ile może wynosić opłata rezerwacyjna?"
+  ],
+  [
+   "p",
+   "Najwyżej 1% ceny lokalu z prospektu informacyjnego (art. 32 ust. 2 ustawy deweloperskiej)."
+  ],
+  [
+   "h3",
+   "Zapłaciłem więcej niż 1%. Czy cała umowa rezerwacyjna jest nieważna?"
+  ],
+  [
+   "p",
+   "Moim zdaniem nie. Nieważne jest postanowienie o opłacie w części ponad limit, a nadwyżkę można odzyskać jako świadczenie nienależne. Opublikowanego wyroku w tej kwestii nie znalazłem."
+  ],
+  [
+   "h3",
+   "Czy po braku pozwolenia dostanę opłatę w podwójnej wysokości?"
+  ],
+  [
+   "p",
+   "Moim zdaniem tylko wtedy, gdy przewiduje to umowa (zadatek, kara umowna) albo gdy deweloper nie wykonuje zobowiązania z rezerwacji, np. sprzedał zarezerwowany lokal innemu. Bez takiej podstawy zwrot jest co do zasady pojedynczy."
+  ],
+  [
+   "h3",
+   "Czy opłata rezerwacyjna jest chroniona rachunkiem powierniczym?"
+  ],
+  [
+   "p",
+   "Nie. Deweloper przekazuje ją na mieszkaniowy rachunek powierniczy najpóźniej w 7 dni od zawarcia umowy deweloperskiej."
+  ]
+ ]
+},
+{
+ "slug": "termin-w-umowie-deweloperskiej-kwartal-orientacyjny",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę deweloperską, projekt aneksu oraz korespondencję z deweloperem o terminie, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Termin „IV kwartał” w umowie deweloperskiej. Czy deweloper może uznać go za orientacyjny?",
+ "metaTitle": "Termin „IV kwartał” w umowie deweloperskiej: do kiedy?",
+ "metaDesc": "Umowa mówi „IV kwartał”, a deweloper pisze, że to termin orientacyjny. Pokazuję, do kiedy ma zawrzeć akt, od kiedy liczyć karę i czego nie podpisywać.",
+ "excerpt": "W umowie przeniesienie własności „w IV kwartale”, w mailu „termin orientacyjny” i aneks ze zrzeczeniem się roszczeń. Wyjaśniam, kiedy deweloper jest w zwłoce i co zrobić po 31 grudnia.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "umowa deweloperska",
+  "termin przeniesienia własności",
+  "kara umowna",
+  "opóźnienie dewelopera",
+  "aneks do umowy deweloperskiej"
+ ],
+ "cover": "/assets/blog-termin-w-umowie-deweloperskiej-kwartal-orientacyjny.jpg",
+ "coverAlt": "Okładka wpisu: „IV kwartał – orientacyjnie?”, obok prawie ukończony blok mieszkalny zimą",
+ "related": [
+  "kary-za-opoznienie-dewelopera"
+ ],
+ "faq": [
+  {
+   "q": "Do kiedy deweloper musi zawrzeć akt, jeżeli umowa mówi „IV kwartał”?",
+   "a": "Jeżeli kwartał dotyczy przeniesienia własności, co do zasady najpóźniej do 31 grudnia. Od 1 stycznia deweloper jest w opóźnieniu i płaci karę, chyba że wykaże okoliczności, za które nie odpowiada."
+  },
+  {
+   "q": "Czy deweloper może jednostronnie uznać termin za orientacyjny?",
+   "a": "Nie może zmienić umowy mailem. Zmiana wymaga aneksu w formie aktu notarialnego. Zapis, który daje deweloperowi prawo do wiążącej interpretacji umowy albo jednostronnej zmiany bez ważnej przyczyny, może Cię nie wiązać (art. 385³ pkt 9 i 10 k.c.)."
+  },
+  {
+   "q": "Czy problemy z operatorem sieci zwalniają dewelopera z kary?",
+   "a": "W sprawie XXV C 294/25 sąd uznał, że problemy z przyłączeniem mediów i działania urzędów należą do normalnego ryzyka dewelopera. Deweloper musi udowodnić, że opóźnienie wynika z okoliczności, za które nie odpowiada."
+  },
+  {
+   "q": "Czy podpisanie aneksu z nowym terminem coś zmienia?",
+   "a": "Tak. Aneks przesuwa termin, od którego liczy się kara. Jeżeli zawiera zrzeczenie się roszczeń, możesz stracić karę za dotychczasowe opóźnienie."
+  },
+  {
+   "q": "Ile mam czasu na żądanie kary?",
+   "a": "Co do zasady sześć lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "W umowie deweloperskiej masz termin przeniesienia własności: „w IV kwartale 2026 r.”. W listopadzie przychodzi mail. Deweloper pisze, że kwartał był terminem orientacyjnym, akt będzie w pierwszej połowie 2027 r., a w załączniku jest aneks do podpisu. Mija 31 grudnia i nie wiesz, czy deweloper jest już w zwłoce, czy jeszcze nie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Odpowiedź zależy od dwóch rzeczy: którego terminu dotyczy kwartał i co teraz podpiszesz. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni podpisała w 2024 r. umowę deweloperską na mieszkanie 54 m² za 680 000 zł. Sprzedaż w tej inwestycji ruszyła po 1.07.2022, więc stosuje się ustawę deweloperską z 2021 r. Cała cena jest wpłacona na mieszkaniowy rachunek powierniczy."
+  ],
+  [
+   "p",
+   "Umowa ma dwa terminy wyrażone w kwartałach:"
+  ],
+  [
+   "ol",
+   [
+    "„planowane zakończenie robót budowlanych – II kwartał 2026 r.”,",
+    "przeniesienie własności „w IV kwartale 2026 r.”."
+   ]
+  ],
+  [
+   "p",
+   "Za każdy dzień zwłoki w zawarciu umowy przenoszącej własność deweloper płaci karę 0,01% ceny."
+  ],
+  [
+   "p",
+   "W listopadzie 2026 r. deweloper informuje, że operator sieci nie podłączył stacji transformatorowej. Pisze, że „IV kwartał był terminem orientacyjnym”, a akty będą „w I–II kwartale 2027 r.”. Dołącza projekt aneksu: nowy termin 30.06.2027 i oświadczenie, że nabywczyni „nie zgłasza roszczeń z tytułu dotychczasowych terminów”."
+  ],
+  [
+   "p",
+   "Nabywczyni aneksu nie podpisuje. Na początku stycznia 2027 r. wysyła pismo: termin upłynął 31.12.2026, od 1.01.2027 deweloper jest w zwłoce i biegnie kara. W tym samym piśmie wyznacza 120 dni na zawarcie aktu, żeby zachować prawo odstąpienia. Pismo zostaje doręczone 12.01.2027."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper twierdzi, że kwartał to tylko orientacja, więc zwłoki nie ma. Kiedy analizuję taką umowę, zaczynam od ustalenia, którego terminu dotyczy kwartał. Umowa deweloperska zawiera trzy różne terminy (art. 35 ust. 1 u.d.):"
+  ],
+  [
+   "ol",
+   [
+    "termin przeniesienia na nabywcę praw z umowy (pkt 7),",
+    "termin rozpoczęcia i zakończenia robót budowlanych (pkt 12),",
+    "termin odbioru lokalu (pkt 17)."
+   ]
+  ],
+  [
+   "p",
+   "Kwartał najczęściej pojawia się przy robotach budowlanych. Wtedy sam kwartał nie przesądza o karze, bo kara zwykle dotyczy aktu albo odbioru. W tej sprawie kwartał opisuje termin przeniesienia własności, czyli ten, od którego zależy kara."
+  ],
+  [
+   "p",
+   "Dalej sprawdzam, czy mail dewelopera cokolwiek zmienia i co się stanie, jeżeli nabywczyni podpisze aneks."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 35 ust. 1 pkt 7 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (dalej: u.d.) wymaga, żeby umowa deweloperska zawierała:"
+  ],
+  [
+   "quote",
+   "„termin przeniesienia na nabywcę praw wynikających z umowy deweloperskiej;”"
+  ],
+  [
+   "p",
+   "To element obowiązkowy. Jeżeli umowa go nie zawiera, nabywca może od niej odstąpić w terminie 30 dni od jej zawarcia (art. 43 ust. 1 pkt 1 i ust. 2 u.d.). Wynika z tego, że termin z pkt 7 ma wiązać. Termin, który deweloper może dowolnie przesuwać, nie spełniałby wymogu ustawy. To moja wykładnia (odczytanie) przepisów, nie teza z wyroku."
+  ],
+  [
+   "p",
+   "**Kodeks cywilny nie ma reguły o kwartale.** Art. 111–114 k.c. regulują terminy w dniach, tygodniach, miesiącach i latach oraz początek, środek i koniec miesiąca. Kwartału nie znają. Znaczenie „IV kwartału” ustala się więc przez wykładnię umowy, czyli ustalenie, co strony naprawdę uzgodniły. Art. 65 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„W umowach należy raczej badać, jaki był zgodny zamiar stron i cel umowy, aniżeli opierać się na jej dosłownym brzmieniu.”"
+  ],
+  [
+   "p",
+   "Jeżeli przeniesienie własności ma nastąpić „w IV kwartale 2026 r.”, to ostatni dzień, w którym deweloper może je wykonać, to 31.12.2026. Gdyby zapis był niejasny, pomaga art. 385 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Wzorzec umowy powinien być sformułowany jednoznacznie i w sposób zrozumiały. Postanowienia niejednoznaczne tłumaczy się na korzyść konsumenta.”"
+  ],
+  [
+   "p",
+   "31.12.2026 to czwartek, więc art. 115 k.c. (przesunięcie końca terminu przypadającego na dzień wolny) nie ma zastosowania. Moim zdaniem od 1.01.2027 deweloper jest w opóźnieniu. Jeżeli odpowiada za jego przyczyny, jest to zwłoka i należy się kara umowna (art. 476 i 483 § 1 k.c.). Deweloper może się bronić dowodem, że opóźnienie wynika z okoliczności, za które nie odpowiada (art. 471 k.c.). Może też żądać zmniejszenia kary, np. jako rażąco wygórowanej (art. 484 § 2 k.c.). W wyrokach XXV C 294/25 i VI C 1042/21 sąd kary nie zmniejszył."
+  ],
+  [
+   "p",
+   "**Mail nie zmienia umowy.** Umowę deweloperską zawiera się w formie aktu notarialnego (art. 40 ust. 1 u.d.). Art. 77 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Uzupełnienie lub zmiana umowy wymaga zachowania takiej formy, jaką ustawa lub strony przewidziały w celu jej zawarcia.”"
+  ],
+  [
+   "p",
+   "Nowy termin wymaga więc aneksu u notariusza. Mail, komunikat ani „nowy harmonogram” terminu nie przesuwają."
+  ],
+  [
+   "p",
+   "**Deweloper nie ma prawa do wiążącej interpretacji umowy.** Art. 385³ k.c. wymienia jako niedozwolone w razie wątpliwości m.in. postanowienia, które:"
+  ],
+  [
+   "quote",
+   "„9) przyznają kontrahentowi konsumenta uprawnienia do dokonywania wiążącej interpretacji umowy; 10) uprawniają kontrahenta konsumenta do jednostronnej zmiany umowy bez ważnej przyczyny wskazanej w tej umowie;”"
+  ],
+  [
+   "p",
+   "Jeżeli umowa zawiera zapis, który pozwala deweloperowi samodzielnie uznać termin za orientacyjny albo go przesunąć, sprawdzam go pod tym kątem."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Nie znalazłem wyroku, który mówi wprost, że „IV kwartał” w umowie deweloperskiej to 31 grudnia. Są wyroki o podobnych faktach, które pokazują, jak sądy traktują przesuwanie terminu przez dewelopera."
+  ],
+  [
+   "p",
+   "**Sąd liczył karę od terminu z umowy, a nie od „nowego kwartału”.** Sąd Okręgowy w Warszawie w [wyroku z 8.10.2026, XXV C 294/25](https://www.saos.org.pl/judgments/556506), rozpatrywał umowy z terminem aktu do 31.12.2023 albo 31.01.2024. W styczniu 2024 r. deweloper zawiadomił nabywców, że z powodu operatora energetycznego przewiduje gotowość do zawarcia umów „w II kwartale 2024 r.”. Akty podpisano w sierpniu 2024 r. Sąd zasądził kary za całą zwłokę. Wskazał, że kary zastrzeżono na wypadek zwłoki „w wykonaniu zobowiązania do zawarcia umów przeniesienia własności lokali w konkretnie oznaczonych terminach.” Zapis o przesunięciu „planowanych terminów” przez media i organy uznał za niedozwolony (art. 385³ pkt 2 k.c.), a kar nie zmniejszył."
+  ],
+  [
+   "p",
+   "**Ten sam wyrok pokazuje pułapkę.** Jednej parze deweloper wypowiedział pierwszą umowę, bo nie zapłaciła w terminie części ceny. Para podpisała nową umowę deweloperską z nowym terminem i zrzeczeniem się roszczeń. Próbowała potem uchylić się od skutków tych oświadczeń (unieważnić podpis złożony pod presją), powołując się na groźbę. Sąd uznał, że groźby nie wykazano, i tych roszczeń para nie odzyskała. Według Portalu Orzeczeń wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Kwartał z umowy działa przeciw tłumaczeniom dewelopera.** Sąd Rejonowy dla Warszawy-Śródmieścia w Warszawie w [wyroku z 26.08.2022, VI C 1042/21](https://orzeczenia.ms.gov.pl/details/$N/154505300003003_VI_C_001042_2021_Uz_2022-09-27_001) (uzasadnienie z 27.09.2022), zasądził karę umowną w całości. Według umowy deweloper „przewiduje” zakończenie prac na IV kwartał 2019 r., a akt miał być do 30.06.2020. Deweloper tłumaczył się pandemią. Sąd odpowiedział: „Z umowy deweloperskiej wynika, że zakończenie prac budowlanych miało nastąpić w ostatnim kwartale 2019r., a zatem na kilka miesięcy przed początkiem epidemii C.-19.” Nabywcy podpisali wcześniej porozumienie ze zrzeczeniem się roszczeń, bo bez niego deweloper nie chciał wydać lokalu. Sąd uznał, że skutecznie uchylili się od tego oświadczenia, bo groziło im poważne niebezpieczeństwo majątkowe. Według oznaczenia w Portalu Orzeczeń wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "Oba wyroki dotyczyły umów zawartych na podstawie ustawy deweloperskiej z 2011 r. Opierają się jednak na przepisach kodeksu cywilnego, które się nie zmieniły."
+  ],
+  [
+   "p",
+   "**Linia przeciwna (wyrok na korzyść inwestora): termin „przewidywany”.** Sąd Okręgowy w Warszawie w [wyroku z 26.04.2019, III C 798/15](https://orzeczenia.ms.gov.pl/details/$N/154505000000903_III_C_000798_2015_Uz_2020-01-13_001), oddalił pozew grupy nabywców o odszkodowanie za opóźnienie. Umowy ze spółdzielnią mieszkaniową mówiły: „Przewidywany termin przekazania lokalu do wykończenia we własnym zakresie (…) ustala się na I kwartał 2009 r.”. Sąd uznał, że ten termin dotyczy tylko udostępnienia lokalu do prac wykończeniowych: „Termin ten jest przy tym przewidywany - więc nie gwarantowany”. Zapis uznał za jednoznaczny, więc nie tłumaczył go na korzyść nabywców."
+  ],
+  [
+   "p",
+   "Wniosek: deweloper ma argument, gdy kwartał dotyczy innego etapu niż przeniesienie własności i jest wyraźnie nazwany „przewidywanym”, a termin aktu wynika z innego zapisu. Tamta sprawa dotyczyła spółdzielni i stanu sprzed ustawy deweloperskiej. W opisanej sprawie kwartał dotyczy aktu i nie jest nazwany „przewidywanym”. Moim zdaniem kara biegnie więc od 1.01.2027, a spór dotyczy tego, czy deweloper wykaże okoliczności, za które nie odpowiada."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, którego terminu dotyczy kwartał.** Przeczytaj, czy kwartał opisuje przeniesienie własności, odbiór czy zakończenie robót. Sprawdź, czy przy nim stoi słowo „planowany” albo „przewidywany”.",
+    "**Sprawdź, za co zastrzeżono karę.** Kara często dotyczy tylko aktu albo tylko odbioru. Jeżeli umowa nie przewiduje ani kary, ani odsetek, deweloper płaci rekompensatę w wysokości odsetek ustawowych (art. 39 ust. 2 u.d.).",
+    "**Nie podpisuj aneksu ze zrzeczeniem się roszczeń bez policzenia skutków.** Aneks zmienia termin, od którego liczy się kara. Zrzeczenie może oznaczać utratę kary za cały dotychczasowy okres.",
+    "**Po upływie kwartału wyślij pismo.** Napisz, że termin upłynął 31.12.2026 i od 1.01.2027 naliczasz karę. Zachowaj dowód doręczenia.",
+    "**Wyznacz 120 dni, jeżeli chcesz zachować prawo odstąpienia.** Art. 43 ust. 3 u.d.: „przed skorzystaniem z prawa do odstąpienia od umowy nabywca wyznacza deweloperowi 120-dniowy termin na przeniesienie praw (…)”. Przy doręczeniu 12.01.2027 ten termin upływa 12.05.2027, bo dnia doręczenia nie liczy się (art. 111 § 2 k.c.). Nabywca „zachowuje roszczenie z tytułu kary umownej za okres opóźnienia”.",
+    "**Policz karę.** Jeżeli akt odbędzie się 30.06.2027, zwłoka trwa 180 dni (1.01–29.06.2027). 680 000 zł × 0,01% × 180 = 12 240 zł. To wariant ostrożny. W sprawie XXV C 294/25 sąd liczył karę łącznie z dniem aktu, a wtedy wychodzi 181 dni i 12 308 zł.",
+    "**Jeżeli odstępujesz, zachowaj formę.** Oświadczenie musi być pisemne, z podpisem notarialnie poświadczonym, i zawierać zgodę na wykreślenie roszczeń z księgi wieczystej (art. 45 ust. 1 u.d.)."
+   ]
+  ],
+  [
+   "p",
+   "Jak liczyć karę i odsetki, opisuję szerzej w tekście Odszkodowanie od dewelopera za opóźnienie: kara umowna, odsetki i kiedy możesz odstąpić od umowy. Piszę też o tym w tekście Kara umowna za opóźnienie dewelopera to nie wszystko. Przełomowa uchwała Sądu Najwyższego."
+  ],
+  [
+   "h2",
+   "6. Termin w umowie deweloperskiej to data, a deweloper ogłasza „kwartał”"
+  ],
+  [
+   "p",
+   "Częsty jest też drugi wariant. Umowa ma konkretną datę, np. 30.09.2026, a deweloper pismem ogłasza, że akt będzie „w IV kwartale”. Termin się wtedy nie zmienia. Zmiana wymaga aneksu w formie aktu notarialnego (art. 77 § 1 k.c. w zw. z art. 40 ust. 1 u.d.). Kara biegnie od dnia po dacie z umowy."
+  ],
+  [
+   "p",
+   "Sytuację zmienia dopiero Twój podpis pod aneksem albo nową umową, zwłaszcza gdy zawiera zrzeczenie się roszczeń. Uchylenie się od takiego oświadczenia jest możliwe, ale wymaga dowodu groźby. W VI C 1042/21 deweloper uzależnił wydanie lokalu od zrzeczenia i to się udało. W XXV C 294/25 nową umowę podpisano po tym, jak deweloper wypowiedział poprzednią z powodu zaległości w zapłacie, i się nie udało. Fakty obu spraw były różne. Wynik zależy od dowodów presji: maili, pism, warunków postawionych przy wydaniu lokalu."
+  ],
+  [
+   "p",
+   "Zapisy, które pozwalają deweloperowi przesuwać terminy, omawiam w tekście Klauzule niedozwolone w umowie deweloperskiej: które zapisy Cię nie wiążą i co z nimi zrobić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Do kiedy deweloper musi zawrzeć akt, jeżeli umowa mówi „IV kwartał”?"
+  ],
+  [
+   "p",
+   "Jeżeli kwartał dotyczy przeniesienia własności, co do zasady najpóźniej do 31 grudnia. Od 1 stycznia deweloper jest w opóźnieniu i płaci karę, chyba że wykaże okoliczności, za które nie odpowiada."
+  ],
+  [
+   "h3",
+   "Czy deweloper może jednostronnie uznać termin za orientacyjny?"
+  ],
+  [
+   "p",
+   "Nie może zmienić umowy mailem. Zmiana wymaga aneksu w formie aktu notarialnego. Zapis, który daje deweloperowi prawo do wiążącej interpretacji umowy albo jednostronnej zmiany bez ważnej przyczyny, może Cię nie wiązać (art. 385³ pkt 9 i 10 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy problemy z operatorem sieci zwalniają dewelopera z kary?"
+  ],
+  [
+   "p",
+   "W sprawie XXV C 294/25 sąd uznał, że problemy z przyłączeniem mediów i działania urzędów należą do normalnego ryzyka dewelopera. Deweloper musi udowodnić, że opóźnienie wynika z okoliczności, za które nie odpowiada."
+  ],
+  [
+   "h3",
+   "Czy podpisanie aneksu z nowym terminem coś zmienia?"
+  ],
+  [
+   "p",
+   "Tak. Aneks przesuwa termin, od którego liczy się kara. Jeżeli zawiera zrzeczenie się roszczeń, możesz stracić karę za dotychczasowe opóźnienie."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na żądanie kary?"
+  ],
+  [
+   "p",
+   "Co do zasady sześć lat, a koniec terminu przypada na ostatni dzień roku kalendarzowego (art. 118 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "komorka-lokatorska-deweloper-sprzedaz-osobno-wpis-w-ksiedze",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny, postanowienie sądu wieczystoksięgowego oraz umowę deweloperską, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Komórka lokatorska od dewelopera: sprzedaż osobno i brak wpisu w księdze wieczystej",
+ "metaTitle": "Komórka lokatorska od dewelopera: sprzedaż osobno i KW",
+ "metaDesc": "Mieszkanie wpisane, komórka nie? Pokazuję, kiedy deweloper może sprzedać komórkę osobno, kiedy potrzebna jest uchwała wspólnoty i jak naprawić wpis.",
+ "excerpt": "Sąd wpisał mieszkanie do księgi wieczystej, a wniosek co do komórki oddalił. Pokazuję, od czego zależy sprzedaż komórki lokatorskiej i jak naprawić taki akt.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "komórka lokatorska",
+  "pomieszczenie przynależne",
+  "księga wieczysta",
+  "udział w nieruchomości wspólnej",
+  "uchwała wspólnoty",
+  "umowa deweloperska"
+ ],
+ "cover": "/assets/blog-komorka-lokatorska-deweloper-sprzedaz-osobno-wpis-w-ksiedze.jpg",
+ "coverAlt": "Okładka wpisu: „Komórka lokatorska – bez wpisu?”, obok korytarz piwnicy z rzędem drzwi do komórek lokatorskich",
+ "related": [
+  "sprawdzenie-umowy-deweloperskiej"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może sprzedać komórkę lokatorską osobno, bez mieszkania?",
+   "a": "Nie jako osobną nieruchomość, bo pomieszczenie przynależne jest częścią składową lokalu. Można ją przenieść do innego lokalu w tej samej wspólnocie, razem z udziałem w nieruchomości wspólnej."
+  },
+  {
+   "q": "Sąd oddalił wpis komórki. Czy umowa jest nieważna?",
+   "a": "Nie automatycznie. Według SN (III CZP 52/18) brak uchwały właścicieli oznacza, że umowa czeka na ich zgodę. Zgodę można wyrazić później. Przy odmowie można żądać rozstrzygnięcia przez sąd, a SN wskazuje na to termin 6 tygodni."
+  },
+  {
+   "q": "Czy uchwała musi być jednomyślna?",
+   "a": "Co do zasady uchwały zapadają większością udziałów. Część sądów wieczystoksięgowych pierwszej instancji żąda jednak zgody wszystkich właścicieli, a w małej wspólnocie (do trzech lokali) zgoda wszystkich jest wymagana. Gdy jej brak, właściciele co najmniej połowy udziałów mogą żądać rozstrzygnięcia przez sąd."
+  },
+  {
+   "q": "Dlaczego wpis upadł, skoro uchwała była?",
+   "a": "Najczęściej z powodu dokumentów: brak rzutu z oznaczeniem komórki, źle przeliczone udziały albo wniosek, który nie objął księgi nieruchomości wspólnej i księgi lokalu, z którego komórka pochodzi."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz mieszkanie od dewelopera i w tym samym akcie notarialnym dokupujesz komórkę lokatorską w piwnicy. Płacisz, dostajesz klucz, notariusz wysyła wniosek do księgi wieczystej. Po kilku tygodniach przychodzi postanowienie sądu: mieszkanie wpisane, komórka nie. Czy deweloper mógł sprzedać komórkę lokatorską osobno?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Odpowiedź zależy od tego, do czego komórka należała przed sprzedażą i w jakiej konstrukcji ją kupiłeś."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupuje od dewelopera gotowe mieszkanie o powierzchni 58 m² w nowym budynku. W tym samym akcie dokupuje komórkę lokatorską o powierzchni 2,8 m² na kondygnacji piwnicznej. W akcie jest osobno wyliczony udział w nieruchomości wspólnej, który ma przejść razem z komórką. Za komórkę płaci kilkanaście tysięcy złotych."
+  ],
+  [
+   "p",
+   "Notariusz składa wniosek o wpis. Sąd wieczystoksięgowy wpisuje mieszkanie, ale wniosek co do komórki oddala."
+  ],
+  [
+   "p",
+   "Dopiero wtedy wychodzi na jaw, jak deweloper urządził piwnicę. Wcześniej wyodrębnił tam jeden lokal niemieszkalny, a kilkanaście komórek przypisał do niego jako pomieszczenia przynależne. Ten lokal był już odrębną nieruchomością z własną księgą wieczystą. Sprzedaż jednej komórki oznaczała więc podział tamtego lokalu."
+  ],
+  [
+   "p",
+   "Drugi zarzut: z dokumentów nie dało się ustalić, o którą komórkę chodzi. Do aktu nie dołączono rzutu kondygnacji z nowym przyporządkowaniem, a komórki w budynku nie miały oznaczeń zgodnych z księgą."
+  ],
+  [
+   "h2",
+   "2. Problem: czy deweloper może sprzedać komórkę lokatorską osobno"
+  ],
+  [
+   "p",
+   "Komórka lokatorska co do zasady nie jest samodzielnym lokalem. Nie może więc być odrębną nieruchomością tak jak mieszkanie. W praktyce deweloperzy „sprzedają” komórki w trzech różnych konstrukcjach:"
+  ],
+  [
+   "ol",
+   [
+    "**Pomieszczenie przynależne do mieszkania.** Komórka jest częścią lokalu, jest ujawniona w księdze wieczystej mieszkania i zwiększa udział w nieruchomości wspólnej.",
+    "**Prawo wyłącznego korzystania z części wspólnej.** Komórka zostaje w nieruchomości wspólnej, a nabywca dostaje tylko prawo do jej używania na podstawie umowy o sposobie korzystania (potocznie: podział do korzystania). To nie jest własność.",
+    "**Udział w lokalu niemieszkalnym.** Rzadziej przy komórkach, częściej przy garażach."
+   ]
+  ],
+  [
+   "p",
+   "W tej sprawie chodziło o pierwszą konstrukcję, ale z komplikacją. Komórka była częścią innego, już wyodrębnionego lokalu. Trzeba więc było przenieść ją z jednego lokalu do drugiego."
+  ],
+  [
+   "p",
+   "Kiedy sprawdzam umowę deweloperską, w której jest komórka, zaczynam od jednego pytania: do czego ta komórka dziś należy. Od odpowiedzi zależy, czy potrzebna jest zgoda pozostałych właścicieli."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 2 ust. 4 ustawy o własności lokali (dalej: u.w.l.) określa, czym jest komórka przypisana do mieszkania:"
+  ],
+  [
+   "quote",
+   "Do lokalu mogą przynależeć, jako jego części składowe, pomieszczenia, choćby nawet do niego bezpośrednio nie przylegały lub były położone w granicach nieruchomości gruntowej poza budynkiem, w którym wyodrębniono dany lokal, a w szczególności: piwnica, strych, komórka, garaż, zwane dalej „pomieszczeniami przynależnymi”."
+  ],
+  [
+   "p",
+   "Skoro komórka jest częścią składową lokalu, działa art. 47 § 1 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "Część składowa rzeczy nie może być odrębnym przedmiotem własności i innych praw rzeczowych."
+  ],
+  [
+   "p",
+   "Komórki nie da się więc sprzedać „samej”. Można ją odłączyć od jednego lokalu i przyłączyć do innego. Razem z nią musi przejść udział w nieruchomości wspólnej (czyli w gruncie i częściach budynku, które nie służą wyłącznie jednemu właścicielowi). Art. 3 ust. 1 u.w.l. mówi:"
+  ],
+  [
+   "quote",
+   "W razie wyodrębnienia własności lokali właścicielowi lokalu przysługuje udział w nieruchomości wspólnej jako prawo związane z własnością lokali."
+  ],
+  [
+   "p",
+   "Według art. 3 ust. 3 u.w.l. udział liczy się z powierzchni użytkowej lokalu razem z pomieszczeniami przynależnymi."
+  ],
+  [
+   "p",
+   "Komórkę trzeba też dokładnie oznaczyć. Art. 2 ust. 5 u.w.l.:"
+  ],
+  [
+   "quote",
+   "Lokale wraz z pomieszczeniami do nich przynależnymi zaznacza się na rzucie odpowiednich kondygnacji budynku, a w razie położenia pomieszczeń przynależnych poza budynkiem mieszkalnym – także na wyrysie z operatu ewidencyjnego; dokumenty te stanowią załącznik do aktu ustanawiającego odrębną własność lokalu."
+  ],
+  [
+   "p",
+   "Najważniejszy dla tej sprawy jest art. 22 ust. 4 u.w.l.:"
+  ],
+  [
+   "quote",
+   "Połączenie dwóch lokali stanowiących odrębne nieruchomości w jedną nieruchomość lub podział lokalu wymaga zgody właścicieli lokali wyrażonej w uchwale. W razie odmowy zainteresowany właściciel lokalu może żądać rozstrzygnięcia przez sąd."
+  ],
+  [
+   "p",
+   "Ten przepis dotyczy tylko lokali, które już są odrębnymi nieruchomościami. Lokal staje się nią dopiero z wpisem do księgi wieczystej (art. 7 ust. 2 u.w.l.). Przy lokalach jeszcze niewyodrębnionych, gdy deweloper wyodrębnia je po kolei, stosuje się też art. 4 ust. 2 u.w.l.:"
+  ],
+  [
+   "quote",
+   "Jeżeli do wyodrębniania własności lokali dochodzi sukcesywnie, właściciele lokali już wyodrębnionych nie są stronami umów o wyodrębnieniu dalszych lokali."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, uchwała z 15.11.2018, [III CZP 52/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=wFt2RJcBZvGrB8P_3MdY).** Stan faktyczny był bardzo podobny. Spółka sprzedała w jednym akcie wyodrębniony lokal mieszkalny i komórkę lokatorską 3,30 m² z osobnym udziałem. Komórka była pomieszczeniem przynależnym do innego lokalu spółki, złożonego głównie z kilkunastu komórek. Sąd rejonowy oddalił wpis komórki, a sąd okręgowy zadał pytanie Sądowi Najwyższemu. SN odpowiedział:"
+  ],
+  [
+   "quote",
+   "„Dopuszczalne jest zbycie pomieszczenia przynależnego do lokalu stanowiącego odrębną nieruchomość wraz z odpowiednim udziałem w nieruchomości wspólnej w celu przyłączenia tego pomieszczenia do innego lokalu stanowiącego odrębną nieruchomość i położonego w granicach tej samej wspólnoty mieszkaniowej; do dokonania w ten sposób podziału prawnego lokalu stanowiącego odrębną nieruchomość wymagana jest zgoda właścicieli lokali wyrażona w formie uchwały, o której stanowi art. 22 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali”."
+  ],
+  [
+   "p",
+   "Co, jeżeli uchwały nie ma? SN wyjaśnił, że „brak tej zgody nie powoduje automatycznie nieważności czynności, których skutkiem jest podział lokalu stanowiącego odrębną nieruchomość, lecz bezskuteczność zawieszoną”. Umowa czeka na zgodę. Zgodę można wyrazić także po zawarciu umowy, ze skutkiem wstecznym. Strony umowy powinny wyznaczyć właścicielom termin na jej wyrażenie. Gdy minie bez skutku, mogą żądać rozstrzygnięcia przez sąd w terminie z art. 25 ust. 1a u.w.l. Dopiero oddalenie tego żądania oznacza, że umowa jest nieważna od początku."
+  ],
+  [
+   "p",
+   "W tej samej uchwale SN wskazał wyjątek. Zgoda właścicieli nie jest potrzebna, gdy komórkę odłącza się od lokalu samodzielnego, ale jeszcze niewyodrębnionego (czyli wciąż należącego do dewelopera), i przyłącza do lokalu już wyodrębnionego. Wyjątek nie działa, jeżeli taki podział wymaga robót budowlanych w elementach nieruchomości wspólnej."
+  ],
+  [
+   "p",
+   "SN zwrócił też uwagę na sprawy techniczne, przez które takie wpisy upadają. Komórka musi być jednoznacznie oznaczona, a suma udziałów obu lokali przed i po transakcji musi być taka sama. Zmiany trzeba ujawnić w księgach obu lokali i w księdze nieruchomości wspólnej. Sprostowanie wpisu nie jest właściwą drogą."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Krakowie, postanowienie z 31.03.2025, [II Ca 1635/24](https://www.saos.org.pl/judgments/532998).** Tu chodziło o strych, który był częścią nieruchomości wspólnej, a nie pomieszczeniem innego lokalu. Właściciele lokalu zaadaptowali 18,33 m² strychu. Wspólnota uchwałą podjętą przez właścicieli 68,8% udziałów zgodziła się na przyłączenie strychu jako pomieszczenia przynależnego i na zmianę udziałów. Sąd rejonowy uznał, że zmiana udziałów wymaga zgody wszystkich właścicieli, i uchylił wpisy. Sąd okręgowy się z tym nie zgodził:"
+  ],
+  [
+   "quote",
+   "„W razie braku osobnych ustaleń uchwała wspólnoty zapada większością głosów właścicieli lokali, liczoną według wielkości udziałów (art. 23 ust. 2 u.w.l.).”"
+  ],
+  [
+   "p",
+   "Wpis w księdze lokalu się utrzymał. Upadł natomiast wpis w drugiej księdze wieczystej, bo notariusz nie złożył wniosku o wpis w tej księdze. To częsty błąd: wniosek musi objąć wszystkie księgi, których dotyczy zmiana."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Część sądów wieczystoksięgowych pierwszej instancji wymaga przy zmianie udziałów zgody wszystkich właścicieli (art. 199 k.c.). Tak było w sprawie powyżej i w sprawie zakończonej postanowieniem SO w Krakowie z 25.01.2024, [II Ca 2075/23](https://www.saos.org.pl/judgments/533007). W obu sprawach sąd okręgowy zmienił postanowienie sądu rejonowego (w pierwszej tylko w części) i uznał uchwałę większością za wystarczającą. Trzeba jednak liczyć się z tym, że sąd pierwszej instancji zażąda zgody wszystkich."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Warszawie (Sąd Ochrony Konkurencji i Konsumentów), wyrok z 31.01.2023, [XVII AmA 71/22](https://www.saos.org.pl/judgments/484486).** Tu chodziło o komórki i miejsca w garażu kupowane jako udział w lokalu niemieszkalnym oraz o podział do korzystania z nieruchomości wspólnej. Deweloper kazał nabywcom udzielać mu szerokich pełnomocnictw do takiego podziału. Prezes UOKiK uznał te postanowienia wzorców za niedozwolone, a sąd oddalił odwołanie dewelopera. Pełnomocnictwo nie jest zakazane, ale jego zakres musi być precyzyjny, „tym bardziej w odniesieniu do praw związanych z podziałem quad usum, który w sposób bezpośredni oddziałuje na realizację uprawnień właścicielskich poprzez ich ograniczenie” (pisownia oryginalna; chodzi o podział do korzystania)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Gdy sąd oddalił wpis komórki**"
+  ],
+  [
+   "ol",
+   [
+    "**Przeczytaj uzasadnienie postanowienia.** Ustal powód: brak uchwały wspólnoty, brak rzutu i oznaczenia komórki, wniosek, który nie objął wszystkich ksiąg, albo kilka naraz. Postanowienie można też zaskarżyć: orzeczenie referendarza sądowego skargą, a postanowienie sędziego apelacją. Terminy są krótkie (tydzień na skargę, dwa tygodnie na apelację), a sposób ich liczenia podaje pouczenie dołączone do postanowienia.",
+    "**Ustal, do czego komórka należała.** Do lokalu dewelopera jeszcze niewyodrębnionego, do lokalu już wyodrębnionego (np. zbiorczego lokalu komórek) czy do nieruchomości wspólnej. W pierwszym przypadku uchwała co do zasady nie jest potrzebna. W drugim potrzebna jest uchwała z art. 22 ust. 4 u.w.l.",
+    "**Doprowadź do uchwały właścicieli lokali.** Może zapaść po zawarciu umowy. Uchwały zapadają większością udziałów (art. 23 ust. 2 u.w.l.). Jeżeli większość udziałów ma jeden właściciel, np. deweloper, właściciele mający łącznie co najmniej 1/5 udziałów mogą zażądać głosowania według zasady „jeden właściciel, jeden głos” (art. 23 ust. 2a u.w.l.).",
+    "**Uzupełnij akt.** Potrzebny jest akt uzupełniający z rzutem kondygnacji, na którym komórka jest przypisana do Twojego lokalu (art. 2 ust. 5 u.w.l.), i z przeliczeniem udziałów. Suma udziałów obu lokali ma zostać taka sama.",
+    "**Złóż nowy wniosek o wpis.** Musi objąć księgę Twojego lokalu, księgę lokalu, z którego komórka pochodzi, i księgę nieruchomości wspólnej.",
+    "**Gdy wspólnota odmówi.** Najpierw wyznacz właścicielom termin na wyrażenie zgody. Jeżeli minie bez skutku, możesz żądać rozstrzygnięcia przez sąd (art. 22 ust. 4 zd. 2 u.w.l.). SN wskazuje, że wniosek trzeba złożyć w terminie z art. 25 ust. 1a u.w.l., czyli 6 tygodni. Bezpieczniej liczyć go od dnia, w którym minął wyznaczony termin albo zapadła uchwała odmowna. Dopóki sprawa trwa, umowa nie jest nieważna."
+   ]
+  ],
+  [
+   "p",
+   "Kroki 4 i 5 wymagają współpracy dewelopera, zwykle właściciela lokalu, z którego komórka pochodzi."
+  ],
+  [
+   "p",
+   "**Zanim kupisz komórkę od dewelopera**"
+  ],
+  [
+   "ol",
+   [
+    "**Zapytaj, w jakiej konstrukcji ją kupujesz.** Pomieszczenie przynależne, prawo wyłącznego korzystania czy udział w lokalu niemieszkalnym. Umowa deweloperska musi określać m.in. usytuowanie lokalu w budynku oraz powierzchnię i układ pomieszczeń (art. 35 ust. 1 pkt 5 i 6 ustawy deweloperskiej). Sprawdź, czy komórka jest w tym opisie.",
+    "**Poproś o rzut kondygnacji z zaznaczoną komórką.** Umowa o ustanowieniu odrębnej własności lokalu powinna określać rodzaj, położenie i powierzchnię lokalu oraz pomieszczeń do niego przynależnych (art. 8 ust. 1 pkt 1 u.w.l.). Numer na drzwiach powinien zgadzać się z dokumentami.",
+    "**Sprawdź, skąd komórka pochodzi.** Jeżeli w budynku jest wyodrębniony lokal zbiorczy z komórkami, zapytaj o uchwałę właścicieli.",
+    "**Przeczytaj pełnomocnictwa dla dewelopera.** Pełnomocnictwo do „dalszego podziału do korzystania” bez określenia, czego dotyczy, może uszczuplić Twoje prawa do części wspólnych."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o tym szerzej w tekście Umowa deweloperska: co to jest, co musi zawierać i jak ją sprawdzić przed aktem. Podobne problemy z udziałem i księgą wieczystą omawiam w tekście Miejsce postojowe i garaż: udział, księga wieczysta, sprzedaż i spory we wspólnocie."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "p",
+   "**Mała wspólnota.** Jeżeli w budynku są najwyżej trzy lokale (wyodrębnione i niewyodrębnione razem), do zarządu nieruchomością wspólną stosuje się odpowiednio przepisy Kodeksu cywilnego o współwłasności (art. 19 u.w.l.). Do rozporządzenia rzeczą wspólną potrzebna jest wtedy zgoda wszystkich współwłaścicieli (art. 199 k.c.). Uchwała większości nie wystarczy. W braku zgody wszystkich współwłaściciele mający co najmniej połowę udziałów mogą żądać rozstrzygnięcia przez sąd (art. 199 zd. 2 k.c.)."
+  ],
+  [
+   "p",
+   "**Komórka z nieruchomości wspólnej.** Gdy komórka nie należała do żadnego lokalu, jej przyłączenie zmienia przeznaczenie części nieruchomości wspólnej i wysokość udziałów. To czynności przekraczające zwykły zarząd (art. 22 ust. 3 pkt 4 i 5a u.w.l.), czyli wymagają uchwały. Skoro część sądów żąda zgody wszystkich, pewniejsza jest uchwała z jak najszerszym poparciem."
+  ],
+  [
+   "p",
+   "**Zaskarżenie uchwały.** Każdy właściciel lokalu może zaskarżyć uchwałę do sądu (art. 25 ust. 1 u.w.l.). Ma na to 6 tygodni od dnia jej podjęcia na zebraniu albo od powiadomienia o uchwale podjętej w trybie indywidualnego zbierania głosów (art. 25 ust. 1a). Opłata od pozwu o uchylenie uchwały wynosi 200 zł (art. 27 pkt 9 ustawy o kosztach sądowych w sprawach cywilnych)."
+  ],
+  [
+   "p",
+   "**Prawo do korzystania to nie własność.** Przy drugiej konstrukcji komórki nie ma w księdze Twojego lokalu. Masz prawo do jej używania w zakresie, który da się pogodzić z prawami innych współwłaścicieli (art. 206 k.c.). Jak wspólnota podejmuje takie decyzje, opisuję w tekście Wspólnota mieszkaniowa: co to jest, kto decyduje i jak zaskarżyć uchwałę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może sprzedać komórkę lokatorską osobno, bez mieszkania?"
+  ],
+  [
+   "p",
+   "Nie jako osobną nieruchomość, bo pomieszczenie przynależne jest częścią składową lokalu. Można ją przenieść do innego lokalu w tej samej wspólnocie, razem z udziałem w nieruchomości wspólnej."
+  ],
+  [
+   "h3",
+   "Sąd oddalił wpis komórki. Czy umowa jest nieważna?"
+  ],
+  [
+   "p",
+   "Nie automatycznie. Według SN (III CZP 52/18) brak uchwały właścicieli oznacza, że umowa czeka na ich zgodę. Zgodę można wyrazić później. Przy odmowie można żądać rozstrzygnięcia przez sąd, a SN wskazuje na to termin 6 tygodni."
+  ],
+  [
+   "h3",
+   "Czy uchwała musi być jednomyślna?"
+  ],
+  [
+   "p",
+   "Co do zasady uchwały zapadają większością udziałów. Część sądów wieczystoksięgowych pierwszej instancji żąda jednak zgody wszystkich właścicieli, a w małej wspólnocie (do trzech lokali) zgoda wszystkich jest wymagana. Gdy jej brak, właściciele co najmniej połowy udziałów mogą żądać rozstrzygnięcia przez sąd."
+  ],
+  [
+   "h3",
+   "Dlaczego wpis upadł, skoro uchwała była?"
+  ],
+  [
+   "p",
+   "Najczęściej z powodu dokumentów: brak rzutu z oznaczeniem komórki, źle przeliczone udziały albo wniosek, który nie objął księgi nieruchomości wspólnej i księgi lokalu, z którego komórka pochodzi."
+  ]
+ ]
+},
+{
  "slug": "pekniecia-scian-mieszkanie-od-dewelopera-rekojmia-osiadanie",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół odbioru, zdjęcia rys z datami oraz korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
  "title": "Rękojmia za wady mieszkania od dewelopera: pęknięcia ścian 2 lata po odbiorze",
@@ -33919,6 +36230,10016 @@ window.BLOG.push(
   [
    "p",
    "Możesz żądać usunięcia wady (art. 561 § 1 k.c.). Sprzedawca może odmówić sposobu wybranego przez kupującego, jeżeli jest niemożliwy albo wymagałby nadmiernych kosztów w porównaniu z drugim sposobem (art. 561 § 3 k.c.). W bloku zwykle realne jest obniżenie ceny."
+  ]
+ ]
+},
+{
+ "slug": "izolacyjnosc-akustyczna-mieszkania-halas-zza-sciany-deweloper",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, protokół odbioru, korespondencję z deweloperem i wynik pomiaru, jeżeli go masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Słaba izolacja akustyczna mieszkania od dewelopera. Hałas zza ściany jako wada",
+ "metaTitle": "Słaba izolacja akustyczna mieszkania od dewelopera",
+ "metaDesc": "Słychać sąsiadów przez ścianę, a deweloper mówi, że budynek spełnia normy? Pokazuję, kiedy to wada, jaki pomiar zlecić i jak obniżyć cenę.",
+ "excerpt": "Za ścianą słychać rozmowy sąsiadów, a deweloper twierdzi, że budynek spełnia normy. Wyjaśniam, kiedy słaba izolacja akustyczna jest wadą i jak to udowodnić.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "izolacyjność akustyczna",
+  "hałas",
+  "rękojmia",
+  "wada mieszkania",
+  "warunki techniczne",
+  "deweloper",
+  "obniżenie ceny"
+ ],
+ "cover": "/assets/blog-izolacyjnosc-akustyczna-mieszkania-halas-zza-sciany-deweloper.jpg",
+ "coverAlt": "Okładka wpisu: „Hałas zza ściany – to wada?”, obok pusta sypialnia w nowym mieszkaniu i mikrofon pomiarowy na statywie przy ścianie",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper odpowiada, jeżeli budynek jest zgodny z projektem?",
+   "a": "Tak, jeżeli izolacyjność jest niższa od wymagań normy. Sądy uznają, że zgodność z projektem i pozwolenie na użytkowanie nie wykluczają wady fizycznej."
+  },
+  {
+   "q": "Ile decybeli musi mieć ściana między mieszkaniami?",
+   "a": "Wymagania zawiera norma PN-B-02151-3:2015-10, do której odsyłają warunki techniczne. Wprost w przepisie podano tylko 37 dB dla drzwi wejściowych z klatki, w blokach z wnioskiem o pozwolenie złożonym od 1.08.2024 do 30.11.2026."
+  },
+  {
+   "q": "Czy wystarczy prywatna opinia akustyka?",
+   "a": "Pomaga zgłosić wadę i wyliczyć kwotę. W procesie rozstrzyga zwykle biegły sądowy, dlatego trzeba wnioskować o biegłego z zakresu akustyki i pomiar terenowy."
+  },
+  {
+   "q": "Ile mam czasu na reklamację hałasu w nowym mieszkaniu?",
+   "a": "Wada musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu. Oświadczenie o obniżeniu ceny składa się w terminach z art. 568 § 2–3 k.c."
+  },
+  {
+   "q": "Czy odzyskam koszt prywatnej opinii?",
+   "a": "Może tak być. W sprawie rozpoznanej przez Sąd Apelacyjny w Poznaniu koszt opinii prywatnej zasądzono jako odszkodowanie, bo sprzedawca zbył nabywców odpowiedzią „zgodnie z projektem”."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz nowe mieszkanie od dewelopera, żeby mieć spokój. Kilka miesięcy po wprowadzeniu się sąsiadów słyszysz przez ścianę sypialni ich rozmowy i telewizor. To typowy objaw, że izolacja akustyczna jest słaba. Piszesz do dewelopera i dostajesz jedno zdanie: „budynek wykonano zgodnie z zatwierdzonym projektem, ma pozwolenie na użytkowanie i spełnia normy”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "O tym, czy to wada, nie decyduje ani odczucie nabywcy, ani pismo dewelopera. W praktyce rozstrzyga zwykle pomiar według Polskiej Normy i to, jak go przedstawisz w sądzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupiło od dewelopera trzypokojowe mieszkanie w nowym bloku. Wniosek o pozwolenie na budowę złożono przed 1.12.2026. Przy odbiorze lokal był pusty, sąsiednie mieszkanie też. Problem wyszedł dopiero, gdy sąsiedzi się wprowadzili."
+  ],
+  [
+   "p",
+   "Nabywcy zgłosili wadę na piśmie. Deweloper odpowiedział, że ściana „spełnia normy”. Nabywcy zlecili więc pomiar terenowy izolacyjności akustycznej. Wynik dla ściany między mieszkaniami był niższy od wymaganego w normie powołanej w warunkach technicznych."
+  ],
+  [
+   "p",
+   "Przyczyną był materiał ściany dobrany już w projekcie. Dodatkowo puszki elektryczne osadzono po obu stronach ściany w tym samym miejscu. Nabywcy zażądali usunięcia wady i wyznaczyli termin. Deweloper odmówił."
+  ],
+  [
+   "p",
+   "Nabywcy złożyli więc oświadczenie o obniżeniu ceny z podaną kwotą i wnieśli pozew o 90 000 zł. Biegły z zakresu akustyki powtórzył pomiar i potwierdził niedotrzymanie wymagań. Biegły budowlany wycenił dostawienie okładziny akustycznej na ścianie i utratę powierzchni, a rzeczoznawca ocenił, o ile wada obniża wartość mieszkania."
+  ],
+  [
+   "p",
+   "Sąd uznał wadę fizyczną mimo zgodności z projektem. Zasądził ok. 36 000 zł: obniżenie ceny ustalone na podstawie opinii biegłych i zwrot kosztu prywatnej opinii. W pozostałej części powództwo oddalił."
+  ],
+  [
+   "h2",
+   "2. Problem: słaba izolacja akustyczna, a deweloper mówi „spełnia normy”"
+  ],
+  [
+   "p",
+   "Deweloper broni się zgodnością z projektem, pozwoleniem na użytkowanie i tym, że budynek „spełnia normy”. Dwa pierwsze argumenty nie wykluczają wady. Trzeci trzeba sprawdzić pomiarem."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech pytań:"
+  ],
+  [
+   "ol",
+   [
+    "**Jaka data wniosku o pozwolenie na budowę.** Od niej zależy, która wersja warunków technicznych ma zastosowanie. Data odbioru mieszkania nie ma tu znaczenia.",
+    "**Czy jest pomiar, a jeśli tak, to kto go wykonał i jaką metodą.** Samo „słychać sąsiadów” zwykle nie wystarcza jako dowód.",
+    "**Czy nabywca nie przelał roszczeń na wspólnotę.** Ściany i stropy między mieszkaniami zwykle należą do części wspólnych budynku. Cesja (przelew roszczeń na wspólnotę) może odebrać nabywcy prawo do procesu."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest rękojmia. Po przeniesieniu własności do wad lokalu od dewelopera stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży (art. 41a ustawy deweloperskiej). Art. 556¹ § 1 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Wada polega na niezgodności rzeczy sprzedanej z umową. W szczególności rzecz sprzedana jest niezgodna z umową, jeżeli: 1) nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia; (…)”"
+  ],
+  [
+   "p",
+   "Mieszkanie ma służyć także do odpoczynku i snu. Jeżeli prospekt obiecywał „podwyższony komfort akustyczny”, wadą jest też brak właściwości, o której zapewnił sprzedawca (art. 556¹ § 1 pkt 2 k.c.)."
+  ],
+  [
+   "p",
+   "Wymagania akustyczne zawierają warunki techniczne. Dla bloków z wnioskiem o pozwolenie na budowę złożonym przed 1.12.2026 stosuje się rozporządzenie z 2002 r. w brzmieniu z 20.09.2026 (§ 394 ust. 1 nowych warunków technicznych). § 323 ust. 1 starych warunków:"
+  ],
+  [
+   "quote",
+   "„Budynek i urządzenia z nim związane powinny być zaprojektowane i wykonane w taki sposób, aby poziom hałasu, na który będą narażeni użytkownicy lub ludzie znajdujący się w ich sąsiedztwie, nie stanowił zagrożenia dla ich zdrowia, a także umożliwiał im pracę, odpoczynek i sen w zadowalających warunkach.”"
+  ],
+  [
+   "p",
+   "Pomieszczenia trzeba chronić m.in. przed hałasem powietrznym (rozmowy, telewizor) i uderzeniowym (kroki, upadające przedmioty) wytwarzanym przez użytkowników innych mieszkań (§ 323 ust. 2 pkt 3). Kluczowy jest § 326 ust. 2:"
+  ],
+  [
+   "quote",
+   "„W budynkach, o których mowa w ust. 1, przegrody zewnętrzne i wewnętrzne oraz ich elementy powinny mieć izolacyjność akustyczną nie mniejszą od podanej w Polskiej Normie dotyczącej wymaganej izolacyjności akustycznej przegród w budynkach oraz izolacyjności akustycznej elementów budowlanych (…)”"
+  ],
+  [
+   "p",
+   "Tą normą jest PN-B-02151-3:2015-10. Przepis dodaje trzy rzeczy ważne w bloku:"
+  ],
+  [
+   "ul",
+   [
+    "przewody instalacyjne, w tym wentylacyjne, nie mogą obniżać izolacyjności poniżej wymagań normy (§ 326 ust. 3);",
+    "izolacja stropów między mieszkaniami ma działać bez względu na rodzaj podłogi (§ 326 ust. 4 pkt 1);",
+    "jeżeli łazienka lub kuchnia sąsiada przylega do Twojego pokoju, ściana z przewodami ma ograniczać dźwięki materiałowe (przenoszone przez konstrukcję i rury), np. dzięki temu, że 1 m² ściany waży co najmniej 300 kg (§ 326 ust. 4 pkt 2)."
+   ]
+  ],
+  [
+   "p",
+   "Który tekst stosować:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Wniosek o pozwolenie na budowę",
+     "Przepis"
+    ],
+    [
+     "przed 1.08.2024",
+     "§ 326 starych warunków technicznych bez zmian z 2023 r."
+    ],
+    [
+     "od 1.08.2024 do 30.11.2026",
+     "§ 326 ze zmianami; drzwi wejściowe z klatki schodowej muszą mieć izolacyjność akustyczną nie mniejszą niż 37 dB"
+    ],
+    [
+     "od 1.12.2026",
+     "§ 351–355 nowych warunków technicznych (Dz.U. 2026 poz. 1579); blok ma spełniać warunki klasy akustycznej AQ-0, określonej w normie PN-B-02151-5 o klasyfikacji akustycznej budynków mieszkalnych (§ 351 ust. 3)"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Zmiany z 2023 r. miały wejść w życie 1.04.2024, ale termin przesunięto na 1.08.2024. Bloki oddawane w najbliższych latach prawie zawsze mają wniosek sprzed 1.12.2026. Norm nie publikuje się w Dzienniku Ustaw, dlatego wartości w decybelach dla ścian i stropów ustala akustyk na podstawie normy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**„Zgodnie z projektem i normą” nie zwalnia sprzedawcy.** Sąd Apelacyjny w Poznaniu, [wyrok z 13.09.2022, I ACa 1111/19](https://orzeczenia.ms.gov.pl/details/$N/153500000000503_I_ACa_001111_2019_Uz_2022-12-06_001), rozpoznawał sprawę nabywców segmentu w zabudowie szeregowej. Słyszeli sąsiadów przez ścianę, a sprzedawca odpisał, że ściana spełnia normę. Biegły ustalił, że pustaki nie zapewniały wymaganej izolacyjności, a błąd popełniono w projekcie."
+  ],
+  [
+   "p",
+   "Sąd napisał: „Jest jasne, że niedochowanie izolacyjności akustycznej w domu mieszkalnym wyklucza zakładany z uwagi na jego przeznaczenie komfort i prywatność mieszkania.” Oddalił apelację sprzedawcy i utrzymał zasądzenie ok. 34 000 zł, choć przed procesem nabywcy żądali obniżenia ceny o 100 000 zł. Koszt opinii prywatnej zasądzono jako odszkodowanie za nienależyte wykonanie umowy (art. 471 k.c.). Sprawa dotyczyła dawnego art. 556 k.c., a obecny art. 556¹ § 1 pkt 1 k.c. daje nabywcy co najmniej tę samą ochronę."
+  ],
+  [
+   "p",
+   "**Deweloper i okna „zgodne z projektem”.** Sąd Okręgowy w Warszawie, [wyrok z 24.05.2024, I C 601/22](https://orzeczenia.ms.gov.pl/details/$N/154505000000303_I_C_000601_2022_Uz_2024-07-26_001), zasądził od dewelopera ponad 108 000 zł obniżenia ceny za okna, które od początku słabiej izolowały od hałasu ulicy, niż wymagała norma. Umowę zawarto przed 25.12.2014, więc sąd stosował dawne przepisy. Na argument o zgodności z projektem odpowiedział: „W tej sytuacji nawet zgodność z projektem budowlanym czy też decyzjami administracyjnymi, nie pozbawia możliwości stawiania zarzutu, że rzecz jest dotknięta wadą fizyczną.” Według Portalu Orzeczeń wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Bez pomiaru akustycznego trudno wykazać wadę.** Sąd Okręgowy w Olsztynie, [wyrok z 27.08.2025, I C 1293/21](https://www.saos.org.pl/judgments/546289), rozpoznawał sprawę domu w zabudowie bliźniaczej, w którym według nabywców ściana między lokalami przenosiła hałas. Biegły budowlany nie wykonał specjalistycznych badań i nie znalazł podstaw do przyjęcia wady. Sąd stwierdził, że opinie biegłego „nie potwierdziły bowiem, aby zgłoszone przez powodów wady w zakresie (…) izolacyjności akustycznej ścian (…) miały charakter wad w rozumieniu przepisów o rękojmi”, i w tej części oddalił powództwo."
+  ],
+  [
+   "p",
+   "**Wada potwierdzona, a proces przegrany.** Sąd Rejonowy dla Wrocławia-Śródmieścia, [wyrok z 24.09.2015, I C 398/13](https://orzeczenia.ms.gov.pl/details/$N/155025500000503_I_C_000398_2013_Uz_2015-09-24_001), oddalił w całości powództwo nabywców mieszkania od dewelopera. Biegła potwierdziła wadliwą izolację akustyczną stropu, a sąd przyznał: „W tym zakresie powodowie mieli zatem zasadniczo rację, wskazując, że lokal jest wadliwy (…)”."
+  ],
+  [
+   "p",
+   "Nabywcy przegrali głównie z dwóch powodów. Obniżkę liczyli samym kosztorysem naprawy, bez porównania wartości lokalu z wadą i bez wady. Wcześniej przelali też na wspólnotę roszczenia o wady części wspólnych, do których sąd zaliczył izolację stropu. Na marginesie sąd dodał, że wadę zgłosili za późno (według dawnych przepisów)."
+  ],
+  [
+   "p",
+   "Co do zasady sądy są zgodne: izolacyjność poniżej wymagań normy powołanej w warunkach technicznych to wada fizyczna. Przegrane wynikają z dowodów i taktyki, nie z odmiennej wykładni."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoś wadę na piśmie.** Opisz, co słychać, w których pomieszczeniach i od kiedy. Zachowaj dowód doręczenia.",
+    "**Ustal datę wniosku o pozwolenie na budowę.** Poproś dewelopera o kopię decyzji o pozwoleniu na budowę. Od tej daty zależy tekst warunków technicznych.",
+    "**Zleć pomiar terenowy akustykowi.** Pomiar ma być wykonany metodą z norm pomiarowych i porównany z wymaganiami PN-B-02151-3:2015-10 (w budynkach z wnioskiem od 1.12.2026 także PN-B-02151-5). Opinia ogólnobudowlana nie wystarczy.",
+    "**Poproś o wskazanie przyczyny.** Materiał ściany, przewody i puszki instalacyjne, łazienka sąsiada przy Twoim pokoju. Od przyczyny zależy, czy naprawa jest możliwa i ile kosztuje.",
+    "**Sprawdź, co podpisałeś na rzecz wspólnoty.** Jeżeli przelałeś roszczenia o wady części wspólnych, ustal, czy obejmują ściany i stropy międzylokalowe.",
+    "**Złóż żądanie usunięcia wady albo oświadczenie o obniżeniu ceny z konkretną kwotą.** Jeżeli jesteś konsumentem, a deweloper nie ustosunkuje się w 14 dni, uważa się, że uznał żądanie za uzasadnione (art. 561⁵ k.c.).",
+    "**Jeżeli deweloper odmówi, rozważ pozew.** We wniosku dowodowym wskaż biegłego z zakresu akustyki budowlanej i pomiar terenowy. Zaliczkę na biegłego ustala sąd. Opłata od pozwu przy wartości sporu powyżej 20 000 zł wynosi 5% tej wartości, a przy wartości ponad 15 000 do 20 000 zł jest stała i wynosi 1000 zł (art. 13 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew w takiej sprawie, proszę biegłego o dwie wielkości: spadek wartości lokalu i koszt naprawy. Art. 560 § 3 k.c. mówi o proporcji wartości lokalu z wadą do wartości bez wady. W sprawach z Poznania i Warszawy, rozpoznawanych według dawnych przepisów, sądy przyjęły za miarę obniżki koszt usunięcia wady. Sąd we Wrocławiu takie liczenie odrzucił. Jeżeli w opinii są obie liczby, sąd ma z czego wybrać."
+  ],
+  [
+   "p",
+   "Szerzej o wszystkich uprawnieniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. O tym, kiedy wadę ściany lub stropu dochodzi wspólnota, a kiedy właściciel, przeczytasz w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel."
+  ],
+  [
+   "h2",
+   "6. Terminy i ryzyka"
+  ],
+  [
+   "p",
+   "**Pięć lat od wydania.** Deweloper odpowiada, jeżeli wada nieruchomości zostanie stwierdzona przed upływem pięciu lat od wydania lokalu (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady. U konsumenta ten termin nie może zakończyć się przed upływem pięciu lat od wydania (art. 568 § 2 k.c.). W tych samych terminach składa się oświadczenie o obniżeniu ceny (art. 568 § 3 k.c.)."
+  ],
+  [
+   "p",
+   "**Pierwszy rok.** Jeżeli jesteś konsumentem i stwierdzisz wadę przed upływem roku od wydania, domniemywa się, że wada lub jej przyczyna istniała przy wydaniu (art. 556² k.c.)."
+  ],
+  [
+   "p",
+   "**Odbiór.** Przy mieszkaniu, które miało dopiero powstać, deweloper jest zwolniony z rękojmi, jeżeli wiedziałeś o wadzie w chwili wydania (art. 557 § 2 k.c.). Hałas zza ściany zwykle wychodzi później, gdy sąsiedzi się wprowadzą. Jeżeli coś zauważysz już przy odbiorze, wpisz to do protokołu. Deweloper ma wtedy 14 dni na stanowisko, a uznane wady usuwa w 30 dni (art. 41 ust. 3–6 ustawy deweloperskiej)."
+  ],
+  [
+   "p",
+   "**Naprawa zamiast obniżki.** Deweloper może zablokować obniżenie ceny, jeżeli niezwłocznie i bez nadmiernych niedogodności dla kupującego usunie wadę (art. 560 § 1 zd. 1 k.c.). Tej możliwości deweloper nie ma, jeżeli żądałeś naprawy, a on wady nie usunął (art. 560 § 1 zd. 2 k.c.). Odstąpić od umowy nie można, jeżeli wada jest nieistotna (art. 560 § 4 k.c.)."
+  ],
+  [
+   "p",
+   "**Norma nie daje ciszy.** Głośną muzykę możesz słyszeć także w budynku, który wymagania spełnia. Dlatego zaczynam od pomiaru, a nie od pozwu. Jeżeli problemem jest zachowanie sąsiada, a nie ściana, piszę o tym w tekście Hałas, dym i drzewo sąsiada: co możesz zrobić przy immisjach, gałęziach i korzeniach."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper odpowiada, jeżeli budynek jest zgodny z projektem?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli izolacyjność jest niższa od wymagań normy. Sądy uznają, że zgodność z projektem i pozwolenie na użytkowanie nie wykluczają wady fizycznej."
+  ],
+  [
+   "h3",
+   "Ile decybeli musi mieć ściana między mieszkaniami?"
+  ],
+  [
+   "p",
+   "Wymagania zawiera norma PN-B-02151-3:2015-10, do której odsyłają warunki techniczne. Wprost w przepisie podano tylko 37 dB dla drzwi wejściowych z klatki, w blokach z wnioskiem o pozwolenie złożonym od 1.08.2024 do 30.11.2026."
+  ],
+  [
+   "h3",
+   "Czy wystarczy prywatna opinia akustyka?"
+  ],
+  [
+   "p",
+   "Pomaga zgłosić wadę i wyliczyć kwotę. W procesie rozstrzyga zwykle biegły sądowy, dlatego trzeba wnioskować o biegłego z zakresu akustyki i pomiar terenowy."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na reklamację hałasu w nowym mieszkaniu?"
+  ],
+  [
+   "p",
+   "Wada musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu. Oświadczenie o obniżeniu ceny składa się w terminach z art. 568 § 2–3 k.c."
+  ],
+  [
+   "h3",
+   "Czy odzyskam koszt prywatnej opinii?"
+  ],
+  [
+   "p",
+   "Może tak być. W sprawie rozpoznanej przez Sąd Apelacyjny w Poznaniu koszt opinii prywatnej zasądzono jako odszkodowanie, bo sprzedawca zbył nabywców odpowiedzią „zgodnie z projektem”."
+  ]
+ ]
+},
+{
+ "slug": "zawiadomienie-o-wadzie-mieszkania-wzor-dowod-doreczenia",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę, protokół odbioru oraz całą korespondencję z deweloperem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zawiadomienie o wadzie mieszkania: wzór i dowód doręczenia po zgłoszeniu przez telefon",
+ "metaTitle": "Zawiadomienie o wadzie mieszkania – wzór i dowód",
+ "metaDesc": "Zgłosiłeś wadę mieszkania przez telefon, a deweloper twierdzi, że zgłoszenia nie było? Pokazuję, jak to udowodnić i co wpisać w pisemnym zawiadomieniu.",
+ "excerpt": "Telefoniczne zgłoszenie wady mieszkania jest skuteczne, ale trzeba je udowodnić. Pokazuję, jakie dowody liczą się w sądzie, co wpisać w zawiadomieniu i jak je wysłać.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "zawiadomienie o wadzie",
+  "rękojmia",
+  "wada mieszkania",
+  "deweloper",
+  "dowód doręczenia",
+  "wzór pisma",
+  "usunięcie wady"
+ ],
+ "cover": "/assets/blog-zawiadomienie-o-wadzie-mieszkania-wzor-dowod-doreczenia.jpg",
+ "coverAlt": "Okładka wpisu: „Zgłoszenie przez telefon – czy się liczy?”, obok zawilgocony narożnik sufitu w nowym mieszkaniu oraz telefon i list na stole",
+ "related": [
+  "usuniecie-wad-protokol",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy zgłoszenie wady mieszkania przez telefon jest ważne?",
+   "a": "Tak. Ustawa nie wymaga formy zawiadomienia o wadzie (art. 60 k.c.). Musisz jednak udowodnić, że zgłoszenie było i kiedy doszło do dewelopera."
+  },
+  {
+   "q": "Czy zawiadomienie o wadzie trzeba wysłać listem poleconym?",
+   "a": "Nie ma takiego wymogu. List polecony daje jednak dowód nadania, a Sąd Najwyższy uznał dowód nadania za uprawdopodobnienie doręczenia (wyrok z 17.03.2010, II CSK 454/09). Równolegle wyślij maila na adres z umowy."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie wady mieszkania od dewelopera?",
+   "a": "Wada musi zostać stwierdzona przed upływem 5 lat od wydania mieszkania (art. 568 § 1 k.c.). Nabywca-konsument nie ma ustawowego terminu na samo zawiadomienie, ale im szybciej, tym łatwiej o dowody."
+  },
+  {
+   "q": "Co, jeśli deweloper nie odpowie na moje pismo w 14 dni?",
+   "a": "Jeżeli kupiłeś mieszkanie jako konsument i zażądałeś usunięcia wady albo obniżenia ceny o wskazaną kwotę, uważa się, że deweloper uznał żądanie (art. 561⁵ k.c.). Liczy się dzień, w którym pismo do niego doszło, nie dzień wysłania."
+  },
+  {
+   "q": "Czy deweloper może zasłaniać się tym, że źle korzystam z mieszkania?",
+   "a": "Może podnieść taki zarzut. O przyczynie wady rozstrzyga zwykle biegły, dlatego przed naprawą zrób zdjęcia i zachowaj dokumenty z wizyt ekipy."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na suficie pojawia się mokra plama. Dzwonisz na infolinię dewelopera, ktoś notuje zgłoszenie i obiecuje ekipę. Mija rok, plama wraca, a deweloper pisze, że „nie odnotował wcześniejszych zgłoszeń”. Do tego twierdzi, że sam zawiniłeś, bo suszysz pranie w mieszkaniu. Poniżej pokazuję, jak udowodnić zgłoszenie, i daję wzór: zawiadomienie o wadzie krok po kroku."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy zgłoszenie przez telefon „się liczy”? Co do zasady tak. Problem leży gdzie indziej: w dowodzie, gdy deweloper zaprzeczy. Pokażę na przykładzie, jak taka sprawa wygląda w sądzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Nabywczyni kupuje od dewelopera dwupokojowe mieszkanie na ostatnim piętrze, bezpośrednio pod dachem. Pierwszej zimy w narożniku salonu pojawiają się mokre plamy, potem czarny nalot. Zgłasza to telefonicznie. Ekipa wykonawcy przychodzi po kilku tygodniach, wycina kawałek płyty sufitu, dokłada ocieplenie i zamalowuje."
+  ],
+  [
+   "p",
+   "Następnej zimy plamy wracają, już w dwóch pokojach. Kolejne telefony nie dają efektu. Nabywczyni pisze maila, potem wysyła pisma z wezwaniem do usunięcia wad w 14 dni. Wykonawca jeszcze kilka razy robi doraźne poprawki i za każdym razem wypełnia kartę reklamacji. W końcu deweloper odpowiada, że wilgoć to skutek złego użytkowania: suszenia prania i niewietrzenia."
+  ],
+  [
+   "p",
+   "Sprawa trafia do sądu. Nabywczyni żąda kosztów naprawy, ok. 28 000 zł. Biegły stwierdza wadliwą termoizolację i wentylację. Wyklucza, że przyczyną był sposób korzystania z mieszkania. Sąd zasądza koszt naprawy."
+  ],
+  [
+   "p",
+   "Taki przebieg ma realna sprawa rozstrzygnięta przez sąd rejonowy w 2023 r. (szczegóły zmieniłem). Sąd ustalił historię zgłoszeń, w tym telefonicznych, na podstawie maili i kart reklamacji wykonawcy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper w takich sprawach broni się na dwa sposoby. Po pierwsze: „nie było zgłoszenia”. Po drugie: „wada powstała z winy nabywcy”."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw oddzielam dwa pytania. Czy zgłoszenie było skuteczne prawnie? I czy da się je udowodnić? Na pierwsze odpowiedź jest prawie zawsze pozytywna. Na drugie zależy od tego, co zostało na piśmie, w telefonie i w dokumentach samego dewelopera."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Forma zawiadomienia jest dowolna.** Kodeks cywilny nie przewiduje formy zawiadomienia o wadzie ani żądania usunięcia wady. Obowiązuje zasada ogólna z art. 60 k.c.:"
+  ],
+  [
+   "quote",
+   "„Z zastrzeżeniem wyjątków w ustawie przewidzianych, wola osoby dokonującej czynności prawnej może być wyrażona przez każde zachowanie się tej osoby, które ujawnia jej wolę w sposób dostateczny, w tym również przez ujawnienie tej woli w postaci elektronicznej (oświadczenie woli).”"
+  ],
+  [
+   "p",
+   "Telefon, mail, SMS, pismo są więc skuteczne. Ważny jest moment, w którym zgłoszenie dotarło. Art. 61 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Oświadczenie woli, które ma być złożone innej osobie, jest złożone z chwilą, gdy doszło do niej w taki sposób, że mogła zapoznać się z jego treścią.”"
+  ],
+  [
+   "p",
+   "Dla maila tę samą zasadę powtarza art. 61 § 2 k.c."
+  ],
+  [
+   "p",
+   "**Kto musi to udowodnić.** Art. 6 k.c.: „Ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne.” Jeżeli to Ty twierdzisz, że zgłosiłeś wadę w określonym dniu, to Ty musisz to wykazać."
+  ],
+  [
+   "p",
+   "**Rękojmia dewelopera.** Po przeniesieniu własności mieszkania do odpowiedzialności dewelopera za wady stosuje się odpowiednio przepisy Kodeksu cywilnego o rękojmi przy sprzedaży (art. 41a ustawy deweloperskiej). Kupujący może żądać usunięcia wady (art. 561 § 1 k.c.), a sprzedawca jest obowiązany usunąć ją „w rozsądnym czasie bez nadmiernych niedogodności dla kupującego” (art. 561 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "**Termin na stwierdzenie wady.** Art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Roszczenie o usunięcie wady przedawnia się z upływem roku od dnia stwierdzenia wady. Jeżeli kupującym jest konsument, bieg przedawnienia nie może zakończyć się przed upływem tych pięciu lat (art. 568 § 2 k.c.). To termin przedawnienia: samo pismo do dewelopera go nie przerywa. Przerywa go czynność przed sądem albo uznanie roszczenia przez dewelopera (art. 123 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**14 dni na odpowiedź.** Tu forma i data naprawdę mają znaczenie. Art. 561⁵ k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli kupujący będący konsumentem zażądał wymiany rzeczy lub usunięcia wady albo złożył oświadczenie o obniżeniu ceny, określając kwotę, o którą cena ma być obniżona, a sprzedawca nie ustosunkował się do tego żądania w terminie czternastu dni, uważa się, że żądanie to uznał za uzasadnione.”"
+  ],
+  [
+   "p",
+   "Przepis wymaga konkretnego żądania. Sama informacja „znowu cieknie” to za mało."
+  ],
+  [
+   "p",
+   "Ważne dla nabywcy mieszkania: obowiązek „niezwłocznego zawiadomienia” o wadzie z art. 563 k.c. dotyczy wyłącznie sprzedaży między przedsiębiorcami. Konsument nie traci rękojmi dlatego, że zgłosił wadę późno albo przez telefon. Do 24.12.2014 r. ten obowiązek dotyczył wszystkich kupujących, więc starsze orzeczenia o „spóźnionym zawiadomieniu” konsumenta nie pasują do obecnego stanu prawnego."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Telefon plus dokumenty wystarczyły.** W sprawie opisanej wyżej Sąd Rejonowy w Gdyni w wyroku z 19.09.2023 r., [I C 300/21](https://www.saos.org.pl/judgments/497438), zasądził od dewelopera koszt usunięcia wad. Sąd oparł się na przepisach o odpowiedzialności kontraktowej (art. 471 k.c.), bo nabywczyni nie powoływała się na rękojmię. Przebieg zgłoszeń ustalił na podstawie korespondencji i dokumentów wykonawcy:"
+  ],
+  [
+   "quote",
+   "„Nie było również podstaw do kwestionowania zeznań wymienionych powyżej osób odnośnie przebiegu procesu reklamacyjnego, gdyż w tym zakresie znajdowały one potwierdzenie w dołączonej do pozwu korespondencji, a także dokumentacji sporządzonej przez wykonawcę (vide: karty reklamacji).”"
+  ],
+  [
+   "p",
+   "Zarzut złego użytkowania sąd odrzucił: „Słusznie zatem biegły wskazuje, że jeśli właściwości mieszkania nie pozwalają na takie wykorzystanie lokalu, to sprzedający winien był o tym kupujących uprzedzić.”"
+  ],
+  [
+   "p",
+   "**Przez datę doręczenia nie zadziałała fikcja uznania.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w wyroku z 25.08.2023 r., [III C 533/22](https://www.saos.org.pl/judgments/505378), oddalił powództwo nabywczyni przeciw deweloperowi. Wysłała ona listem poleconym oświadczenie o obniżeniu ceny. List trafił do skrzynki w budynku siedziby dewelopera po godzinach pracy biura. Nabywczyni liczyła, że deweloper spóźnił się z odpowiedzią, więc na podstawie art. 561⁵ k.c. uznał jej żądanie. Sąd policzył 14 dni od dnia, w którym list realnie trafił do biura, i uznał, że deweloper zdążył. Wskazał przy tym:"
+  ],
+  [
+   "quote",
+   "„Dowód takiego faktu obciąża tego, kto ze złożenia oświadczenia woli wywodzi skutki prawne (a zatem przeważnie składającego oświadczenie).”"
+  ],
+  [
+   "p",
+   "Powództwo oddalono przede wszystkim z innego powodu: sąd uznał, że zgłoszona usterka nie jest wadą fizyczną. Lekcja dotyczy jednak daty. Kto liczy na fikcję uznania (deweloper milczy 14 dni, więc uważa się, że uznał żądanie), musi wykazać, kiedy pismo doszło."
+  ],
+  [
+   "p",
+   "**Co daje dowód nadania listu poleconego.** Sąd Najwyższy w wyroku z 17.03.2010 r., [II CSK 454/09](https://www.saos.org.pl/judgments/92058), uchylił wyrok i przekazał sprawę do ponownego rozpoznania. Sprawa dotyczyła odstąpienia od dzierżawy, nie wad, ale reguła dowodowa jest ogólna:"
+  ],
+  [
+   "quote",
+   "„W związku z tym należy uznać, że dowód nadania przesyłki rejestrowanej stanowi uprawdopodobnienie doręczenia jej adresatowi, który może to domniemanie obalić, wykazując, że nie miał możliwości zapoznania się z jej treścią.”"
+  ],
+  [
+   "p",
+   "Uprawdopodobnienie doręczenia oznacza tu, że sąd przyjmuje, że list doszedł, dopóki adresat nie wykaże, że nie mógł go odebrać."
+  ],
+  [
+   "p",
+   "W przeszukanym orzecznictwie nie znalazłem wyroku, który uznałby telefoniczne zgłoszenie wady za nieskuteczne z powodu formy. Sprawy przegrywa się na dowodzie, nie na formie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: dowody i zawiadomienie o wadzie (wzór)"
+  ],
+  [
+   "h3",
+   "Krok 1. Zbierz dowody wcześniejszych zgłoszeń"
+  ],
+  [
+   "p",
+   "W takich sprawach zaczynam od odtworzenia historii zgłoszeń z datami. Szukam wszystkiego, co potwierdza, że deweloper wiedział o wadzie:"
+  ],
+  [
+   "ol",
+   [
+    "Billing albo historia połączeń z datą, godziną i numerem infolinii.",
+    "SMS-y i maile, także krótkie („ekipa będzie w czwartek”).",
+    "Dokumenty dewelopera i wykonawcy: karty reklamacji, protokoły wizyt, potwierdzenia przyjęcia zgłoszenia.",
+    "Zdjęcia wady z datą.",
+    "Świadek rozmowy lub wizyty ekipy."
+   ]
+  ],
+  [
+   "p",
+   "Zdjęcia i zrzuty ekranu są w sądzie dowodami (art. 308 k.p.c.). Strona sama wskazuje dowody (art. 232 k.p.c.), więc to Ty musisz je zebrać. Po każdej rozmowie telefonicznej wyślij krótkiego maila: „Potwierdzam dzisiejsze zgłoszenie wady [opis wady] w rozmowie z [imię i nazwisko rozmówcy] o godz. 10:15”."
+  ],
+  [
+   "h3",
+   "Krok 2. Wyślij jedno pisemne zawiadomienie"
+  ],
+  [
+   "p",
+   "Co musi się znaleźć w zawiadomieniu. To układ pisma, nie urzędowy druk."
+  ],
+  [
+   "ol",
+   [
+    "Miejscowość i data.",
+    "Twoje dane i dane dewelopera (z umowy lub KRS).",
+    "Numer i data umowy deweloperskiej oraz aktu przeniesienia własności, adres lokalu.",
+    "Tytuł: „Zawiadomienie o wadzie i żądanie jej usunięcia”.",
+    "Data stwierdzenia wady i jej opis: gdzie, jak wygląda, od kiedy. Zdjęcia w załączeniu.",
+    "Historia wcześniejszych zgłoszeń: daty, godziny, z kim rozmawiałeś, co obiecano, kiedy była ekipa.",
+    "Jedno wybrane żądanie: usunięcie wady w konkretnym terminie (np. w 21 dni od doręczenia). Alternatywnie obniżenie ceny o wskazaną kwotę.",
+    "Podstawa: art. 561 § 1 k.c. w zw. z art. 41a ustawy deweloperskiej.",
+    "Prośba o pisemne potwierdzenie otrzymania zawiadomienia i stanowisko.",
+    "Podpis."
+   ]
+  ],
+  [
+   "p",
+   "W piśmie nie podaję numeru księgi wieczystej. Wystarczy adres lokalu i dane umowy."
+  ],
+  [
+   "h3",
+   "Krok 3. Wyślij tak, żeby mieć dowód"
+  ],
+  [
+   "p",
+   "Pismo wysyłam listem poleconym za potwierdzeniem odbioru na adres dewelopera z umowy i równolegle mailem na adres wskazany w umowie. Potwierdzenie odbioru pokazuje dzień doręczenia. Mail jest złożony, gdy trafi do skrzynki adresata tak, że mógł go przeczytać (art. 61 § 2 k.c.). Wysłany w nocy lub w weekend może zostać uznany za doręczony dopiero w dniu roboczym. Proszę o potwierdzenie odbioru i zachowuję wydruk maila z nagłówkami."
+  ],
+  [
+   "h3",
+   "Krok 4. Zapisz terminy w kalendarzu"
+  ],
+  [
+   "ul",
+   [
+    "14 dni na odpowiedź dewelopera na żądanie (art. 561⁵ k.c.). Liczysz od dnia doręczenia, bez wliczania tego dnia. Jeżeli koniec wypada w sobotę albo w święto, termin mija następnego dnia roboczego (art. 111 § 2 i art. 115 k.c.).",
+    "Rok od stwierdzenia wady na roszczenie o usunięcie, u konsumenta nie krócej niż 5 lat od wydania mieszkania (art. 568 § 2 k.c.). To przedawnienie. Jeżeli deweloper wady nie usuwa i roszczenia nie uznaje, przed końcem tego terminu trzeba wystąpić do sądu, np. z pozwem albo wnioskiem o zawezwanie do próby ugodowej."
+   ]
+  ],
+  [
+   "h3",
+   "Krok 5. Zabezpiecz wadę przed naprawą"
+  ],
+  [
+   "p",
+   "Jeżeli ekipa ma zaraz „poprawić” wadę, po naprawie trudno będzie ją udowodnić. Przed wszczęciem procesu można wnioskować do sądu o zabezpieczenie dowodu. Przepis pozwala na to, gdy przeprowadzenie dowodu może stać się niewykonalne lub zbyt utrudnione, „albo gdy z innych przyczyn zachodzi potrzeba stwierdzenia istniejącego stanu rzeczy” (art. 310 k.p.c.). W sprawie gdyńskiej pierwszą opinię biegły wydał właśnie w ramach zabezpieczenia dowodu. Drugie rozwiązanie to prywatna opinia i zdjęcia przed naprawą."
+  ],
+  [
+   "p",
+   "Co zrobić, gdy deweloper mimo zgłoszeń wady nie usuwa, opisuję w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Kiedy forma i termin mają większe znaczenie"
+  ],
+  [
+   "p",
+   "**Okres między odbiorem a aktem.** Wadę stwierdzoną po podpisaniu protokołu odbioru, a przed umową przenoszącą własność, nabywca może zgłosić deweloperowi. Stosuje się wtedy terminy z odbioru: 14 dni na uznanie lub odmowę i 30 dni na usunięcie uznanych wad, liczone od dnia zgłoszenia wady (art. 41 ust. 19 w zw. z ust. 4–6 ustawy deweloperskiej). Brak odpowiedzi w 14 dni oznacza uznanie wad (art. 41 ust. 5). Bez dowodu daty zgłoszenia tych terminów nie policzysz."
+  ],
+  [
+   "p",
+   "**Gwarancja.** Oświadczenie gwarancyjne zawiera opis procedury, której uprawniony ma przestrzegać, aby skorzystać z gwarancji (art. 577¹ § 2 pkt 3 k.c.). Ta procedura może wymagać konkretnej formy zgłoszenia. Różnice między gwarancją a rękojmią opisuję w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę."
+  ],
+  [
+   "p",
+   "**Lokal kupiony do firmy.** Przy sprzedaży między przedsiębiorcami kupujący traci rękojmię, jeżeli nie zawiadomił sprzedawcy o wadzie niezwłocznie (art. 563 § 1 k.c.). Nie dotyczy to osoby fizycznej prowadzącej działalność, jeżeli z umowy wynika, że nie ma ona dla niej charakteru zawodowego (art. 556⁵ § 1 k.c.)."
+  ],
+  [
+   "p",
+   "Pełny przegląd uprawnień nabywcy znajdziesz w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy zgłoszenie wady mieszkania przez telefon jest ważne?"
+  ],
+  [
+   "p",
+   "Tak. Ustawa nie wymaga formy zawiadomienia o wadzie (art. 60 k.c.). Musisz jednak udowodnić, że zgłoszenie było i kiedy doszło do dewelopera."
+  ],
+  [
+   "h3",
+   "Czy zawiadomienie o wadzie trzeba wysłać listem poleconym?"
+  ],
+  [
+   "p",
+   "Nie ma takiego wymogu. List polecony daje jednak dowód nadania, a Sąd Najwyższy uznał dowód nadania za uprawdopodobnienie doręczenia (wyrok z 17.03.2010, II CSK 454/09). Równolegle wyślij maila na adres z umowy."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie wady mieszkania od dewelopera?"
+  ],
+  [
+   "p",
+   "Wada musi zostać stwierdzona przed upływem 5 lat od wydania mieszkania (art. 568 § 1 k.c.). Nabywca-konsument nie ma ustawowego terminu na samo zawiadomienie, ale im szybciej, tym łatwiej o dowody."
+  ],
+  [
+   "h3",
+   "Co, jeśli deweloper nie odpowie na moje pismo w 14 dni?"
+  ],
+  [
+   "p",
+   "Jeżeli kupiłeś mieszkanie jako konsument i zażądałeś usunięcia wady albo obniżenia ceny o wskazaną kwotę, uważa się, że deweloper uznał żądanie (art. 561⁵ k.c.). Liczy się dzień, w którym pismo do niego doszło, nie dzień wysłania."
+  ],
+  [
+   "h3",
+   "Czy deweloper może zasłaniać się tym, że źle korzystam z mieszkania?"
+  ],
+  [
+   "p",
+   "Może podnieść taki zarzut. O przyczynie wady rozstrzyga zwykle biegły, dlatego przed naprawą zrób zdjęcia i zachowaj dokumenty z wizyt ekipy."
+  ]
+ ]
+},
+{
+ "slug": "biegly-sadowy-wady-mieszkania-pytania",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz pozew, postanowienie dowodowe oraz opinię biegłego, jeżeli już jest, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Biegły sądowy w sprawie o wady mieszkania: jak przygotować pytania, żeby opinia pomogła",
+ "metaTitle": "Biegły sądowy a wady budowlane mieszkania – pytania",
+ "metaDesc": "Sąd powołuje biegłego w sprawie o wady mieszkania? Pokazuję, jakie pytania zadać budowlańcowi i rzeczoznawcy oraz jak pisać zarzuty do opinii.",
+ "excerpt": "W sprawie o wady mieszkania źle postawione pytanie do biegłego może kosztować uchylenie wyroku. Pokazuję, o co pytać biegłego budowlanego i rzeczoznawcę majątkowego.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "biegły sądowy",
+  "opinia biegłego",
+  "wady mieszkania",
+  "rękojmia",
+  "obniżenie ceny",
+  "zarzuty do opinii",
+  "teza dowodowa"
+ ],
+ "cover": "/assets/blog-biegly-sadowy-wady-mieszkania-pytania.jpg",
+ "coverAlt": "Okładka wpisu: „Pytania do biegłego – o co pytać?”, obok odkryty zawilgocony mur w wyremontowanym mieszkaniu i przyrządy pomiarowe na podłodze",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy koszt naprawy wad to kwota, o którą obniżę cenę?",
+   "a": "Niekoniecznie. Obniżona cena zależy od proporcji wartości lokalu z wadą i bez wady (art. 560 § 3 k.c.). Koszt naprawy możesz dochodzić obok, jako odszkodowanie, ale tylko w części, której nie pokrywa obniżenie ceny."
+  },
+  {
+   "q": "Czy mogę żądać nowego biegłego, jeżeli opinia jest dla mnie niekorzystna?",
+   "a": "Samo niezadowolenie nie wystarczy. Musisz wskazać luki, błędy lub sprzeczności w opinii. Najpierw zwykle wnosi się o opinię uzupełniającą albo ustne wyjaśnienia."
+  },
+  {
+   "q": "Kto płaci za biegłego?",
+   "a": "Na początku strona, która wnosi o dowód, w formie zaliczki. W wyroku koszty ponosi co do zasady strona przegrywająca (art. 98 § 1 k.p.c.). Przy częściowej wygranej sąd znosi je wzajemnie albo rozdziela stosunkowo (art. 100 k.p.c.)."
+  },
+  {
+   "q": "Czy prywatna ekspertyza ma sens, skoro sąd i tak powoła biegłego?",
+   "a": "Tak. Pomaga ustalić wady i ich koszt przed pozwem, a biegły sądowy może oprzeć się na jej badaniach, jeżeli stan lokalu się nie zmienił."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pozwałeś sprzedawcę albo dewelopera o wady mieszkania. Sąd zapowiada opinię biegłego sądowego i pyta, jakie wady budowlane i okoliczności biegły ma zbadać. Nie wiesz, co napisać. Myślisz, że wystarczy „proszę ustalić wady i koszt naprawy”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "To częsty błąd. Biegły odpowiada tylko na to, o co go zapytano. Jeżeli pytanie nie pasuje do tego, czego żądasz w pozwie, opinia może być rzetelna, a i tak nie wystarczy do wygranej. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Kupująca nabyła dwupokojowe mieszkanie w starszej kamienicy za 210 000 zł. W ogłoszeniu było napisane: „po kapitalnym remoncie”. Po kilku tygodniach poczuła stęchliznę. Pod świeżą farbą ściany były mokre, a w sypialni rosła pleśń."
+  ],
+  [
+   "p",
+   "Zamówiła ekspertyzę mykologiczną (czyli badanie grzybów i pleśni w murach) i kosztorys naprawy na 56 000 zł. Wezwała sprzedającą do usunięcia wad. Po odmowie złożyła oświadczenie o obniżeniu ceny o kwotę z kosztorysu i wniosła pozew."
+  ],
+  [
+   "p",
+   "Sąd dopuścił dowód z opinii biegłego z zakresu budownictwa. Teza dowodowa (czyli lista faktów, które biegły ma ustalić) objęła wady, ich przyczynę i koszt naprawy. Biegły potwierdził wady. Sąd rejonowy zasądził całą kwotę."
+  ],
+  [
+   "p",
+   "Sprzedająca wniosła apelację. Argument: obniżenie ceny to nie koszt remontu, tylko proporcja wartości lokalu. Sąd okręgowy uchylił wyrok i przekazał sprawę do ponownego rozpoznania."
+  ],
+  [
+   "p",
+   "Przy drugim podejściu sąd powołał dwóch biegłych. Biegły budowlany ustalił przyczyny wad i koszt naprawy na 63 000 zł. Rzeczoznawca majątkowy wycenił lokal bez wad i z wadami. Lokal z wadami był wart 88% lokalu bez wad. Obniżenie ceny wyniosło więc ok. 25 200 zł. Pozostałe 30 800 zł kupująca objęła żądaniem odszkodowania. Sąd uwzględnił powództwo w całości, a koszty obu biegłych poniosła sprzedająca."
+  ],
+  [
+   "p",
+   "Wynik kwotowy był ten sam, ale sprawa trwała o ok. półtora roku dłużej."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Pierwsza opinia nie była zła. Odpowiadała na złe pytanie. Kupująca żądała obniżenia ceny, a biegły liczył koszt remontu. Tych dwóch wielkości ustawa nie utożsamia."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek dowodowy w sprawie o wady, zaczynam od żądania, nie od wady. Najpierw ustalam, czego klient chce: obniżenia ceny, odszkodowania za koszt naprawy, usunięcia wady czy odstąpienia od umowy. Dopiero z tego wynikają pytania i specjalność biegłego."
+  ],
+  [
+   "p",
+   "Drugi częsty problem pojawia się po opinii. Strona jest niezadowolona, pisze „nie zgadzam się z opinią” i wnosi o nowego biegłego. Jeżeli nie wskaże konkretnych błędów opinii, sąd co do zasady pominie taki dowód (art. 235² k.p.c.)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Biegłego powołuje sąd, ale strony mają wpływ na wybór. Art. 278 § 1 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„W wypadkach wymagających wiadomości specjalnych sąd po wysłuchaniu wniosków stron co do liczby biegłych i ich wyboru może wezwać jednego lub kilku biegłych w celu zasięgnięcia ich opinii.”"
+  ],
+  [
+   "p",
+   "Wiadomości specjalne to wiedza fachowa, której sąd nie ma, np. budowlana albo z wyceny nieruchomości."
+  ],
+  [
+   "p",
+   "Pytania do biegłego to w praktyce teza dowodowa. Strona formułuje ją już we wniosku dowodowym. Art. 235¹ k.p.c.:"
+  ],
+  [
+   "quote",
+   "„We wniosku o przeprowadzenie dowodu strona jest obowiązana oznaczyć dowód w sposób umożliwiający przeprowadzenie go oraz wyszczególnić fakty, które mają zostać wykazane tym dowodem.”"
+  ],
+  [
+   "p",
+   "Sąd może w postanowieniu dowodowym powołać się na treść wniosku strony (art. 236 § 2 k.p.c.). To, co napiszesz w pozwie albo w odpowiedzi na pozew, często staje się więc poleceniem dla biegłego."
+  ],
+  [
+   "p",
+   "O tym, o co pytać, decyduje prawo materialne. Przy obniżeniu ceny art. 560 § 3 k.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Obniżona cena powinna pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady.”"
+  ],
+  [
+   "p",
+   "Koszt naprawy można dochodzić obok obniżenia ceny, jako odszkodowanie. Art. 566 § 1 k.c. pozwala kupującemu, który złożył oświadczenie o obniżeniu ceny, żądać naprawienia szkody poniesionej przez to, że zawarł umowę, nie wiedząc o istnieniu wady. Ten sam przepis zachowuje odpowiedzialność na zasadach ogólnych (art. 471 k.c.). Czy koszt naprawy mieści się w tej szkodzie, bywa w sądach sporne. Odszkodowanie nie może przy tym powtarzać kwoty, o którą obniżono cenę. W opisanej sprawie obie kwoty razem dały 56 000 zł."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Obniżenie ceny wymaga wyceny, nie tylko kosztorysu.** Sąd Rejonowy w Kłodzku w wyroku z 13.05.2022, [I C 733/21](https://www.saos.org.pl/judgments/491060), rozpoznawał sprawę ponownie, po uchyleniu pierwszego wyroku. Przytoczył wskazanie sądu odwoławczego, że prawidłowe zastosowanie art. 560 § 3 k.c. „wymaga stosunkowego obniżenia ceny, tj. ustalenia wartości lokalu bez wad, wartości lokalu z wadami i proporcji między tymi wartościami, co wymaga wiadomości specjalnych biegłego z zakresu szacowania i wyceny nieruchomości”. Tym razem powództwo uwzględniono w całości: część jako obniżenie ceny, część jako odszkodowanie (art. 566 § 1 w zw. z art. 471 k.c.). Dodał, że koszt remontu ustalony przez biegłego „może być miernikiem dla ustalenia odszkodowania, należnego powódce, niezależnie od tego, czy wydatki na remont zostały już przez nią w całości faktycznie poniesione”."
+  ],
+  [
+   "p",
+   "Zdarza się, że sąd przyjmuje koszt naprawy jako kwotę obniżenia ceny. Tak orzekł sąd rejonowy przy pierwszym rozpoznaniu tej sprawy, a sąd okręgowy ten wyrok uchylił. Dlatego formułuję tezę dowodową tak, żeby biegli podali obie wielkości: koszt naprawy i wartość lokalu. Wtedy wyliczenie obroni się niezależnie od tego, które podejście przyjmie sąd."
+  ],
+  [
+   "p",
+   "**Zarzuty do opinii muszą być konkretne.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w wyroku z 5.03.2024, [III C 198/21](https://www.saos.org.pl/judgments/505302), rozpoznawał spór nabywców lokalu z deweloperem. Nabywcy zgłosili ok. 20 wad. Biegły sporządził opinię główną, dwie pisemne uzupełniające i opinię ustną. Ustalił, że większość wad usunięto, część spowodowali sami nabywcy, a część to estetyka albo mieści się w normie. Z żądanych 49 801 zł sąd zasądził 17 493,80 zł. Zarzuty stron sąd ocenił jako samo negowanie wniosków biegłego. Napisał: „To strona powinna wykazać się niezbędną aktywnością i wykazać błędy, sprzeczności lub inne wady w opiniach biegłych, które dyskwalifikują istniejące opinie ewentualnie uzasadniają powołanie dodatkowych opinii.”"
+  ],
+  [
+   "p",
+   "**Nowy biegły nie z samego niezadowolenia.** Sąd Apelacyjny w Poznaniu w wyroku z 11.07.2024, [I ACa 1875/22](https://www.saos.org.pl/judgments/493831), oddalił apelację dewelopera w sprawie wspólnoty o przeciekające balkony i tarasy. Wspólnota przed procesem zleciła prywatne ekspertyzy z odkrywkami (czyli miejscowym odkuciem tynku lub posadzki). Uzyskała też zabezpieczenie dowodu, czyli dowód z opinii biegłego przeprowadzony przez sąd jeszcze przed procesem. Biegły sądowy oparł się także na tych badaniach. Deweloper żądał kolejnego biegłego. Sąd odpowiedział: „Potrzeba powołania innego biegłego powinna bowiem wynikać z okoliczności sprawy, a nie z samego niezadowolenia strony z dotychczas złożonej opinii”."
+  ],
+  [
+   "p",
+   "**Biegły ustala fakty, prawo ocenia sąd.** Sąd Najwyższy w wyroku z 16.07.2021, [V CSKP 106/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=BVzURZcBZvGrB8P_6neM), w sporze o roboty budowlane oddalił skargę kasacyjną. Przypomniał, że wykładnia umowy „każdorazowo leży w gestii sądu, a nie biegłego”. Wskazał też, że przyczyny wyłączenia biegłego (art. 281 § 1 k.p.c.) są w zasadzie tożsame z przyczynami wyłączenia sędziego. „Nie należy do nich zatem brak stosownych kwalifikacji merytorycznych.” Złą specjalność biegłego zarzucasz więc w zarzutach do opinii albo we wniosku o innego biegłego, a nie we wniosku o wyłączenie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: pytania do biegłego sądowego o wady budowlane krok po kroku"
+  ],
+  [
+   "p",
+   "**Krok 1. Ustal żądanie i specjalność.** Przy obniżeniu ceny potrzebujesz biegłego z zakresu budownictwa (wady) i rzeczoznawcy majątkowego (wartość lokalu z wadami i bez wad). Przy odszkodowaniu za koszt naprawy i przy żądaniu usunięcia wady zwykle wystarczy biegły z zakresu budownictwa. Wniosek o obu biegłych składasz od razu (art. 278 § 1 k.p.c.)."
+  ],
+  [
+   "p",
+   "**Krok 2. Pytania do biegłego budowlanego.** Dla każdej wady osobno:"
+  ],
+  [
+   "ol",
+   [
+    "Czy wada występuje i na czym polega?",
+    "Czy jest niezgodna z projektem, umową, prospektem, warunkami technicznymi lub normą, a jeśli tak, to z którą?",
+    "Jaka jest jej przyczyna: wykonawstwo, materiał, użytkowanie czy prace wykonane przez nabywcę?",
+    "Czy wada albo jej przyczyna istniała w chwili wydania lokalu?",
+    "Czy wada została usunięta, a jeśli tak, to czy skutecznie?",
+    "Jaki jest sposób i koszt jej usunięcia?",
+    "Czy do odpowiedzi potrzebne są pomiary lub odkrywki i kto ma uprawnienia do ich wykonania?"
+   ]
+  ],
+  [
+   "p",
+   "Pytanie 4 wynika z art. 559 k.c. Sprzedawca odpowiada za wady, które istniały w chwili przejścia niebezpieczeństwa na kupującego albo wynikły z przyczyny tkwiącej wtedy w rzeczy. Jeżeli kupującym jest konsument, a wadę stwierdzono przed upływem roku od wydania, domniemywa się, że wada lub jej przyczyna istniała już wtedy (art. 556² k.c.)."
+  ],
+  [
+   "p",
+   "Nie pytaj biegłego, czy coś jest „wadą w rozumieniu art. 556¹ k.c.”. Wada to niezgodność rzeczy z umową (art. 556¹ § 1 k.c.), a tę ocenę sąd zostawia sobie. Biegły ma podać fakty techniczne i normę."
+  ],
+  [
+   "p",
+   "**Krok 3. Pytania do rzeczoznawcy majątkowego.** Jaka jest wartość lokalu bez wad, a jaka z wadami, na wskazany dzień? Z tych dwóch liczb wynika proporcja z art. 560 § 3 k.c."
+  ],
+  [
+   "p",
+   "**Krok 4. Dokumenty dla biegłego.** Sąd może zarządzić przedstawienie biegłemu akt w niezbędnym zakresie (art. 284 § 1 k.p.c.). Zadbaj, żeby w aktach były: umowa, protokół odbioru, zgłoszenia wad, zdjęcia z datami i prywatne ekspertyzy."
+  ],
+  [
+   "p",
+   "**Krok 5. Zaliczka.** Wynagrodzenie biegłego to wydatek (art. 5 ust. 1 pkt 3 ustawy o kosztach sądowych w sprawach cywilnych). Przewodniczący wzywa do zaliczki w terminie nie dłuższym niż dwa tygodnie. Jeżeli jej nie wpłacisz, sąd pominie dowód (art. 130⁴ § 2 i § 5 k.p.c.)."
+  ],
+  [
+   "p",
+   "**Krok 6. Zarzuty do opinii.** Składasz je w terminie wyznaczonym przez sąd. Każdy zarzut wskazuje konkret:"
+  ],
+  [
+   "ol",
+   [
+    "pytanie, na które biegły nie odpowiedział;",
+    "dokument, którego nie uwzględnił;",
+    "błąd pomiaru albo błędne ilości w kosztorysie;",
+    "pomyloną normę;",
+    "sprzeczność między częściami opinii."
+   ]
+  ],
+  [
+   "p",
+   "Na tej podstawie wnosisz o opinię uzupełniającą albo o wezwanie biegłego na rozprawę, żeby wyjaśnił opinię ustnie (art. 286 k.p.c.). O innego biegłego wnosisz dopiero wtedy, gdy opinia ma luki lub sprzeczności, których biegły nie usunął."
+  ],
+  [
+   "p",
+   "**Krok 7. Gdy sąd pominie Twój wniosek.** Zgłoś zastrzeżenie do protokołu, czyli wskaż sądowi to uchybienie, najpóźniej na kolejnym posiedzeniu (art. 162 § 1 k.p.c.). Strona reprezentowana przez adwokata lub radcę prawnego, która tego nie zrobi, traci prawo powoływania się na to uchybienie (art. 162 § 2 k.p.c.). Postanowienie o pominięciu dowodu sąd drugiej instancji rozpozna na Twój wniosek w apelacji (art. 380 k.p.c.)."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i granice"
+  ],
+  [
+   "p",
+   "**Terminy rękojmi.** Przy nieruchomości sprzedawca odpowiada, jeżeli wada zostanie stwierdzona przed upływem pięciu lat od wydania rzeczy (art. 568 § 1 k.c.). Oświadczenie o obniżeniu ceny składasz w ciągu roku od stwierdzenia wady (art. 568 § 3 w zw. z § 2 k.c.). Jeżeli jesteś konsumentem, ten termin nie kończy się przed upływem pięciu lat od wydania lokalu."
+  ],
+  [
+   "p",
+   "**Spóźnione wnioski.** Jeżeli sąd wyznaczył posiedzenie przygotowawcze, twierdzenia i dowody zgłoszone po zatwierdzeniu planu rozprawy (harmonogramu sprawy ustalonego na tym posiedzeniu) podlegają pominięciu, chyba że strona uprawdopodobni (uwiarygodni), że wcześniej nie mogła ich powołać albo potrzeba wynikła później (art. 205¹² § 1 k.p.c.). Tezę dla biegłego najlepiej przemyśleć od razu w pozwie albo w odpowiedzi na pozew."
+  ],
+  [
+   "p",
+   "**Wynagrodzenie biegłego.** Jeżeli opinia jest niezrozumiała, zawiera sprzeczności lub istotne braki, sąd może zarządzić, że przyznanie wynagrodzenia biegłemu nastąpi po jej uzupełnieniu lub wyjaśnieniu (art. 288 § 3 k.p.c.). Na to postanowienie zażalenie nie przysługuje. Zażalenie do innego składu tego samego sądu przysługuje dopiero na postanowienie, które przyznaje biegłemu wynagrodzenie (art. 394¹ᵃ § 1 pkt 9 k.p.c.)."
+  ],
+  [
+   "p",
+   "Szerzej o samych uprawnieniach piszę w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Przy mieszkaniu z rynku wtórnego przyda się też tekst Wady ukryte mieszkania lub domu z rynku wtórnego: rękojmia sprzedawcy, terminy i obniżenie ceny. O pieniądzach od dewelopera piszę w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy koszt naprawy wad to kwota, o którą obniżę cenę?"
+  ],
+  [
+   "p",
+   "Niekoniecznie. Obniżona cena zależy od proporcji wartości lokalu z wadą i bez wady (art. 560 § 3 k.c.). Koszt naprawy możesz dochodzić obok, jako odszkodowanie, ale tylko w części, której nie pokrywa obniżenie ceny."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać nowego biegłego, jeżeli opinia jest dla mnie niekorzystna?"
+  ],
+  [
+   "p",
+   "Samo niezadowolenie nie wystarczy. Musisz wskazać luki, błędy lub sprzeczności w opinii. Najpierw zwykle wnosi się o opinię uzupełniającą albo ustne wyjaśnienia."
+  ],
+  [
+   "h3",
+   "Kto płaci za biegłego?"
+  ],
+  [
+   "p",
+   "Na początku strona, która wnosi o dowód, w formie zaliczki. W wyroku koszty ponosi co do zasady strona przegrywająca (art. 98 § 1 k.p.c.). Przy częściowej wygranej sąd znosi je wzajemnie albo rozdziela stosunkowo (art. 100 k.p.c.)."
+  ],
+  [
+   "h3",
+   "Czy prywatna ekspertyza ma sens, skoro sąd i tak powoła biegłego?"
+  ],
+  [
+   "p",
+   "Tak. Pomaga ustalić wady i ich koszt przed pozwem, a biegły sądowy może oprzeć się na jej badaniach, jeżeli stan lokalu się nie zmienił."
+  ]
+ ]
+},
+{
+ "slug": "zabezpieczenie-dowodu-wady-budowlane-naprawa-dachu-wspolnota",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz korespondencję z deweloperem, zdjęcia przecieków oraz ofertę naprawy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zabezpieczenie dowodu a wady budowlane. Wspólnota chce naprawić dach przed zimą",
+ "metaTitle": "Zabezpieczenie dowodu: wady budowlane przed naprawą dachu",
+ "metaDesc": "Dach przecieka, a naprawa usunie ślady wad? Pokazuję, jak złożyć wniosek o zabezpieczenie dowodu z opinii biegłego, ile to kosztuje i czego pilnować.",
+ "excerpt": "Naprawa dachu przed procesem może zatrzeć ślady wad. Wniosek o zabezpieczenie dowodu z opinii biegłego pozwala naprawić dach i zachować najmocniejszy dowód.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "zabezpieczenie dowodu",
+  "wady budowlane",
+  "opinia biegłego",
+  "wspólnota mieszkaniowa",
+  "deweloper",
+  "rękojmia",
+  "przeciekający dach"
+ ],
+ "cover": "/assets/blog-zabezpieczenie-dowodu-wady-budowlane-naprawa-dachu-wspolnota.jpg",
+ "coverAlt": "Okładka wpisu: „Naprawa dachu – a dowód wad?”, obok częściowo odkryte pokrycie płaskiego dachu nowego bloku z miarką i aparatem",
+ "related": [
+  "wady-czesci-wspolnych",
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy po naprawie dachu wspólnota traci roszczenia wobec dewelopera?",
+   "a": "Nie traci ich z mocy prawa, ale traci dowód. Jeżeli przed naprawą zabezpieczy dowód z opinii biegłego, może dalej dochodzić roszczeń."
+  },
+  {
+   "q": "Ile kosztuje zabezpieczenie dowodu?",
+   "a": "Opłata sądowa wynosi 100 zł (art. 23 pkt 4 ustawy o kosztach sądowych w sprawach cywilnych). Do tego zaliczka na biegłego. W opisanych sprawach sądy zasądziły od przeciwnika ok. 2 950 zł i ok. 3 480 zł, jako koszty albo jako część szkody."
+  },
+  {
+   "q": "Do którego sądu złożyć wniosek przed pozwem?",
+   "a": "Do sądu rejonowego, w którego okręgu dowód ma być przeprowadzony, czyli tam, gdzie leży budynek (art. 311 k.p.c.)."
+  },
+  {
+   "q": "Czy deweloper musi być obecny przy oględzinach?",
+   "a": "Sąd co do zasady go wzywa (art. 314 k.p.c.). Bez wezwania przeciwnika zabezpieczenie jest możliwe tylko w wypadkach niecierpiących zwłoki albo gdy przeciwnika nie można wskazać lub nie jest znane miejsce jego pobytu (art. 313 k.p.c.)."
+  },
+  {
+   "q": "Czy wniosek o zabezpieczenie dowodu przerywa przedawnienie?",
+   "a": "Nie. Sąd Okręgowy w Olsztynie przyjął, że sam wniosek nie przerywa biegu przedawnienia. Pilnuj terminów rękojmi (art. 568 k.c.) i przedawnienia odszkodowania (art. 118 k.c.), a w razie potrzeby złóż pozew."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dach w bloku od dewelopera przecieka drugi sezon. Deweloper raz przysłał ekipę, coś uszczelnili, woda wróciła. Zarząd wspólnoty ma ofertę dekarza i chce naprawić dach przed zimą. Na zebraniu ktoś pyta: „A jak po naprawie udowodnimy deweloperowi, co było źle zrobione?”. Odpowiedź daje zabezpieczenie dowodu: wady budowlane opisuje biegły sądowy, zanim dekarz zdejmie pokrycie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Naprawa usuwa ślady wad, a w procesie o koszty naprawy to wspólnota albo właściciele muszą wykazać, że wada była i skąd się wzięła. Da się naprawić dach i zachować dowód. Pokażę na przykładzie, jak to działa."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Wspólnota kilkunastu lokali w budynku oddanym przez dewelopera trzy lata wcześniej. Przy każdym większym deszczu woda przecieka przez stropodach (płaski dach, który jest zarazem stropem ostatniego piętra) do mieszkań na ostatnim piętrze i na klatkę schodową. Wspólnota wysyła deweloperowi dwa pisma. Ekipa dewelopera przyjeżdża raz, miejscowo uszczelnia obróbki blacharskie (blachy na styku dachu z attyką i kominami). Po kilku tygodniach przecieki wracają."
+  ],
+  [
+   "p",
+   "Jest wrzesień. Zarząd ma ofertę dekarza na przełożenie części pokrycia. Jeden z właścicieli ostrzega: po naprawie nikt nie udowodni, co było źle zrobione, i wspólnota straci roszczenia wobec dewelopera."
+  ],
+  [
+   "p",
+   "Właściciele przelewają na wspólnotę swoje roszczenia wobec dewelopera (cesja). Wspólnota składa do sądu rejonowego, w którego okręgu leży budynek, wniosek o zabezpieczenie dowodu z opinii biegłego z zakresu budownictwa. Pyta o stan pokrycia i obróbek, przyczyny przecieków, to, czy są to błędy wykonawcze, oraz zakres i koszt naprawy. Jako przeciwnika (stronę, przeciw której dowód ma posłużyć) wskazuje dewelopera. Płaci 100 zł opłaty i zaliczkę na biegłego."
+  ],
+  [
+   "p",
+   "Sąd dopuszcza dowód. Biegły wyznacza oględziny z udziałem obu stron, robi odkrywki (miejscowo zdejmuje warstwy dachu) i dokumentację zdjęciową. Dopiero potem dekarz naprawia dach."
+  ],
+  [
+   "p",
+   "Opinia stwierdza błędy wykonawcze obróbek i warstw stropodachu. Deweloper nie płaci. Wspólnota pozywa o odszkodowanie w wysokości kosztów naprawy, ok. 85 000 zł, z tytułu nienależytego wykonania umów sprzedaży lokali (art. 471 k.c.). Sąd opiera ustalenia na opinii z zabezpieczenia dowodu i zasądza koszt naprawy oraz ok. 3 000 zł kosztów postępowania o zabezpieczenie dowodu."
+  ],
+  [
+   "p",
+   "Kazus łączy elementy spraw rozstrzygniętych przez SO Warszawa-Praga oraz sądy apelacyjne w Szczecinie i Łodzi (szczegóły zmieniłem, opisuję je w punkcie 4)."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Wspólnota ma dwa interesy, które na pierwszy rzut oka się wykluczają. Musi naprawić dach, bo woda zalewa mieszkania. I musi zachować dowód wady, bo bez niego proces z deweloperem jest trudny."
+  ],
+  [
+   "p",
+   "Prywatna ekspertyza przed naprawą pomaga, ale w procesie to dokument prywatny. Deweloper ją zakwestionuje, a sąd powoła własnego biegłego. Ten biegły zobaczy już nowy dach."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję taki wniosek, najpierw ustalam trzy rzeczy: kto jest wnioskodawcą (właściciele czy wspólnota po cesjach), jakie dokładnie wady i pytania mają trafić do biegłego, i ile czasu zostało do naprawy. Od tego zależy, czy wniosek ma szansę zostać rozpoznany przed pracami dekarza."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 310 Kodeksu postępowania cywilnego:"
+  ],
+  [
+   "quote",
+   "„Przed wszczęciem postępowania na wniosek, a w toku postępowania również z urzędu, można zabezpieczyć dowód, gdy zachodzi obawa, że jego przeprowadzenie stanie się niewykonalne lub zbyt utrudnione, albo gdy z innych przyczyn zachodzi potrzeba stwierdzenia istniejącego stanu rzeczy.”"
+  ],
+  [
+   "p",
+   "Planowana naprawa to typowa sytuacja, w której przeprowadzenie dowodu „stanie się niewykonalne lub zbyt utrudnione”. Po naprawie biegły nie obejrzy już wadliwych warstw."
+  ],
+  [
+   "p",
+   "**Gdzie złożyć wniosek.** Art. 311 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„Wniosek o zabezpieczenie dowodu składa się w sądzie właściwym do rozpoznania sprawy, a w wypadkach niecierpiących zwłoki lub gdy postępowanie nie zostało jeszcze wszczęte, w sądzie rejonowym, w którego okręgu dowód ma być przeprowadzony.”"
+  ],
+  [
+   "p",
+   "Przed pozwem jest to więc sąd rejonowy miejsca położenia budynku."
+  ],
+  [
+   "p",
+   "**Co musi zawierać.** Art. 312 k.p.c. wymaga: oznaczenia wnioskodawcy i przeciwnika oraz innych osób zainteresowanych, jeżeli są znane; wskazania faktów oraz dowodów; przyczyn uzasadniających potrzebę zabezpieczenia dowodu."
+  ],
+  [
+   "p",
+   "**Udział dewelopera.** Zabezpieczenie dowodu bez wezwania przeciwnika sąd może dopuścić „tylko w wypadkach niecierpiących zwłoki albo gdy przeciwnik nie może być wskazany lub gdy miejsce jego pobytu nie jest znane” (art. 313 k.p.c.). Co do zasady sąd wzywa zainteresowanych na termin przeprowadzenia dowodu (art. 314 k.p.c.). Deweloper może więc uczestniczyć w oględzinach. To dobrze, bo trudniej mu potem twierdzić, że nie miał wpływu na opinię."
+  ],
+  [
+   "p",
+   "**Biegły.** Opinię biegłego sąd dopuszcza „w wypadkach wymagających wiadomości specjalnych” (art. 278 § 1 k.p.c.), a przyczyna przecieku do nich należy."
+  ],
+  [
+   "p",
+   "**Opłata.** Od wniosku o zabezpieczenie dowodu pobiera się opłatę stałą 100 zł (art. 23 pkt 4 ustawy o kosztach sądowych w sprawach cywilnych). Do tego dochodzi zaliczka na wynagrodzenie biegłego, którą płaci wnioskodawca."
+  ],
+  [
+   "p",
+   "**Terminy rękojmi.** Art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Roszczenie o usunięcie wady lub wymianę rzeczy przedawnia się z upływem roku od dnia stwierdzenia wady. Jeżeli kupującym jest konsument, bieg przedawnienia nie może zakończyć się przed upływem tych pięciu lat (art. 568 § 2 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Roboty wspólnoty nie odbierają roszczeń, a dowód można zabezpieczyć.** Sąd Okręgowy Warszawa-Praga w Warszawie w wyroku z 23.11.2021 r., [I C 1430/20](https://www.saos.org.pl/judgments/455713), oddalił powództwo właściciela lokalu o uchylenie uchwały wspólnoty. Wspólnota uchwaliła na swój koszt budowę zbiorników retencyjnych na wodę deszczową z dachów i patio nowego budynku. Właściciel twierdził, że zalania wynikają z wad, a nabywcy stracą uprawnienia z rękojmi wobec dewelopera. Sąd uznał, że wad nie wykazano. Dodał na marginesie, że nawet gdyby roboty uniemożliwiły wykazanie wad, to:"
+  ],
+  [
+   "quote",
+   "„przed wszczęciem postępowania o roszczenie z tytułu rękojmi za wady budynku lub w jego trakcie istnieje możliwość zabezpieczenia dowodu z opinii biegłego sądowego z zakresu budownictwa w trybie art. 310 k.p.c.”"
+  ],
+  [
+   "p",
+   "I dalej: „Wbrew twierdzeniom powoda, nie zostaną utracone roszczenia wobec dewelopera z tytułu rękojmi, powód w dalszym ciągu będzie mógł ich dochodzić, jeżeli podejmie taką decyzję.”"
+  ],
+  [
+   "p",
+   "**Opinia z zabezpieczenia jest mocniejsza niż prywatna ekspertyza.** Sąd Apelacyjny w Szczecinie w wyroku z 4.11.2021 r., [I ACa 201/21](https://www.saos.org.pl/judgments/464378), oddalił apelację deweloperów. Małżonkowie kupili nowy dom, w którym z czasem ujawniały się ukryte wady. Przed procesem złożyli wniosek o zabezpieczenie dowodu i zapłacili za biegłego. W procesie sąd zasądził koszt usunięcia wad oraz, jako szkodę, koszt opinii biegłego z zabezpieczenia dowodu. Sąd apelacyjny przytoczył ocenę sądu okręgowego, że powodowie:"
+  ],
+  [
+   "quote",
+   "„mogli zasięgnąć opinii, która w tej sytuacji ma wyższy walor dowodowy, aniżeli opinia sporządzona przez rzeczoznawcę z pominięciem przepisów procedury cywilnej, stanowiąca w istocie jedynie dokument prywatny.”"
+  ],
+  [
+   "p",
+   "Podstawą zasądzenia była tam odpowiedzialność kontraktowa (art. 471 k.c.), nie rękojmia. Rola dowodu jest jednak ta sama."
+  ],
+  [
+   "p",
+   "**Opinia z zabezpieczenia i opinia z procesu się uzupełniają.** Sąd Apelacyjny w Łodzi w wyroku z 6.04.2023 r., [I AGa 247/22](https://www.saos.org.pl/judgments/518643), oddalił apelację wykonawcy domu z bali. Dom przeciekał po każdej ulewie, a wykonawca tylko doraźnie uszczelniał. Właścicielka złożyła wniosek o zabezpieczenie dowodu z opinii biegłego ds. budownictwa i zapłaciła 100 zł opłaty. Oględziny odbyły się w obecności stron. Sąd utrzymał zasądzenie zwrotu wynagrodzenia, nakładów i kosztów postępowania o zabezpieczenie dowodu. Ustalenia oparł na obu opiniach:"
+  ],
+  [
+   "quote",
+   "„Zarówno z opinii biegłego (...) wykonanej w ramach zabezpieczenia dowodu (...) jak i opinii biegłego (...) wydanej w niniejszej sprawie (...) wynika, że przedmiot umowy posiadał liczne wady”"
+  ],
+  [
+   "p",
+   "Sprawa dotyczyła wykonawcy, nie dewelopera, ale mechanizm jest ten sam."
+  ],
+  [
+   "p",
+   "Nie znalazłem orzeczeń, które kwestionowałyby samą możliwość zabezpieczenia dowodu przed naprawą. Są natomiast ograniczenia, o których piszę w punkcie 6."
+  ],
+  [
+   "h2",
+   "5. Zabezpieczenie dowodu wad budowlanych przed naprawą dachu: krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Dokumentuj przecieki.** Zdjęcia i wideo z datami: plamy, zacieki, woda na klatce, miejsca na dachu.",
+    "**Zgłoś wadę deweloperowi na piśmie.** Opis, miejsca, daty wcześniejszych zgłoszeń, żądanie usunięcia wady w konkretnym terminie.",
+    "**Ustal, kto jest wnioskodawcą.** Roszczenia z umów nabycia lokali mają ich nabywcy. Jeżeli ma działać wspólnota, właściciele przelewają na nią roszczenia. Piszę o tym szerzej w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel.",
+    "**Napisz wniosek z pełną listą wad i pytań.** Opinia obejmie to, o co zapytasz. W pytaniach do biegłego: stan pokrycia, obróbek i warstw, przyczyny przecieków, czy to błąd wykonawczy, zakres i koszt naprawy.",
+    "**Uzasadnij pilność.** Planowana naprawa i zbliżająca się zima to konkretne przyczyny z art. 312 pkt 3 k.p.c. Dołącz ofertę dekarza i zdjęcia.",
+    "**Zapłać opłatę i zaliczkę.** Opłata wynosi 100 zł. W opisanych sprawach sądy zasądziły od przeciwnika ok. 2 950 zł (wynagrodzenie biegłego, jako część szkody) i ok. 3 480 zł (koszty postępowania o zabezpieczenie dowodu).",
+    "**Zapewnij biegłemu dostęp.** Dach, lokale na ostatnim piętrze, klatka. Opinia jest tyle warta, ile biegły mógł obejrzeć.",
+    "**Naprawa dopiero po oględzinach.** Umów dekarza tak, żeby zaczął po odkrywkach i dokumentacji biegłego."
+   ]
+  ],
+  [
+   "p",
+   "Postępowanie może trwać od kilku tygodni do kilku miesięcy. Nie da się obiecać, że sąd zdąży przed zimą. Dlatego wniosek warto złożyć od razu, gdy wiadomo, że naprawa będzie konieczna."
+  ],
+  [
+   "p",
+   "Jeżeli naprawa dachu przekracza zakres zwykłego zarządu, zarząd wspólnoty potrzebuje uchwały właścicieli lokali (art. 22 ust. 2 ustawy o własności lokali). Jak ją przygotować, opisuję w tekście Uchwała wspólnoty mieszkaniowej w sprawie remontu: jak ją podjąć, wzór i zaliczka na fundusz remontowy."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i ograniczenia"
+  ],
+  [
+   "p",
+   "**Wniosek nie przerywa przedawnienia.** Przerwę powoduje czynność przed sądem „przedsięwzięta bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia” (art. 123 § 1 pkt 1 k.c.). Sąd Okręgowy w Olsztynie w wyroku z 22.07.2019 r., [I C 188/19](https://www.saos.org.pl/judgments/394958), oddalił powództwo z powodu przedawnienia i wskazał, powołując komentarze do art. 123 k.c.: „Z całą pewnością przerwy biegu przedawnienia nie wywołało też złożenie wniosku o zabezpieczenie dowodu”. Sprawa nie dotyczyła budynku, a wniosek złożono tam już po upływie przedawnienia, więc ta uwaga nie przesądziła wyniku. Teza odnosi się jednak do art. 123 k.c. ogólnie."
+  ],
+  [
+   "p",
+   "Terminy trzeba więc pilnować osobno. Pięć lat z art. 568 § 1 k.c. to termin na stwierdzenie wady. Roszczenie o usunięcie wady przedawnia się według art. 568 § 2 k.c. Roszczenie o odszkodowanie w wysokości kosztów naprawy (art. 471 k.c.) przedawnia się na zasadach ogólnych: art. 118 k.c. przewiduje sześć lat, a dla roszczeń związanych z prowadzeniem działalności gospodarczej trzy lata, z końcem roku kalendarzowego. Wniosek o zabezpieczenie dowodu nie zastępuje wezwania ani pozwu."
+  ],
+  [
+   "p",
+   "**Opinia to nie wyrok.** Strony mogą wskazywać przed sądem orzekającym uchybienia popełnione przy zabezpieczeniu dowodu (art. 315 § 1 k.p.c.). Deweloper może więc kwestionować opinię w procesie, a sąd może ją uzupełnić."
+  ],
+  [
+   "p",
+   "**Zabezpieczenie dowodu nie jest jedyną drogą.** Wady wykazuje się też opinią biegłego w procesie, prywatną ekspertyzą, zdjęciami i dokumentacją budowy. Zabezpieczenie daje najmocniejszy dowód sprzed naprawy, ale niczego nie gwarantuje."
+  ],
+  [
+   "p",
+   "**Gdy nie da się czekać.** Jeżeli woda zalewa mieszkania i sądu nie da się wyprzedzić, można rozważyć art. 480 § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„W wypadkach nagłych wierzyciel może, zachowując roszczenie o naprawienie szkody, wykonać bez upoważnienia sądu czynność na koszt dłużnika lub usunąć na jego koszt to, co dłużnik wbrew zobowiązaniu uczynił.”"
+  ],
+  [
+   "p",
+   "Wierzycielem są tu nabywcy lokali albo wspólnota po cesji. Przepis zakłada zwłokę dłużnika (art. 480 § 1 k.c.), więc najpierw wezwij dewelopera do usunięcia wady w konkretnym terminie. Wtedy przed naprawą i w jej trakcie zbierz pełną dokumentację: zdjęcia odkrywek, protokół z udziałem dewelopera (albo wezwanie go na oględziny), opis i kosztorys dekarza. Co zrobić, gdy deweloper zwleka z usunięciem wad, opisuję w tekście Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po naprawie dachu wspólnota traci roszczenia wobec dewelopera?"
+  ],
+  [
+   "p",
+   "Nie traci ich z mocy prawa, ale traci dowód. Jeżeli przed naprawą zabezpieczy dowód z opinii biegłego, może dalej dochodzić roszczeń."
+  ],
+  [
+   "h3",
+   "Ile kosztuje zabezpieczenie dowodu?"
+  ],
+  [
+   "p",
+   "Opłata sądowa wynosi 100 zł (art. 23 pkt 4 ustawy o kosztach sądowych w sprawach cywilnych). Do tego zaliczka na biegłego. W opisanych sprawach sądy zasądziły od przeciwnika ok. 2 950 zł i ok. 3 480 zł, jako koszty albo jako część szkody."
+  ],
+  [
+   "h3",
+   "Do którego sądu złożyć wniosek przed pozwem?"
+  ],
+  [
+   "p",
+   "Do sądu rejonowego, w którego okręgu dowód ma być przeprowadzony, czyli tam, gdzie leży budynek (art. 311 k.p.c.)."
+  ],
+  [
+   "h3",
+   "Czy deweloper musi być obecny przy oględzinach?"
+  ],
+  [
+   "p",
+   "Sąd co do zasady go wzywa (art. 314 k.p.c.). Bez wezwania przeciwnika zabezpieczenie jest możliwe tylko w wypadkach niecierpiących zwłoki albo gdy przeciwnika nie można wskazać lub nie jest znane miejsce jego pobytu (art. 313 k.p.c.)."
+  ],
+  [
+   "h3",
+   "Czy wniosek o zabezpieczenie dowodu przerywa przedawnienie?"
+  ],
+  [
+   "p",
+   "Nie. Sąd Okręgowy w Olsztynie przyjął, że sam wniosek nie przerywa biegu przedawnienia. Pilnuj terminów rękojmi (art. 568 k.c.) i przedawnienia odszkodowania (art. 118 k.c.), a w razie potrzeby złóż pozew."
+  ]
+ ]
+},
+{
+ "slug": "odpadajacy-tynk-elewacja-deweloper-po-rekojmi",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpowiedź dewelopera, protokoły przeglądów oraz zdjęcia elewacji, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odpadający tynk na elewacji po 6 latach. Czy deweloper odpowiada, gdy rękojmia minęła?",
+ "metaTitle": "Odpadający tynk na elewacji: deweloper po rękojmi",
+ "metaDesc": "Tynk odpada po 6 latach, a deweloper pisze, że rękojmia wygasła? Pokazuję, jak wspólnota może żądać odszkodowania z art. 471 k.c. i ile ma na to czasu.",
+ "excerpt": "Płaty tynku spadają z elewacji, a deweloper powołuje się na upływ 5 lat rękojmi. Pokazuję, dlaczego to nie zamyka sprawy i jak liczyć termin na pozew.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "odpadający tynk",
+  "wady elewacji",
+  "wady części wspólnych",
+  "wspólnota mieszkaniowa",
+  "deweloper",
+  "rękojmia",
+  "przedawnienie",
+  "odszkodowanie"
+ ],
+ "cover": "/assets/blog-odpadajacy-tynk-elewacja-deweloper-po-rekojmi.jpg",
+ "coverAlt": "Okładka wpisu: „Odpadający tynk – po rękojmi?”, obok elewacja bloku z odpadniętymi płatami tynku przy balkonach i taśmą ostrzegawczą na chodniku",
+ "related": [
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy po upływie 5 lat rękojmi deweloper za nic już nie odpowiada?",
+   "a": "Odpowiada na podstawie art. 471 k.c. za nienależyte wykonanie umowy. Sądy uznają, że utrata uprawnień z rękojmi nie pozbawia nabywców tej drogi."
+  },
+  {
+   "q": "Ile czasu ma wspólnota na pozew o wady elewacji?",
+   "a": "Sześć lat od powstania szkody, z końcem w ostatnim dniu roku kalendarzowego (art. 118 i 120 § 1 k.c.), a przy lokalu kupionym w ramach działalności gospodarczej trzy lata. Bezpieczniej liczyć od najwcześniejszych udokumentowanych objawów."
+  },
+  {
+   "q": "Czy wspólnota może pozwać dewelopera bez przelewu roszczeń od właścicieli?",
+   "a": "Roszczenia z umów sprzedaży lokali mają właściciele. Wspólnota dochodzi ich po przelewie, a pieniądze dostaje tylko w części odpowiadającej udziałom właścicieli, którzy go podpisali."
+  },
+  {
+   "q": "Czy trzeba najpierw naprawić elewację, żeby żądać odszkodowania?",
+   "a": "Nie. Sąd Apelacyjny w Białymstoku wskazał, że obowiązek zapłaty nie zależy od tego, czy wady już usunięto. Przed naprawą trzeba jednak zabezpieczyć dowody."
+  },
+  {
+   "q": "Czy można żądać od dewelopera naprawy zamiast pieniędzy?",
+   "a": "Tak. Sąd Najwyższy uznał, że roszczenie z art. 471 k.c. obejmuje także usunięcie wad."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Odpadający tynk na elewacji: z bloku spadają całe płaty. Zarządca grodzi chodnik taśmą, żeby nikomu nic nie spadło na głowę. Wspólnota pisze do dewelopera, a deweloper odpowiada jednym zdaniem: rękojmia wygasła po pięciu latach, za elewację odpowiada wspólnota."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Upływ rękojmi nie zamyka jednak sprawy. Obok rękojmi jest odpowiedzialność dewelopera za nienależyte wykonanie umowy. Ma dłuższy termin i liczy się go inaczej."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Budynek ma około 40 lokali. Deweloper wydał je nabywcom wiosną, sześć lat temu. W trzecim roku przegląd roczny odnotował drobne rysy tynku przy balkonach. Ekipa dewelopera zamalowała dwa miejsca."
+  ],
+  [
+   "p",
+   "W szóstym roku z elewacji od strony ulicy zaczęły odpadać płaty tynku razem z warstwą zbrojącą. Deweloper odpisał, że rękojmia wygasła, a stan elewacji to skutek braku konserwacji."
+  ],
+  [
+   "p",
+   "Rzeczoznawca zlecony przez wspólnotę wskazał błąd wykonawczy: tynk nakładano w niskich temperaturach, a siatka nie była prawidłowo zatopiona."
+  ],
+  [
+   "p",
+   "Zebranie właścicieli podjęło uchwałę o dochodzeniu roszczeń wobec dewelopera i zawieraniu umów przelewu. Przelew podpisali właściciele około 70% udziałów. Wspólnota wezwała dewelopera do usunięcia wad w wyznaczonym terminie. Po odmowie pozwała go o zapłatę kosztów naprawy elewacji na podstawie art. 471 Kodeksu cywilnego."
+  ],
+  [
+   "p",
+   "Deweloper bronił się na cztery sposoby: rękojmia minęła, roszczenie się przedawniło (liczone od wydania lokali), wspólnota nie ma prawa pozwać (brak legitymacji), wspólnota przyczyniła się do szkody."
+  ],
+  [
+   "p",
+   "Sąd uznał, że upływ rękojmi nie zamyka drogi do odszkodowania, a przedawnienie nie minęło. Biegły potwierdził wady wykonawcze istniejące już przy wydaniu lokali. Za część uszkodzeń przy balkonach przypisał wspólnocie współodpowiedzialność, bo nie wykonywała zaleceń z przeglądów. Sąd zasądził koszt naprawy elewacji, ale tylko w części odpowiadającej udziałom właścicieli, którzy przelali roszczenia, i pomniejszony o przyczynienie."
+  ],
+  [
+   "p",
+   "Taki przebieg odpowiada sprawom rozstrzygniętym przez sądy w Warszawie, Białymstoku i Poznaniu (szczegóły zmieniłem, opisuję je w punkcie 4)."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper ma rację w jednym: rękojmia za wady nieruchomości ma termin pięciu lat od wydania. Myli się, gdy twierdzi, że rękojmia to jedyna podstawa jego odpowiedzialności."
+  ],
+  [
+   "p",
+   "Są tu trzy pytania. Czy po rękojmi wspólnota może żądać czegokolwiek od dewelopera. Od kiedy liczyć termin przedawnienia. I kto w ogóle może pozwać, skoro umowy sprzedaży lokali zawierali właściciele, a nie wspólnota."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech dat: wydania pierwszych lokali, pierwszego wpisu o rysach w protokołach przeglądów i pierwszego pisma do dewelopera. Od nich zależy, którą drogę da się jeszcze wybrać."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Rękojmia.** Art. 568 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca odpowiada z tytułu rękojmi, jeżeli wada fizyczna zostanie stwierdzona przed upływem dwóch lat, a gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu.”"
+  ],
+  [
+   "p",
+   "Jest jeden wyjątek. Art. 568 § 6 k.c.:"
+  ],
+  [
+   "quote",
+   "„Upływ terminu do stwierdzenia wady nie wyłącza wykonania uprawnień z tytułu rękojmi, jeżeli sprzedawca wadę podstępnie zataił.”"
+  ],
+  [
+   "p",
+   "**Odpowiedzialność z umowy.** Art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowiedzialności nie ponosi.”"
+  ],
+  [
+   "p",
+   "Deweloper zobowiązał się sprzedać lokale w budynku bez wad. Wadliwa elewacja to nienależyte wykonanie tej umowy. Za wykonawcę, którym się posłużył, deweloper odpowiada jak za własne działanie (art. 474 k.c.)."
+  ],
+  [
+   "p",
+   "**Termin przedawnienia.** Art. 118 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia wynosi sześć lat (…). Jednakże koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego, chyba że termin przedawnienia jest krótszy niż dwa lata.”"
+  ],
+  [
+   "p",
+   "Bieg przedawnienia zaczyna się od dnia, w którym roszczenie stało się wymagalne (art. 120 § 1 k.c.). Przerywa go m.in. każda czynność przed sądem przedsięwzięta bezpośrednio w celu dochodzenia roszczenia oraz uznanie roszczenia przez dłużnika (art. 123 § 1 pkt 1–2 k.c.)."
+  ],
+  [
+   "p",
+   "**Kto pozywa.** Elewacja należy do nieruchomości wspólnej, bo nie służy „wyłącznie do użytku właścicieli lokali” (art. 3 ust. 2 ustawy o własności lokali). Wspólnota mieszkaniowa „może nabywać prawa i zaciągać zobowiązania, pozywać i być pozwana” (art. 6 tej ustawy). Roszczenia z umów sprzedaży lokali mają jednak właściciele. Wspólnota może ich dochodzić po przelewie (art. 509 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Przeglądy.** Właściciel lub zarządca ma poddawać budynek kontroli okresowej, co najmniej raz w roku, m.in. co do elementów „narażonych na szkodliwe wpływy atmosferyczne” (art. 62 ust. 1 pkt 1 lit. a Prawa budowlanego). Elewacja to właśnie taki element."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Upływ rękojmi nie zamyka drogi do odszkodowania.** Sąd Okręgowy w Warszawie w wyroku z 9.10.2024 r., [XXV C 1936/18](https://www.saos.org.pl/judgments/522676), rozpoznał pozew wspólnoty budynku z 96 lokalami (to wyrok sądu pierwszej instancji). Wady części wspólnych zgłaszano już w pierwszym roku po wydaniu lokali. Po kilku latach deweloper odmówił napraw, powołując się na upływ rękojmi. Sąd wskazał:"
+  ],
+  [
+   "quote",
+   "„Roszczenia odszkodowawcze kontraktowe dochodzone przez Wspólnotę nie są związane ze szczególnym reżimem rękojmi, co oznacza, że mogą być dochodzone także po ewentualnej utracie uprawnień z tytułu rękojmi”"
+  ],
+  [
+   "p",
+   "Sąd zasądził około 38% żądania. Biegły wycenił naprawę niżej, niż żądała wspólnota. Pieniądze należały się też tylko w części odpowiadającej udziałom właścicieli, którzy przelali roszczenia (ok. 66%). Roszczenie o pieniądze, „w odróżnieniu od roszczenia o usunięcie tych wad, nie stanowi czynności zachowawczej”, czyli takiej, której można dochodzić za wszystkich współwłaścicieli."
+  ],
+  [
+   "p",
+   "Ta sprawa pokazuje też ryzyko. Za uszkodzenia tynku na ociepleniu elewacji przy balkonach biegły obciążył w całości wspólnotę. Nie znalazł błędów wykonawczych, tylko brak konserwacji. Przy innych elementach przyczynienie wspólnoty wynosiło od 0 do 50%."
+  ],
+  [
+   "p",
+   "**Odpadający tynk, art. 471 i przyczynienie.** Sąd Apelacyjny w Białymstoku w wyroku z 18.10.2019 r., [I ACa 762/18](https://www.saos.org.pl/judgments/408166), rozpoznał sprawę wspólnoty, w której odpadał tynk na ścianach zewnętrznych przy balkonach i na spodach płyt balkonowych. Biegły wskazał m.in. prace elewacyjne w niskich temperaturach. Na zarzut wygaśnięcia rękojmi sąd odpowiedział:"
+  ],
+  [
+   "quote",
+   "„(…) strona, która kupiła rzecz obciążoną wadami, może dochodzić od sprzedającego roszczeń odszkodowawczych w oparciu o przepisy art. 471 i nast. k.c., przy czym nawet utrata uprawnień z tytułu rękojmi nie pozbawia kupującego możliwości kompensaty nienależycie wykonanej umowy na podstawie tego tytułu.”"
+  ],
+  [
+   "p",
+   "Sąd apelacyjny oddalił apelację dewelopera i podwyższył zasądzoną kwotę do 634 740 zł, za 60,1% udziałów przelanych na wspólnotę. Koszty naprawy przy balkonach podzielono po połowie z powodu braku konserwacji i przeglądów. Sąd dodał, że obowiązek zapłaty odszkodowania „nie jest zależny od tego, czy powód już usunął wady i czy w ogóle zamierza je usunąć”."
+  ],
+  [
+   "p",
+   "**Przedawnienie liczy się od szkody, nie od wydania lokalu.** Sąd Apelacyjny w Poznaniu w wyroku z 31.07.2024 r., [I ACa 1062/21](https://www.saos.org.pl/judgments/493311), oddalił apelację deweloperów. Liczyli oni przedawnienie od oddania budynków do użytkowania w 2006 r. Sądy przyjęły, że biegło od ujawnienia szkody i jej związku z wadami. Sąd apelacyjny powołał się na [uchwałę SN z 22.11.2013 r., III CZP 72/13](https://www.saos.org.pl/judgments/103612):"
+  ],
+  [
+   "quote",
+   "„(…) termin przedawnienia roszczenia o zapłatę odszkodowania z tytułu niewykonania lub nienależytego wykonania zobowiązania (art. 471 k.c.) rozpoczyna bieg od dnia wystąpienia szkody pozostającej w związku przyczynowym z tym zdarzeniem (art. 120 § 1 k.c.).”"
+  ],
+  [
+   "p",
+   "Utrzymane zostało zasądzenie około 1,36 mln zł. Te trzy sprawy dotyczyły roszczeń sprzed 9.07.2018, kiedy ogólny termin przedawnienia wynosił dziesięć lat. Dziś wynosi sześć. Dla roszczeń powstałych przed tą datą trzeba sprawdzić przepisy przejściowe (art. 5 ustawy z 13.04.2018 o zmianie ustawy – Kodeks cywilny oraz niektórych innych ustaw)."
+  ],
+  [
+   "p",
+   "**Można żądać naprawy, nie tylko pieniędzy.** Sąd Najwyższy w wyroku z 25.09.2014 r., [II CSK 795/13](https://www.saos.org.pl/judgments/166769), uchylił wyrok sądu apelacyjnego, który uznał, że na podstawie art. 471 k.c. nabywca nie może żądać usunięcia wad. SN stwierdził:"
+  ],
+  [
+   "quote",
+   "„To oznacza, że przysługujące nabywcy odrębnej własności lokalu kontraktowe roszczenia odszkodowawcze związane z wadami fizycznymi sprzedanego lokalu obejmują zarówno restytucję naturalną polegającą na usunięciu wad, jak i odszkodowanie pieniężne.”"
+  ],
+  [
+   "p",
+   "Restytucja naturalna to przywrócenie stanu właściwego, czyli tutaj naprawa elewacji na koszt dewelopera. SN sam zaznaczył, że w doktrynie przeważa pogląd odmienny. Sprawa dotyczyła lokali użytkowych."
+  ],
+  [
+   "p",
+   "Sądy zasądzają więc odszkodowanie po upływie rękojmi. Rzadko jednak w pełnej kwocie żądania. Ograniczają je udziały właścicieli, którzy nie przelali roszczeń, przyczynienie przez brak konserwacji i zakres wad potwierdzony przez biegłego. Proces trwa latami: w sprawie warszawskiej pozew złożono w 2018 r., a wyrok zapadł w 2024 r."
+  ],
+  [
+   "h2",
+   "5. Odpadający tynk na elewacji: co zrobić wobec dewelopera"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal daty.** Wydanie pierwszych lokali, pierwszy wpis o rysach w protokołach przeglądów, pierwsze pisma do dewelopera i jego odpowiedzi.",
+    "**Zabezpiecz dowody przed naprawą.** Zdjęcia z datami, protokoły przeglądów, ekspertyza przyczyn. Naprawa bez dokumentacji usuwa ślady wad.",
+    "**Podejmij uchwałę i zbierz przelewy.** Uchwała o dochodzeniu roszczeń, potem umowy przelewu od jak największej liczby właścicieli. Im więcej udziałów, tym wyższa może być zasądzona kwota pieniężna. Szerzej piszę o tym w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel.",
+    "**Wezwij dewelopera na piśmie.** Opis wad, wyniki ekspertyzy, żądanie usunięcia wad albo zapłaty kosztów naprawy w konkretnym terminie.",
+    "**Przerwij bieg przedawnienia.** Pozew albo zawezwanie do próby ugodowej (wniosek do sądu rejonowego o posiedzenie ugodowe), zanim minie termin liczony od najwcześniejszej daty, którą może wskazać deweloper.",
+    "**Zdecyduj, czego żądasz.** Zapłaty kosztów naprawy albo usunięcia wad. Od pozwu o zapłatę powyżej 20 000 zł opłata wynosi 5% wartości przedmiotu sporu, nie więcej niż 100 000 zł (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Przykład liczenia. Lokale wydano w marcu 2021 r. Rysy tynku opisano w przeglądzie jesienią 2023 r. Płaty tynku odpadły w 2026 r."
+  ],
+  [
+   "ul",
+   [
+    "Rękojmia: pięć lat od wydania minęło w marcu 2026 r.",
+    "Art. 471 k.c., jeżeli szkoda powstała jesienią 2023 r.: sześć lat mija jesienią 2029 r., a koniec terminu przypada na 31.12.2029 r.",
+    "Najostrzejsze liczenie dewelopera, od wydania lokali: 31.12.2027 r."
+   ]
+  ],
+  [
+   "p",
+   "Sądy liczą od szkody, ale deweloper zawsze spróbuje liczyć od wydania. Dlatego pozew albo zawezwanie do próby ugodowej najbezpieczniej złożyć w 2027 r."
+  ],
+  [
+   "p",
+   "O samej odpowiedzialności odszkodowawczej piszę też w tekście Odszkodowanie od dewelopera za wady – co można zyskać?"
+  ],
+  [
+   "h2",
+   "6. Inne drogi i ryzyka"
+  ],
+  [
+   "p",
+   "**Gwarancja.** Działa tylko, jeżeli jej udzielono: „następuje przez złożenie oświadczenia gwarancyjnego” (art. 577 § 1 k.c.). Bez innego zastrzeżenia trwa dwa lata od wydania rzeczy (art. 577 § 4 k.c.). Gwarancja wykonawcy ocieplenia bywa udzielona deweloperowi, a nie nabywcom. Sprawdź umowy i dokumenty odbioru."
+  ],
+  [
+   "p",
+   "**Podstępne zatajenie wady.** Przywraca rękojmię po pięciu latach (art. 568 § 6 k.c.). Trzeba jednak wykazać, że deweloper wiedział o wadzie i ją ukrył. Zamalowanie rys przy balkonach może być tropem, ale samo w sobie tego nie dowodzi."
+  ],
+  [
+   "p",
+   "**Pozew przeciwko wykonawcy lub projektantowi.** Podstawą jest art. 415 k.c.: „Kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia.” Art. 443 k.c. pozwala na to także wtedy, gdy zachowanie sprawcy było nienależytym wykonaniem umowy. Trzeba jednak wykazać winę, szkodę i związek przyczynowy. Termin wynosi trzy lata od dnia, w którym poszkodowany dowiedział się albo przy zachowaniu należytej staranności mógł się dowiedzieć o szkodzie i o osobie obowiązanej do jej naprawienia (art. 442¹ § 1 k.c.). Nie może jednak przekroczyć dziesięciu lat od zdarzenia, które wywołało szkodę. Tym zdarzeniem są wadliwe roboty, a nie odpadnięcie tynku. Nie trafiłem na orzeczenie, w którym wspólnota wygrałaby z wykonawcą na tej podstawie o wady samego budynku. Traktuję to jako drogę rezerwową, np. gdy dewelopera już nie ma."
+  ],
+  [
+   "p",
+   "**Przyczynienie.** Deweloper prawie zawsze zarzuca brak konserwacji i przeglądów (art. 61 i 62 Prawa budowlanego). W opisanych sprawach sądy obniżały z tego powodu odszkodowanie za wady przy balkonach o połowę. W sprawie warszawskiej roszczenie za tynk elewacji upadło w całości, bo biegły uznał uszkodzenia za skutek braku konserwacji. Protokoły przeglądów z wykonanymi zaleceniami to najlepsza obrona."
+  ],
+  [
+   "p",
+   "**Spór o początek przedawnienia.** Jeżeli rysy opisano w przeglądzie już w drugim lub trzecim roku, deweloper powie, że szkoda powstała wtedy. W wyjątkowych sytuacjach sąd może uznać zarzut przedawnienia za nadużycie prawa (art. 5 k.c.), np. gdy deweloper przez lata deklarował naprawy, jak w sprawie poznańskiej. Na to nie należy liczyć z góry."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po upływie 5 lat rękojmi deweloper za nic już nie odpowiada?"
+  ],
+  [
+   "p",
+   "Odpowiada na podstawie art. 471 k.c. za nienależyte wykonanie umowy. Sądy uznają, że utrata uprawnień z rękojmi nie pozbawia nabywców tej drogi."
+  ],
+  [
+   "h3",
+   "Ile czasu ma wspólnota na pozew o wady elewacji?"
+  ],
+  [
+   "p",
+   "Sześć lat od powstania szkody, z końcem w ostatnim dniu roku kalendarzowego (art. 118 i 120 § 1 k.c.), a przy lokalu kupionym w ramach działalności gospodarczej trzy lata. Bezpieczniej liczyć od najwcześniejszych udokumentowanych objawów."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może pozwać dewelopera bez przelewu roszczeń od właścicieli?"
+  ],
+  [
+   "p",
+   "Roszczenia z umów sprzedaży lokali mają właściciele. Wspólnota dochodzi ich po przelewie, a pieniądze dostaje tylko w części odpowiadającej udziałom właścicieli, którzy go podpisali."
+  ],
+  [
+   "h3",
+   "Czy trzeba najpierw naprawić elewację, żeby żądać odszkodowania?"
+  ],
+  [
+   "p",
+   "Nie. Sąd Apelacyjny w Białymstoku wskazał, że obowiązek zapłaty nie zależy od tego, czy wady już usunięto. Przed naprawą trzeba jednak zabezpieczyć dowody."
+  ],
+  [
+   "h3",
+   "Czy można żądać od dewelopera naprawy zamiast pieniędzy?"
+  ],
+  [
+   "p",
+   "Tak. Sąd Najwyższy uznał, że roszczenie z art. 471 k.c. obejmuje także usunięcie wad."
+  ]
+ ]
+},
+{
+ "slug": "wady-balkonu-kto-placi-wspolnota-zalanie-lokalu-ponizej",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zdjęcia zalań, protokół z przeglądu albo ekspertyzę oraz akt notarialny lokalu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wady balkonu: zły spadek i woda u sąsiada z dołu. Kto płaci we wspólnocie?",
+ "metaTitle": "Wady balkonu: kto płaci we wspólnocie za naprawę",
+ "metaDesc": "Balkon sąsiada zalewa mieszkanie niżej? Pokazuję, które części balkonu naprawia wspólnota, które właściciel i kiedy koszt odzyskać od dewelopera.",
+ "excerpt": "Zarządca mówi, że balkon należy do lokalu na górze, a sąsiad, że płyta jest wspólna. Pokazuję, jak sądy dzielą balkon na warstwy i kto płaci za zalanie mieszkania poniżej.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wady balkonu",
+  "wspólnota mieszkaniowa",
+  "części wspólne",
+  "zalanie mieszkania",
+  "hydroizolacja",
+  "rękojmia",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-wady-balkonu-kto-placi-wspolnota-zalanie-lokalu-ponizej.jpg",
+ "coverAlt": "Okładka wpisu: „Wady balkonu – kto płaci?”, obok zacieki na spodzie płyty balkonowej w bloku",
+ "related": [
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy balkon to część wspólna budynku?",
+   "a": "Częściowo. Elementy konstrukcji balkonu trwale połączone z budynkiem należą do nieruchomości wspólnej, a przestrzeń wewnętrzna balkonu do lokalu (SN, III CZP 10/08). Zawsze sprawdź też akt ustanowienia odrębnej własności."
+  },
+  {
+   "q": "Kto płaci za hydroizolację balkonu?",
+   "a": "Sądy w omówionych sprawach przypisują płytę i jej zabezpieczenie przeciwwodne wspólnocie. Zdarzają się orzeczenia odmienne. Uchwałę, która przerzuca te koszty na właściciela balkonu, można zaskarżyć w 6 tygodni (art. 25 ust. 1a u.w.l.)."
+  },
+  {
+   "q": "Nie mam balkonu. Czy muszę płacić za remont balkonów?",
+   "a": "Jeżeli remont dotyczy nieruchomości wspólnej, koszty ponoszą wszyscy właściciele w stosunku do udziałów (art. 12 ust. 2 u.w.l.)."
+  },
+  {
+   "q": "Sąsiad z góry nie wpuszcza ekipy. Co wtedy?",
+   "a": "Na żądanie zarządu właściciel lokalu musi zezwolić na wstęp, gdy jest to niezbędne do konserwacji, remontu albo usunięcia awarii w nieruchomości wspólnej (art. 13 ust. 2 u.w.l.). Przy dalszej odmowie zarząd może dochodzić udostępnienia lokalu w sądzie."
+  },
+  {
+   "q": "Czy deweloper odpowiada za zły spadek balkonu po 5 latach?",
+   "a": "Z rękojmi tylko wtedy, gdy wadę stwierdzono przed upływem 5 lat od wydania lokalu. Później zostaje odpowiedzialność za nienależyte wykonanie umowy (art. 471 k.c.), dopóki roszczenie się nie przedawni."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wady balkonu sąsiada z góry widać u Ciebie po każdej ulewie: na suficie pojawia się nowa plama. Zarządca mówi, że balkon należy do lokalu wyżej. Sąsiad mówi, że płyta to część wspólna, a on odpowiada tylko za płytki. Ty płacisz za malowanie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Na pytanie, kto płaci za wady balkonu we wspólnocie, nie ma jednej odpowiedzi dla całego balkonu. Sądy dzielą go na warstwy. Od tego, która przecieka, zależy, kto naprawia, kto oddaje pieniądze sąsiadowi z dołu i czy koszt da się odzyskać od dewelopera."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Deweloper oddał blok trzy lata temu. Właścicielka mieszkania na drugim piętrze po każdym deszczu widzi zacieki na suficie. Woda stoi na balkonie piętro wyżej przy ścianie budynku i spływa po spodzie płyty do jej mieszkania. Po kolejnym zalaniu ubezpieczyciel wypłaca właścicielce 6 800 zł na malowanie i wymianę paneli."
+  ],
+  [
+   "p",
+   "Przy przeglądzie rocznym rzeczoznawca na zlecenie zarządu robi odkrywkę (zdejmuje fragment płytek, żeby zobaczyć warstwy pod spodem). Płyta ma spadek do ściany zamiast od ściany. Na styku ściany z płytą nie ma izolacji. Płytki są ułożone poprawnie."
+  ],
+  [
+   "p",
+   "Ubezpieczyciel występuje przeciwko wspólnocie o zwrot wypłaconej kwoty. Wspólnota broni się, że balkon należy do lokalu wyżej. Sąd zasądza zwrot odszkodowania: za płytę balkonu i jej zabezpieczenie przeciwwodne odpowiada wspólnota."
+  ],
+  [
+   "p",
+   "Wada powstała przy budowie. Właściciele 88% udziałów przelewają na wspólnotę swoje roszczenia wobec dewelopera (przenoszą na nią prawo do żądania zapłaty). Deweloper odmawia naprawy, więc wspólnota pozywa go o odszkodowanie za nienależyte wykonanie umowy: koszt naprawy i ekspertyzy. Sąd zasądza ten koszt, ale tylko w 88%. Obronę dewelopera, że posadzkę miał położyć nabywca, sąd odrzuca, bo płytki nie są warstwą wodoszczelną."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Cały spór sprowadza się do pytania: czy balkon to część wspólna, czy część lokalu. Każdy odpowiada na swoją korzyść. Deweloper dodaje, że wykonał tylko warstwę wyrównawczą, a resztę miał zrobić nabywca."
+  ],
+  [
+   "p",
+   "Balkon nie jest w całości ani jednym, ani drugim. W takich sprawach najpierw sprawdzam trzy dokumenty:"
+  ],
+  [
+   "ol",
+   [
+    "**Akt ustanowienia odrębnej własności lokalu** i rzut lokalu: czy i jak opisują balkon.",
+    "**Protokół z przeglądu albo ekspertyzę**: która warstwa przecieka (płyta, spadek, izolacja, obróbki blacharskie na krawędzi czy posadzka).",
+    "**Protokół wydania lokali przez dewelopera**: czy biegnie jeszcze 5-letni termin rękojmi."
+   ]
+  ],
+  [
+   "p",
+   "Bez tych dokumentów rozmowa o tym, kto płaci, jest zgadywaniem."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Ustawa o własności lokali nie używa słowa „balkon”. Rozstrzygają dwie definicje. Samodzielnym lokalem mieszkalnym jest:"
+  ],
+  [
+   "quote",
+   "„wydzielona trwałymi ścianami w obrębie budynku izba lub zespół izb przeznaczonych na stały pobyt ludzi, które wraz z pomieszczeniami pomocniczymi służą zaspokajaniu ich potrzeb mieszkaniowych” (art. 2 ust. 2 u.w.l.)"
+  ],
+  [
+   "p",
+   "Nieruchomość wspólną stanowi zaś:"
+  ],
+  [
+   "quote",
+   "„grunt oraz części budynku i urządzenia, które nie służą wyłącznie do użytku właścicieli lokali” (art. 3 ust. 2 u.w.l.)"
+  ],
+  [
+   "p",
+   "Właściciel „ponosi wydatki związane z utrzymaniem jego lokalu” (art. 13 ust. 1 u.w.l.). Wydatki na remonty i bieżącą konserwację nieruchomości wspólnej są kosztami zarządu (art. 14 pkt 1 u.w.l.). W części, której nie pokrywają pożytki i inne przychody wspólnoty (np. z wynajmu części wspólnych), ponoszą je wszyscy właściciele lokali w stosunku do ich udziałów (art. 12 ust. 2 u.w.l.)."
+  ],
+  [
+   "p",
+   "Na żądanie zarządu właściciel lokalu jest obowiązany zezwalać na wstęp do lokalu, ilekroć jest to niezbędne do przeprowadzenia konserwacji, remontu albo usunięcia awarii w nieruchomości wspólnej (art. 13 ust. 2 u.w.l.). Sąsiad z góry nie może więc skutecznie odmówić wstępu. Jeżeli odmawia, zarząd może dochodzić udostępnienia lokalu w sądzie. Sama odmowa sąsiada nie zwalnia wspólnoty z odpowiedzialności za zalanie."
+  ],
+  [
+   "p",
+   "Prawo budowlane nakazuje właścicielowi lub zarządcy co najmniej raz w roku sprawdzić stan techniczny:"
+  ],
+  [
+   "quote",
+   "„elementów budynku, budowli i instalacji narażonych na szkodliwe wpływy atmosferyczne (...)” (art. 62 ust. 1 pkt 1 lit. a Prawa budowlanego)"
+  ],
+  [
+   "p",
+   "Balkon jest takim elementem. Protokół z tej kontroli to pierwszy dokument, o który proszę zarząd."
+  ],
+  [
+   "p",
+   "Wobec dewelopera działa rękojmia. Sprzedawca odpowiada, jeżeli wada zostanie stwierdzona, „gdy chodzi o wady nieruchomości – przed upływem pięciu lat od dnia wydania rzeczy kupującemu” (art. 568 § 1 k.c.). Termin liczy się osobno dla każdego lokalu, od dnia jego wydania nabywcy. Roszczenie o usunięcie wady przedawnia się z upływem roku od dnia jej stwierdzenia. Gdy kupującym jest konsument, ten termin nie może skończyć się przed upływem 5 lat od wydania (art. 568 § 2 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy podzielił balkon na dwie części.** W uchwale z 7.03.2008, III CZP 10/08, SN przyjął: „Właściciel lokalu mieszkalnego ponosi wydatki związane z utrzymaniem w należytym stanie balkonu stanowiącego pomieszczenie pomocnicze służące wyłącznie zaspokajaniu potrzeb mieszkaniowych osób zamieszkałych w tym lokalu. Wydatki na remonty i bieżącą konserwację części budynku, które są elementem konstrukcji balkonu trwale połączonym z budynkiem, obciążają wspólnotę mieszkaniową.” ([tekst w SAOS](https://www.saos.org.pl/judgments/87510)). Hydroizolacji SN wprost nie przesądził i tu zaczyna się spór."
+  ],
+  [
+   "p",
+   "**Izolacja płyty to sprawa wspólnoty.** Sąd Rejonowy w Giżycku w wyroku z 13.05.2025, I C 383/24, rozpoznał pozew ubezpieczyciela przeciwko wspólnocie. Balkon zalał mieszkanie poniżej, bo płyta nie miała izolacji przeciwwodnej. Wspólnota twierdziła, że balkon to część lokalu wyżej, a jego właściciel sprzeciwił się naprawie przy remoncie elewacji. Sąd uwzględnił powództwo w całości: „za stan płyty balkonowej, jako elementu konstrukcyjnego budynku, w tym także za zabezpieczenie przeciwwodne i przeciwwilgociowe (m.in. odpowiednie izolacje, fartuchy itp.) odpowiada wspólnota mieszkaniowa (...)” ([tekst w SAOS](https://www.saos.org.pl/judgments/526841)). Sprzeciw właściciela lokalu wyżej nie zwolnił wspólnoty z odpowiedzialności."
+  ],
+  [
+   "p",
+   "**Brak spadku to wada, za którą płaci deweloper.** Sąd Apelacyjny w Poznaniu w wyroku z 11.07.2024, I ACa 1875/22, oddalił apelację dewelopera. Biegły ustalił brak spadków, wadliwe izolacje i brak izolacji na styku ściany z płytą. Deweloper bronił się, że regulamin eksploatacji kazał nabywcom położyć posadzkę docelową. Sąd Okręgowy, którego ustalenia Sąd Apelacyjny przyjął za własne, stwierdził: „Płyty posadzkowe zabezpieczają bowiem jedynie warstwę dociskową – wyrównawczą przed jej uszkodzeniem mechanicznym, ale nie stanowią warstwy wodoszczelnej.” ([tekst w SAOS](https://www.saos.org.pl/judgments/493831)). Wspólnota dostała koszt naprawy i opinii technicznej (art. 471 k.c.), ale tylko w 90,1857%, czyli w udziałach właścicieli, którzy skutecznie przelali na nią roszczenia."
+  ],
+  [
+   "p",
+   "**Linia przeciwna istnieje.** Sąd Apelacyjny w Szczecinie w wyroku z 14.07.2020, I ACa 211/20, rozpoznawał sprawę o uchylenie uchwały zatwierdzającej sprawozdanie finansowe. Na marginesie zarzutu niegospodarności zaaprobował pogląd sądu I instancji: „w związku z tym, że balkon stanowi przynależność do poszczególnych lokali, nie jest zaś częścią wspólną to oczywistym jest, iż legitymowanymi do zgłoszenia szkody deweloperowi byli poszczególni właściciele.” ([tekst w SAOS](https://www.saos.org.pl/judgments/429699))."
+  ],
+  [
+   "p",
+   "Podsumowując: w omówionych orzeczeniach sądy przypisują wspólnocie płytę i jej zabezpieczenie przeciwwodne (izolacje, obróbki). Spadek bywa sporny, bo wykonuje się go w płycie albo w warstwie pod płytkami. Płytki i wyposażenie balkonu to zwykle sprawa jego właściciela. Wynik zależy od aktu notarialnego, konstrukcji balkonu i tego, który element jest wadliwy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli mieszkasz pod zalewanym balkonem:**"
+  ],
+  [
+   "ol",
+   [
+    "**Dokumentuj każde zalanie.** Data, zdjęcia sufitu i balkonu wyżej, pogoda tego dnia. Zgłaszaj je pisemnie zarządowi wspólnoty.",
+    "**Zgłoś szkodę ubezpieczycielowi, jeżeli masz polisę.** Z dniem zapłaty odszkodowania roszczenie wobec osoby odpowiedzialnej za szkodę przechodzi na ubezpieczyciela do wysokości wypłaty (art. 828 § 1 k.c.).",
+    "**Zażądaj od zarządu protokołu z kontroli okresowej** i wyniku odkrywki albo ekspertyzy.",
+    "**Wyślij wezwanie do właściwej osoby.** Jeżeli przyczyną jest płyta, jej izolacja albo obróbki, wzywasz wspólnotę do naprawy i zapłaty z konkretnym terminem. Jeżeli przyczyną są warstwy należące do lokalu wyżej (posadzka, wyposażenie), wezwanie kierujesz do właściciela balkonu.",
+    "**Pozew o zapłatę.** Przy szkodzie ponad 4 000 zł do 7 500 zł opłata od pozwu wynosi 400 zł (art. 13 ust. 1 pkt 4 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś w zarządzie wspólnoty albo masz wadliwy balkon:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zanim ktokolwiek zapłaci, zleć odkrywkę i ekspertyzę.** Ustalą, która warstwa przecieka.",
+    "**Przeczytaj akt ustanowienia odrębnej własności lokalu.** Sądy zaczynają od niego.",
+    "**Elementy wspólne naprawiaj z zaliczek na koszty zarządu (w praktyce z funduszu remontowego).** Koszty remontu nieruchomości wspólnej dzieli się według udziałów, także na lokale bez balkonów (art. 12 ust. 2 u.w.l.). Jak przygotować taką uchwałę, piszę w tekście Uchwała wspólnoty mieszkaniowej w sprawie remontu: jak ją podjąć, wzór i zaliczka na fundusz remontowy.",
+    "**Nie czekaj z deweloperem.** Wada musi zostać stwierdzona w 5 lat od wydania lokalu, liczonych osobno dla każdego lokalu (art. 568 § 1 k.c.). Wspólnota sama nie ma roszczeń z rękojmi. Potrzebuje przelewów od właścicieli i dostanie pieniądze tylko w ich proporcji. Szerzej opisuję to w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel.",
+    "**Uchwała o kosztach balkonów ma granice.** Uchwałą właścicieli można ustalić, w wypadkach nieuregulowanych przepisami, część kosztów eksploatacji urządzeń lub części budynku służących zarazem poszczególnym właścicielom i wspólnemu użytkowi, zaliczaną do kosztów zarządu (art. 22 ust. 3 pkt 8 u.w.l.). Uchwała, która przerzuca na właściciela balkonu koszt remontu płyty czy konstrukcji, jest narażona na uchylenie."
+   ]
+  ],
+  [
+   "h2",
+   "6. Wady balkonu: kto płaci, gdy wspólnota podejmie uchwałę"
+  ],
+  [
+   "p",
+   "Jeżeli wspólnota podjęła uchwałę, która przerzuca izolację i obróbki balkonów na ich właścicieli, masz 6 tygodni na pozew o jej uchylenie. Termin biegnie od podjęcia uchwały na zebraniu albo od powiadomienia o jej treści przy głosowaniu w trybie indywidualnego zbierania głosów (art. 25 ust. 1a u.w.l.). Opłata od pozwu wynosi 200 zł (art. 27 pkt 9 u.k.s.c.). Zaskarżona uchwała podlega wykonaniu, chyba że sąd wstrzyma jej wykonanie (art. 25 ust. 2 u.w.l.). Jak wygląda zaskarżenie, opisuję w tekście Wspólnota mieszkaniowa: co to jest, kto decyduje i jak zaskarżyć uchwałę."
+  ],
+  [
+   "p",
+   "Dwa ryzyka po stronie wspólnoty. Po pierwsze, nabywcy z rynku wtórnego nie mają roszczeń wobec dewelopera, chyba że pierwotny nabywca przelał je na nich. Kwota z procesu bywa więc niższa niż koszt naprawy. Po drugie, wady stwierdzonej po 5 latach od wydania lokalu nie da się już dochodzić z rękojmi."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy balkon to część wspólna budynku?"
+  ],
+  [
+   "p",
+   "Częściowo. Elementy konstrukcji balkonu trwale połączone z budynkiem należą do nieruchomości wspólnej, a przestrzeń wewnętrzna balkonu do lokalu (SN, III CZP 10/08). Zawsze sprawdź też akt ustanowienia odrębnej własności."
+  ],
+  [
+   "h3",
+   "Kto płaci za hydroizolację balkonu?"
+  ],
+  [
+   "p",
+   "Sądy w omówionych sprawach przypisują płytę i jej zabezpieczenie przeciwwodne wspólnocie. Zdarzają się orzeczenia odmienne. Uchwałę, która przerzuca te koszty na właściciela balkonu, można zaskarżyć w 6 tygodni (art. 25 ust. 1a u.w.l.)."
+  ],
+  [
+   "h3",
+   "Nie mam balkonu. Czy muszę płacić za remont balkonów?"
+  ],
+  [
+   "p",
+   "Jeżeli remont dotyczy nieruchomości wspólnej, koszty ponoszą wszyscy właściciele w stosunku do udziałów (art. 12 ust. 2 u.w.l.)."
+  ],
+  [
+   "h3",
+   "Sąsiad z góry nie wpuszcza ekipy. Co wtedy?"
+  ],
+  [
+   "p",
+   "Na żądanie zarządu właściciel lokalu musi zezwolić na wstęp, gdy jest to niezbędne do konserwacji, remontu albo usunięcia awarii w nieruchomości wspólnej (art. 13 ust. 2 u.w.l.). Przy dalszej odmowie zarząd może dochodzić udostępnienia lokalu w sądzie."
+  ],
+  [
+   "h3",
+   "Czy deweloper odpowiada za zły spadek balkonu po 5 latach?"
+  ],
+  [
+   "p",
+   "Z rękojmi tylko wtedy, gdy wadę stwierdzono przed upływem 5 lat od wydania lokalu. Później zostaje odpowiedzialność za nienależyte wykonanie umowy (art. 471 k.c.), dopóki roszczenie się nie przedawni."
+  ]
+ ]
+},
+{
+ "slug": "brak-podjazdu-dla-niepelnosprawnych-w-bloku-wada-budynku",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę z deweloperem, protokół odbioru, pomiary windy i wejścia oraz odpowiedź dewelopera, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Brak podjazdu dla niepełnosprawnych w bloku i za mała winda: wada, choć jest pozwolenie",
+ "metaTitle": "Brak podjazdu dla niepełnosprawnych w bloku: czy to wada",
+ "metaDesc": "Winda za mała dla wózka, do klatki prowadzą schody, a deweloper zasłania się pozwoleniem. Pokazuję, kiedy to wada części wspólnych i co może wspólnota.",
+ "excerpt": "Wózek nie mieści się w windzie, przed klatką są trzy stopnie, a deweloper odpisuje, że budynek ma pozwolenie na użytkowanie. Pokazuję, co mówią warunki techniczne i jakie roszczenia ma wspólnota.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "brak podjazdu dla niepełnosprawnych",
+  "winda dla wózka",
+  "warunki techniczne",
+  "wady części wspólnych",
+  "rękojmia",
+  "wspólnota mieszkaniowa",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-brak-podjazdu-dla-niepelnosprawnych-w-bloku-wada-budynku.jpg",
+ "coverAlt": "Okładka wpisu: „Winda za mała – to wada?”, obok wejście do nowego bloku ze schodami bez pochylni i pusty wózek przed stopniami",
+ "related": [
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy pozwolenie na użytkowanie oznacza, że budynek nie ma wad?",
+   "a": "Nie. Organ przy pozwoleniu na budowę nie sprawdza zgodności projektu architektoniczno-budowlanego z warunkami technicznymi, a rękojmia dewelopera nie zależy od winy ani od decyzji urzędu."
+  },
+  {
+   "q": "Jaką wielkość powinna mieć winda dla wózka?",
+   "a": "Gdy wniosek o pozwolenie na budowę złożono (albo pozwolenie wydano, albo budowę zgłoszono) przed 1.12.2026, kabina dostępna dla osób niepełnosprawnych powinna mieć co najmniej 1,1 m szerokości i 1,4 m długości (§ 193 ust. 2a warunków technicznych z 2002 r.)."
+  },
+  {
+   "q": "Czy wspólnota może sama pozwać dewelopera o brak podjazdu?",
+   "a": "Tylko po przelewie roszczeń od właścicieli lokali. Usunięcia wady może żądać w pełnym zakresie nawet po przelewie od części właścicieli, pieniędzy tylko w proporcji do ich udziałów."
+  },
+  {
+   "q": "Czy sąd nakaże deweloperowi wymianę windy?",
+   "a": "Nie można na to liczyć. Jeżeli poszerzenie szybu jest technicznie niemożliwe, deweloper może odmówić, a realnym celem staje się odszkodowanie lub obniżenie ceny."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie takiej wady?",
+   "a": "Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu. Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, u konsumenta nie wcześniej niż po tych pięciu latach."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Do klatki prowadzą trzy stopnie, a obok nie ma ani podjazdu (w przepisach: pochylni), ani podnośnika. Wózek nie mieści się w windzie, drzwi kabiny się nie domykają. Sąsiad z parteru wychodzi z domu tylko wtedy, gdy ktoś go zniesie. Zarząd wspólnoty pisze do dewelopera, a ten odpowiada: budynek ma prawomocne pozwolenie na użytkowanie, więc jest zgodny z przepisami."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "To zdanie brzmi jak koniec rozmowy. Nie jest. Pozwolenie na użytkowanie nie przesądza, że budynek nie ma wad, a brak dostępu dla osób z niepełnosprawnościami może być wadą części wspólnych. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Blok ma pięć kondygnacji nadziemnych (parter i cztery piętra), 24 mieszkania i garaż podziemny. Różnica poziomów posadzek parteru i ostatniego piętra przekracza 9,5 m. Pozwolenie na budowę wydano w 2023 r., pozwolenie na użytkowanie w 2025 r."
+  ],
+  [
+   "p",
+   "Do wejścia prowadzą trzy stopnie. Pochylni nie ma, podnośnika też nie. Kabina jedynej windy ma 1,0 × 1,25 m. Na parterze mieszka starsze małżeństwo, mąż porusza się na wózku."
+  ],
+  [
+   "p",
+   "Zarząd wspólnoty wzywa dewelopera do wykonania dostępu i wymiany windy. Deweloper odmawia i powołuje się na pozwolenie na użytkowanie. Wspólnota podejmuje uchwałę o dochodzeniu roszczeń. Umowy przelewu roszczeń (właściciel przenosi na wspólnotę swoje roszczenia wobec dewelopera) podpisują właściciele 20 lokali (około 85% udziałów). Czterech właścicieli odmawia."
+  ],
+  [
+   "h2",
+   "2. Problem: czy brak podjazdu dla niepełnosprawnych w bloku to wada"
+  ],
+  [
+   "p",
+   "Tu są trzy pytania, a nie jedno."
+  ],
+  [
+   "ol",
+   [
+    "**Które warunki techniczne stosować.** Od 1.12.2026 obowiązuje nowe rozporządzenie, ale ten blok budowano według starego.",
+    "**Czy niezgodność z warunkami technicznymi to wada w rozumieniu kodeksu cywilnego.** Deweloper powie, że liczy się to, czy mieszkania nadają się do użytku, a nie wymiary kabiny.",
+    "**Kto może pozwać i o co.** Winda i wejście to części wspólne, ale roszczenia z umów mają nabywcy lokali, nie wspólnota."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od daty wniosku o pozwolenie na budowę. Od niej zależy, które przepisy w ogóle przykładać do budynku. Dopiero potem biorę miarkę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Które warunki techniczne.** Od 1.12.2026 obowiązują nowe warunki techniczne (Dz.U. 2026 poz. 1579). Do budynków, w których wniosek o pozwolenie na budowę złożono wcześniej, stosuje się jednak warunki z 2002 r. w ostatnim brzmieniu przed ich uchyleniem. Przepis przejściowy mówi:"
+  ],
+  [
+   "quote",
+   "„§ 394. 1. Dla zamierzenia budowlanego, wobec którego przed dniem wejścia w życie niniejszego rozporządzenia: 1) został złożony wniosek o pozwolenie na budowę (…), 2) została wydana decyzja o pozwoleniu na budowę (…), 3) zostało dokonane zgłoszenie budowy (…) – stosuje się przepisy rozporządzenia Ministra Infrastruktury z dnia 12 kwietnia 2002 r. (…) w brzmieniu obowiązującym w dniu 20 września 2026 r.”"
+  ],
+  [
+   "p",
+   "Blok z pozwoleniem z 2023 r. ocenia się więc według warunków technicznych z 2002 r."
+  ],
+  [
+   "p",
+   "**Winda.** Budynek mieszkalny wielorodzinny, w którym różnica poziomów posadzek między pierwszą a najwyższą kondygnacją nadziemną przekracza 9,5 m, należy wyposażyć w dźwig osobowy, czyli windę (§ 54 ust. 1). Dalej:"
+  ],
+  [
+   "quote",
+   "„§ 54. 2. W budynku mieszkalnym wielorodzinnym, budynku zamieszkania zbiorowego oraz budynku użyteczności publicznej, wyposażanym w dźwigi, należy zapewnić dojazd z poziomu terenu i dostęp na wszystkie kondygnacje użytkowe osobom niepełnosprawnym.”"
+  ],
+  [
+   "p",
+   "Co najmniej jeden dźwig służący komunikacji ogólnej powinien być przystosowany do przewozu mebli, chorych na noszach i osób niepełnosprawnych (§ 193 ust. 2). Wymiary:"
+  ],
+  [
+   "quote",
+   "„§ 193. 2a. Kabina dźwigu osobowego dostępna dla osób niepełnosprawnych powinna mieć szerokość co najmniej 1,1 m i długość 1,4 m, poręcze na wysokości 0,9 m oraz tablicę przyzywową na wysokości od 0,8 m do 1,2 m (…).”"
+  ],
+  [
+   "p",
+   "Kabina 1,0 × 1,25 m nie spełnia żadnego z dwóch wymiarów."
+  ],
+  [
+   "p",
+   "**Wejście.** Co najmniej jedno dojście do budynku powinno zapewniać osobom niepełnosprawnym dostęp do całego budynku lub tych jego części, z których mogą korzystać (§ 16 ust. 1). Drzwi wejściowe do budynku i do mieszkań muszą mieć w świetle ościeżnicy (czyli realny prześwit po zamontowaniu drzwi) co najmniej 0,9 m szerokości i 2 m wysokości, a próg nie może przekraczać 0,02 m (§ 62 ust. 1 i 3)."
+  ],
+  [
+   "p",
+   "**Kodeks cywilny.** Wada polega na niezgodności rzeczy sprzedanej z umową. W szczególności rzecz jest niezgodna z umową, jeżeli:"
+  ],
+  [
+   "quote",
+   "„Art. 556¹. § 1. (…) 1) nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia (…)”"
+  ],
+  [
+   "p",
+   "Do odpowiedzialności dewelopera za wady stosuje się odpowiednio przepisy kodeksu cywilnego o rękojmi (art. 41a ustawy deweloperskiej). Winda, wejście, dojście i pochylnia to nieruchomość wspólna, czyli części budynku, które nie służą wyłącznie do użytku właścicieli lokali (art. 3 ust. 2 ustawy o własności lokali)."
+  ],
+  [
+   "h3",
+   "Dlaczego „mamy pozwolenie” nie kończy sprawy"
+  ],
+  [
+   "p",
+   "Przy pozwoleniu na budowę organ sprawdza zgodność z przepisami techniczno-budowlanymi tylko projektu zagospodarowania działki lub terenu (art. 35 ust. 1 pkt 2 Prawa budowlanego). Projekt architektoniczno-budowlany, w którym jest winda i wejście, organ sprawdza co do kompletności (art. 35 ust. 1 pkt 3). Za zgodność projektu z przepisami odpowiada projektant (art. 20 Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "Pozwolenie na użytkowanie też nie jest certyfikatem braku wad. Prawo budowlane pozwala je wydać mimo niewykonania części robót (art. 59 ust. 3), a stroną tego postępowania jest wyłącznie inwestor (art. 59 ust. 7). Właściciele lokali nie mieli więc jak się w nim wypowiedzieć."
+  ],
+  [
+   "p",
+   "Najważniejsze: rękojmia nie zależy od winy. Deweloper odpowiada za wadę także wtedy, gdy urząd niczego nie zakwestionował."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Rzecz ma odpowiadać normom technicznym.** Sąd Najwyższy w wyroku z 25.02.2022, [II CSKP 109/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=ZVwgRpcBZvGrB8P_4Jnv), uchylił wyrok oddalający żądanie obniżenia ceny lokalu i przekazał sprawę do ponownego rozpoznania. Napisał: „rzecz jako przedmiot sprzedaży, musi być takiej jakości, jak umówiły się strony, nadawać się do umówionego użytku, odpowiadać normom technicznym”. I dalej, że sprzedawca odpowiada za wadę „niezależnie od tego, czy to on spowodował wadliwość rzeczy, czy ponosi w tym zakresie jakąkolwiek winę”. Sprawa dotyczyła powierzchni lokalu, nie dostępności, więc to teza ogólna. Wyrok zapadł na tle art. 556 § 1 k.c. w brzmieniu sprzed 25.12.2014, gdy wadą było zmniejszenie wartości lub użyteczności rzeczy. Dziś wada to niezgodność rzeczy z umową (art. 556¹ § 1), a obie tezy dobrze pasują także do obecnego przepisu."
+  ],
+  [
+   "p",
+   "**Brak wejścia dla osób niepełnosprawnych wśród wad części wspólnych.** Sąd Apelacyjny w Katowicach w wyroku z 19.08.2016, [I ACa 196/16](https://www.saos.org.pl/judgments/248078), rozpoznawał pozew wspólnoty przeciwko sprzedawcy małego budynku wielorodzinnego. Biegła wskazała wiele wad, w tym to, że budynek nie ma wejścia umożliwiającego osobom niepełnosprawnym dostęp do pierwszej kondygnacji i do garażu. Sąd podwyższył zasądzoną kwotę z 129 359,90 zł do 313 752 zł. Podstawą była odpowiedzialność odszkodowawcza (art. 471 k.c.), a brak dostępności był jedną z wielu pozycji. Sąd przyjął, że przy wadach, których usunięcie jest ekonomicznie nieuzasadnione, „poszkodowani mogą domagać się zapłaty odpowiedniej sumy pieniężnej”. Kwotę pomniejszono o udział właściciela, który nie przelał roszczeń na wspólnotę."
+  ],
+  [
+   "p",
+   "**Wspólnota działa przez przelew.** Sąd Najwyższy w wyroku z 7.10.2021, [IV CSKP 43/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=q1z1RpcBZvGrB8P_7P2F), potwierdził, że roszczenia z rękojmi i odszkodowawcze związane z wadliwością nieruchomości wspólnej przysługują nabywcom lokali, a wspólnota może ich dochodzić dopiero po przelewie. Jednocześnie: „Wspólnota mieszkaniowa może zatem domagać się usunięcia wady w pełnym zakresie, bez względu na to, czy przelewu dokonali wszyscy współwłaściciele, czy tylko niektórzy.” SN uchylił wtedy wyrok z innego powodu: zabrakło ustaleń, czy wady dotyczą nieruchomości wspólnej. Sprawa toczyła się według przepisów o rękojmi sprzed 25.12.2014, ale teza o przelewie pozostaje aktualna."
+  ],
+  [
+   "p",
+   "**Za mała kabina w sporze wykonawcy z inwestorem.** Sąd Apelacyjny w Katowicach w wyroku z 17.06.2015, [V ACa 731/14](https://www.saos.org.pl/judgments/173043), oddalił apelację wykonawcy, który chciał dodatkowej zapłaty za wymianę dźwigów w bloku. Nadzór budowlany odmówił wcześniej pozwolenia na użytkowanie, bo kabina nie była przystosowana dla osób niepełnosprawnych. Sąd za biegłym przyjął, że normy europejskie znają trzy rodzaje kabin dostępnych, a warunki techniczne wymagają w takim budynku kabiny co najmniej na wózek z osobą towarzyszącą. Projektant przekonywał, że wystarczy kabina 1000 × 1250 mm. Pozwolenie wydano dopiero po montażu kabin 100 × 134 cm. To nie spór nabywcy z deweloperem, ale pokazuje, że za małą kabinę organ i sąd traktują jako niezgodność z przepisami."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** W uzasadnieniu II CSKP 109/22 SN przywołuje także wcześniejszy pogląd, według którego o wadzie decyduje „nie kryterium normatywno-techniczne, lecz kryterium funkcjonalne”. Powstał on na tle dawnego art. 556 § 1 k.c. Obecna definicja wady jako niezgodności z umową ten argument osłabia, ale go nie eliminuje, bo liczy się cel i przeznaczenie rzeczy. Deweloper będzie z niego korzystał i może też twierdzić, że kabina 1,0 × 1,25 m mieści wózek. Dlatego w takiej sprawie nie wystarczy wykazać, że kabina ma 10 cm za mało. Trzeba pokazać skutek na konkretnym wózku i drzwiach: osoba na wózku nie wjedzie do budynku ani nie dojedzie sama na piętro, a lokale tracą na wartości."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal datę wniosku o pozwolenie na budowę.** Jeżeli wniosek złożono, pozwolenie wydano albo budowę zgłoszono przed 1.12.2026, stosujesz warunki techniczne z 2002 r.",
+    "**Zmierz.** Kabinę windy (szerokość i długość), różnicę poziomów podłogi kabiny i posadzki piętra (najwyżej 0,02 m, § 194 ust. 2), szerokość drzwi wejściowych i próg, dojście do klatki, a jeżeli jest pochylnia – szerokość, nachylenie i poręcze (§ 70 i § 71). Zrób zdjęcia z miarką.",
+    "**Zgłoś wadę na piśmie.** Jeżeli odbiór jeszcze przed Tobą, wpisz brak dostępu do protokołu odbioru lokalu. Tryb z art. 41 ustawy deweloperskiej (14 dni na odpowiedź, milczenie jako uznanie wady) dotyczy wad lokalu, a to, czy obejmuje windę i wejście, jest sporne. Dlatego niezależnie od protokołu wyślij deweloperowi pisemne żądanie usunięcia wady (art. 561 § 1 k.c.). Jeżeli jesteś konsumentem, a deweloper nie ustosunkuje się do żądania w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Pilnuj terminów.** Za wady nieruchomości sprzedawca odpowiada, jeżeli wada zostanie stwierdzona przed upływem pięciu lat od wydania. Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż po tych pięciu latach (art. 568 k.c.).",
+    "**Zbierz przelewy.** Uchwała upoważnia zarząd, ale roszczenia przechodzą na wspólnotę dopiero przez umowy przelewu. Piszę o tym szerzej w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel.",
+    "**Dobierz żądanie do wady.** Pochylnię albo podnośnik przy wejściu zwykle da się wykonać, więc tu żądasz usunięcia wady. Poszerzenie szybu windy (betonowej obudowy, w której jeździ kabina) bywa technicznie niemożliwe, a wtedy sprzedawca może odmówić (art. 561 § 3 k.c.). Przy bardzo kosztownej przebudowie realnym celem i tak bywają pieniądze: odszkodowanie za utratę wartości albo, u poszczególnych właścicieli, obniżenie ceny w proporcji do spadku wartości (art. 560 § 3 k.c.)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Jak taka sprawa się kończy"
+  ],
+  [
+   "p",
+   "W opisanym bloku biegły stwierdza niezgodność z § 54 ust. 2 i § 193 ust. 2a warunków technicznych z 2002 r. Wykonanie pochylni lub podnośnika przy wejściu wycenia na około 60 000 zł. Poszerzenia szybu nie da się wykonać bez ingerencji w konstrukcję budynku, więc spadek wartości lokali i części wspólnych z powodu windy wycenia na około 280 000 zł."
+  ],
+  [
+   "p",
+   "Realny wynik takiej sprawy, w świetle wyroku I ACa 196/16, to odszkodowanie obejmujące koszt dostępu przy wejściu i utratę wartości z powodu windy. Przy żądaniu pieniędzy sąd zasądza jednak tylko część odpowiadającą udziałom właścicieli, którzy przelali roszczenia, czyli około 85%. Czterej pozostali właściciele mogą dochodzić swojej części sami, dopóki nie upłyną ich terminy. Nie można liczyć na to, że sąd nakaże wymianę windy."
+  ],
+  [
+   "h2",
+   "7. Ryzyka i zmiany od 1.12.2026"
+  ],
+  [
+   "p",
+   "**Nie każdy brak pochylni jest wadą.** W niższym bloku bez windy warunki z 2002 r. wymagają pochylni lub odpowiedniego urządzenia technicznego tylko do mieszkań na pierwszej kondygnacji nadziemnej i do garażu podziemnego (§ 55 ust. 1). Jeżeli przy wejściu działa podnośnik, brak samej pochylni nie jest niezgodnością."
+  ],
+  [
+   "p",
+   "**Kupujący wiedział o wadzie.** Przy lokalu, który miał dopiero powstać, liczy się wiedza kupującego w chwili wydania (art. 557 k.c.). Jeżeli przy odbiorze widziałeś schody i małą windę i nic nie zgłosiłeś, deweloper podniesie ten zarzut. Dlatego brak dostępu wpisuje się do protokołu odbioru."
+  ],
+  [
+   "p",
+   "**Nowe warunki techniczne.** Dla nowych inwestycji wymagania są ostrzejsze: windę ma mieć już budynek wielorodzinny z trzema kondygnacjami, a budynek bez windy ma zapewnić dostęp na wszystkie kondygnacje (§ 49 ust. 1, § 50 ust. 1). Tych wymagań nie przykłada się, gdy wniosek o pozwolenie na budowę złożono (albo pozwolenie wydano, albo budowę zgłoszono) przed 1.12.2026, chyba że inwestor sam wniósł o stosowanie nowych przepisów (§ 394 ust. 2)."
+  ],
+  [
+   "p",
+   "Jak przygotować się do odbioru lokalu i części wspólnych, opisuję w tekście Odbiór mieszkania od dewelopera krok po kroku: protokół, wady, terminy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy pozwolenie na użytkowanie oznacza, że budynek nie ma wad?"
+  ],
+  [
+   "p",
+   "Nie. Organ przy pozwoleniu na budowę nie sprawdza zgodności projektu architektoniczno-budowlanego z warunkami technicznymi, a rękojmia dewelopera nie zależy od winy ani od decyzji urzędu."
+  ],
+  [
+   "h3",
+   "Jaką wielkość powinna mieć winda dla wózka?"
+  ],
+  [
+   "p",
+   "Gdy wniosek o pozwolenie na budowę złożono (albo pozwolenie wydano, albo budowę zgłoszono) przed 1.12.2026, kabina dostępna dla osób niepełnosprawnych powinna mieć co najmniej 1,1 m szerokości i 1,4 m długości (§ 193 ust. 2a warunków technicznych z 2002 r.)."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może sama pozwać dewelopera o brak podjazdu?"
+  ],
+  [
+   "p",
+   "Tylko po przelewie roszczeń od właścicieli lokali. Usunięcia wady może żądać w pełnym zakresie nawet po przelewie od części właścicieli, pieniędzy tylko w proporcji do ich udziałów."
+  ],
+  [
+   "h3",
+   "Czy sąd nakaże deweloperowi wymianę windy?"
+  ],
+  [
+   "p",
+   "Nie można na to liczyć. Jeżeli poszerzenie szybu jest technicznie niemożliwe, deweloper może odmówić, a realnym celem staje się odszkodowanie lub obniżenie ceny."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie takiej wady?"
+  ],
+  [
+   "p",
+   "Wada nieruchomości musi zostać stwierdzona przed upływem pięciu lat od wydania lokalu. Roszczenie o usunięcie wady przedawnia się po roku od jej stwierdzenia, u konsumenta nie wcześniej niż po tych pięciu latach."
+  ]
+ ]
+},
+{
+ "slug": "wada-wentylacji-mieszkanie-ciag-wsteczny-nawiewniki-deweloper",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpowiedź dewelopera, zdjęcia kratek, okien i zawilgoceń oraz protokół kominiarski, jeżeli go masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wada wentylacji w mieszkaniu od dewelopera: grzyb, cofanie się powietrza i nawiewniki",
+ "metaTitle": "Wada wentylacji w mieszkaniu: grzyb i ciąg wsteczny",
+ "metaDesc": "Z kratki wieje zimnem, w rogu pojawia się grzyb, a deweloper każe otwierać okna? Pokazuję, kiedy to wada wentylacji i jak żądać jej usunięcia.",
+ "excerpt": "Ciąg wsteczny i grzyb w nowym mieszkaniu, a deweloper odpowiada, że trzeba wietrzyć. Pokazuję, co mówią warunki techniczne o nawiewnikach i jak sądy oceniają takie spory.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "wada wentylacji",
+  "ciąg wsteczny",
+  "nawiewniki",
+  "grzyb w mieszkaniu",
+  "rękojmia",
+  "deweloper",
+  "warunki techniczne"
+ ],
+ "cover": "/assets/blog-wada-wentylacji-mieszkanie-ciag-wsteczny-nawiewniki-deweloper.jpg",
+ "coverAlt": "Okładka wpisu: „Wada wentylacji – czy to wina okien?”, obok zaparowane okno PCV i ciemny nalot grzyba w narożniku ściany",
+ "related": [
+  "rekojmia-wady-lokalu"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może wymagać, żebym zimą trzymał uchylone okna?",
+   "a": "Sąd Rejonowy w Sopocie uznał, że wentylacja nie działa prawidłowo, jeżeli wymaga otwartych okien. Przy wentylacji grawitacyjnej dopływ powietrza mają zapewnić nawiewniki (§ 155 ust. 3 warunków technicznych)."
+  },
+  {
+   "q": "Czy to wada, jeżeli budynek wykonano zgodnie z projektem?",
+   "a": "Może być. Wadą jest niezgodność z umową, w tym brak właściwości, które mieszkanie powinno mieć ze względu na przeznaczenie (art. 556¹ § 1 pkt 1 k.c.). Wentylacja ma działać."
+  },
+  {
+   "q": "Czy mogę sam zamontować nawiewniki i obciążyć kosztem dewelopera?",
+   "a": "Bez zgody sądu naprawa na koszt dewelopera jest dopuszczalna tylko w wypadkach nagłych (art. 480 § 3 k.c.). W pozostałych przypadkach możesz wystąpić do sądu o upoważnienie do wykonania naprawy na jego koszt (art. 480 § 1 k.c.). Najpierw zażądaj usunięcia wady na piśmie i zbierz dowody."
+  },
+  {
+   "q": "Czy grzyb w mieszkaniu zawsze oznacza wadę wentylacji?",
+   "a": "Nie. Grzyb może wynikać z wentylacji, z przemarzających ścian albo ze sposobu użytkowania. Przyczynę ustala biegły. Dlatego przed oględzinami nie zamalowuj nalotu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pierwsza zima w nowym mieszkaniu. Z kratki w łazience wieje zimne powietrze, zapach z kuchni idzie do sypialni, rano szyby są mokre, a za szafą pojawia się czarny nalot. Piszesz do dewelopera. Odpowiedź przychodzi bez oględzin: to nie wada wentylacji, trzeba otwierać okna i wietrzyć."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Cofanie się powietrza w kratce (czyli ciąg wsteczny) może być wadą budynku, ale może też wynikać ze sposobu użytkowania. Sąd rozstrzyga to na podstawie dowodów. Najwięcej zależy od tego, co zrobisz w pierwszych tygodniach."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje od dewelopera mieszkanie na ostatnim piętrze nowego bloku. Budynek ma wentylację grawitacyjną, czyli bez wentylatorów: powietrze wpada przez okna i uchodzi kratkami w kuchni i łazience. Okna PCV są bardzo szczelne. Nawiewnik jest tylko w jednym oknie salonu."
+  ],
+  [
+   "p",
+   "Przy pierwszych mrozach z dwóch kratek zaczyna wiać zimne powietrze. W narożniku sypialni pojawia się grzyb. Nabywcy zgłaszają wadę na piśmie i żądają jej usunięcia. Deweloper odpisuje, że ciąg wsteczny to skutek niedostatecznego dopływu powietrza, za który odpowiada użytkownik."
+  ],
+  [
+   "p",
+   "Nabywcy dokumentują sposób użytkowania i zamawiają kominiarza. Protokół mówi: przy zamkniętych oknach ciąg wsteczny w dwóch kratkach, przewód za krótki ponad dachem, nawiewników za mało. Sąsiedzi obok mają to samo."
+  ],
+  [
+   "p",
+   "Zimą składają wniosek o zabezpieczenie dowodu, a potem pozywają dewelopera o odszkodowanie w wysokości kosztów naprawy. Biegły ustala, że brakuje nawiewników wymaganych warunkami technicznymi, a przewód jest za krótki. Grzyb to skutek braku wymiany powietrza, a sposób użytkowania jest prawidłowy. Biegły zaleca nawiewniki w pokojach i kuchni oraz podwyższenie przewodu albo nasadę kominową (nakładkę na wylot przewodu nad dachem)."
+  ],
+  [
+   "p",
+   "Sąd uznaje wadę i zasądza koszt robót według biegłego. Oddala tylko niewykazane żądanie zwrotu za stracony czas i prąd."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Deweloper stawia sprawę tak: wentylacja grawitacyjna działa tylko przy dopływie powietrza, a ten zapewnia użytkownik, otwierając nawiewnik albo okno. Jeżeli tego nie robi, sam odpowiada za ciąg wsteczny i wilgoć."
+  ],
+  [
+   "p",
+   "To częściowo prawda. Pytanie brzmi jednak inaczej: kto miał ten dopływ zapewnić. Odpowiedź dają warunki techniczne, czyli rozporządzenie, któremu musi odpowiadać każdy budynek."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech rzeczy: projektu wentylacji, liczby i rozmieszczenia nawiewników oraz protokołu kominiarskiego z pomiarem ciągu. Rozbieżność między nimi zwykle pokazuje, po czyjej stronie leży problem."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Rękojmię opisuje art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Wadą jest niezgodność rzeczy z umową, w szczególności gdy rzecz „nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia” (art. 556¹ § 1 pkt 1 k.c.). Mieszkanie ma nadawać się do mieszkania, także zimą przy zamkniętych oknach. Przy zakupie od dewelopera te przepisy stosuje się odpowiednio na podstawie art. 41a ustawy deweloperskiej."
+  ],
+  [
+   "p",
+   "Warunki techniczne z 2002 r. mówią wprost, kto zapewnia dopływ powietrza przy wentylacji grawitacyjnej. § 155 ust. 3:"
+  ],
+  [
+   "quote",
+   "„W przypadku zastosowania w pomieszczeniach innego rodzaju wentylacji niż wentylacja mechaniczna nawiewna lub nawiewno-wywiewna, dopływ powietrza zewnętrznego, w ilości niezbędnej dla potrzeb wentylacyjnych, należy zapewnić przez urządzenia nawiewne umieszczane w oknach, drzwiach balkonowych lub w innych częściach przegród zewnętrznych.”"
+  ],
+  [
+   "p",
+   "Przegrody zewnętrzne to ściany i stropy oddzielające mieszkanie od zewnątrz. Nawiewnik jest więc elementem budynku, który zapewnia projektant i wykonawca. Nie jest dodatkiem, który nabywca ma sobie dokupić. W tym brzmieniu przepis obowiązuje od 1.01.2009 (rozporządzenie z 6.11.2008, Dz.U. 2008 nr 201 poz. 1238). Wcześniej nawiewniki (albo wentylacja mechaniczna nawiewna) były wymagane przy oknach tak szczelnych, że nie przepuszczały potrzebnego powietrza."
+  ],
+  [
+   "p",
+   "Inne przepisy tego rozporządzenia, które pojawiają się w takich sprawach:"
+  ],
+  [
+   "ol",
+   [
+    "Urządzenia w mieszkaniu, w szczególności zużywające powietrze, „nie mogą wywoływać zakłóceń ograniczających skuteczność funkcjonowania wentylacji” (§ 150 ust. 8). To dotyczy np. okapu z silnikiem wpiętego w kratkę grawitacyjną.",
+    "Intensywność wymiany powietrza ma „uniemożliwiać powstanie zagrzybienia” (§ 322 ust. 1)."
+   ]
+  ],
+  [
+   "p",
+   "Od 1.12.2026 obowiązują nowe warunki techniczne (Dz.U. 2026 poz. 1579) i ten sam obowiązek nawiewników jest w ich § 157 ust. 3. Jeżeli przed 1.12.2026 złożono wniosek o pozwolenie na budowę, wydano pozwolenie albo dokonano zgłoszenia, stosuje się warunki z 2002 r., chyba że inwestor wniósł o stosowanie nowych (§ 394)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Orzeczenia sądów powszechnych w takich sprawach idą w obie strony. Rozstrzyga opinia biegłego i dowody na sposób użytkowania."
+  ],
+  [
+   "p",
+   "**Wentylacja ma działać przy zamkniętych oknach.** Sąd Rejonowy w Sopocie w wyroku z 28.12.2023 ([I C 336/23](https://www.saos.org.pl/judgments/519284)) rozpatrywał ciąg wsteczny w nowej nieruchomości od dewelopera. Deweloper bez oględzin obciążył użytkownika. Kominiarz ustalił za krótki przewód i uruchomił inny komin z projektu, po czym problem zniknął. Sąd uznał wadę, choć budynek wykonano zgodnie z projektem:"
+  ],
+  [
+   "quote",
+   "„Nie można uznać za prawidłowe działanie wentylacji w lokalu mieszkalnym pod warunkiem pozostawienia w nim otwartych okien.”"
+  ],
+  [
+   "p",
+   "Sąd zasądził koszt wykonania zastępczego, czyli naprawy zleconej innemu wykonawcy, a oddalił niewykazane odszkodowanie za czas i energię. Według Portalu Orzeczeń wyrok jest nieprawomocny."
+  ],
+  [
+   "p",
+   "**Szczelne okna bez nawiewników.** Sąd Okręgowy w Siedlcach w wyroku z 12.06.2015 ([I C 1326/09](https://www.saos.org.pl/judgments/169209)) rozpatrywał blok oddany przed 2009 r., w którym ściany łazienek przemarzały i pokrywały się grzybem. Sprzedający twierdził, że mieszkańcy nie rozszczelniają okien. Biegły, na którego opinii oparł się sąd, ustalił za niskie kanały i szczelne okna PCV bez nawiewników, niezgodne z warunkami technicznymi. Sąd powołał też zeznania mieszkańców:"
+  ],
+  [
+   "quote",
+   "„Dzieje się tak niezależnie od rozszczelnienia okien w mieszkaniu.”"
+  ],
+  [
+   "p",
+   "Sąd zasądził odszkodowanie na podstawie art. 471 k.c., w tym koszt naprawy wentylacji."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: gdy winny jest użytkownik.** Sąd Rejonowy w Świdnicy w wyroku z 30.09.2014 ([I C 460/11](https://www.saos.org.pl/judgments/65887)) oddalił powództwo o obniżenie ceny, choć biegły potwierdził niedostateczny dopływ powietrza. Nabywca zatykał zimą kratki, miał wentylator w kratce i nie rozszczelniał okien. Sąd podkreślił rolę użytkownika:"
+  ],
+  [
+   "quote",
+   "„Jak widać, ogromny wpływ na działanie wentylacji grawitacyjnej ma użytkownik mieszkania i to od niego w znacznym stopniu zależy prawidłowe działanie tej wentylacji (…).”"
+  ],
+  [
+   "p",
+   "Sąd przyjął też, że wymóg nawiewników obowiązuje dopiero od 1.01.2009, a lokal oddano w 2008 r. Nabywca nie wykazał ponadto, o ile wada obniża wartość mieszkania."
+  ],
+  [
+   "p",
+   "Podobnie skończyła się sprawa wspólnoty przed Sądem Apelacyjnym w Szczecinie (wyrok z 22.10.2020, [I ACa 271/18](https://www.saos.org.pl/judgments/430799)). Sąd ustalił, że w prawie wszystkich lokalach „zaklejane są nawiewniki, likwidowane są otwory dla potrzeb wentylacji grawitacyjnej (…), zabudowane lub zasłaniane są kratki wentylacyjne”, i nie uwzględnił roszczenia co do kominów."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoś wadę na piśmie od razu.** Data zgłoszenia dokumentuje stwierdzenie wady. Jeżeli jesteś konsumentem i wada ujawni się przed upływem roku od wydania mieszkania, domniemywa się, że istniała już wtedy (art. 556² k.c.).",
+    "**Zażądaj usunięcia wady i wyznacz termin.** Kupujący może żądać usunięcia wady, a sprzedawca ma to zrobić w rozsądnym czasie (art. 561 § 1 i § 2 k.c.). Koszty robocizny i materiałów ponosi sprzedawca (art. 561³ k.c.). Zapisz datę doręczenia. Jeżeli deweloper nie ustosunkuje się do żądania konsumenta w 14 dni, uważa się, że uznał je za uzasadnione (art. 561⁵ k.c.).",
+    "**Dokumentuj sposób użytkowania.** Zdjęcia z datą: odkryte kratki, otwarte nawiewniki, podcięcie drzwi łazienki, okap bez podłączenia do kratki. Odczyty temperatury i wilgotności z higrometru. To odpowiedź na typowy zarzut dewelopera.",
+    "**Zamów protokół kominiarski z pomiarem ciągu.** Przewody wentylacyjne kontroluje się co najmniej raz w roku. Grawitacyjne sprawdza mistrz kominiarski albo osoba z uprawnieniami budowlanymi odpowiedniej specjalności (art. 62 ust. 1 pkt 1 lit. c i ust. 6 Prawa budowlanego). Poproś zarządcę o protokół z kontroli okresowej budynku.",
+    "**Porozmawiaj z sąsiadami z tego samego pionu**, czyli z mieszkań położonych jedno nad drugim. Ten sam problem u kilku lokali to mocny dowód, że przyczyna leży w budynku.",
+    "**Nie pogarszaj swojej pozycji.** Nie zaklejaj kratek ani nawiewników, nie wkładaj wentylatora do kratki grawitacyjnej, nie podłączaj do niej okapu z silnikiem. Nie zamalowuj grzyba przed oględzinami.",
+    "**Zimą rozważ zabezpieczenie dowodu.** Ciąg wsteczny najlepiej widać przy mrozie. Wniosek o zabezpieczenie dowodu (art. 310 k.p.c.) pozwala, żeby biegły obejrzał wentylację właśnie wtedy.",
+    "**Wybierz roszczenie.** Najpierw żądanie usunięcia wady. Jeżeli deweloper go nie wykona, pozew o odszkodowanie w wysokości kosztów naprawy według biegłego (art. 471 k.c.). Drugą drogą jest wniosek o upoważnienie przez sąd do wykonania naprawy na koszt dewelopera (art. 480 § 1 k.c.). Obniżenie ceny wymaga wykazania, o ile wada zmniejsza wartość mieszkania, czyli zwykle wyceny rzeczoznawcy."
+   ]
+  ],
+  [
+   "p",
+   "Pilnuj terminów. Rękojmia za wady nieruchomości obejmuje wady stwierdzone przed upływem 5 lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od jej stwierdzenia, ale u konsumenta nie wcześniej niż z upływem tych 5 lat (art. 568 § 2 k.c.). Roszczenie odszkodowawcze z art. 471 k.c. przedawnia się z upływem 6 lat od dnia wymagalności, z końcem roku kalendarzowego (art. 118 i 120 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "Opłata od pozwu zależy od kwoty. Przy żądaniu ponad 4 000 do 7 500 zł wynosi 400 zł, ponad 7 500 do 10 000 zł – 500 zł (art. 13 ust. 1 ustawy o kosztach sądowych w sprawach cywilnych)."
+  ],
+  [
+   "p",
+   "Terminy i uprawnienia z rękojmi opisuję szerzej w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać. Jeżeli deweloper zwleka z naprawą, przeczytaj też Deweloper nie usuwa usterek: terminy, co zrobić krok po kroku i kiedy naprawisz na jego koszt."
+  ],
+  [
+   "h2",
+   "6. Kiedy deweloper ma rację"
+  ],
+  [
+   "p",
+   "Sąd przyjmie wersję dewelopera, jeżeli:"
+  ],
+  [
+   "ol",
+   [
+    "**Nawiewniki są, ale je zamykasz lub zaklejasz.** Tak było w sprawie szczecińskiej.",
+    "**Sam zakłóciłeś wentylację.** Okap z silnikiem albo wentylator w kratce grawitacyjnej, siatki, zabudowane kratki (§ 150 ust. 8).",
+    "**Ciąg wsteczny zdarza się tylko przy silnym wietrze.** Sporadyczne cofanie się powietrza to cecha wentylacji grawitacyjnej. Wadą jest ciąg stały i dokuczliwy mimo prawidłowego użytkowania."
+   ]
+  ],
+  [
+   "p",
+   "Osobna sytuacja to budynek projektowany przed 2009 r. Nawiewniki były wtedy wymagane tylko przy bardzo szczelnych oknach, więc deweloper może się bronić tym, że okna przepuszczały dość powietrza. Sądy oceniają to różnie: w Świdnicy powództwo oddalono, w Siedlcach uwzględniono."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może wymagać, żebym zimą trzymał uchylone okna?"
+  ],
+  [
+   "p",
+   "Sąd Rejonowy w Sopocie uznał, że wentylacja nie działa prawidłowo, jeżeli wymaga otwartych okien. Przy wentylacji grawitacyjnej dopływ powietrza mają zapewnić nawiewniki (§ 155 ust. 3 warunków technicznych)."
+  ],
+  [
+   "h3",
+   "Czy to wada, jeżeli budynek wykonano zgodnie z projektem?"
+  ],
+  [
+   "p",
+   "Może być. Wadą jest niezgodność z umową, w tym brak właściwości, które mieszkanie powinno mieć ze względu na przeznaczenie (art. 556¹ § 1 pkt 1 k.c.). Wentylacja ma działać."
+  ],
+  [
+   "h3",
+   "Czy mogę sam zamontować nawiewniki i obciążyć kosztem dewelopera?"
+  ],
+  [
+   "p",
+   "Bez zgody sądu naprawa na koszt dewelopera jest dopuszczalna tylko w wypadkach nagłych (art. 480 § 3 k.c.). W pozostałych przypadkach możesz wystąpić do sądu o upoważnienie do wykonania naprawy na jego koszt (art. 480 § 1 k.c.). Najpierw zażądaj usunięcia wady na piśmie i zbierz dowody."
+  ],
+  [
+   "h3",
+   "Czy grzyb w mieszkaniu zawsze oznacza wadę wentylacji?"
+  ],
+  [
+   "p",
+   "Nie. Grzyb może wynikać z wentylacji, z przemarzających ścian albo ze sposobu użytkowania. Przyczynę ustala biegły. Dlatego przed oględzinami nie zamalowuj nalotu."
+  ]
+ ]
+},
+{
+ "slug": "parking-zamiast-placu-zabaw-teren-osiedla-niezgodny-z-prospektem",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz prospekt ze szkicem zagospodarowania, umowę deweloperską i zdjęcia terenu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Teren osiedla niezgodny z prospektem: parking zamiast placu zabaw. Co może wspólnota",
+ "metaTitle": "Teren osiedla niezgodny z prospektem: co może wspólnota",
+ "metaDesc": "Deweloper obiecał w prospekcie plac zabaw, a zbudował parking? Pokazuję, kiedy wspólnota może żądać kosztu placu i po co jej przelewy roszczeń nabywców.",
+ "excerpt": "W prospekcie był ogrodzony plac zabaw, po oddaniu osiedla stoi tam parking. Pokazuję, jak sądy oceniają taką niezgodność i co musi zrobić wspólnota, zanim pozwie dewelopera.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "prospekt informacyjny",
+  "plac zabaw",
+  "teren osiedla",
+  "wspólnota mieszkaniowa",
+  "przelew roszczeń",
+  "rękojmia",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-parking-zamiast-placu-zabaw-teren-osiedla-niezgodny-z-prospektem.jpg",
+ "coverAlt": "Okładka wpisu: „Parking zamiast placu zabaw”, obok nowy parking między dwoma blokami nowego osiedla",
+ "related": [
+  "roszczenia-wspolnota-deweloper",
+  "wady-czesci-wspolnych"
+ ],
+ "faq": [
+  {
+   "q": "Czy deweloper może bronić się tym, że prospekt był poglądowy?",
+   "a": "Prospekt wraz z załącznikami stanowi integralną część umowy deweloperskiej (art. 23 ust. 2 ustawy deweloperskiej). Jeżeli plac był w prospekcie lub na szkicu zagospodarowania, deweloper zobowiązał się go wykonać."
+  },
+  {
+   "q": "Czy wspólnota może pozwać dewelopera bez zgody właścicieli?",
+   "a": "Nie. Bez przelewu roszczeń wspólnota nie ma legitymacji, czyli prawa do pozwania dewelopera o odszkodowanie za wady nieruchomości wspólnej (uchwała SN III CZP 48/04). Potrzebne są umowy przelewu od właścicieli lokali."
+  },
+  {
+   "q": "Co, jeżeli przelewu dokona tylko część właścicieli?",
+   "a": "Wspólnota dochodzi wtedy tylko ich roszczeń. Sąd może zasądzić część kosztu placu odpowiadającą udziałom tych właścicieli w nieruchomości wspólnej."
+  },
+  {
+   "q": "Czy to samo dotyczy ogrodzenia osiedla i zieleni?",
+   "a": "Reguła jest ta sama. Jeżeli ogrodzenie lub teren zielony opisano w rubryce o terenie wokół budynku albo zaznaczono na szkicu zagospodarowania, są częścią umowy."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupowaliście mieszkania na osiedlu z ogrodzonym placem zabaw i zielenią między budynkami. Tak było w prospekcie i na szkicu zagospodarowania. Po przeprowadzce w tym miejscu jest asfalt i sześć miejsc postojowych. Deweloper odpisuje, że teren osiedla niezgodny z prospektem to nie problem, bo prospekt był poglądowy, a budynki odebrał nadzór budowlany."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "To nie jest sprawa estetyki. Prospekt jest częścią umowy. Trudność leży gdzie indziej: wspólnota sama nie ma roszczeń wobec dewelopera, a nabywcy, którzy widzieli parking przed aktem notarialnym, mogą stracić rękojmię. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Deweloper buduje dwa budynki, razem 48 mieszkań. W prospekcie informacyjnym, w rubryce o standardzie terenu wokół budynku, wpisuje ogrodzony plac zabaw, teren zielony z ławkami i ogrodzenie osiedla z furtką. Na szkicu zagospodarowania terenu, który jest załącznikiem do prospektu, plac leży między budynkami. Nabywcy podpisują umowy deweloperskie i oświadczają w nich, że otrzymali prospekt."
+  ],
+  [
+   "p",
+   "Po oddaniu budynków w miejscu placu jest utwardzony parking na 6 aut. Zieleń to pas trawy przy chodniku. Ogrodzenia od ulicy nie ma. Parking powstaje już po podpisaniu aktów notarialnych."
+  ],
+  [
+   "p",
+   "Właściciele podejmują uchwałę, która upoważnia zarząd do przyjęcia przelewów i wytoczenia powództwa. Każdy z nich zawiera ze wspólnotą umowę przelewu roszczeń, czyli przenosi na wspólnotę prawo do żądania od dewelopera naprawienia wad nieruchomości wspólnej i odszkodowania. Wspólnota zamawia kosztorys placu z urządzeniami i montażem: ok. 95 000 zł brutto. Wzywa dewelopera do zapłaty, a potem go pozywa."
+  ],
+  [
+   "p",
+   "Sąd uznaje, że plac zabaw był elementem zobowiązania dewelopera. Wynikał z prospektu i szkicu zagospodarowania, a te są częścią umowy deweloperskiej. Brak placu to nienależyte wykonanie umowy. Sąd zasądza koszt urządzenia placu z odsetkami. Za te pieniądze wspólnota, po kolejnej uchwale, likwiduje parking i buduje plac na nieruchomości wspólnej."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie trzeba odpowiedzieć na trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "**Czy prospekt wiąże dewelopera**, czy był tylko ilustracją oferty.",
+    "**Kto może pozwać**: wspólnota czy każdy nabywca osobno.",
+    "**Czy nabywcy, którzy widzieli parking przed aktem**, zachowali rękojmię."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od prospektu ze wszystkimi aneksami i szkicem zagospodarowania. Potem porównuję je z umową deweloperską i aktem notarialnym. Sprawdzam też, czy parking stał już w dniu aktu. Jeżeli plac jest w prospekcie, a umowa nie zawiera podkreślonej zmiany, która go usuwa, sprawa ma punkt oparcia."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Deweloper musi sporządzić prospekt informacyjny (art. 20 ust. 1 ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz o Deweloperskim Funduszu Gwarancyjnym, dalej: ustawa deweloperska). Doręcza go przed umową deweloperską albo rezerwacyjną (art. 21 ust. 1). Kluczowy jest art. 23 ust. 2:"
+  ],
+  [
+   "quote",
+   "„Prospekt informacyjny wraz z załącznikami stanowi integralną część umowy deweloperskiej (...)”"
+  ],
+  [
+   "p",
+   "Wzór prospektu jest załącznikiem do ustawy. Nie wymienia placu zabaw ani ogrodzenia z nazwy. Trafiają one do prospektu przez rubrykę:"
+  ],
+  [
+   "quote",
+   "„Standard prac wykończeniowych w części wspólnej budynku i terenie wokół niego, stanowiącym część wspólną nieruchomości”"
+  ],
+  [
+   "p",
+   "oraz przez załącznik nr 3, czyli „szkic koncepcji zagospodarowania terenu inwestycji i jego otoczenia”."
+  ],
+  [
+   "p",
+   "Deweloper może zmienić prospekt przed umową, ale musi doręczyć aneks albo nowy prospekt (art. 22 ust. 1). Zmiany wprowadzone między doręczeniem prospektu a umową podkreśla się w umowie i wiążą one nabywcę tylko za jego zgodą (art. 35 ust. 2 i 3)."
+  ],
+  [
+   "p",
+   "Roszczenia po odbiorze opierają się na Kodeksie cywilnym. Wadą jest niezgodność rzeczy z umową, w szczególności gdy rzecz (art. 556¹ § 1 k.c.):"
+  ],
+  [
+   "quote",
+   "„2) nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym przedstawiając próbkę lub wzór; (...) 4) została kupującemu wydana w stanie niezupełnym.”"
+  ],
+  [
+   "p",
+   "Drugą podstawą jest odpowiedzialność kontraktowa z art. 471 k.c.:"
+  ],
+  [
+   "quote",
+   "„Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania (...)”"
+  ],
+  [
+   "p",
+   "Ograniczenie rękojmi zawiera art. 557 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest zwolniony od odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy.”"
+  ],
+  [
+   "p",
+   "Obok jest prawo publiczne. Wymogi warunków technicznych zależą od daty wniosku o pozwolenie na budowę. Przy wnioskach od 1.04.2024 ogrodzony plac zabaw wykonuje się, gdy budynek lub zespół budynków wielorodzinnych ma ponad 20 mieszkań, z wyjątkami (§ 40 rozporządzenia z 2002 r., stosowanego przejściowo). Przy starszych wnioskach przepis kazał przewidzieć place zabaw „stosownie do potrzeb użytkowych”. Inwestycje z wnioskiem złożonym od 1.12.2026 podlegają § 33 nowych warunków technicznych. Roszczenie nabywców wobec dewelopera wynika jednak z umowy i prospektu."
+  ],
+  [
+   "h2",
+   "4. Teren osiedla niezgodny z prospektem: jak rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Plac zabaw z dokumentacji sprzedaży to zobowiązanie dewelopera.** Sąd Okręgowy w Warszawie w wyroku z 18.10.2019 ([XXIV C 1200/17](https://orzeczenia.ms.gov.pl/details/$N/154505000007203_XXIV_C_001200_2017_Uz_2019-11-07_001)) rozpatrywał pozew wspólnoty. Prospekt dołączony do umów deweloperskich przewidywał plac zabaw, a projekt wykonawczy określał konkretne urządzenie. Deweloper zamontował urządzenie bez atestu, potem je usunął. Właściciele wszystkich lokali przelali na wspólnotę roszczenia. Sąd oparł zobowiązanie dewelopera przede wszystkim na projekcie wykonawczym, a prospekt wzmacniał ten wniosek. Zasądził 120 413,31 zł, czyli koszt urządzenia z montażem, z odsetkami:"
+  ],
+  [
+   "quote",
+   "„Z ustalonego w sprawie stanu faktycznego wynika, że nabywcom nieruchomości lokale oraz nieruchomość wspólna zostały im przedstawione wraz z atrakcyjnym placem zabaw. Dla części nabywców była to istotna okoliczność, warunkująca nabycie konkretnego lokalu.”"
+  ],
+  [
+   "p",
+   "Sprawa dotyczyła dawnej ustawy deweloperskiej z 2011 r. Portal Orzeczeń oznacza ten wyrok jako nieprawomocny."
+  ],
+  [
+   "p",
+   "**Wspólnota bez przelewu przegrywa.** Sąd Najwyższy w uchwale z 23.09.2004 ([III CZP 48/04](https://www.saos.org.pl/judgments/82862)) przesądził:"
+  ],
+  [
+   "quote",
+   "„Wspólnota mieszkaniowa nie ma legitymacji czynnej do dochodzenia roszczeń odszkodowawczych, związanych z wadami fizycznymi nieruchomości wspólnej, w stosunku do sprzedawcy odrębnej własności lokalu mieszkalnego, chyba że właściciel lokalu przelał na nią te roszczenia.”"
+  ],
+  [
+   "p",
+   "**Przelew na wspólnotę jest dopuszczalny.** Sąd Najwyższy w składzie 7 sędziów w uchwale z 29.01.2014 ([III CZP 84/13](https://www.saos.org.pl/judgments/104263)) rozstrzygnął:"
+  ],
+  [
+   "quote",
+   "„Właściciel lokalu może na podstawie umowy przelewu przenieść na wspólnotę mieszkaniową uprawnienia przysługujące mu wobec sprzedawcy lokalu w związku z wadami fizycznymi nieruchomości wspólnej.”"
+  ],
+  [
+   "p",
+   "SN zastrzegł, że przelew nie obejmuje prawa do odstąpienia od umowy. W tamtej sprawie przelewów dokonali właściciele z udziałami ok. 48% i sąd okręgowy uwzględnił powództwo tylko w tej części. Liczy się więc udział w nieruchomości wspólnej właścicieli, którzy podpiszą przelew."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: wiedza nabywcy przy akcie.** Sąd Okręgowy w Warszawie w wyroku z 9.10.2024 ([I C 275/24](https://www.saos.org.pl/judgments/522271)) oddalił powództwo o obniżenie ceny. Deweloper zapewnił dojazd z innej strony, niż opisały prospekt i umowa deweloperska. Nabywca wiedział o tym przed umową przyrzeczoną, czyli aktem notarialnym, którym deweloper przenosi własność lokalu. Na jego wniosek wpisano do aktu, że nie akceptuje oświadczenia dewelopera o dostępie do drogi. Sąd uznał, że to nie wystarcza: wady nie ma, a nawet gdyby była, rękojmię wyłącza art. 557 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Przystąpienie do umowy przyrzeczonej o treści zaproponowanej przez pozwanego stanowiło dorozumiane wyrażenie zgody na nabycie rzeczy o takich cechach, jakie wynikają z postanowień tej umowy.”"
+  ],
+  [
+   "p",
+   "Sąd nie badał odszkodowania, bo nie objął go pozew. Prawomocności tego wyroku nie ustaliłem. Wniosek: zastrzeżenie w akcie nie ratuje rękojmi nabywcy, który znał stan terenu. Pozew trzeba oprzeć także na art. 471 k.c., choć i tam deweloper podniesie argument o zgodzie na ten stan."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dokumenty.** Prospekt z aneksami i szkicem zagospodarowania, umowę deweloperską, akty notarialne, zdjęcia terenu, pozwolenie na użytkowanie i projekt zagospodarowania.",
+    "**Sprawdź, gdzie leży teren placu.** Z księgi wieczystej ustal, czy działka z parkingiem należy do nieruchomości wspólnej. Od tego zależy, czy wspólnota zbuduje na niej plac.",
+    "**Podejmij uchwałę i zbierz przelewy.** Uchwała upoważnia zarząd do przyjęcia przelewów i wytoczenia powództwa. Umowy przelewu (art. 509 § 1 k.c.) zbierz od jak największej liczby właścicieli. Powinny obejmować roszczenia z rękojmi i odszkodowania.",
+    "**Zleć kosztorys** placu z urządzeniami i montażem. To podstawa kwoty w wezwaniu i w pozwie.",
+    "**Wezwij dewelopera z terminem.** Najpierw do urządzenia placu, potem do zapłaty kosztu według kosztorysu.",
+    "**Złóż pozew o zapłatę.** Podstawą jest art. 471 k.c., a żądania z rękojmi mogą być obok. Opłata od pozwu przy kwocie powyżej 20 000 zł wynosi 5% wartości przedmiotu sporu, czyli żądanej kwoty (art. 13 ust. 2 ustawy o kosztach sądowych w sprawach cywilnych). Przy żądaniu 95 000 zł to 4 750 zł.",
+    "**Rozważ zawiadomienie nadzoru budowlanego.** Istotne odstąpienie od zatwierdzonego projektu zagospodarowania wymaga zmiany pozwolenia na budowę (art. 36a ust. 1 Prawa budowlanego). Zamiana placu na parking może nim być, np. gdy narusza plan miejscowy (art. 36a ust. 5 pkt 5)."
+   ]
+  ],
+  [
+   "p",
+   "Pilnuj terminów. Rękojmia obejmuje wady stwierdzone w 5 lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się po roku od stwierdzenia, u konsumenta nie wcześniej niż po tych 5 latach (art. 568 § 2 k.c.). Nie jest przesądzone, czy to wydłużenie działa na rzecz wspólnoty po przelewie. Odszkodowanie z art. 471 k.c. przedawnia się po 6 latach, z końcem roku kalendarzowego (art. 118 k.c.)."
+  ],
+  [
+   "p",
+   "Co musi zawierać prospekt, piszę w tekście Prospekt informacyjny dewelopera: co zawiera i co sprawdzić, zanim podpiszesz umowę. O tym, kto dochodzi roszczeń z części wspólnych, przeczytasz w tekście Wady części wspólnych budynku: kto dochodzi roszczeń od dewelopera, wspólnota czy właściciel."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "ol",
+   [
+    "**Aneks do prospektu.** Jeżeli przed umową deweloper doręczył aneks usuwający plac, a nabywca zgodził się na podkreśloną zmianę, niezgodności nie ma (art. 22 ust. 1 i art. 35 ust. 2–3 ustawy deweloperskiej).",
+    "**Parking widoczny przy akcie.** Rękojmię wyłącza sama wiedza o wadzie w chwili zawarcia umowy (art. 557 § 1 k.c.). Zastrzeżenie w akcie jej nie ratuje, ale jest dowodem, że nabywca nie zgodził się na zmianę. Odszkodowania z art. 471 k.c. można dochodzić, lecz deweloper podniesie, że podpisując akt, nabywca zgodził się na stan terenu. Wynik zależy od dowodów.",
+    "**Plac tylko w reklamie.** Jeżeli plac był na wizualizacji w folderze, ale nie w prospekcie ani w umowie, ryzyko rośnie. Folder dewelopera to jego zapewnienie (art. 556¹ § 1 pkt 2 k.c.), ale trudniej je udowodnić niż treść prospektu.",
+    "**Odstąpienie od umowy zwykle nie wchodzi w grę.** Ustawa deweloperska pozwala odstąpić od umowy, gdy jej treść nie zgadza się z prospektem albo prospekt nie zgadza się ze stanem faktycznym. Termin to jednak 30 dni od zawarcia umowy (art. 43 ust. 1 pkt 2 i 4 oraz ust. 2), a parking powstaje zwykle znacznie później.",
+    "**Pieniądze zamiast przywrócenia.** Usunięcia wady w naturze można żądać w terminach rękojmi (art. 561 § 1 k.c.). W sprawie warszawskiej sąd zasądził równowartość urządzenia."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy deweloper może bronić się tym, że prospekt był poglądowy?"
+  ],
+  [
+   "p",
+   "Prospekt wraz z załącznikami stanowi integralną część umowy deweloperskiej (art. 23 ust. 2 ustawy deweloperskiej). Jeżeli plac był w prospekcie lub na szkicu zagospodarowania, deweloper zobowiązał się go wykonać."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może pozwać dewelopera bez zgody właścicieli?"
+  ],
+  [
+   "p",
+   "Nie. Bez przelewu roszczeń wspólnota nie ma legitymacji, czyli prawa do pozwania dewelopera o odszkodowanie za wady nieruchomości wspólnej (uchwała SN III CZP 48/04). Potrzebne są umowy przelewu od właścicieli lokali."
+  ],
+  [
+   "h3",
+   "Co, jeżeli przelewu dokona tylko część właścicieli?"
+  ],
+  [
+   "p",
+   "Wspólnota dochodzi wtedy tylko ich roszczeń. Sąd może zasądzić część kosztu placu odpowiadającą udziałom tych właścicieli w nieruchomości wspólnej."
+  ],
+  [
+   "h3",
+   "Czy to samo dotyczy ogrodzenia osiedla i zieleni?"
+  ],
+  [
+   "p",
+   "Reguła jest ta sama. Jeżeli ogrodzenie lub teren zielony opisano w rubryce o terenie wokół budynku albo zaznaczono na szkicu zagospodarowania, są częścią umowy."
+  ]
+ ]
+},
+{
+ "slug": "pompa-ciepla-wada-dom-od-dewelopera",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpowiedź dewelopera, odmowę producenta oraz pomiary temperatur, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wada pompy ciepła w domu od dewelopera: kto odpowiada, deweloper czy producent?",
+ "metaTitle": "Wada pompy ciepła w domu od dewelopera: kto odpowiada?",
+ "metaDesc": "Pompa ciepła nie grzeje przy mrozie, a deweloper odsyła do producenta? Pokazuję, kiedy odpowiada deweloper z rękojmi i jak zgłosić wadę.",
+ "excerpt": "Pierwsza zima w nowym domu, przy −10°C w pokojach 17°C, a deweloper odsyła do producenta pompy. Pokazuję, dlaczego gwarancja producenta nie zwalnia dewelopera.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Spory z deweloperem",
+ "tags": [
+  "rękojmia",
+  "pompa ciepła",
+  "gwarancja producenta",
+  "dom od dewelopera",
+  "wady domu",
+  "deweloper"
+ ],
+ "cover": "/assets/blog-pompa-ciepla-wada-dom-od-dewelopera.jpg",
+ "coverAlt": "Okładka wpisu: „Pompa nie grzeje – kto odpowiada?”, obok jednostka zewnętrzna pompy ciepła przy nowym domu zimą",
+ "related": [
+  "rekojmia-wady-lokalu",
+  "gwarancja-jakosci-lokal"
+ ],
+ "faq": [
+  {
+   "q": "Czy muszę najpierw skorzystać z gwarancji producenta?",
+   "a": "Nie. Rękojmię wobec dewelopera możesz wykonywać niezależnie od gwarancji (art. 579 § 1 k.c.)."
+  },
+  {
+   "q": "Producent odmówił, bo „wina instalacji”. Co dalej?",
+   "a": "Gwarancja obejmuje co do zasady tylko wady tkwiące w samym urządzeniu (art. 578 k.c.). Za dobór mocy odpowiada deweloper (art. 556¹ § 1 pkt 1 k.c.), tak samo za montaż i uruchomienie (art. 556¹ § 3 k.c.). Dołącz odmowę producenta do żądania."
+  },
+  {
+   "q": "Ile mam czasu na zgłoszenie wady pompy w domu od dewelopera?",
+   "a": "Deweloper odpowiada za wady nieruchomości stwierdzone przed upływem 5 lat od wydania domu (art. 568 § 1 k.c.). Po stwierdzeniu wady nie zwlekaj z pisemnym żądaniem."
+  },
+  {
+   "q": "Kto płaci za wymianę pompy?",
+   "a": "Sprzedawca. Art. 561³ k.c. obejmuje koszty demontażu, robocizny, materiałów oraz ponownego zamontowania i uruchomienia."
+  },
+  {
+   "q": "A jeśli pompę kupiłem i zamontowałem sam, po odbiorze domu?",
+   "a": "Wtedy odpowiada sprzedawca albo instalator pompy, nie deweloper. Przy umowie konsumenckiej zawartej od 1.01.2023 stosuje się przepisy ustawy o prawach konsumenta, a nie k.c. o rękojmi."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pierwsza zima w nowym domu. Na zewnątrz −10°C, sterownik pokazuje 21°C, a w pokojach jest 17°C. Pompa ciepła pracuje bez przerwy, włącza się grzałka, rachunek za prąd rośnie. Piszesz do dewelopera o wadzie. Odpowiedź: to nie wada domu, pompa jest na gwarancji producenta, proszę zgłosić się do serwisu."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Producent odpisuje, że urządzenie jest sprawne, a problem leży w doborze i instalacji. Pokażę na przykładzie, kto za to odpowiada i od czego zacząć."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupują od dewelopera dom w zabudowie bliźniaczej, około 140 m². W standardzie wykończenia stoi: ogrzewanie pompą ciepła, ogrzewanie podłogowe, niskie rachunki. Przy akcie notarialnym dostają kartę gwarancyjną producenta pompy. Gwarancja trwa 5 lat, pod warunkiem corocznego przeglądu w autoryzowanym serwisie. Odbiór jest w maju, protokół bez uwag."
+  ],
+  [
+   "p",
+   "W styczniu, przy −10°C, w pokojach jest 17–18°C. Serwis producenta wymienia czujnik i zmienia krzywą grzewczą (czyli ustawienie, które mówi pompie, jak mocno grzać przy danej temperaturze na zewnątrz). Poprawy nie ma. Rachunki za prąd są dwa razy wyższe niż zapowiadane."
+  ],
+  [
+   "p",
+   "Deweloper odpowiada mailem, że to sprawa gwarancji producenta. Producent odmawia naprawy na piśmie. Urządzenie jest sprawne, a za dobór mocy do budynku i za instalację gwarancja nie odpowiada."
+  ],
+  [
+   "p",
+   "Nabywcy wysyłają deweloperowi pisemne żądanie usunięcia wady. Chcą wymiany pompy na urządzenie o właściwej mocy albo dołożenia źródła szczytowego (czyli dodatkowego ogrzewania na największe mrozy, np. kotła lub grzałki). Dołączają pomiary temperatur, odmowę producenta i standard wykończenia. Deweloper milczy ponad 14 dni. Po kolejnym piśmie, z powołaniem skutku tego milczenia, wymienia pompę na swój koszt. Sprawa nie trafia do sądu."
+  ],
+  [
+   "h2",
+   "2. Problem: wada pompy ciepła w domu od dewelopera a gwarancja producenta"
+  ],
+  [
+   "p",
+   "Deweloper traktuje pompę jak osobne urządzenie ze sklepu. Nabywcy kupili jednak dom, w którym deweloper, przez swojego instalatora, dobrał, zamontował i uruchomił instalację grzewczą."
+  ],
+  [
+   "p",
+   "Przy niedogrzaniu przy mrozie trzeba ustalić przyczynę. Możliwe są trzy:"
+  ],
+  [
+   "ol",
+   [
+    "**Wada samego urządzenia.** Fabryczna usterka sprężarki, sterownika, czujnika.",
+    "**Zły dobór lub montaż.** Za mała moc do budynku, pompa niedopasowana do instalacji, źle ustawione uruchomienie.",
+    "**Eksploatacja.** Zmiany nastaw wbrew instrukcji, brak przeglądów, zmiany zlecone przez samego nabywcę."
+   ]
+  ],
+  [
+   "p",
+   "W orzeczeniach o pompach ciepła, które znalazłem, przyczyną był zły dobór lub montaż. Za to producent z gwarancji co do zasady nie odpowiada. Odpowiada sprzedawca domu."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od trzech dokumentów: karty gwarancyjnej producenta, pisemnej odmowy producenta i odpowiedzi dewelopera. Jeżeli producent napisał, że urządzenie jest sprawne, a winny jest dobór, to zwykle najmocniejszy dowód przeciwko deweloperowi."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest rękojmia z Kodeksu cywilnego. Ustawa deweloperska obejmuje także umowy o dom jednorodzinny (art. 2 ust. 1 pkt 4 i 5). Jej art. 41a odsyła do przepisów k.c. o rękojmi przy sprzedaży. Art. 556 k.c.:"
+  ],
+  [
+   "quote",
+   "„Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę (rękojmia).”"
+  ],
+  [
+   "p",
+   "Rzeczą sprzedaną jest dom, a pompa zamontowana na stałe jest jego częścią. Według art. 47 § 2 k.c. częścią składową jest to, czego nie można odłączyć bez uszkodzenia lub istotnej zmiany całości albo przedmiotu odłączonego. W sprawie łódzkiej, opisanej niżej, sądy przyjęły, że pompa ciepła z osprzętem (elementami potrzebnymi do jej pracy) stała się częścią składową nieruchomości."
+  ],
+  [
+   "p",
+   "Wadą jest niezgodność z umową. Art. 556¹ § 1 pkt 1 k.c. wskazuje przypadek, gdy rzecz:"
+  ],
+  [
+   "quote",
+   "„nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia”"
+  ],
+  [
+   "p",
+   "Dom ma dawać się ogrzać zimą. Warunki techniczne każą liczyć instalację tak, aby w pokojach było +20°C. Przy domach z wnioskiem o pozwolenie na budowę lub zgłoszeniem sprzed 1.12.2026 to § 134 ust. 2 rozporządzenia z 2002 r. Stosuje się je nadal na podstawie § 394 nowego rozporządzenia. Przy nowszych to samo mówi § 133 ust. 2 rozporządzenia z 20.11.2026."
+  ],
+  [
+   "p",
+   "Instalację liczy się dla temperatury obliczeniowej, czyli najniższej temperatury na zewnątrz, przy której dom ma się jeszcze ogrzać. W sprawie łódzkiej było to −20°C. Jeżeli przy −10°C w pokojach jest 17°C, to mocny sygnał wady."
+  ],
+  [
+   "p",
+   "Na argument o producencie odpowiada art. 556¹ § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„Rzecz sprzedana ma wadę także w razie nieprawidłowego jej zamontowania i uruchomienia, jeżeli czynności te zostały wykonane przez sprzedawcę lub osobę trzecią, za którą sprzedawca ponosi odpowiedzialność (…)”"
+  ],
+  [
+   "p",
+   "Instalator dewelopera jest taką osobą trzecią. Liczą się też zapewnienia. Jeżeli kupującym jest konsument, publiczne zapewnienia producenta, np. w karcie katalogowej albo reklamie, traktuje się na równi z zapewnieniem sprzedawcy (art. 556¹ § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Gwarancja producenta ma węższy zakres. Art. 578 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli w gwarancji inaczej nie zastrzeżono, odpowiedzialność z tytułu gwarancji obejmuje tylko wady powstałe z przyczyn tkwiących w sprzedanej rzeczy.”"
+  ],
+  [
+   "p",
+   "Stąd odmowa producenta w naszej sprawie: zły dobór mocy nie tkwi w urządzeniu."
+  ],
+  [
+   "p",
+   "Najważniejszy przepis to art. 579 § 1 i 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„§ 1. Kupujący może wykonywać uprawnienia z tytułu niezgodności rzeczy sprzedanej z umową niezależnie od uprawnień wynikających z gwarancji. § 2. Wykonanie uprawnień z gwarancji nie wpływa na odpowiedzialność sprzedawcy z tytułu niezgodności rzeczy sprzedanej z umową.”"
+  ],
+  [
+   "p",
+   "Ustawa nie przewiduje kolejności. Nie musisz najpierw przejść całej procedury gwarancyjnej."
+  ],
+  [
+   "p",
+   "Umowa tego nie zmieni. U konsumenta rękojmię można ograniczyć lub wyłączyć tylko w przypadkach z przepisów szczególnych (art. 558 § 1 k.c.). Zdanie w umowie, że „za urządzenia odpowiada wyłącznie producent”, nie zdejmuje z dewelopera rękojmi."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W publicznych bazach orzeczeń nie znalazłem wyroku, w którym spór dotyczyłby pompy ciepła w domu od dewelopera. Są dwie linie, które razem dają odpowiedź. Pierwsza: źle dobrana pompa to wada. Druga: gwarancja producenta nie zwalnia sprzedawcy."
+  ],
+  [
+   "p",
+   "**SO w Łodzi, wyrok z 6.07.2026, [III Ca 1787/25](https://orzeczenia.ms.gov.pl/details/$N/152510000001503_III_Ca_001787_2025_Uz_2026-07-06_001).** Właścicielka domu zleciła firmie dobór, montaż i uruchomienie powietrznej pompy ciepła. Była to umowa o dzieło, a do wad dzieła stosuje się przepisy o rękojmi przy sprzedaży (art. 638 § 1 k.c.). Od pierwszej jesieni w pokojach było 17–19°C, choć sterownik pokazywał 23°C. Wymiana całej jednostki zewnętrznej i wewnętrznej nic nie dała. Biegły z zakresu urządzeń grzewczych ustalił, że moc pompy jest za mała wobec potrzeb budynku przy temperaturze projektowej −20°C. Sąd okręgowy oddalił apelację wykonawcy i utrzymał zwrot pieniędzy po odstąpieniu od umowy:"
+  ],
+  [
+   "quote",
+   "„Sąd Rejonowy, opierając się na opinii biegłego (…) ustalił, że pozwany nie wywiązał się z umowy zawartej z powódką nie dlatego, że zamontował w jej domu pompę ciepła, która okazała się urządzeniem wadliwym, lecz dlatego, że przy jej doborze nie uwzględnił mocy grzewczej urządzenia i nie dobrał go do potrzeb i możliwości technicznych ogrzania budynku.”"
+  ],
+  [
+   "p",
+   "Pozwanym był instalator, nie deweloper. Teza jest jednak ta sama: niewydolność przy mrozie to wada doboru. W domu od dewelopera dobór i montaż to świadczenie dewelopera."
+  ],
+  [
+   "p",
+   "**SR Szczecin-Centrum w Szczecinie, wyrok z 24.09.2024, [III C 422/23](https://www.saos.org.pl/judgments/515911).** Nabywcy lokalu od dewelopera potwierdzili w umowie odbiór gwarancji producentów lub wykonawców elementów lokalu, m.in. karty gwarancyjnej drzwi. Deweloper twierdził, że co do zamka drzwi nabywcy powinni dochodzić roszczeń z gwarancji producenta. Sąd odpowiedział:"
+  ],
+  [
+   "quote",
+   "„Powodowie dokonali wyboru dochodzenia roszczeń z tytułu rękojmi za wady sprzedanego lokalu i fakt udzielenia przez producenta drzwi gwarancji jakości nie zwalnia sprzedawcy z obowiązków wynikających z przepisów o rękojmi.”"
+  ],
+  [
+   "p",
+   "Sąd uwzględnił też skutek milczenia. Deweloper odpowiedział na oświadczenie o obniżeniu ceny po 14 dniach, więc uznano je za uzasadnione (art. 561⁵ k.c.). Powództwo uwzględniono w całości. To wyrok pierwszej instancji o lokalu i drzwiach, ale zasada jest ta sama."
+  ],
+  [
+   "p",
+   "**SR w Bydgoszczy, wyrok z 11.08.2026, [VIII GC 536/26](https://www.saos.org.pl/judgments/554410).** Sprzedawca odesłał kupującego do producenta. Po około 6 miesiącach bez sprawnego urządzenia kupujący odstąpił od umowy, a sąd uznał to za skuteczne:"
+  ],
+  [
+   "quote",
+   "„W tym stanie rzeczy, odesłanie powoda przez pozwanego do producenta nie mogło być utożsamiane ani z wygaśnięciem odpowiedzialności pozwanego z tytułu rękojmi, ani z rezygnacją powoda z przysługujących mu wobec sprzedawcy uprawnień.”"
+  ],
+  [
+   "p",
+   "To sprawa przedsiębiorcy o rzecz ruchomą, rozstrzygnięta w pierwszej instancji."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: SA w Białymstoku, wyrok z 3.03.2016, [I ACa 982/15](https://www.saos.org.pl/judgments/215098).** Nabywca lokalu nie mógł go dogrzać, ale na jego życzenie zrezygnowano z głowic termostatycznych, a sterowanie zapewniał system zamontowany przez niego samego. Sąd oddalił żądanie obniżenia ceny, aprobując ocenę sądu pierwszej instancji:"
+  ],
+  [
+   "quote",
+   "„W ocenie Sądu Okręgowego powód nie może więc obecnie zasadnie domagać się obniżenia ceny lokalu mieszkalnego skoro sam zdecydował o rozwiązaniach, które obecnie wpływają na komfort cieplny w lokalu mieszkalnym i piwnicach.”"
+  ],
+  [
+   "p",
+   "Wyrok zapadł na gruncie dawnych przepisów o rękojmi, sprzed 25.12.2014. Teza o skutkach własnych wyborów nabywcy pozostaje aktualna."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zawiadom dewelopera na piśmie.** Mail i list polecony, nawet jeżeli równolegle zgłaszasz wadę producentowi. Art. 579 § 3 k.c. zawiesza bieg terminu rękojmi w czasie gwarancji dopiero z dniem zawiadomienia sprzedawcy o wadzie. Samo zgłoszenie do producenta tego nie robi.",
+    "**Sformułuj konkretne żądanie.** Usunięcie wady tak, aby w pokojach było 20°C. Może to być wymiana pompy na urządzenie o właściwej mocy albo dołożenie źródła szczytowego (art. 561 § 1 k.c.). Wskaż termin i dołącz dowody.",
+    "**Pilnuj 14 dni.** Konsument zażądał usunięcia wady, a sprzedawca nie odpowiedział w 14 dni? Wtedy uważa się, że uznał żądanie za uzasadnione (art. 561⁵ k.c.). Zachowaj dowód doręczenia.",
+    "**Mierz temperatury zimą.** Rejestrator w każdym pokoju i temperatura na zewnątrz, przez kilka tygodni. Zdjęcia sterownika to za mało. W sprawie łódzkiej sąd napisał: „Prawidłowe odczyty elektroniczne na panelu sterowania nie mogą stanowić dowodu na należytą temperaturę w pomieszczeniach (…)”.",
+    "**Zbieraj zużycie prądu i protokoły serwisu.** Zachowaj odmowę producenta na piśmie. Rób przeglądy gwarancyjne. Dla rękojmi nie są warunkiem, ale chronią gwarancję. Bez nich deweloper może mówić o złej eksploatacji.",
+    "**Zażądaj dokumentów od dewelopera.** Projekt instalacji centralnego ogrzewania, obliczenie zapotrzebowania na ciepło, karta katalogowa pompy z mocą przy niskich temperaturach, protokół uruchomienia, świadectwo charakterystyki energetycznej.",
+    "**Zachowaj standard wykończenia i reklamy.** To dowód zapewnień dewelopera i producenta o ogrzewaniu i kosztach (art. 556¹ § 1 pkt 2 i § 2 k.c.).",
+    "**W sądzie wnioskuj o właściwego biegłego.** Z zakresu urządzeń grzewczych, nie tylko budowlanego. W sprawie łódzkiej to opinia takiego biegłego przesądziła, że zawinił dobór mocy."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw proszę o kartę gwarancyjną, odmowę producenta i projekt instalacji. Dopiero potem piszę żądanie do dewelopera."
+  ],
+  [
+   "p",
+   "**Terminy.** Deweloper odpowiada, jeżeli wadę nieruchomości stwierdzisz przed upływem 5 lat od wydania (art. 568 § 1 k.c.). Roszczenie o usunięcie wady przedawnia się z upływem roku od stwierdzenia wady. U konsumenta nie może to nastąpić przed upływem tych 5 lat (art. 568 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "Tryb z art. 41 ustawy deweloperskiej (14 dni na odpowiedź, 30 dni na usunięcie uznanych wad) dotyczy wad zgłoszonych przy odbiorze i do dnia umowy przenoszącej własność (art. 41 ust. 19). Niewydolność pompy ujawnia się zwykle w pierwszej zimie, już po przeniesieniu własności. Wtedy działasz z rękojmi k.c. Różnice opisuję w tekście Rękojmia za wady mieszkania: rynek pierwotny i wtórny, terminy i co możesz żądać."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i ograniczenia"
+  ],
+  [
+   "p",
+   "**Twoje zmiany lokatorskie.** To zmiany standardu zamówione przez nabywcę przed odbiorem. Jeżeli w ich ramach sam wybrałeś słabszą pompę albo zrezygnowałeś ze źródła szczytowego, deweloper użyje tego argumentu. Rękojmia może wtedy nie pomóc, jak w sprawie z Białegostoku."
+  ],
+  [
+   "p",
+   "**Dowód po roku.** U konsumenta działa domniemanie z art. 556² k.c. Jeżeli wadę stwierdzono przed upływem roku od wydania, przyjmuje się, że istniała już przy przejściu niebezpieczeństwa na kupującego. Co do zasady to chwila wydania domu. Później tego domniemania nie ma. Pomiary z pierwszej zimy są więc najcenniejsze."
+  ],
+  [
+   "p",
+   "**Nie stawiaj wszystkiego na gwarancję.** Warunki producenta, np. autoryzowany instalator czy coroczny przegląd, dotyczą tylko gwarancji. Rękojmia wobec dewelopera działa niezależnie."
+  ],
+  [
+   "p",
+   "**Obniżenie ceny i odstąpienie.** Obniżona cena ma pozostawać w takiej proporcji do ceny z umowy, w jakiej wartość rzeczy z wadą pozostaje do wartości rzeczy bez wady (art. 560 § 3 k.c.). Potrzebna jest więc wycena. Od umowy nie można odstąpić, jeżeli wada jest nieistotna (art. 560 § 4 k.c.). Gdy pompę da się wymienić, odstąpienie od zakupu domu to zwykle zły kierunek."
+  ],
+  [
+   "p",
+   "**Rachunki za prąd.** Wyższe koszty ogrzewania można próbować dochodzić jako szkody. Art. 566 § 1 k.c. przewiduje odszkodowanie przy wykonywaniu rękojmi i zachowuje odpowiedzialność na zasadach ogólnych (art. 471 k.c.). Szkodę trzeba wykazać."
+  ],
+  [
+   "p",
+   "Czym gwarancja różni się od rękojmi, opisuję w tekście Gwarancja na mieszkanie od dewelopera a rękojmia: co obejmuje, jak długo i jak zgłosić wadę."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy muszę najpierw skorzystać z gwarancji producenta?"
+  ],
+  [
+   "p",
+   "Nie. Rękojmię wobec dewelopera możesz wykonywać niezależnie od gwarancji (art. 579 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Producent odmówił, bo „wina instalacji”. Co dalej?"
+  ],
+  [
+   "p",
+   "Gwarancja obejmuje co do zasady tylko wady tkwiące w samym urządzeniu (art. 578 k.c.). Za dobór mocy odpowiada deweloper (art. 556¹ § 1 pkt 1 k.c.), tak samo za montaż i uruchomienie (art. 556¹ § 3 k.c.). Dołącz odmowę producenta do żądania."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zgłoszenie wady pompy w domu od dewelopera?"
+  ],
+  [
+   "p",
+   "Deweloper odpowiada za wady nieruchomości stwierdzone przed upływem 5 lat od wydania domu (art. 568 § 1 k.c.). Po stwierdzeniu wady nie zwlekaj z pisemnym żądaniem."
+  ],
+  [
+   "h3",
+   "Kto płaci za wymianę pompy?"
+  ],
+  [
+   "p",
+   "Sprzedawca. Art. 561³ k.c. obejmuje koszty demontażu, robocizny, materiałów oraz ponownego zamontowania i uruchomienia."
+  ],
+  [
+   "h3",
+   "A jeśli pompę kupiłem i zamontowałem sam, po odbiorze domu?"
+  ],
+  [
+   "p",
+   "Wtedy odpowiada sprzedawca albo instalator pompy, nie deweloper. Przy umowie konsumenckiej zawartej od 1.01.2023 stosuje się przepisy ustawy o prawach konsumenta, a nie k.c. o rękojmi."
+  ]
+ ]
+},
+{
+ "slug": "slupy-od-lat-80-zarzut-zasiedzenia-sluzebnosci-przesylu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpowiedź operatora oraz dokumenty z czasu budowy linii, jeżeli je masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Słupy na działce od lat 80. Kiedy zarzut zasiedzenia służebności przesyłu upada",
+ "metaTitle": "Słupy na działce a zasiedzenie służebności przesyłu",
+ "metaDesc": "Operator twierdzi, że zasiedział służebność przesyłu, bo linia stoi od 1985 r.? Pokazuję, jak liczyć 30 lat i kiedy wniosek do sądu przerywa bieg.",
+ "excerpt": "Linia 15 kV stoi od lat 80., a operator odpisuje: zasiedzieliśmy. Na przykładzie sprawy pokazuję, od jakiej daty liczyć termin i co o wyniku decyduje naprawdę.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "służebność przesyłu",
+  "zasiedzenie",
+  "słupy na działce",
+  "zła wiara",
+  "linia energetyczna",
+  "wynagrodzenie"
+ ],
+ "cover": "/assets/blog-slupy-od-lat-80-zarzut-zasiedzenia-sluzebnosci-przesylu.jpg",
+ "coverAlt": "Okładka wpisu: „Słupy od 1985 – zasiedzenie?”, obok linia średniego napięcia z dwoma betonowymi słupami na polu",
+ "related": [
+  "odszkodowanie-sluzebnosc-przesylu"
+ ],
+ "faq": [
+  {
+   "q": "Czy operator mógł zasiedzieć służebność przesyłu, zanim weszła do kodeksu w 2008 r.?",
+   "a": "Tak. Sąd Najwyższy dopuszcza zasiedzenie służebności gruntowej odpowiadającej treścią służebności przesyłu i dolicza czas sprzed 3.08.2008 (II CSKP 1794/22)."
+  },
+  {
+   "q": "Ojciec podpisał w latach 80. zgodę na linię. Czy to daje operatorowi dobrą wiarę?",
+   "a": "Nie, jeżeli zgoda nie miała formy aktu notarialnego. Według uchwały SN III CZP 110/18 świadczy to o złej wierze, więc operator potrzebuje 30 lat, a nie 20."
+  },
+  {
+   "q": "Czy wystarczy wysłać pismo do operatora albo pozwać go o wynagrodzenie za bezumowne korzystanie?",
+   "a": "Nie. Pismo do operatora nie jest czynnością przed sądem. Pozew o wynagrodzenie za bezumowne korzystanie też nie przerywa zasiedzenia ([uchwała 7 sędziów SN z 26.11.2014, III CZP 45/14](https://www.saos.org.pl/judgments/167541)). Przerywa je wniosek o ustanowienie służebności przesyłu złożony w sądzie (III CZP 124/10)."
+  },
+  {
+   "q": "Co grozi, jeżeli sąd uzna zasiedzenie?",
+   "a": "Wniosek zostaje oddalony, a właściciel może zostać obciążony kosztami postępowania, jak w sprawie III Ca 1589/19. Dlatego termin liczę przed złożeniem wniosku, nie po."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na Twojej działce stoją słupy linii energetycznej. Stoją tam, odkąd pamiętasz. Piszesz do zakładu energetycznego o wynagrodzenie za służebność przesyłu. W odpowiedzi dostajesz jedno zdanie: „linia funkcjonuje od 1985 r., przedsiębiorstwo nabyło służebność przez zasiedzenie”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czasem operator ma rację. Czasem nie. O wyniku decydują trzy daty i kilka dokumentów z lat 80. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Działka rolna, około 1,5 ha, od lat 70. w rękach jednej rodziny. Grunt był prywatny przez cały czas, nigdy państwowy. Przez środek biegnie linia 15 kV, na działce stoją dwa słupy."
+  ],
+  [
+   "p",
+   "Z tamtych lat zostały cztery dokumenty:"
+  ],
+  [
+   "ol",
+   [
+    "decyzja o lokalizacji linii z 1985 r.,",
+    "„zgoda na przeprowadzenie linii” z 1986 r., podpisana przez ojca obecnej właścicielki na formularzu zakładu energetycznego (zwykłe pismo, nie akt notarialny),",
+    "pozwolenie na budowę z 1988 r.,",
+    "protokół odbioru linii i załączenia napięcia z grudnia 1988 r."
+   ]
+  ],
+  [
+   "p",
+   "Aktu notarialnego ustanawiającego służebność nie ma. Decyzji, która ograniczałaby sposób korzystania z działki pod linię, też nie."
+  ],
+  [
+   "p",
+   "Właścicielka dziedziczy działkę i chce ją podzielić pod zabudowę. W 2018 r. pisze do operatora o umowę i wynagrodzenie. Operator odmawia: linia stoi od 1985 r., służebność została zasiedziana."
+  ],
+  [
+   "p",
+   "Jesienią 2018 r., kilka tygodni przed trzydziestą rocznicą odbioru linii, właścicielka składa w sądzie wniosek o ustanowienie służebności przesyłu za wynagrodzeniem."
+  ],
+  [
+   "h2",
+   "2. Problem: słupy na działce a zasiedzenie służebności przesyłu"
+  ],
+  [
+   "p",
+   "Operator broni się dwutorowo. Po pierwsze: miał zgodę właściciela i decyzje budowlane, więc był w dobrej wierze i wystarczyło 20 lat (do około 2008 r.). Po drugie, na wypadek gdyby sąd uznał złą wiarę: 30 lat liczone od 1985 r. i tak minęło."
+  ],
+  [
+   "p",
+   "Właścicielka musi więc pokazać dwie rzeczy. Po pierwsze, złą wiarę operatora (wtedy potrzebne jest 30 lat, a nie 20). Po drugie, że 30 lat nie upłynęło przed złożeniem wniosku."
+  ],
+  [
+   "p",
+   "W takich sprawach zaczynam od tych trzech dat: kiedy operator wszedł na grunt, czyj był wtedy grunt i czy ktoś przerwał bieg zasiedzenia. Dopiero potem liczę, czy w ogóle jest o co walczyć."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą żądania jest art. 305² § 2 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przedsiębiorca odmawia zawarcia umowy o ustanowienie służebności przesyłu, a jest ona konieczna do korzystania z urządzeń, o których mowa w art. 49 § 1, właściciel nieruchomości może żądać odpowiedniego wynagrodzenia w zamian za ustanowienie służebności przesyłu.”"
+  ],
+  [
+   "p",
+   "Służebność przesyłu można zasiedzieć, bo słupy i linia to trwałe i widoczne urządzenie (art. 292 i 305⁴ k.c.)."
+  ],
+  [
+   "p",
+   "Terminy zasiedzenia wynikają z art. 172 k.c.:"
+  ],
+  [
+   "quote",
+   "„§ 1. Posiadacz nieruchomości niebędący jej właścicielem nabywa własność, jeżeli posiada nieruchomość nieprzerwanie od lat dwudziestu jako posiadacz samoistny, chyba że uzyskał posiadanie w złej wierze (zasiedzenie). § 2. Po upływie lat trzydziestu posiadacz nieruchomości nabywa jej własność, choćby uzyskał posiadanie w złej wierze.”"
+  ],
+  [
+   "p",
+   "Przed 1.10.1990 terminy były krótsze: 10 i 20 lat. Ustawa z 28.07.1990 wydłużyła je do 20 i 30 lat, także dla terminów, które już biegły (art. 9 tej ustawy). Dlatego przy linii z lat 80. liczy się dziś co do zasady 20 albo 30 lat."
+  ],
+  [
+   "p",
+   "Prawo domniemywa dobrą wiarę i ciągłość posiadania (art. 7 i 340 k.c.). Złą wiarę operatora musi więc wykazać właściciel."
+  ],
+  [
+   "p",
+   "Na korzyść właściciela działa art. 175 k.c.: do biegu zasiedzenia stosuje się przepisy o przedawnieniu. Bieg przerywa się „przez każdą czynność przed sądem (…) przedsięwziętą bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia” (art. 123 § 1 pkt 1 k.c.). Po przerwaniu termin biegnie od nowa. Gdy przerwę spowodował wniosek do sądu, biegnie na nowo dopiero po zakończeniu postępowania (art. 124 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Zasiedzenie sprzed 2008 r. jest możliwe.** Służebność przesyłu weszła do kodeksu 3.08.2008. Sąd Najwyższy w [postanowieniu z 21.03.2024, II CSKP 1794/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=cl3fR5cBZvGrB8P_W2d4) przypomniał, że wcześniej „dopuszczalne było nabycie w drodze zasiedzenia służebności gruntowej odpowiadającej treścią służebności przesyłu”. Wskazał też, że „dowód złej wiary posiadacza w chwili uzyskania posiadania służebności, spoczywa na przeczącym wnioskowi”, czyli na właścicielu, który zaprzecza zasiedzeniu. Skarga kasacyjna właściciela została oddalona."
+  ],
+  [
+   "p",
+   "**Zgoda bez aktu notarialnego to zła wiara.** Sąd Najwyższy w [uchwale z 16.05.2019, III CZP 110/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=glu0RJcBZvGrB8P_qOMJ) przyjął: „Wybudowanie urządzeń przesyłowych na gruncie osoby trzeciej za jej zgodą wyrażoną bez zachowania formy aktu notarialnego świadczy o złej wierze posiadacza służebności.” To odpowiedź na typowe „pismo ze zgodą” z lat 80."
+  ],
+  [
+   "p",
+   "**Decyzje budowlane też nie dają dobrej wiary, a wniosek do sądu przerywa bieg.** Tak orzekł Sąd Okręgowy w Płocku w [postanowieniu z 28.04.2021, IV Ca 840/20](https://www.saos.org.pl/judgments/439644). Chodziło o linię zbudowaną na prywatnym gruncie rolnym w latach 1985–1988. Sąd przyjął, za Sądem Najwyższym:"
+  ],
+  [
+   "quote",
+   "„Posiadacz, który wie, że dysponuje decyzją wydaną w procesie budowlanym, która nie może stworzyć tytułu do cudzej nieruchomości w postaci służebności o treści służebności przesyłu, nie może być uznany za posiadacza służebności w dobrej wierze”."
+  ],
+  [
+   "p",
+   "Wniosek złożono we wrześniu 2018 r., ponad dwa miesiące przed upływem 30 lat. Według sądu „złożenie wniosku o ustanowienie służebności przesyłu w dniu 12 września 2018r. (…) spowodowało przerwę biegu zasiedzenia”. Sąd powołał [uchwałę SN z 21.01.2011, III CZP 124/10](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=CV6dSZcBZvGrB8P_1yKp): „Wniosek właściciela nieruchomości o ustanowienie służebności przesyłu za odpowiednim wynagrodzeniem (...) przerywa bieg terminu zasiedzenia tej służebności.” Apelację operatora oddalono, służebność ustanowiono za wynagrodzeniem."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: spóźniony wniosek przegrywa.** Sąd Okręgowy w Gliwicach w [postanowieniu z 24.11.2021, III Ca 1589/19](https://www.saos.org.pl/judgments/453712) rozpatrywał linię kablową na prywatnej działce. Zmienił postanowienie sądu rejonowego, który ustanowił służebność. Na podstawie kartoteki stacji transformatorowej i zeznań pracownika liczył termin od podania napięcia w marcu 1985 r. Uznał, że „termin tego zasiedzenia upłynął 27 marca 2015 r., po 30 latach”. Właściciel złożył wniosek we wrześniu 2015 r., pół roku za późno. Wniosek oddalono, a właściciela obciążono kosztami."
+  ],
+  [
+   "p",
+   "W obu sprawach operator był w złej wierze. O wyniku zdecydowało, czy wniosek trafił do sądu przed upływem 30 lat."
+  ],
+  [
+   "p",
+   "**Sprawa z przykładu.** Sąd przyjął złą wiarę operatora. Zgoda ojca była zwykłym pismem, a decyzje budowlane nie dawały tytułu do gruntu. Potrzebne było 30 lat."
+  ],
+  [
+   "p",
+   "Na „rok 1985” operator miał tylko decyzję lokalizacyjną. Ona nie dowodzi, że ktokolwiek wszedł wtedy na działkę. Pewną datą wejścia na grunt był protokół odbioru i załączenia napięcia z grudnia 1988 r. Trzydzieści lat upływało w grudniu 2018 r. Wniosek złożony jesienią 2018 r. przerwał bieg zasiedzenia."
+  ],
+  [
+   "p",
+   "Sąd oddalił zarzut zasiedzenia, ustanowił służebność przesyłu w pasie wyznaczonym przez biegłego geodetę i zasądził jednorazowe wynagrodzenie według opinii rzeczoznawcy majątkowego."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy operator podnosi zarzut zasiedzenia"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dokumenty o dacie budowy.** Decyzja lokalizacyjna, pozwolenie na budowę, protokół odbioru, „zgody” poprzednich właścicieli. Szukaj u operatora i w starostwie. Przejrzyj też w geoportalu historyczne ortofotomapy (zdjęcia lotnicze z kolejnych lat): od którego roku widać słupy.",
+    "**Sprawdź, czyj był grunt w dniu budowy.** Prywatny czy państwowy. Od tego zależy, od jakiej daty liczysz termin (o tym niżej).",
+    "**Sprawdź, czy operator ma decyzję ograniczającą sposób korzystania z nieruchomości.** Chodzi o zezwolenie z art. 35 ustawy z 1958 r. o zasadach i trybie wywłaszczania nieruchomości, z art. 75 ustawy z 1985 r. o gospodarce gruntami i wywłaszczaniu nieruchomości, a dla linii z 1998 r. i późniejszych – z art. 124 ustawy o gospodarce nieruchomościami. Z taką decyzją operator korzysta z gruntu legalnie i zasiedzenie nie jest potrzebne.",
+    "**Policz 30 lat od najwcześniejszej daty, którą operator może udowodnić.** Jeżeli termin jeszcze nie minął, nie czekaj.",
+    "**Wezwij operatora na piśmie do zawarcia umowy.** Zrób to wcześniej albo równolegle z wnioskiem. Odmowa operatora jest przesłanką wniosku (art. 305² § 2 k.c.).",
+    "**Złóż w sądzie rejonowym wniosek o ustanowienie służebności przesyłu za wynagrodzeniem.** Opłata sądowa wynosi 100 zł (art. 23 pkt 1 ustawy o kosztach sądowych w sprawach cywilnych). Liczy się data złożenia wniosku w sądzie, nie data listu do operatora.",
+    "**Sprawdź też przebudowy.** Przesunięte lub dostawione słupy i pas szerszy niż dawniej sprawdzam osobno."
+   ]
+  ],
+  [
+   "p",
+   "Jak przygotować pierwsze pismo do operatora, opisuję w tekście Wniosek o odszkodowanie za słupy energetyczne: wzór pisma do PGE, Tauronu i Gaz-Systemu."
+  ],
+  [
+   "h2",
+   "6. Co to znaczy dziś, w 2027 r."
+  ],
+  [
+   "p",
+   "**Linia z lat 80. na prywatnym gruncie.** Przy złej wierze 30 lat upłynęło w latach 2010–2019, a dla linii z drugiej połowy lat 80. w latach 2015–2019. Jeżeli operator udowodni datę wejścia na grunt, a nikt wcześniej nie złożył wniosku w sądzie, zarzut zasiedzenia ma duże szanse się obronić. Szansa zostaje, gdy operator nie ma dowodów daty, bieg przerwano wcześniej albo linię przebudowano."
+  ],
+  [
+   "p",
+   "**Data 1.02.1989 nie ratuje gruntu prywatnego.** Dopiero od 1.02.1989 przedsiębiorstwa państwowe mogły mieć własne mienie (zmieniony art. 128 k.c.). Wcześniej majątek zakładów energetycznych należał formalnie do Skarbu Państwa. Przy gruncie prywatnym operator dolicza jednak czas, gdy linią władał Skarb Państwa (art. 176 § 1 k.c.). Tak przyjął Sąd Najwyższy w [postanowieniu z 13.10.2011, V CSK 502/10](https://www.saos.org.pl/judgments/96010). Dlatego w sprawie z Gliwic termin liczono od marca 1985 r."
+  ],
+  [
+   "p",
+   "**Grunt dawniej państwowy albo gminny.** Gdy grunt przeszedł później od Skarbu Państwa na gminę, parafię albo osobę prywatną, termin liczy się osobno. W sprawie II CSKP 1794/22 grunt pod linią z 1977 r. przeszedł z mocy prawa na parafię w 1989 r. Sąd okręgowy i Sąd Najwyższy przyjęli dobrą wiarę przedsiębiorstwa i termin 20 lat. Wniosek właściciela oddalono."
+  ],
+  [
+   "p",
+   "**Linie z końca lat 90.** Linia zbudowana na prywatnym gruncie w latach 1997–1999, przy złej wierze operatora, osiąga 30 lat w latach 2027–2029. To jest moment na wniosek do sądu, a nie na korespondencję."
+  ],
+  [
+   "p",
+   "Jak operatorzy budują zarzut zasiedzenia, piszę szerzej w tekście Zasiedzenie służebności przesyłu: kiedy operator się na nie powoła i jak się bronić. O wynagrodzeniu za bezumowne korzystanie, które ma własne terminy, piszę w tekście Odszkodowanie za słupy – przedawnienie. Do kiedy żądać wynagrodzenia za służebność przesyłu i za ile lat wstecz?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy operator mógł zasiedzieć służebność przesyłu, zanim weszła do kodeksu w 2008 r.?"
+  ],
+  [
+   "p",
+   "Tak. Sąd Najwyższy dopuszcza zasiedzenie służebności gruntowej odpowiadającej treścią służebności przesyłu i dolicza czas sprzed 3.08.2008 (II CSKP 1794/22)."
+  ],
+  [
+   "h3",
+   "Ojciec podpisał w latach 80. zgodę na linię. Czy to daje operatorowi dobrą wiarę?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli zgoda nie miała formy aktu notarialnego. Według uchwały SN III CZP 110/18 świadczy to o złej wierze, więc operator potrzebuje 30 lat, a nie 20."
+  ],
+  [
+   "h3",
+   "Czy wystarczy wysłać pismo do operatora albo pozwać go o wynagrodzenie za bezumowne korzystanie?"
+  ],
+  [
+   "p",
+   "Nie. Pismo do operatora nie jest czynnością przed sądem. Pozew o wynagrodzenie za bezumowne korzystanie też nie przerywa zasiedzenia ([uchwała 7 sędziów SN z 26.11.2014, III CZP 45/14](https://www.saos.org.pl/judgments/167541)). Przerywa je wniosek o ustanowienie służebności przesyłu złożony w sądzie (III CZP 124/10)."
+  ],
+  [
+   "h3",
+   "Co grozi, jeżeli sąd uzna zasiedzenie?"
+  ],
+  [
+   "p",
+   "Wniosek zostaje oddalony, a właściciel może zostać obciążony kosztami postępowania, jak w sprawie III Ca 1589/19. Dlatego termin liczę przed złożeniem wniosku, nie po."
+  ]
+ ]
+},
+{
+ "slug": "gazociag-wysokiego-cisnienia-dzialka-wynagrodzenie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz pismo operatora, wypis z planu i mapę z przebiegiem gazociągu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Gazociąg wysokiego ciśnienia na działce: jakie wynagrodzenie, gdy strefa wyklucza dom",
+ "metaTitle": "Gazociąg wysokiego ciśnienia na działce: wynagrodzenie",
+ "metaDesc": "Operator proponuje 4 tys. zł za gazociąg DN 500, a strefa kontrolowana wyklucza dom? Pokazuję, co wchodzi do wynagrodzenia za służebność przesyłu.",
+ "excerpt": "Przez działkę budowlaną biegnie gazociąg wysokiego ciśnienia, domu postawić nie można, a operator proponuje 4 tys. zł. Pokazuję, z czego składa się odpowiednie wynagrodzenie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "służebność przesyłu",
+  "gazociąg",
+  "strefa kontrolowana",
+  "wynagrodzenie",
+  "spadek wartości działki",
+  "biegły rzeczoznawca"
+ ],
+ "cover": "/assets/blog-gazociag-wysokiego-cisnienia-dzialka-wynagrodzenie.jpg",
+ "coverAlt": "Okładka wpisu: „Gazociąg na działce – 4 tys. zł?”, obok działka z żółtymi słupkami oznaczającymi przebieg gazociągu",
+ "related": [
+  "odszkodowanie-sluzebnosc-przesylu"
+ ],
+ "faq": [
+  {
+   "q": "Czy wynagrodzenie za gazociąg obejmuje spadek wartości działki?",
+   "a": "Co do zasady tak. SN przyjmuje, że wynagrodzenie składa się z wynagrodzenia za współkorzystanie z nieruchomości i odszkodowania za obniżenie jej wartości (II CSKP 2062/22)."
+  },
+  {
+   "q": "Jak szeroka jest strefa kontrolowana gazociągu DN 500?",
+   "a": "Dla gazociągu wysokiego ciśnienia sprzed 12.12.2001 i domów jednorodzinnych nawet 70 m. Dla gazociągu z lat 2001–2013 i budowanego od 15.12.2026 – 8 m (rozporządzenie z 9.12.2026, Dz.U. 2026 poz. 1678)."
+  },
+  {
+   "q": "Czy operator może odesłać mnie do gminy, bo to plan wprowadził zakaz zabudowy?",
+   "a": "Jeżeli plan tylko odnotował gazociąg, który już istniał, to według SN ograniczenia są skutkiem samego gazociągu (II CSKP 2062/22). Część sądów powszechnych odsyła jednak do art. 36 ustawy o planowaniu i zagospodarowaniu przestrzennym."
+  },
+  {
+   "q": "Kupiłem działkę z gazociągiem. Czy coś mi się należy?",
+   "a": "Co do zasady tak, jeżeli służebność nie została ustanowiona, a operator jej nie zasiedział. W sprawie II Ca 1572/22 sąd uznał, że cena kupna nie mogła obejmować obciążenia, którego w dacie zakupu nie było. Sądy różnie oceniają jednak spadek wartości działki u nabywcy."
+  },
+  {
+   "q": "Ile kosztuje wniosek do sądu?",
+   "a": "Opłata od wniosku o ustanowienie służebności przesyłu wynosi 100 zł."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz działkę budowlaną. Przez jej środek biegnie gazociąg wysokiego ciśnienia, a żółte słupki stoją w polu od lat. Chcesz budować dom i dowiadujesz się, że w strefie gazociągu budynku postawić nie można. Operator przysyła projekt umowy: służebność przesyłu i jednorazowe wynagrodzenie 4 000 zł."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Kwota z pisma operatora zwykle obejmuje tylko wąski pas nad rurą, a nie to, że działka przestaje być budowlana. Pokażę na przykładzie, z czego składa się odpowiednie wynagrodzenie i jak wygląda droga do sądu."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel ma działkę o powierzchni około 2 600 m², szeroką na około 40 m. W planie miejscowym to teren zabudowy jednorodzinnej, ale plan wyznacza wzdłuż gazociągu pas bez zabudowy. Przez środek działki biegnie gazociąg wysokiego ciśnienia DN 500. Zbudowano go pod koniec lat 90. na podstawie pozwolenia na budowę, bez umowy z ówczesnym właścicielem."
+  ],
+  [
+   "p",
+   "Dla takiego gazociągu strefa kontrolowana wyznaczona ze względu na budynki mieszkalne ma kilkadziesiąt metrów szerokości. Na działce szerokiej na 40 m nie ma miejsca na dom."
+  ],
+  [
+   "p",
+   "Operator proponuje umowę: służebność w pasie 6 m i 4 000 zł. Właściciel odmawia i składa do sądu wniosek o ustanowienie służebności przesyłu za wynagrodzeniem."
+  ],
+  [
+   "p",
+   "Operator podnosi trzy zarzuty: zasiedział służebność, płaci tylko za pas 3 m od osi rury, a za zakaz zabudowy odpowiada gmina, bo to plan wprowadził pas bez zabudowy."
+  ],
+  [
+   "p",
+   "Sąd odrzuca zarzut zasiedzenia. Pozwolenie na budowę nie jest tytułem do gruntu ani podstawą dobrej wiary, a 30 lat od budowy nie upłynęło przed złożeniem wniosku. Biegły geodeta projektuje pas kilku metrów. Biegły rzeczoznawca majątkowy wycenia dwa składniki: wynagrodzenie za korzystanie z pasa i obniżenie wartości działki bez możliwości zabudowy."
+  ],
+  [
+   "p",
+   "Sąd ustanawia służebność w pasie kilku metrów, nie w całej strefie. Plan tylko odnotował istniejący gazociąg, więc sąd nie odsyła właściciela do gminy. Zasądza wynagrodzenie, w tym przykładzie około 70 tys. zł. Kwota zależy zawsze od opinii biegłego i cen gruntu w okolicy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór nie dotyczy tego, czy wynagrodzenie się należy, tylko za co. Operator liczy wąski pas nad rurą, a właściciel traci możliwość zabudowy całej działki."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek w takiej sprawie, zaczynam od trzech ustaleń:"
+  ],
+  [
+   "ol",
+   [
+    "**Kiedy zbudowano gazociąg.** Od tego zależy szerokość strefy kontrolowanej i to, czy operator może powołać się na zasiedzenie.",
+    "**Jakie ma parametry.** Średnica (DN) i ciśnienie. Jeżeli nie ma ich w projekcie umowy, pytam o nie operatora na piśmie.",
+    "**Co mówi plan miejscowy.** Czy plan tylko odnotowuje istniejący gazociąg, czy sam wprowadza nowe ograniczenia."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 305² § 2 Kodeksu cywilnego (k.c.):"
+  ],
+  [
+   "quote",
+   "„Jeżeli przedsiębiorca odmawia zawarcia umowy o ustanowienie służebności przesyłu, a jest ona konieczna do korzystania z urządzeń, o których mowa w art. 49 § 1, właściciel nieruchomości może żądać odpowiedniego wynagrodzenia w zamian za ustanowienie służebności przesyłu.”"
+  ],
+  [
+   "p",
+   "Do służebności przesyłu stosuje się odpowiednio przepisy o służebnościach gruntowych (art. 305⁴ k.c.). Jeden z nich, art. 288 k.c., mówi:"
+  ],
+  [
+   "quote",
+   "„Służebność gruntowa powinna być wykonywana w taki sposób, żeby jak najmniej utrudniała korzystanie z nieruchomości obciążonej.”"
+  ],
+  [
+   "p",
+   "Ustawa nie definiuje „odpowiedniego wynagrodzenia” i nie wymienia spadku wartości działki. Jego składniki wynikają z orzecznictwa."
+  ],
+  [
+   "p",
+   "Zakaz budowy wynika z rozporządzenia Ministra Energii z 9.12.2026 w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie (Dz.U. 2026 poz. 1678), które obowiązuje od 15.12.2026. Gazociąg wysokiego ciśnienia to gazociąg powyżej 1,6 MPa (megapaskala, jednostka ciśnienia; § 4 pkt 1 lit. d). Strefa kontrolowana to obszar po obu stronach osi gazociągu, niezbędny do zapewnienia jego bezpieczeństwa (§ 2 pkt 21). Według § 7 ust. 4:"
+  ],
+  [
+   "quote",
+   "„W strefach kontrolowanych nie można: 1) wznosić obiektów budowlanych; 2) urządzać składów i magazynów; 3) podejmować działań mogących spowodować uszkodzenia gazociągu podczas jego użytkowania.”"
+  ],
+  [
+   "p",
+   "Szerokość strefy zależy od daty budowy gazociągu:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Gazociąg DN 500, wysokie ciśnienie",
+     "Szerokość strefy kontrolowanej"
+    ],
+    [
+     "zbudowany przed 12.12.2001, ciśnienie nominalne powyżej 2,5 do 10 MPa, budynki mieszkalne jednorodzinne",
+     "70 m (ok. 35 m z każdej strony osi) – załącznik, tabela 1"
+    ],
+    [
+     "zbudowany od 12.12.2001 do 4.09.2013",
+     "8 m – załącznik, tabela 3"
+    ],
+    [
+     "zbudowany od 5.09.2013 do 14.12.2026",
+     "według rozporządzenia z 26.04.2013 (§ 56)"
+    ],
+    [
+     "budowany na nowych zasadach (od 15.12.2026), powyżej DN 300 do DN 500",
+     "8 m – § 7 ust. 7 pkt 3 lit. c"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Przy starym gazociągu DN 500 strefa zwykle wyklucza dom na typowej działce. Przy gazociągu zbudowanym po 2001 r. dom zwykle da się postawić."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**SN, postanowienie z 12.04.2024, [II CSKP 2062/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=bF3rR5cBZvGrB8P_Q2xL).** Przez działki właściciela biegnie gazociąg wysokiego ciśnienia z 1989 r. W 2011 r. plan miejscowy przeznaczył grunt pod zabudowę, ale wprowadził zakaz zabudowy w pasie 50 m wzdłuż gazociągu. Sąd rejonowy zasądził 512 406 zł. Sąd okręgowy obniżył kwotę do 78 766 zł i odesłał właściciela po resztę do gminy. SN uchylił to postanowienie i przekazał sprawę do ponownego rozpoznania. Najpierw przypomniał składniki wynagrodzenia:"
+  ],
+  [
+   "quote",
+   "„W orzecznictwie przyjęto, że co do zasady, wynagrodzenie składa się z dwóch elementów: wynagrodzenia za współkorzystanie z nieruchomości obciążonej oraz odszkodowania za obniżenie wartości nieruchomości na skutek posadowienia na niej urządzeń przesyłowych.”"
+  ],
+  [
+   "p",
+   "O gminie napisał:"
+  ],
+  [
+   "quote",
+   "„Ograniczenia w realizacji wolności budowlanej w sąsiedztwie gazociągu istniejącego już w chwili sporządzania planu zagospodarowania przestrzennego są następstwem ujawnienia w nim, że przez nieruchomość przebiega gazociąg, konsekwencją jego faktycznego usytuowania na gruncie.”"
+  ],
+  [
+   "p",
+   "**SO w Poznaniu, postanowienie z 2.08.2022, [II Ca 1962/21](https://www.saos.org.pl/judgments/536115).** Gazociąg wysokiego ciśnienia DN 350 z 1991 r., zbudowany bez umowy z właścicielem. Operator podnosił zasiedzenie i twierdził, że płaci tylko za pas 3 m od osi, bez spadku wartości. Sąd odrzucił zasiedzenie i oddalił apelację operatora. Utrzymał wynagrodzenie łącznie około 131 tys. zł dla pięciu współwłaścicieli:"
+  ],
+  [
+   "quote",
+   "„Brak jest bowiem przesłanek prawnych, aby ograniczenia własności, wynikające z wyznaczenia strefy kontrolowanej na cały okres użytkowania gazociągów, miały być pomijane przy ustaleniu wysokości odpowiedniego wynagrodzenia za ustanowienie służebności przesyłu.”"
+  ],
+  [
+   "p",
+   "**SN, postanowienie z 11.03.2025, [II CSKP 294/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=-l2CSJcBZvGrB8P__a4b).** To orzeczenie działa na korzyść operatora. Sądy obu instancji ustanowiły pas służebności szerokości 9,7 m wzdłuż gazociągu średniego ciśnienia DN 500, wybierając wariant najdroższy. SN uchylił je na skargę operatora, bo sąd nie wykazał potrzeby tak szerokiego pasa:"
+  ],
+  [
+   "quote",
+   "„Zakres obciążenia nieruchomości wynikającego z ustanowienia służebności przesyłu nie oznacza, że wysokość wynagrodzenia za jej ustanowienie musi być determinowana przez czynnik w postaci strefy kontrolowanej (zob. uchwała Sądu Najwyższego z 11 grudnia 2015 r., III CZP 88/15, OSNC 2016, nr 12, poz. 144).”"
+  ],
+  [
+   "p",
+   "SN wskazał też, że wynagrodzenie ma odzwierciedlać, jak właściciel mógł korzystać z nieruchomości przed obciążeniem i po nim."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: SO w Poznaniu, postanowienie z 20.12.2023, [II Ca 1572/22](https://www.saos.org.pl/judgments/535714).** Sprawa dotyczyła gazociągu średniego ciśnienia na działce z domem. Sąd podwyższył wynagrodzenie, ale strefę kontrolowaną potraktował inaczej:"
+  ],
+  [
+   "quote",
+   "„Strefa kontrolowana jest zatem obciążeniem publicznoprawnym, a ewentualnego odszkodowania należy szukać na podstawie innych przepisów prawa, w tym przede wszystkim art.36 ustawy o planowaniu i zagospodarowaniu przestrzennym z dnia 27 marca 2003 r.”"
+  ],
+  [
+   "p",
+   "SN w II CSKP 2062/22 ogranicza jednak tę drogę, gdy plan tylko odnotował istniejący gazociąg. Z postanowienia II Ca 1572/22 płynie za to argument dla kupujących działkę z rurą: wynagrodzenie należy się za ustanowienie prawa, którego przy zakupie nie było."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Nie podpisuj od razu umowy operatora.** Przeczytaj, jak szeroki pas obejmuje i czy kwota uwzględnia obniżenie wartości działki.",
+    "**Ustal datę budowy i parametry gazociągu.** Od nich zależy szerokość strefy.",
+    "**Zbierz dokumenty.** Wypis i wyrys z planu miejscowego, mapę z przebiegiem gazociągu, pismo operatora z ofertą, odpis księgi wieczystej.",
+    "**Złóż wniosek do sądu.** Wniosek składasz do sądu miejsca położenia nieruchomości (art. 606 Kodeksu postępowania cywilnego, k.p.c.). Opłata wynosi 100 zł (art. 23 pkt 1 ustawy o kosztach sądowych w sprawach cywilnych).",
+    "**Zadbaj o właściwe pytania do biegłych.** Potrzebny jest geodeta (przebieg i pas) oraz rzeczoznawca majątkowy (wartość działki przed obciążeniem i po nim). Biegły musi rozdzielić, co kompensuje korzystanie z pasa, a co ograniczenia w strefie.",
+    "**Przygotuj się na zarzut zasiedzenia.** Dokumenty z budowy gazociągu to pierwsze, czego szukam. Jeżeli operator wszedł na grunt na podstawie samego pozwolenia na budowę, sądy zwykle przyjmują złą wiarę i liczą 30 lat (art. 172 § 2 k.c.). Operator może próbować wykazać dobrą wiarę, którą ustawa domniemywa (art. 7 k.c.), a wtedy wystarcza 20 lat."
+   ]
+  ],
+  [
+   "p",
+   "Koszty postępowania sąd może w całości włożyć na operatora, jeżeli interesy uczestników są sprzeczne (art. 520 § 2 k.p.c.). Tak było w sprawie II Ca 1572/22."
+  ],
+  [
+   "p",
+   "Ogólne zasady liczenia opisuję w tekście Wynagrodzenie za służebność przesyłu: jak je obliczyć? Wzór, tabela i przykłady dla słupów, linii i rur."
+  ],
+  [
+   "h2",
+   "6. Ryzyka"
+  ],
+  [
+   "p",
+   "**Zasiedzenie.** Operator może skutecznie bronić się zasiedzeniem także przy gazociągach z lat 90. Przy złej wierze 30 lat od budowy gazociągu z końca lat 90. mija właśnie teraz, w latach 2026–2029. Złożenie wniosku do sądu przerywa bieg zasiedzenia (tak SO w Poznaniu w II Ca 1962/21). Szczegóły opisuję w tekście Zasiedzenie służebności przesyłu: kiedy operator się na nie powoła i jak się bronić."
+  ],
+  [
+   "p",
+   "**Pas węższy niż strefa.** Sąd nie ustanowi służebności w pasie 70 m tylko dlatego, że taka jest strefa. O wynagrodzeniu decyduje opinia biegłego i jej założenia."
+  ],
+  [
+   "p",
+   "**Strefa zmniejszona.** Załącznik przewiduje węższą strefę przy zmniejszonym naprężeniu w ściance rury. Zanim przyjmiesz, że domu nie postawisz, zapytaj o to operatora."
+  ],
+  [
+   "p",
+   "**Decyzja administracyjna.** Jeżeli gazociąg zbudowano na podstawie decyzji ograniczającej korzystanie z nieruchomości (art. 124 ustawy o gospodarce nieruchomościami albo wcześniejsze przepisy o wywłaszczeniu), droga do pieniędzy może wyglądać inaczej i trzeba ją ustalić osobno."
+  ],
+  [
+   "p",
+   "**Przeszłość osobno.** Wynagrodzenie za służebność liczy się na przyszłość. Za lata, w których operator korzystał z gruntu bez tytułu, przysługuje osobne roszczenie o wynagrodzenie za bezumowne korzystanie."
+  ],
+  [
+   "p",
+   "Więcej o tym, co wolno budować obok rury, piszę w tekście Gazociąg na działce: odszkodowanie, strefa kontrolowana i co możesz zbudować."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wynagrodzenie za gazociąg obejmuje spadek wartości działki?"
+  ],
+  [
+   "p",
+   "Co do zasady tak. SN przyjmuje, że wynagrodzenie składa się z wynagrodzenia za współkorzystanie z nieruchomości i odszkodowania za obniżenie jej wartości (II CSKP 2062/22)."
+  ],
+  [
+   "h3",
+   "Jak szeroka jest strefa kontrolowana gazociągu DN 500?"
+  ],
+  [
+   "p",
+   "Dla gazociągu wysokiego ciśnienia sprzed 12.12.2001 i domów jednorodzinnych nawet 70 m. Dla gazociągu z lat 2001–2013 i budowanego od 15.12.2026 – 8 m (rozporządzenie z 9.12.2026, Dz.U. 2026 poz. 1678)."
+  ],
+  [
+   "h3",
+   "Czy operator może odesłać mnie do gminy, bo to plan wprowadził zakaz zabudowy?"
+  ],
+  [
+   "p",
+   "Jeżeli plan tylko odnotował gazociąg, który już istniał, to według SN ograniczenia są skutkiem samego gazociągu (II CSKP 2062/22). Część sądów powszechnych odsyła jednak do art. 36 ustawy o planowaniu i zagospodarowaniu przestrzennym."
+  ],
+  [
+   "h3",
+   "Kupiłem działkę z gazociągiem. Czy coś mi się należy?"
+  ],
+  [
+   "p",
+   "Co do zasady tak, jeżeli służebność nie została ustanowiona, a operator jej nie zasiedział. W sprawie II Ca 1572/22 sąd uznał, że cena kupna nie mogła obejmować obciążenia, którego w dacie zakupu nie było. Sądy różnie oceniają jednak spadek wartości działki u nabywcy."
+  ],
+  [
+   "h3",
+   "Ile kosztuje wniosek do sądu?"
+  ],
+  [
+   "p",
+   "Opłata od wniosku o ustanowienie służebności przesyłu wynosi 100 zł."
+  ]
+ ]
+},
+{
+ "slug": "przeniesienie-slupa-energetycznego-na-koszt-operatora",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpowiedź operatora, warunki zabudowy oraz odpis księgi wieczystej, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Słup na działce budowlanej. Przeniesienie słupa energetycznego na koszt operatora",
+ "metaTitle": "Przeniesienie słupa energetycznego na koszt operatora",
+ "metaDesc": "Słup blokuje wjazd do domu, a operator żąda zapłaty za przeniesienie? Pokazuję, kiedy płaci operator, a kiedy właściciel, i co sprawdzić przed pozwem.",
+ "excerpt": "Operator zgadza się przenieść słup, ale na Twój koszt. Na przykładzie sprawy pokazuję, od czego zależy, kto płaci: od tytułu operatora i dat budowy linii.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "słup na działce",
+  "przeniesienie słupa",
+  "roszczenie negatoryjne",
+  "zasiedzenie",
+  "służebność przesyłu",
+  "warunki usunięcia kolizji"
+ ],
+ "cover": "/assets/blog-przeniesienie-slupa-energetycznego-na-koszt-operatora.jpg",
+ "coverAlt": "Okładka wpisu: „Słup przy wjeździe – kto płaci?”, obok betonowy słup niskiego napięcia przy wjeździe na działkę budowlaną",
+ "related": [
+  "odszkodowanie-sluzebnosc-przesylu"
+ ],
+ "faq": [
+  {
+   "q": "Czy operator może żądać ode mnie zapłaty za przeniesienie słupa?",
+   "a": "Może to zaproponować w umowie. Obowiązku zapłaty nie masz, jeżeli operator nie ma tytułu do gruntu. Wtedy możesz żądać przesunięcia na jego koszt z art. 222 § 2 k.c. Operator może się bronić wnioskiem o ustanowienie służebności przesyłu za wynagrodzeniem (art. 305² § 1 k.c.)."
+  },
+  {
+   "q": "Słup zasila sąsiadów. Czy sąd każe go usunąć?",
+   "a": "Raczej nie. W sprawie z przykładu sąd rejonowy odmówił usunięcia, ale nakazał przesunięcie słupa w róg działki (w apelacji sąd okręgowy oddalił powództwo z powodu zasiedzenia). Dlatego w pozwie warto mieć żądanie ewentualne."
+  },
+  {
+   "q": "Czy wysoki koszt przeniesienia chroni operatora?",
+   "a": "Co do zasady nie. Sąd Najwyższy w sprawie V CSK 25/19 uznał, że koszt około 150 000 zł nie jest zbyt obciążający dla przedsiębiorcy. Warunek: operator nie zasiedział służebności."
+  },
+  {
+   "q": "Linia stoi od ponad 30 lat. Czy mam jeszcze szansę?",
+   "a": "To zależy od dat. Liczy się to, od kiedy operator posiada linię w obecnym kształcie, czyj był wtedy grunt i czy ktoś przerwał bieg zasiedzenia. Jeżeli termin minął, zostaje żądanie zmiany przebiegu z art. 291 k.c., ale co do zasady na koszt właściciela."
+  },
+  {
+   "q": "Kupiłem działkę ze słupem. Czy to mi szkodzi?",
+   "a": "Samo kupno nie odbiera roszczenia. W sprawie III Ca 2217/22 sąd obciążył jednak przegraną kupującą kosztami obu instancji i odmówił ich obniżenia, bo kupując działkę wiedziała o słupie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz warunki zabudowy, projekt domu i jeden problem: betonowy słup stoi dokładnie tam, gdzie ma być wjazd. Piszesz do operatora z prośbą o przeniesienie słupa energetycznego na koszt operatora. Odpowiedź przychodzi po kilku tygodniach: „warunki usunięcia kolizji”. Słup przeniosą, ale po podpisaniu umowy i na Twój koszt."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy musisz płacić za urządzenie, które nie jest Twoje? Czasem tak, czasem nie. O tym nie decyduje sam słup, tylko tytuł operatora do Twojego gruntu i daty budowy linii. Pokażę to na przykładzie sprawy, która w dwóch instancjach skończyła się odwrotnie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Kobieta kupuje w mieście działkę o powierzchni około 7 arów pod budynek mieszkalny z częścią usługową. Przy przyszłym wjeździe stoi betonowy słup linii niskiego napięcia. Z tego słupa zasilane są dwa sąsiednie budynki. Sprzedający zapewnia, że słup „i tak jest do likwidacji”."
+  ],
+  [
+   "p",
+   "Linia stoi w tym miejscu od czasów przedwojennych. W obecnym kształcie istnieje od przebudowy w połowie lat 80."
+  ],
+  [
+   "p",
+   "Właścicielka dostaje warunki zabudowy. Projekt koliduje ze słupem. Operator odpowiada „warunkami usunięcia kolizji”: przeniesie słup po zawarciu umowy, a wszystkie koszty pokrywa właścicielka."
+  ],
+  [
+   "p",
+   "Po bezskutecznym wezwaniu składa pozew. Żąda usunięcia słupa, a ewentualnie jego przesunięcia. Biegły przygotowuje dwa warianty. Przestawienie słupa w róg działki kosztuje kilka tysięcy złotych i zajmuje około półtora miesiąca. Całkowita likwidacja z kablowaniem to kilkadziesiąt tysięcy złotych i ponad rok pracy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Operator broni się trzema argumentami. Po pierwsze, przeniesienie słupa to usługa, za którą płaci ten, kto jej chce. Po drugie, usunięcie słupa odcięłoby prąd sąsiadom, więc żądanie jest nadużyciem prawa. Po trzecie, operator zasiedział służebność, bo linia stoi od dziesięcioleci."
+  ],
+  [
+   "p",
+   "Pierwszy argument jest najsłabszy. Prawo energetyczne nie zawiera przepisu, który nakazywałby operatorowi przenieść słup na swój koszt na żądanie właściciela działki. Nie zawiera też przepisu, który kazałby za to płacić właścicielowi. „Warunki usunięcia kolizji” i obciążanie kosztami wnioskodawcy to praktyka operatorów oparta na umowie, a nie obowiązek ustawowy."
+  ],
+  [
+   "p",
+   "Cała sprawa rozstrzyga się więc na dwóch pozostałych polach. Kiedy analizuję taki spór, najpierw ustalam, czy operator ma jakikolwiek tytuł do gruntu. Dopiero potem liczę koszty i warianty przesunięcia."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą żądania jest roszczenie negatoryjne (czyli roszczenie o usunięcie naruszenia własności). Art. 222 § 2 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Przeciwko osobie, która narusza własność w inny sposób aniżeli przez pozbawienie właściciela faktycznego władztwa nad rzeczą, przysługuje właścicielowi roszczenie o przywrócenie stanu zgodnego z prawem i o zaniechanie naruszeń.”"
+  ],
+  [
+   "p",
+   "Słup i linia nie są częścią Twojej działki. Należą do przedsiębiorstwa operatora (art. 49 § 1 k.c.). Stoją na cudzym gruncie. Jeżeli operator nie ma do tego tytułu, narusza własność."
+  ],
+  [
+   "p",
+   "Tytułem może być umowa, służebność przesyłu wpisana do księgi wieczystej, zasiedzenie albo decyzja administracyjna. Dziś taką decyzję wydaje starosta na podstawie art. 124 ust. 1 ustawy o gospodarce nieruchomościami (dalej: u.g.n.), gdy właściciel nie zgadza się na przeprowadzenie przewodów i urządzeń. Dawniej podobną rolę pełniły decyzje z art. 35 ustawy z 12.03.1958 r. i art. 70 ustawy z 29.04.1985 r. Przy decyzji z art. 124 właściciel musi też udostępnić nieruchomość w celu przebudowy, konserwacji i usuwania awarii (art. 124 ust. 6 u.g.n.)."
+  ],
+  [
+   "p",
+   "Operator często powołuje się na art. 5 k.c.:"
+  ],
+  [
+   "quote",
+   "„Nie można czynić ze swego prawa użytku, który by był sprzeczny ze społeczno-gospodarczym przeznaczeniem tego prawa lub z zasadami współżycia społecznego. Takie działanie lub zaniechanie uprawnionego nie jest uważane za wykonywanie prawa i nie korzysta z ochrony.”"
+  ],
+  [
+   "p",
+   "Jeżeli operator ma już służebność (umowną, ustanowioną przez sąd albo zasiedzianą), zostaje art. 291 k.c., stosowany odpowiednio do służebności przesyłu (art. 305⁴ k.c.):"
+  ],
+  [
+   "quote",
+   "„Jeżeli po ustanowieniu służebności gruntowej powstanie ważna potrzeba gospodarcza, właściciel nieruchomości obciążonej może żądać za wynagrodzeniem zmiany treści lub sposobu wykonywania służebności, chyba że żądana zmiana przyniosłaby niewspółmierny uszczerbek nieruchomości władnącej.”"
+  ],
+  [
+   "p",
+   "Kluczowe są słowa „za wynagrodzeniem”. Przy tej drodze co do zasady to właściciel płaci za zmianę."
+  ],
+  [
+   "p",
+   "Operator bez tytułu też ma swoją drogę. Art. 305² § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli właściciel nieruchomości odmawia zawarcia umowy o ustanowienie służebności przesyłu, a jest ona konieczna dla właściwego korzystania z urządzeń, o których mowa w art. 49 § 1, przedsiębiorca może żądać jej ustanowienia za odpowiednim wynagrodzeniem.”"
+  ],
+  [
+   "p",
+   "Zasiedzenie służebności wymaga trwałego i widocznego urządzenia (art. 292 k.c.). Słup nim jest. Termin wynosi 20 lat przy dobrej wierze i 30 lat przy złej wierze (art. 172 k.c. w zw. z art. 292 k.c.). Operator może doliczyć czas posiadania poprzednika (art. 176 § 1 k.c.). Przy liniach zbudowanych przed 1.10.1990 r. stosuje się też przepisy przejściowe ustawy z 28.07.1990 r. o zmianie Kodeksu cywilnego (art. 9 i 10). Znaczenie ma wtedy również to, czy grunt był państwowy. Taki termin zawsze liczę osobno dla konkretnej działki."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Właściciel może żądać przesunięcia, nie tylko usunięcia.** Sąd Najwyższy w [wyroku z 6.05.2009, II CSK 594/08](https://www.saos.org.pl/judgments/90155) rozpatrywał działkę przeznaczoną pod budownictwo mieszkaniowe, na której środku stał słup linii 110 kV. Operator nie wykazał żadnego tytułu. SN przyjął, że w ramach art. 222 § 2 k.c. właściciel „co do zasady, jest uprawniony do żądania nakazania osobie trzeciej, naruszającej jego własność, podjęcia działań prowadzących do zmiany sposobu korzystania z nieruchomości niezgodnego z jego wolą, na inny określony sposób”. Dodał, że w sprawie o ochronę własności „w zasadzie wyłączone jest zastosowanie art. 5 k.c.”. Wynagrodzenie za bezumowne korzystanie (czyli zapłata za lata korzystania z gruntu bez umowy) zostało utrzymane. Część dotyczącą przebudowy SN uchylił, bo sąd musiał ustalić skutki dla odbiorców energii i rozważyć termin wykonania."
+  ],
+  [
+   "p",
+   "**Wysoki koszt nie zwalnia operatora bez tytułu.** Sąd Najwyższy w [wyroku z 25.11.2020, V CSK 25/19](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=V1wwRZcBZvGrB8P_tSQt) oceniał działkę z warunkami zabudowy na trzy domy, przez której środek biegły dwie linie średniego napięcia. Operator zgadzał się na przebudowę tylko na podstawie umowy i na koszt właściciela. Sądy nakazały przesunięcie linii na koszt operatora. SN uznał zarzut nadużycia prawa za nietrafny: najtańszy wariant, „około 150 000 zł trudno uznać za zbyt obciążające dla dobrze działającego przedsiębiorcy”. Wyrok jednak uchylił, bo sąd apelacyjny pominął zarzut zasiedzenia. Jak podkreślił SN, problem kosztów „może mieć jednak znaczenie tylko w razie przyjęcia, że przedsiębiorca przesyłowy nie zasiedział służebności przesyłu”. Jak sprawa skończyła się po ponownym rozpoznaniu, nie wiadomo. Wcześniej proces był zawieszony do czasu rozstrzygnięcia wniosków operatora o ustanowienie służebności przesyłu i o stwierdzenie jej zasiedzenia. Oba wnioski oddalono."
+  ],
+  [
+   "p",
+   "**Stara decyzja administracyjna działa do dziś.** Sąd Najwyższy w [postanowieniu z 3.03.2026, II CSKP 212/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=1u4k1pwBI1fBOG9Xs_nW) oddalił skargę właścicielki, której grunt przecinały linie 110 kV zbudowane na podstawie decyzji z 1970 r. wydanych na podstawie ustawy z 1958 r. SN wskazał, że „skutki wywołane decyzjami dotyczą przy tym każdego kolejnego właściciela nieruchomości i każdego kolejnego przedsiębiorcy przesyłowego”. Zastrzegł też, że decyzja musi określać nieruchomość, której dotyczy. Sprawa dotyczyła ustanowienia służebności przesyłu. Moim zdaniem ta sama logika dotyczy żądania przeniesienia słupa: operator z taką decyzją korzysta z gruntu legalnie, więc roszczenie o przeniesienie słupa na jego koszt co do zasady odpada."
+  ],
+  [
+   "p",
+   "**Sprawa z przykładu: dwie instancje, dwa wyniki.** Sprawa z punktu 1 oparta jest na takim właśnie sporze. Sąd rejonowy w [wyroku z 7.09.2022, VIII C 1278/19](https://www.saos.org.pl/judgments/512384) oddalił żądanie usunięcia słupa, bo sąsiedzi zostaliby bez prądu. Uwzględnił żądanie ewentualne (czyli żądanie na wypadek, gdyby sąd nie uwzględnił pierwszego) i nakazał operatorowi przebudowę na jego koszt w 6 miesięcy. Uznał, że „skoro bowiem strona pozwana (jej poprzednicy prawni) bezprawnie naruszyła cudze prawo własności, to winna się liczyć z kosztami przywrócenia stanu zgodnego z prawem”. Zarzutu zasiedzenia nie uwzględnił, bo operator nie wykazał, do kogo należał grunt przed wojną."
+  ],
+  [
+   "p",
+   "Sąd okręgowy w [wyroku z 13.03.2024, III Ca 2217/22](https://www.saos.org.pl/judgments/532005) zmienił ten wyrok i oddalił powództwo w całości. Przyjął, że operator posiadał linię w zakresie odpowiadającym służebności przesyłu najpóźniej od przebudowy w 1986 r. (30 lat liczył od końca tego roku). Nie trzeba było więc badać lat przedwojennych. Sąd uznał, że „zasiedzenie nastąpiło najpóźniej z końcem 2016 roku”, a pozew złożono w 2019 r. Właścicielka przegrała, więc zapłaciła koszty obu instancji. Sąd odmówił ich obniżenia i napisał, że „pochopnie wystąpiła z żądaniem pozwu, gdyż kupując nieruchomość w roku 2017 miała świadomość istnienia spornych urządzeń przesyłowych” ([uzasadnienie](https://www.saos.org.pl/judgments/532006))."
+  ],
+  [
+   "p",
+   "Wniosek z tych orzeczeń jest jeden. Jeżeli operator nie ma tytułu, art. 5 k.c. zwykle go nie chroni i płaci za przesunięcie, nawet znaczne kwoty. Operator może jednak jeszcze złożyć wniosek o ustanowienie służebności przesyłu za wynagrodzeniem (art. 305² § 1 k.c.). Jeżeli sąd ją ustanowi w obecnym przebiegu, przesunięcia na jego koszt już nie wywalczysz. Jak taki wniosek wypada przy planowanej budowie domu, zależy od okoliczności konkretnej sprawy. Jeżeli operator tytuł ma, co do zasady płaci właściciel."
+  ],
+  [
+   "h2",
+   "5. Przeniesienie słupa energetycznego na koszt operatora: co zrobić, zanim zapłacisz albo pozwiesz"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź księgę wieczystą.** Dział III: czy jest wpisana służebność przesyłu albo służebność gruntowa na rzecz operatora.",
+    "**Zapytaj o decyzje.** Złóż wniosek do starostwa i archiwum o decyzje dotyczące linii: z art. 35 ustawy z 1958 r., art. 70 ustawy z 1985 r., art. 124 u.g.n. Jeżeli decyzja obejmuje Twoją nieruchomość i linię w obecnym przebiegu, spór o koszt przeniesienia co do zasady przegrywasz.",
+    "**Ustal daty.** Kiedy zbudowano linię, kiedy ją przebudowano i od kiedy biegnie w obecnym przebiegu. Każda zmiana przebiegu to osobne liczenie terminu dla nowego odcinka. Policz 20 i 30 lat od każdej z tych dat, a przy liniach sprzed 1.10.1990 r. uwzględnij przepisy przejściowe. W takich sprawach od tego zaczynam, bo o wyniku często rozstrzyga zarzut zasiedzenia.",
+    "**Zbierz dowody kolizji.** Warunki zabudowy, projekt z zaznaczonym słupem, odpowiedź operatora z warunkami usunięcia kolizji.",
+    "**Wyślij wezwanie.** Wezwij operatora do przeniesienia słupa na jego koszt, z terminem i wskazaniem konkretnego miejsca.",
+    "**W pozwie dodaj żądanie ewentualne.** Obok żądania usunięcia słupa żądaj przesunięcia w konkretne miejsce. Gdy słup zasila sąsiadów, sąd raczej odmówi usunięcia, ale może uwzględnić przesunięcie. Sąd może też wyznaczyć odpowiedni termin wykonania (SN w II CSK 594/08 odwołał się tu do art. 320 k.p.c.). W opisanych sprawach sądy wyznaczyły 6 miesięcy (sąd rejonowy w sprawie z przykładu) i 18 miesięcy (sąd okręgowy w sprawie V CSK 25/19).",
+    "**Policz opłatę od pozwu.** Zależy od wartości przedmiotu sporu. Do 20 000 zł opłata jest stała i rośnie progami, np. przy wartości od 4 000 do 7 500 zł wynosi 400 zł. Powyżej 20 000 zł to 5% wartości (art. 13 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o wszystkich drogach przy słupie piszę w tekście Słup na działce: odszkodowanie, służebność przesyłu, przesunięcie i usunięcie."
+  ],
+  [
+   "h2",
+   "6. Gdy operator ma tytuł"
+  ],
+  [
+   "p",
+   "Jeżeli operator ma służebność (umowną, ustanowioną przez sąd albo zasiedzianą), zostają dwie drogi. Przy decyzji administracyjnej albo zwykłej umowie bez służebności zostaje w praktyce umowa z operatorem."
+  ],
+  [
+   "p",
+   "**Umowa z operatorem.** To są właśnie „warunki usunięcia kolizji”. Koszt ponosi wnioskodawca. Warto wtedy porównać warianty: przesunięcie w obrębie działki bywa wielokrotnie tańsze niż kablowanie."
+  ],
+  [
+   "p",
+   "**Art. 291 w zw. z art. 305⁴ k.c.** Budowa domu może być „ważną potrzebą gospodarczą”. Sąd Najwyższy w [uchwale z 2.06.2010, III CZP 36/10](https://www.saos.org.pl/judgments/92393) rozpatrywał działkę, która po budowie napowietrznej linii stała się działką budowlaną. Operator zasiedział służebność, a właściciele chcieli zastąpić linię kablem wzdłuż granicy. SN przyjął, że po zasiedzeniu właściciel może żądać zmiany sposobu wykonywania służebności, jeżeli ważna potrzeba gospodarcza powstała po posadowieniu urządzeń. Dodał, że „wynagrodzenie za zmianę sposobu wykonywania służebności przesyłu może uwzględniać koszty przeprowadzenia tej zmiany”. Zmiana następuje więc co do zasady na koszt właściciela, ale pomniejszony o korzyść operatora z wymiany starych urządzeń na nowe."
+  ],
+  [
+   "p",
+   "**Przed zakupem działki.** Sprawa z przykładu pokazuje, że zapewnienie sprzedającego o „słupie do likwidacji” nic nie daje. Jeżeli kupujesz działkę ze słupem, sprawdź tytuł operatora i daty przed aktem notarialnym, a nie po nim. O tym, jak operatorzy budują zarzut zasiedzenia, piszę w tekście Zasiedzenie służebności przesyłu: kiedy operator się na nie powoła i jak się bronić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy operator może żądać ode mnie zapłaty za przeniesienie słupa?"
+  ],
+  [
+   "p",
+   "Może to zaproponować w umowie. Obowiązku zapłaty nie masz, jeżeli operator nie ma tytułu do gruntu. Wtedy możesz żądać przesunięcia na jego koszt z art. 222 § 2 k.c. Operator może się bronić wnioskiem o ustanowienie służebności przesyłu za wynagrodzeniem (art. 305² § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Słup zasila sąsiadów. Czy sąd każe go usunąć?"
+  ],
+  [
+   "p",
+   "Raczej nie. W sprawie z przykładu sąd rejonowy odmówił usunięcia, ale nakazał przesunięcie słupa w róg działki (w apelacji sąd okręgowy oddalił powództwo z powodu zasiedzenia). Dlatego w pozwie warto mieć żądanie ewentualne."
+  ],
+  [
+   "h3",
+   "Czy wysoki koszt przeniesienia chroni operatora?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd Najwyższy w sprawie V CSK 25/19 uznał, że koszt około 150 000 zł nie jest zbyt obciążający dla przedsiębiorcy. Warunek: operator nie zasiedział służebności."
+  ],
+  [
+   "h3",
+   "Linia stoi od ponad 30 lat. Czy mam jeszcze szansę?"
+  ],
+  [
+   "p",
+   "To zależy od dat. Liczy się to, od kiedy operator posiada linię w obecnym kształcie, czyj był wtedy grunt i czy ktoś przerwał bieg zasiedzenia. Jeżeli termin minął, zostaje żądanie zmiany przebiegu z art. 291 k.c., ale co do zasady na koszt właściciela."
+  ],
+  [
+   "h3",
+   "Kupiłem działkę ze słupem. Czy to mi szkodzi?"
+  ],
+  [
+   "p",
+   "Samo kupno nie odbiera roszczenia. W sprawie III Ca 2217/22 sąd obciążył jednak przegraną kupującą kosztami obu instancji i odmówił ich obniżenia, bo kupując działkę wiedziała o słupie."
+  ]
+ ]
+},
+{
+ "slug": "wynagrodzenie-za-bezumowne-korzystanie-slupy-ile-lat-wstecz",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpis księgi wieczystej, korespondencję z operatorem i mapę z przebiegiem urządzenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Słupy i rury bez umowy: wynagrodzenie za bezumowne korzystanie za 6 lat, nie 10",
+ "metaTitle": "Wynagrodzenie za słupy bez umowy: 6 lat wstecz, nie 10",
+ "metaDesc": "Operator twierdzi, że roszczenie za linię jest przedawnione? Pokazuję, za ile lat wstecz należy się wynagrodzenie i jak na termin wpływa pozew.",
+ "excerpt": "10 lat wstecz dało się uzyskać tylko do końca 2024 r. Na przykładzie sprawy o gazociąg pokazuję, jak dziś liczyć okres wynagrodzenia i kiedy przerywa się przedawnienie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "bezumowne korzystanie",
+  "przedawnienie",
+  "słupy na działce",
+  "gazociąg",
+  "zawezwanie do próby ugodowej",
+  "służebność przesyłu"
+ ],
+ "cover": "/assets/blog-wynagrodzenie-za-bezumowne-korzystanie-slupy-ile-lat-wstecz.jpg",
+ "coverAlt": "Okładka wpisu: „6 lat wstecz – nie 10”, obok łąka z żółtymi słupkami gazociągu i linią energetyczną w tle",
+ "related": [
+  "bezumowne-korzystanie",
+  "odszkodowanie-sluzebnosc-przesylu"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę żądać wynagrodzenia za 10 lat wstecz?",
+   "a": "W typowej sprawie już nie. 10 lat wstecz dało się uzyskać do końca 2024 r. dzięki przepisom przejściowym z 2018 r. Dziś, bez wcześniejszego przerwania biegu, pozew obejmie 6 lat wstecz, a przy pozwie w 2027 r. realnie okres od 1.01.2021."
+  },
+  {
+   "q": "Operator twierdzi, że to świadczenie okresowe i należą się 3 lata. Ma rację?",
+   "a": "Nie. Sąd Najwyższy w sprawie III CSK 232/17 potwierdził, że wynagrodzenie za bezumowne korzystanie nie dzieli się na świadczenia okresowe. 3 lata grożą tylko wtedy, gdy roszczenie ma funkcjonalny związek z Twoją działalnością gospodarczą."
+  },
+  {
+   "q": "Czy wezwanie do zapłaty przerywa przedawnienie?",
+   "a": "Nie. Przerywa je czynność przed sądem, np. pozew, albo uznanie roszczenia przez operatora. Wezwanie otwiera natomiast drogę do odsetek za opóźnienie."
+  },
+  {
+   "q": "Czy zawezwanie do próby ugodowej wystarczy?",
+   "a": "Zawezwanie złożone przed 30.06.2022 co do zasady przerwało bieg. Zawezwanie złożone później zawiesza bieg na czas postępowania pojednawczego. Czy także przerywa, nie jest przesądzone."
+  },
+  {
+   "q": "Operator przeniósł linię. Czy straciłem roszczenie za przeszłość?",
+   "a": "Nie od razu. Od dnia zwrotu gruntu masz jednak tylko rok na pozew o wynagrodzenie za przeszłość (art. 229 § 1 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przez Twoją działkę od ponad 20 lat biegnie linia albo gazociąg. Nikt nie podpisał z Tobą umowy i nikt nie zapłacił. Słyszysz, że wynagrodzenie za bezumowne korzystanie z działki ze słupami należy się za 10 lat wstecz. Piszesz do operatora, a w odpowiedzi czytasz: „roszczenie jest przedawnione”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Kto ma rację? Zwykle żadna ze stron do końca. 10 lat wstecz dało się uzyskać jeszcze do końca 2024 r., dzięki przepisom przejściowym z 2018 r. Dziś, bez wcześniejszego przerwania biegu przedawnienia, zostaje realnie 6 lat. Operator z kolei często liczy przedawnienie od złej daty albo pomija to, że właściciel przerwał jego bieg. Pokażę to na przykładzie sprawy o gazociąg."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo ma działkę na skraju miasta. Od połowy lat 90. biegnie pod nią gazociąg wysokiego ciśnienia. Nad ziemią widać tylko żółte słupki. Operator zbudował go na podstawie pozwolenia na budowę. Z właścicielami nikt nie zawarł umowy i nikt im nie zapłacił."
+  ],
+  [
+   "p",
+   "W 2019 r. właściciele wzywają operatora do zapłaty wynagrodzenia za bezumowne korzystanie z działki za pięć lat sprzed 2018 r. Potem składają wniosek o ustanowienie służebności przesyłu. Operator proponuje kilka tysięcy złotych, ale nie płaci."
+  ],
+  [
+   "p",
+   "Na początku 2022 r. właściciele składają zawezwanie do próby ugodowej (wniosek do sądu rejonowego, żeby wezwał operatora na posiedzenie ugodowe, zanim wniesie się pozew). Do ugody nie dochodzi. Pozew trafia do operatora w 2023 r. W toku procesu właściciele rozszerzają żądanie do około 90 000 zł."
+  ],
+  [
+   "p",
+   "Operator broni się trzema zarzutami:"
+  ],
+  [
+   "ol",
+   [
+    "zasiedział służebność, bo zbudował gazociąg legalnie, na podstawie pozwolenia na budowę;",
+    "roszczenie jest przedawnione, bo można żądać najwyżej 6 lat wstecz od doręczenia pozwu;",
+    "korzysta tylko z pasa 6 m nad rurą, a nie z szerszego pasa, który wskazali właściciele."
+   ]
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Taka sprawa rozstrzyga się na datach i na dowodach. Kiedy przygotowuję roszczenie za bezumowne korzystanie, najpierw układam oś czasu: kiedy zbudowano urządzenie, kiedy poszło wezwanie, czy i kiedy złożono zawezwanie do próby ugodowej, kiedy wniesiono pozew. Dopiero z tej osi widać, za jaki okres pieniądze się należą."
+  ],
+  [
+   "p",
+   "Jedno pytanie zadaję jeszcze wcześniej: czy operator ma jakikolwiek tytuł do gruntu. Jeżeli ma, nie ma czego liczyć. Przedawnienie jest dopiero drugim krokiem."
+  ],
+  [
+   "p",
+   "W tej sprawie były więc trzy pytania:"
+  ],
+  [
+   "ol",
+   [
+    "Czy operator ma tytuł (umowę, decyzję, zasiedzenie)?",
+    "Jak długi jest termin przedawnienia i od kiedy biegnie?",
+    "Czy zawezwanie do próby ugodowej z początku 2022 r. przerwało bieg?"
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Operator, który korzysta z działki w zakresie odpowiadającym treści służebności, jest posiadaczem służebności (art. 352 § 1 k.c.). Mówiąc prościej: korzysta z cudzego gruntu tak, jakby miał do tego prawo. Do takiego posiadania stosuje się odpowiednio przepisy o posiadaniu rzeczy (art. 352 § 2 k.c.). Posiadacz w złej wierze (wie albo powinien wiedzieć, że nie ma prawa do gruntu) musi zapłacić wynagrodzenie za korzystanie z rzeczy (art. 225 w zw. z art. 224 § 2 k.c.). Posiadacz w dobrej wierze płaci dopiero od chwili, w której dowiedział się o wytoczeniu przeciwko niemu powództwa (art. 224 § 2 k.c.). Dlatego operator tak często twierdzi, że działał w dobrej wierze."
+  ],
+  [
+   "p",
+   "Długość terminu wynika z art. 118 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia wynosi sześć lat, a dla roszczeń o świadczenia okresowe oraz roszczeń związanych z prowadzeniem działalności gospodarczej – trzy lata. Jednakże koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego, chyba że termin przedawnienia jest krótszy niż dwa lata.”"
+  ],
+  [
+   "p",
+   "To brzmienie obowiązuje od 9.07.2018. Wcześniej ogólny termin wynosił 10 lat. Roszczenia powstałe przed 9.07.2018 i wtedy jeszcze nieprzedawnione przeszły na nowe zasady (art. 5 ust. 1 i 2 ustawy z 13.04.2018, Dz.U. 2018 poz. 1104). Przedawniały się z upływem wcześniejszego z dwóch terminów: dawnych 10 lat albo nowych 6 lat liczonych od 9.07.2018, czyli najpóźniej 31.12.2024. Do końca 2024 r. pozew albo zawezwanie mogły więc objąć nawet 10 lat wstecz. Od 2025 r. tego zapasu już nie ma."
+  ],
+  [
+   "p",
+   "Osobny, roczny termin dotyczy sytuacji po zwrocie rzeczy (art. 229 § 1 k.c.):"
+  ],
+  [
+   "quote",
+   "„Roszczenia właściciela przeciwko samoistnemu posiadaczowi o wynagrodzenie za korzystanie z rzeczy (…) przedawniają się z upływem roku od dnia zwrotu rzeczy.”"
+  ],
+  [
+   "p",
+   "Bieg przedawnienia przerywa się przede wszystkim przez „każdą czynność przed sądem (…) przedsięwziętą bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia” oraz przez uznanie roszczenia przez operatora, np. pismo, w którym przyznaje, że dług istnieje (art. 123 § 1 pkt 1 i 2 k.c.). Po przerwaniu termin biegnie na nowo. Przy pozwie biegnie na nowo dopiero po zakończeniu postępowania (art. 124 k.c.)."
+  ],
+  [
+   "p",
+   "Od 30.06.2022 obowiązuje też art. 121 pkt 6 k.c. Bieg przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu:"
+  ],
+  [
+   "quote",
+   "„co do roszczeń objętych wnioskiem o zawezwanie do próby ugodowej – przez czas trwania postępowania pojednawczego.”"
+  ],
+  [
+   "p",
+   "Postępowanie pojednawcze to posiedzenie ugodowe w sądzie i czas do jego zakończenia."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wynagrodzenie nie jest świadczeniem okresowym.** Sąd Najwyższy w [wyroku z 25.09.2019, III CSK 232/17](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=bVvgRJcBZvGrB8P_Qvy1), przypomniał utrwaloną regułę z wcześniejszych uchwał (sama sprawa dotyczyła odszkodowania za pogorszenie rzeczy): „Wynagrodzenie za korzystanie z rzeczy nieoparte na tytule prawnym nie dzieli się z punktu widzenia przepisów o przedawnieniu na poszczególne świadczenia okresowe, lecz jest należnością jednorazową za cały okres bezprawnego korzystania z tej rzeczy przez posiadacza”. Operator nie może więc twierdzić, że chodzi o świadczenie okresowe z 3-letnim terminem. SN dodał, że takie roszczenie przedawnia się według terminów z art. 118 k.c., „chyba że w czasie jego biegu nastąpi zwrot rzeczy właścicielowi”. SN stosował jeszcze dawny, 10-letni termin. W praktyce wynagrodzenie za każdy dzień korzystania przedawnia się osobno, dlatego okres liczy się wstecz od pozwu."
+  ],
+  [
+   "p",
+   "**Dopóki linia stoi, nie ma rocznego terminu.** W [wyroku z 26.03.2024, II CSKP 498/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=TV3mR5cBZvGrB8P_H2p-), w sporze o zakład przemysłowy i wykup gruntu, SN napisał: „Art. 229 k.c. ma zastosowanie tylko wtedy, gdy doszło do zwrotu rzeczy i właściciel dochodzi roszczeń uzupełniających po odzyskaniu posiadania rzeczy”. W tym samym wyroku doprecyzował, kiedy grozi 3-letni termin dla przedsiębiorców: „Roszczenie jest związane z prowadzeniem działalności gospodarczej w rozumieniu art. 118 k.c., jeżeli pozostaje z nią w normalnym, choćby tylko pośrednim, funkcjonalnym związku.” Taki związek nie powstaje automatycznie. Sam fakt, że właściciel jest spółką, nie wystarczy. SN w części uchylił wyrok sądu apelacyjnego, który przyjął 3 lata i roczny termin z art. 229 k.c."
+  ],
+  [
+   "p",
+   "**Zawezwanie do próby ugodowej sprzed 30.06.2022 przerywało bieg.** Tak przesądziła [uchwała 7 sędziów SN z 15.05.2025, III CZP 22/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=BF2XSJcBZvGrB8P_-Lof): „W stanie prawnym obowiązującym do 30 czerwca 2022 r. wniosek o zawezwanie do próby ugodowej przerywał bieg przedawnienia roszczenia, chyba że z okoliczności dokonania tej czynności wynika, iż nie została przedsięwzięta bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia (art. 123 § 1 pkt 1 k.c.).” SN zaznaczył, że uchwała dotyczy stanu sprzed nowelizacji. Skutków zawezwań złożonych od 30.06.2022 nie rozstrzygnął."
+  ],
+  [
+   "p",
+   "**Podobna sprawa o gazociąg.** Sąd Rejonowy w Świnoujściu w [wyroku z 3.03.2026, I C 675/23](https://www.saos.org.pl/judgments/545272), odrzucił zarzut zasiedzenia. Pozwolenie na budowę nie dało operatorowi dobrej wiary, a 30 lat nie upłynęło przed wnioskiem o służebność. Co do przedawnienia sąd uznał, że „wszczęcie przez nich postępowania o zawezwanie do próby ugodowej doprowadziło do skutecznego przerwania biegu terminu przedawnienia”. Zawezwanie złożono w grudniu 2021 r., więc dzięki przepisom przejściowym właściciele mogli żądać wynagrodzenia „maksymalnie do 10 lat wstecz”. Sąd liczył je za lata 2011–2015. Właściciele wygrali jednak tylko w części: około 5 400 zł z prawie 96 000 zł. Sąd przyjął pas 6 m, bo nie udowodnili szerszego zajęcia: „podstawą zasądzenia dochodzonej od pozwanego wynagrodzenia może być tylko faktyczne korzystanie z nieruchomości.” Wyrok jest z marca 2026 r. i może nie być prawomocny."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: operator z tytułem z decyzji.** Sąd Apelacyjny w Krakowie w [wyroku z 21.04.2023, I ACa 544/21](https://www.saos.org.pl/judgments/494297), co do istoty oddalił apelację właścicieli gruntu ze słupem linii 400 kV. Linię zbudowano w latach 80. na podstawie decyzji naczelnika gminy zezwalającej na wejście w teren (art. 35 ustawy z 12.03.1958 o zasadach i trybie wywłaszczania nieruchomości). Sąd uznał, że taka decyzja „jest tytułem prawnym dla przedsiębiorcy przesyłowego do stałego korzystania z tej infrastruktury w zakresie jaki wynika z treści obu jednostek redakcyjnych przepisu art. 35 ustawy”. Korzystanie było legalne, więc roszczenie o ponad 5,7 mln zł upadło w całości."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, żeby dostać wynagrodzenie za bezumowne korzystanie za słupy"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź tytuł operatora.** Poproś operatora na piśmie o wskazanie podstawy prawnej korzystania z działki. Sprawdź dział III księgi wieczystej (tam wpisuje się służebności i inne prawa do cudzego gruntu). Operator może mieć tytuł z umowy, z decyzji (art. 35 ustawy z 1958 r., art. 70 ustawy z 1985 r., art. 124 u.g.n.) albo z zasiedzenia. Im dłużej stoi urządzenie, tym realniejszy jest zarzut zasiedzenia. Piszę o nim w tekście Zasiedzenie służebności przesyłu: kiedy operator się na nie powoła i jak się bronić.",
+    "**Policz okres od dnia pozwu, nie od wezwania.** Bez wcześniejszego przerwania biegu w wyliczeniu przyjmuję 6 lat wstecz od dnia wniesienia pozwu. Reguła końca roku z art. 118 k.c. może ten okres nieco wydłużyć, ale nie opieram na tym kwoty. Przy pozwie w 2027 r. roszczenia za czas do końca 2020 r. są co do zasady przedawnione. Starszy okres wchodzi w grę tylko wtedy, gdy bieg przerwano wcześniej, np. zawezwaniem albo pozwem złożonym do końca 2024 r.",
+    "**Wyślij wezwanie do zapłaty, ale nie traktuj go jak tarczy.** Wezwanie nie przerywa przedawnienia. Po upływie terminu zapłaty wyznaczonego w wezwaniu możesz za to żądać odsetek za opóźnienie (art. 455 i art. 481 § 1 k.c.).",
+    "**Wybierz między zawezwaniem a pozwem.** Od 30.06.2022 zawezwanie do próby ugodowej zawiesza bieg przedawnienia na czas postępowania pojednawczego. Czy także go przerywa, Sąd Najwyższy nie rozstrzygnął. Część sądów przyjmuje, że od tej daty zawezwanie tylko zawiesza bieg. Z końcem każdego roku przedawnia się kolejna część roszczenia za najdawniejszy okres. Jeżeli do 31 grudnia zostało niewiele czasu, bezpieczniejszy jest pozew.",
+    "**Przygotuj dowód pasa.** Wynagrodzenie należy się za grunt faktycznie zajęty. Zbierz mapę z przebiegiem urządzenia, dokumentację operatora i zdjęcia. W sprawie ze Świnoujścia brak tego dowodu kosztował właścicieli większość żądanej kwoty.",
+    "**Nie czekaj, aż operator usunie urządzenie.** Po zwrocie rzeczy zostaje tylko rok na pozew o wynagrodzenie za przeszłość (art. 229 § 1 k.c.).",
+    "**Policz opłatę sądową.** Przy wartości do 20 000 zł opłata jest stała, od 30 do 1000 zł. Powyżej 20 000 zł wynosi 5% wartości sporu, najwyżej 100 000 zł (art. 13 ust. 1–2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "p",
+   "**Oferta operatora to nie zawsze uznanie roszczenia.** Uznanie przerywa bieg przedawnienia. Czy propozycja ugodowa typu „kilka tysięcy za przeszłość” jest uznaniem, zależy od jej treści. Nie zakładaj tego w wyliczeniu."
+  ],
+  [
+   "p",
+   "**Właściciel-przedsiębiorca.** Jeżeli działka służy Twojej działalności gospodarczej, operator powoła się na 3-letni termin. Sąd zbada wtedy funkcjonalny związek roszczenia z tą działalnością."
+  ],
+  [
+   "p",
+   "**Wyjątek dla konsumentów z 2018 r.** Art. 5 ust. 3 ustawy z 13.04.2018 zachował dawny, 10-letni termin dla roszczeń konsumenta powstałych przed 9.07.2018 i wtedy jeszcze nieprzedawnionych. Orzeczenia, które stosowałoby ten wyjątek do roszczenia właściciela działki wobec operatora, nie znalazłem. Nie licz na niego."
+  ],
+  [
+   "p",
+   "**Kwoty bywają niskie.** W sprawie ze Świnoujścia za pięć lat zasądzono około 5 400 zł. Dlatego roszczenie za przeszłość łączę zwykle z wnioskiem o ustanowienie służebności przesyłu na przyszłość. Szerzej o całym roszczeniu piszę w tekście Wynagrodzenie za bezumowne korzystanie z nieruchomości: kiedy się należy, ile i do kiedy można żądać. O terminach przy samej służebności piszę w tekście Odszkodowanie za słupy – przedawnienie. Do kiedy żądać wynagrodzenia za służebność przesyłu i za ile lat wstecz?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę żądać wynagrodzenia za 10 lat wstecz?"
+  ],
+  [
+   "p",
+   "W typowej sprawie już nie. 10 lat wstecz dało się uzyskać do końca 2024 r. dzięki przepisom przejściowym z 2018 r. Dziś, bez wcześniejszego przerwania biegu, pozew obejmie 6 lat wstecz, a przy pozwie w 2027 r. realnie okres od 1.01.2021."
+  ],
+  [
+   "h3",
+   "Operator twierdzi, że to świadczenie okresowe i należą się 3 lata. Ma rację?"
+  ],
+  [
+   "p",
+   "Nie. Sąd Najwyższy w sprawie III CSK 232/17 potwierdził, że wynagrodzenie za bezumowne korzystanie nie dzieli się na świadczenia okresowe. 3 lata grożą tylko wtedy, gdy roszczenie ma funkcjonalny związek z Twoją działalnością gospodarczą."
+  ],
+  [
+   "h3",
+   "Czy wezwanie do zapłaty przerywa przedawnienie?"
+  ],
+  [
+   "p",
+   "Nie. Przerywa je czynność przed sądem, np. pozew, albo uznanie roszczenia przez operatora. Wezwanie otwiera natomiast drogę do odsetek za opóźnienie."
+  ],
+  [
+   "h3",
+   "Czy zawezwanie do próby ugodowej wystarczy?"
+  ],
+  [
+   "p",
+   "Zawezwanie złożone przed 30.06.2022 co do zasady przerwało bieg. Zawezwanie złożone później zawiesza bieg na czas postępowania pojednawczego. Czy także przerywa, nie jest przesądzone."
+  ],
+  [
+   "h3",
+   "Operator przeniósł linię. Czy straciłem roszczenie za przeszłość?"
+  ],
+  [
+   "p",
+   "Nie od razu. Od dnia zwrotu gruntu masz jednak tylko rok na pozew o wynagrodzenie za przeszłość (art. 229 § 1 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "odszkodowanie-za-linie-przesylowa-decyzja-starosty",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o ograniczeniu, decyzję o odszkodowaniu oraz operat szacunkowy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odszkodowanie za linię przesyłową z decyzji starosty: 3 tys. zł i odwołanie od operatu",
+ "metaTitle": "Odszkodowanie za linię przesyłową od starosty: 3 tys. zł?",
+ "metaDesc": "Starosta zezwolił na linię przez Twoją działkę i ustalił 3 tys. zł odszkodowania? Pokazuję, co wchodzi do odszkodowania i co napisać w odwołaniu w 14 dni.",
+ "excerpt": "Starosta ograniczył korzystanie z działki pod linię średniego napięcia, a operat wycenił szkodę na 3 tys. zł. Pokazuję, czego w nim brakuje i jak się odwołać.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "odszkodowanie za linię przesyłową",
+  "art. 124 u.g.n.",
+  "art. 128 ust. 4 u.g.n.",
+  "operat szacunkowy",
+  "decyzja starosty",
+  "wywłaszczenie"
+ ],
+ "cover": "/assets/blog-odszkodowanie-za-linie-przesylowa-decyzja-starosty.jpg",
+ "coverAlt": "Okładka wpisu: „Linia z decyzji – za 3 tys. zł?”, obok napowietrzna linia średniego napięcia na betonowych słupach przecinająca pole na skraju wsi",
+ "related": [
+  "odszkodowanie-wywlaszczenie"
+ ],
+ "faq": [
+  {
+   "q": "Czy decyzja starosty z art. 124 to wywłaszczenie?",
+   "a": "W szerokim sensie tak, bo ustawa obejmuje wywłaszczeniem także ograniczenie praw. Nie tracisz jednak własności. Musisz trwale znosić linię i wpuszczać operatora na konserwację i usuwanie awarii."
+  },
+  {
+   "q": "Kto płaci odszkodowanie za linię z decyzji starosty?",
+   "a": "Operator, który uzyskał zezwolenie (art. 132 ust. 6 u.g.n.). Kwotę ustala starosta w odrębnej decyzji, a zapłata następuje w 14 dni od jej ostateczności."
+  },
+  {
+   "q": "Czy po decyzji starosty mogę pozwać operatora o służebność przesyłu?",
+   "a": "Co do zasady nie. Sąd Najwyższy w II CSKP 254/23 przypomniał dominujący pogląd, że decyzja z art. 124 ust. 1 daje operatorowi trwały tytuł do korzystania z działki. Wyjątek dotyczy korzystania ponad zakres decyzji."
+  },
+  {
+   "q": "Co powinien obejmować operat?",
+   "a": "Wartość poniesionych szkód i zmniejszenie wartości nieruchomości (art. 128 ust. 4). Przy zmniejszeniu wartości rzeczoznawca uwzględnia m.in. trwałe ograniczenie i obowiązek udostępniania działki (§ 52 rozporządzenia)."
+  },
+  {
+   "q": "Ile mam czasu na odwołanie?",
+   "a": "14 dni od doręczenia decyzji o odszkodowaniu. Odwołanie kierujesz do wojewody za pośrednictwem starosty."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Nie zgodziłeś się na linię energetyczną przez swoją działkę. Operator i tak ją postawił, bo starosta wydał decyzję, która ograniczyła sposób korzystania z nieruchomości. Kilka miesięcy później przychodzi druga decyzja starosty: odszkodowanie za linię przesyłową wynosi 3 tys. zł. Za pas pod przewodami, dwa słupy i obowiązek wpuszczania ekipy operatora na zawsze."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Wiele osób nazywa to wywłaszczeniem pod linię przesyłową i myśli, że o prawdziwe pieniądze powalczy później w sądzie. Po takiej decyzji ta droga co do zasady jest zamknięta. Pokażę na przykładzie, co liczy się do odszkodowania i co napisać w odwołaniu."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel działki rolnej o powierzchni 0,9 ha na skraju wsi dostaje od operatora propozycję zgody na nową napowietrzną linię średniego napięcia. Dwa słupy, przewody wzdłuż działki. Gmina ma plan ogólny, nie ma planu miejscowego. Po drugiej stronie drogi stoją domy jednorodzinne."
+  ],
+  [
+   "p",
+   "Właściciel odmawia. Po nieudanych rokowaniach operator składa wniosek do starosty. Starosta, zgodnie z decyzją o ustaleniu lokalizacji inwestycji celu publicznego, wydaje decyzję na podstawie art. 124 ust. 1 ustawy o gospodarce nieruchomościami (dalej: u.g.n.). Ograniczenie obejmuje pas o szerokości ok. 12 m i prawo wejścia na działkę w celu konserwacji i usuwania awarii."
+  ],
+  [
+   "p",
+   "Linia powstaje w kilka miesięcy. Potem starosta wszczyna postępowanie o odszkodowanie i zleca operat szacunkowy. Rzeczoznawca wycenia zniszczone uprawy i grunt zajęty pod dwoma słupami. Wychodzi ok. 3 tys. zł. Spadku wartości całego pasa pod przewodami operat nie liczy. Starosta przyjmuje tę kwotę w decyzji."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciel ma dwa pytania. Czy może tę decyzję zignorować i za kilka lat pozwać operatora o wynagrodzenie za służebność przesyłu, jak zrobił to sąsiad z linią sprzed lat? I czy 3 tys. zł to naprawdę wszystko, co mu się należy?"
+  ],
+  [
+   "p",
+   "Od odpowiedzi na pierwsze pytanie zależy, kiedy trzeba działać. Jeżeli sąd cywilny nie wchodzi w grę, to odszkodowanie ustalane przez starostę jest jedynymi pieniędzmi za tę linię. Wtedy każdy błąd operatu trzeba wyłapać teraz, w 14 dni na odwołanie."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką decyzję, zaczynam od operatu, nie od kwoty. Sprawdzam, co rzeczoznawca policzył, a czego nie policzył. Przy niskim odszkodowaniu za linię najczęściej brakuje jednego składnika: zmniejszenia wartości nieruchomości."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Decyzja starosty nie odbiera własności. Ustawa o gospodarce nieruchomościami traktuje wywłaszczenie szeroko, jako „pozbawienie albo ograniczenie” praw (art. 112 ust. 2 u.g.n.). Decyzja z art. 124 to ograniczenie. Właściciel zostaje właścicielem, ale musi znosić linię."
+  ],
+  [
+   "p",
+   "Art. 124 ust. 1 u.g.n. stanowi:"
+  ],
+  [
+   "quote",
+   "„Starosta, wykonujący zadanie z zakresu administracji rządowej, może ograniczyć, w drodze decyzji, sposób korzystania z nieruchomości przez udzielenie zezwolenia na zakładanie i przeprowadzenie na nieruchomości (...) przewodów i urządzeń służących do przesyłania lub dystrybucji płynów, pary, gazów i energii elektrycznej (...), jeżeli właściciel lub użytkownik wieczysty nieruchomości nie wyraża na to zgody.”"
+  ],
+  [
+   "p",
+   "Decyzję poprzedzają rokowania z właścicielem, a operator dołącza ich dokumenty do wniosku (art. 124 ust. 3). W mieście na prawach powiatu funkcję starosty sprawuje prezydent miasta. Decyzja ostateczna (czyli taka, od której nie przysługuje już odwołanie) jest podstawą wpisu w księdze wieczystej (art. 124 ust. 7)."
+  ],
+  [
+   "p",
+   "O odszkodowaniu starosta rozstrzyga w odrębnej decyzji (art. 129 ust. 5 pkt 1). Jego zakres określa art. 128 ust. 4 u.g.n.:"
+  ],
+  [
+   "quote",
+   "„Odszkodowanie przysługuje również za szkody powstałe wskutek zdarzeń, o których mowa w art. 120 i 124–126. Odszkodowanie powinno odpowiadać wartości poniesionych szkód. Jeżeli wskutek tych zdarzeń zmniejszy się wartość nieruchomości, odszkodowanie powiększa się o kwotę odpowiadającą temu zmniejszeniu.”"
+  ],
+  [
+   "p",
+   "Są więc dwa składniki. Pierwszy to wartość poniesionych szkód, np. zniszczone uprawy, drzewa, ogrodzenie. Drugi to zmniejszenie wartości nieruchomości."
+  ],
+  [
+   "p",
+   "Wysokość odszkodowania ustala się według stanu i przeznaczenia nieruchomości w dniu ograniczenia praw (art. 130 ust. 1). Starosta ustala ją po uzyskaniu opinii rzeczoznawcy majątkowego (art. 130 ust. 2). Podstawą jest wartość rynkowa nieruchomości (art. 134 ust. 1). Rzeczoznawca uwzględnia m.in. jej rodzaj, położenie, sposób użytkowania, przeznaczenie, stan i aktualne ceny w obrocie (art. 134 ust. 2). Gdy nie ma planu miejscowego ani decyzji o warunkach zabudowy, przeznaczenie ustala się według faktycznego sposobu użytkowania lub ustaleń planu ogólnego (art. 154 ust. 3)."
+  ],
+  [
+   "p",
+   "Jak liczyć zmniejszenie wartości, mówi § 52 rozporządzenia w sprawie wyceny nieruchomości z 5.09.2023:"
+  ],
+  [
+   "quote",
+   "„Przy określaniu zmniejszenia wartości nieruchomości, o którym mowa w art. 128 ust. 4 ustawy, uwzględnia się w szczególności: 1) zmianę warunków korzystania z nieruchomości; 2) zmianę przydatności użytkowej nieruchomości; 3) trwałe ograniczenie w sposobie korzystania z nieruchomości; 4) skutki spowodowane obowiązkiem udostępniania nieruchomości w celu wykonania czynności związanych z konserwacją oraz usuwaniem awarii, a także remontów i demontażu, ciągów, przewodów i urządzeń wymienionych w art. 124 ust. 1 ustawy.”"
+  ],
+  [
+   "p",
+   "Przy szkodach § 75 tego rozporządzenia każe uwzględnić stan zagospodarowania działki w dniu wydania decyzji i po zakończeniu robót oraz utratę pożytków w tym czasie."
+  ],
+  [
+   "p",
+   "Odszkodowanie płaci operator, który uzyskał zezwolenie (art. 132 ust. 6), jednorazowo w 14 dni od dnia, w którym decyzja o odszkodowaniu stała się ostateczna (art. 132 ust. 1a). Kwotę waloryzuje się na dzień zapłaty, czyli przelicza według wskaźników zmian cen nieruchomości (art. 132 ust. 3 i art. 5 ust. 1)."
+  ],
+  [
+   "p",
+   "Ogólnie o samej decyzji starosty piszę w tekście Ograniczenie sposobu korzystania z nieruchomości (art. 124 u.g.n.): decyzja starosty i odszkodowanie."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Po decyzji z art. 124 nie ma już służebności przesyłu.** Sąd Najwyższy w postanowieniu z 5.06.2025, [II CSKP 254/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=D16X05cBZvGrB8P_zTzg), rozpoznawał sprawę właścicieli, przez których działki przy budowie drogi przesunięto gazociąg. Podstawą była decyzja wojewody o zezwoleniu na realizację inwestycji drogowej, do której stosuje się odpowiednio m.in. art. 124 ust. 4–7 u.g.n. Właściciele wystąpili do sądu cywilnego o służebność przesyłu i w dwóch instancjach uzyskali ok. 26,6 tys. zł wynagrodzenia. SN uwzględnił skargę kasacyjną operatora, uchylił orzeczenie i przekazał sprawę do ponownego rozpoznania. Wskazał, że roszczenie o ustanowienie służebności przesyłu „przysługuje więc właścicielowi nieruchomości wyłącznie w przypadku, gdy przedsiębiorca przesyłowy nie dysponuje innym tytułem prawnym umożliwiającym mu korzystanie z urządzeń przesyłowych znajdujących się na cudzym gruncie”. Tytuł prawny to podstawa, która pozwala operatorowi legalnie korzystać z cudzej działki. SN przypomniał dominujący w orzecznictwie NSA pogląd, że decyzja wydana na podstawie art. 124 ust. 1 u.g.n., do której stosuje się art. 124 ust. 6, „kreuje trwały administracyjny tytuł prawny do korzystania z cudzej nieruchomości”. Tę samą ocenę odniósł do decyzji drogowej."
+  ],
+  [
+   "p",
+   "**Ograniczenie jest trwałe, nie na czas budowy.** W uchwale składu 7 sędziów z 8.04.2014, [III CZP 87/13](https://www.saos.org.pl/judgments/104895), SN orzekł, że wykonywanie uprawnień z decyzji wydanej na podstawie art. 35 ustawy z 1958 r. (odpowiednika dzisiejszego art. 124 ust. 1 u.g.n.) nie prowadzi do zasiedzenia służebności, bo tytułem operatora jest sama decyzja. SN wskazał, że w nauce i orzecznictwie dominuje stanowisko, iż wydanie takiej decyzji „prowadzi do trwałego ograniczenia prawa własności nieruchomości, gdyż sprawia, że jej właściciel ma obowiązek znoszenia stanu faktycznego ukształtowanego przebiegiem urządzeń przez strefę, w której było lub mogło być wykonywane jego prawo”. Dla odszkodowania wniosek jest prosty: skoro ograniczenie trwa, operat nie może kończyć się na szkodach z budowy."
+  ],
+  [
+   "p",
+   "**Odszkodowanie nie ogranicza się do strat.** W wyroku z 9.03.2007, [II CSK 457/06](https://www.saos.org.pl/judgments/85364), SN oddalił skargę kasacyjną właścicielki, ale wyjaśnił zakres przepisu: „Poza tym art. 128 ust. 4 nie ogranicza odszkodowania do strat, może ono zatem obejmować także szkodę w postaci utraconych korzyści”. To starszy wyrok, a ta uwaga padła na marginesie sprawy. Art. 128 ust. 4 ma nadal to samo brzmienie, ale utracone korzyści trzeba w odwołaniu wykazać konkretnie, np. utracone pożytki z działki do zakończenia robót (§ 75 rozporządzenia)."
+  ],
+  [
+   "p",
+   "Jest też wyjątek. Z postanowienia II CSKP 254/23 wynika, że jeżeli operator korzysta z działki szerzej, niż pozwala decyzja i art. 124 ust. 6, służebność przesyłu może wchodzić w grę co do tej nadwyżki. Dlatego zawsze porównuję treść decyzji z tym, co faktycznie stoi na gruncie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: odwołanie od decyzji o odszkodowaniu za linię przesyłową"
+  ],
+  [
+   "p",
+   "Jeżeli po zakończeniu robót starosta nie wszczyna postępowania o odszkodowanie, nie czekaj. Złóż do niego wniosek o ustalenie odszkodowania (art. 129 ust. 5 u.g.n.)."
+  ],
+  [
+   "p",
+   "Na odwołanie od decyzji o odszkodowaniu masz 14 dni od jej doręczenia (art. 129 § 2 Kodeksu postępowania administracyjnego, dalej: k.p.a.). Adresujesz je do wojewody, ale składasz za pośrednictwem starosty, który wydał decyzję (art. 127 § 2 i art. 129 § 1 k.p.a.)."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję odwołanie w takiej sprawie, nie zaczynam od tego, że kwota jest za niska. Sama wyższa liczba niczego nie dowodzi. Pokazuję konkretne miejsca, w których operat pominął przepis albo fakt. W opisanej sprawie zarzuty wyglądałyby tak:"
+  ],
+  [
+   "ol",
+   [
+    "**Naruszenie art. 128 ust. 4 u.g.n. (ostatnie zdanie) i § 52 rozporządzenia.** Operat nie określa zmniejszenia wartości nieruchomości. Pomija trwałe ograniczenie w pasie ok. 12 m (§ 52 pkt 3) i obowiązek udostępniania działki na konserwację i usuwanie awarii (§ 52 pkt 4).",
+    "**Błędna powierzchnia ograniczenia.** Rzeczoznawca policzył grunt pod dwoma słupami, a decyzja obejmuje cały pas wzdłuż działki. Podajesz długość i szerokość pasa z mapy do decyzji.",
+    "**Błędne przeznaczenie nieruchomości (art. 130 ust. 1, art. 134, art. 154 ust. 3 u.g.n.).** Jeżeli ustalenia planu ogólnego dla części działki wskazują inne przeznaczenie niż rolne, a operat bez wyjaśnienia przyjął wyłącznie grunt rolny, wskazujesz to wprost i powołujesz te ustalenia. Sprawdzasz też, jak rzeczoznawca zastosował art. 134 ust. 3–4: wartość określa się według aktualnego sposobu użytkowania, chyba że przeznaczenie zgodne z celem wywłaszczenia ją zwiększa.",
+    "**Nieporównywalne transakcje.** Sprawdzasz, czy nieruchomości przyjęte do porównania mają podobne położenie i przeznaczenie.",
+    "**Niepełne szkody (§ 75 rozporządzenia).** Brak utraty pożytków między wydaniem decyzji a zakończeniem robót, pominięte drzewa lub ogrodzenie."
+   ]
+  ],
+  [
+   "p",
+   "Do odwołania możesz dołączyć własny operat. Pamiętaj jednak, że inny operat sam nie jest podstawą oceny prawidłowości pierwszego (art. 157 ust. 2 u.g.n.). Przy rozbieżnych operatach dla tego samego celu wyceny można zlecić ocenę organizacji zawodowej rzeczoznawców majątkowych. Ocena ma nastąpić w terminie nie dłuższym niż 2 miesiące od zawarcia umowy (art. 157 ust. 1 i 4)."
+  ],
+  [
+   "p",
+   "Sprawdź też datę operatu. Operat może być wykorzystany do celu, dla którego go sporządzono, przez 12 miesięcy od daty sporządzenia, chyba że zmieniły się uwarunkowania prawne lub istotne czynniki wyceny (art. 156 ust. 3)."
+  ],
+  [
+   "p",
+   "Na decyzję wojewody przysługuje skarga do wojewódzkiego sądu administracyjnego. Wnosisz ją za pośrednictwem wojewody w 30 dni od doręczenia decyzji (art. 53 § 1 i art. 54 § 1 ustawy – Prawo o postępowaniu przed sądami administracyjnymi)."
+  ],
+  [
+   "p",
+   "Szerzej o tym, jak czytać wycenę, piszę w tekście Operat szacunkowy: co to jest, ile jest ważny i jak go skutecznie podważyć."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "p",
+   "**Szkody liczy się po robotach.** Według § 75 ust. 2 rozporządzenia wartość poniesionych szkód określa się po wystąpieniu szkody. Wniosek o odszkodowanie za szkody złożony przed budową może być za wcześnie. Zmniejszenie wartości to osobny składnik."
+  ],
+  [
+   "p",
+   "**Wykup zamiast odszkodowania.** Jeżeli linia uniemożliwia dalsze prawidłowe korzystanie z działki w sposób dotychczasowy albo zgodny z jej dotychczasowym przeznaczeniem, możesz żądać, aby starosta lub operator nabył ją na rzecz Skarbu Państwa w drodze umowy (art. 124 ust. 5)."
+  ],
+  [
+   "p",
+   "**Przywrócenie stanu poprzedniego.** Po robotach operator musi niezwłocznie przywrócić działkę do stanu poprzedniego. Gdy to niemożliwe albo zbyt trudne lub kosztowne, stosuje się art. 128 ust. 4 (art. 124 ust. 4)."
+  ],
+  [
+   "p",
+   "**Linie z wykazu specustawy przesyłowej to inny tryb.** Przy strategicznych inwestycjach wymienionych w załączniku do ustawy o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych ograniczenie następuje w decyzji wojewody o lokalizacji inwestycji. Decyzje o odszkodowaniu wydaje wtedy wojewoda, a płaci inwestor (art. 22 ust. 1 i 7). Organem wyższego stopnia jest minister (art. 23b)."
+  ],
+  [
+   "p",
+   "**Linia bez żadnej decyzji.** Jeżeli operator nie ma ani decyzji z art. 124, ani umowy, sytuacja jest inna. Opisuję ją w tekście Służebność przesyłu: co to jest, kto może jej żądać i jakie pieniądze należą się właścicielowi działki."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy decyzja starosty z art. 124 to wywłaszczenie?"
+  ],
+  [
+   "p",
+   "W szerokim sensie tak, bo ustawa obejmuje wywłaszczeniem także ograniczenie praw. Nie tracisz jednak własności. Musisz trwale znosić linię i wpuszczać operatora na konserwację i usuwanie awarii."
+  ],
+  [
+   "h3",
+   "Kto płaci odszkodowanie za linię z decyzji starosty?"
+  ],
+  [
+   "p",
+   "Operator, który uzyskał zezwolenie (art. 132 ust. 6 u.g.n.). Kwotę ustala starosta w odrębnej decyzji, a zapłata następuje w 14 dni od jej ostateczności."
+  ],
+  [
+   "h3",
+   "Czy po decyzji starosty mogę pozwać operatora o służebność przesyłu?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd Najwyższy w II CSKP 254/23 przypomniał dominujący pogląd, że decyzja z art. 124 ust. 1 daje operatorowi trwały tytuł do korzystania z działki. Wyjątek dotyczy korzystania ponad zakres decyzji."
+  ],
+  [
+   "h3",
+   "Co powinien obejmować operat?"
+  ],
+  [
+   "p",
+   "Wartość poniesionych szkód i zmniejszenie wartości nieruchomości (art. 128 ust. 4). Przy zmniejszeniu wartości rzeczoznawca uwzględnia m.in. trwałe ograniczenie i obowiązek udostępniania działki (§ 52 rozporządzenia)."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na odwołanie?"
+  ],
+  [
+   "p",
+   "14 dni od doręczenia decyzji o odszkodowaniu. Odwołanie kierujesz do wojewody za pośrednictwem starosty."
+  ]
+ ]
+},
+{
+ "slug": "droga-konieczna-przez-dzialke-sasiada-ile-wynagrodzenia",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz mapę z zaznaczonym dotychczasowym dojazdem, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Droga konieczna przez działkę sąsiada. Ile wynagrodzenia zasądził sąd",
+ "metaTitle": "Droga konieczna: ile wynagrodzenia dla sąsiada?",
+ "metaDesc": "Sąsiad odmawia przejazdu, a Ty pytasz, ile zapłacisz. Na przykładzie sprawy pokazuję, jak sąd wybiera trasę drogi koniecznej i liczy wynagrodzenie.",
+ "excerpt": "Sąsiad zamknął przejazd i nie chce drogi przez swój grunt. Na przykładzie sprawy pokazuję, jak sąd wybrał trasę, ile zasądził wynagrodzenia i kto zapłacił biegłych.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Służebności",
+ "tags": [
+  "droga konieczna",
+  "wynagrodzenie za drogę konieczną",
+  "służebność drogowa",
+  "biegły geodeta",
+  "koszty postępowania"
+ ],
+ "cover": "/assets/blog-droga-konieczna-przez-dzialke-sasiada-ile-wynagrodzenia.jpg",
+ "coverAlt": "Okładka wpisu: „Droga konieczna – ile dla sąsiada?”, obok gruntowy przejazd między płotami zamknięty bramą",
+ "related": [
+  "droga-konieczna"
+ ],
+ "faq": [
+  {
+   "q": "Czy sąd ustanowi drogę konieczną, jeśli sąsiad się nie zgadza?",
+   "a": "Tak. Zgoda sąsiada nie jest potrzebna. Jeżeli działka nie ma odpowiedniego dostępu do drogi publicznej, o przebiegu drogi i wynagrodzeniu decyduje sąd."
+  },
+  {
+   "q": "Ile zapłacę sąsiadowi za drogę konieczną?",
+   "a": "Tyle, ile wyceni rzeczoznawca dla konkretnego pasa gruntu, według stanu w dniu ustanowienia drogi. W sprawie z przykładu było to ok. 13,5 tys. zł dla jednego sąsiada, przy pasie ok. 4,2 ara na trzech działkach."
+  },
+  {
+   "q": "Czy wynagrodzenie płaci się jednorazowo?",
+   "a": "Co do zasady tak. Sąd może wyjątkowo przyznać świadczenie okresowe, jeżeli uzna to za właściwe w danej sprawie."
+  },
+  {
+   "q": "Kto płaci za biegłych?",
+   "a": "Co do zasady każdy uczestnik ponosi koszty swojego udziału. Zaliczki na biegłych wpłaca zwykle wnioskodawca, bo to on wnosi o opinię. W sprawie z przykładu opinie kosztowały ok. 11,5 tys. zł i całość sąd włożył na wnioskodawcę. Przy sprzecznych interesach sąd może rozdzielić koszty inaczej."
+  },
+  {
+   "q": "Czy sąd zawsze wybiera najkrótszą drogę?",
+   "a": "Nie. Sąd waży potrzeby działki bez dostępu i obciążenie gruntów sąsiadów. W praktyce mocnym argumentem jest dawny ślad przejazdu, a wybrany wariant bywa korygowany, np. odsunięty od podwórka przed domem."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Do swojej działki jeździsz od lat tym samym przejazdem. Po kłótni sąsiad zamyka bramę i mówi: „przez moje podwórko nie będziesz jeździł”. Pierwsze pytanie brzmi zwykle: czy sąd da mi drogę? Drugie: jeżeli sąd ustanowi drogę konieczną, ile wynagrodzenia zapłacę sąsiadowi?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Dokładną kwotę poznasz dopiero z opinii biegłego. Da się jednak przewidzieć, od czego zależy trasa, od czego zależy wynagrodzenie i ile kosztuje sama sprawa. Pokażę to na przykładzie jednej sprawy, od odmowy sąsiada do prawomocnego postanowienia."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel działki o powierzchni ok. 15 arów na wsi ma na niej budynek gospodarczy. Działka nie ma żadnego dostępu do drogi publicznej. Przez kilkadziesiąt lat dojeżdżał do niej gruntowym przejazdem między płotami sąsiadów, a ostatni odcinek pokonywał przez podwórko brata, którego dom stoi bliżej drogi."
+  ],
+  [
+   "p",
+   "Po rodzinnym konflikcie brat zamknął przejazd. Część sąsiadów też odmówiła zgody na drogę przez swoje działki. Właściciel złożył do sądu rejonowego wniosek o ustanowienie drogi koniecznej."
+  ],
+  [
+   "p",
+   "Sąd przeprowadził oględziny i wezwał do udziału w sprawie kolejnych właścicieli. Biegły geodeta opracował sześć wariantów przebiegu drogi. Każdy z uczestników (tak nazywa się strony w tej sprawie) chciał, żeby droga szła „u kogoś innego”."
+  ],
+  [
+   "p",
+   "**Trasa.** Sąd wybrał wariant po dawnym przejeździe. Ok. 70 m drogi biegnie istniejącym szlakiem gruntowym, ok. 50 m po działce brata, ale poza podwórkiem przed jego domem. Pas ma ok. 4,2 ara i przebiega po trzech działkach. Nie trzeba rozbierać ogrodzeń, wycinać drzew ani robić prac ziemnych."
+  ],
+  [
+   "p",
+   "**Wynagrodzenie.** Rzeczoznawca wycenił wynagrodzenie osobno dla każdej z trzech działek: ok. 9 tys. zł, 4,5 tys. zł i 13,5 tys. zł. Dwoje właścicieli oświadczyło, że pieniędzy nie chce. Brat żądał wynagrodzenia. Sąd zasądził mu jednorazowo ok. 13,5 tys. zł, płatne w 2 miesiące od uprawomocnienia postanowienia, z odsetkami na wypadek zwłoki."
+  ],
+  [
+   "p",
+   "**Koszty.** Opinie biegłych kosztowały ok. 11,5 tys. zł. Całą tę kwotę sąd włożył na wnioskodawcę: część pokryła jego zaliczka, resztę sąd nakazał od niego pobrać. Poza tym każdy uczestnik poniósł swoje koszty. Postanowienie jest prawomocne."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie spór toczy się o dwie rzeczy: którędy i za ile. Sąsiad, który odmawia, zwykle nie kwestionuje, że działka nie ma dostępu do drogi. Walczy o to, żeby droga nie szła przez jego grunt. Jeżeli już musi, chce jak najwyższej kwoty."
+  ],
+  [
+   "p",
+   "Osoba, która żąda drogi, patrzy zwykle tylko na wynagrodzenie dla sąsiada. To błąd w planowaniu budżetu. W opisanej sprawie opinie biegłych kosztowały prawie tyle, ile wynagrodzenie zasądzone bratu."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek o drogę konieczną, zaczynam od mapy z zaznaczonym dotychczasowym przejazdem i od listy wszystkich działek, przez które droga mogłaby prowadzić. Od tej listy zależy, kogo sąd wezwie i jakie warianty narysuje biegły. Dopiero potem liczę, ile może kosztować całe postępowanie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 145 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„§ 1. Jeżeli nieruchomość nie ma odpowiedniego dostępu do drogi publicznej lub do należących do tej nieruchomości budynków gospodarskich, właściciel może żądać od właścicieli gruntów sąsiednich ustanowienia za wynagrodzeniem potrzebnej służebności drogowej (droga konieczna). § 2. Przeprowadzenie drogi koniecznej nastąpi z uwzględnieniem potrzeb nieruchomości niemającej dostępu do drogi publicznej oraz z najmniejszym obciążeniem gruntów, przez które droga ma prowadzić. (…) § 3. Przeprowadzenie drogi koniecznej powinno uwzględniać interes społeczno-gospodarczy.”"
+  ],
+  [
+   "p",
+   "Z tego przepisu wynikają trzy rzeczy ważne dla pytania „ile”:"
+  ],
+  [
+   "ol",
+   [
+    "**Zgoda sąsiada nie jest potrzebna.** Właściciel działki bez dostępu „może żądać” drogi. Odmowa sąsiada oznacza tylko, że o drodze zdecyduje sąd.",
+    "**Droga jest „za wynagrodzeniem”.** Sąsiad nie oddaje pasa gruntu za darmo, chyba że sam zrezygnuje z pieniędzy.",
+    "**Trasę wyznacza się, ważąc dwie rzeczy:** potrzeby działki bez dostępu i najmniejsze obciążenie gruntów sąsiadów. Przepis nie mówi „najkrótsza” ani „najtańsza”."
+   ]
+  ],
+  [
+   "p",
+   "Przebieg samej sprawy reguluje art. 626 Kodeksu postępowania cywilnego:"
+  ],
+  [
+   "quote",
+   "„§ 1. We wniosku o ustanowienie drogi koniecznej należy wskazać właścicieli wszystkich nieruchomości, przez które mogłaby prowadzić droga, aby nieruchomość wnioskodawcy miała odpowiedni dostęp do drogi publicznej. § 2. Przed wydaniem postanowienia o ustanowieniu drogi koniecznej sąd powinien przeprowadzić dowód z oględzin nieruchomości, chyba że okoliczności istotne dla wytyczenia drogi koniecznej są niesporne i niewątpliwe albo że przeprowadzenie dowodu z innych przyczyn nie jest potrzebne.”"
+  ],
+  [
+   "p",
+   "Opłata od wniosku o ustanowienie drogi koniecznej wynosi 200 zł (art. 39 ust. 1 pkt 1 ustawy o kosztach sądowych w sprawach cywilnych). Koszty postępowania co do zasady ponosi każdy uczestnik sam (art. 520 § 1 k.p.c.). Jeżeli interesy uczestników są sprzeczne, sąd może rozdzielić koszty albo obciążyć nimi jednego uczestnika (art. 520 § 2 i 3 k.p.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Trasa po dawnym śladzie.** Sprawa z punktu 1 oparta jest na postanowieniu [Sądu Rejonowego w Koninie z 22.07.2024, I Ns 1574/21](https://orzeczenia.ms.gov.pl/details/$N/153505100000503_I_Ns_001574_2021_Uz_2024-09-02_001). Liczby i szczegóły w opisie zmieniłem. Sąd ustanowił drogę po trzech działkach, a wynagrodzenie zasądził tylko temu uczestnikowi, który go żądał. O wyborze trasy sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Przede wszystkim za wariantem I przemawiał fakt, że według tego wariantu realizowany był dojazd do nieruchomości wnioskodawcy przez co najmniej kilkadziesiąt lat i ustał on wskutek konfliktu (…)”"
+  ],
+  [
+   "p",
+   "O formie wynagrodzenia:"
+  ],
+  [
+   "quote",
+   "„Wynagrodzenie jednorazowe jest zasadą przy ustalaniu wysokości wynagrodzenia za ustanowienie służebności, dlatego też Sąd zasądził wynagrodzenie jako jednorazowe (…)”"
+  ],
+  [
+   "p",
+   "**Wynagrodzenie według stanu z dnia orzekania.** W [postanowieniu z 7.10.2020, V CSK 551/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=F1wSRZcBZvGrB8P_wRVX) Sąd Najwyższy ocenił sprawę, w której biegły przedstawił dziewięć wariantów drogi, z wynagrodzeniem od ok. 4,2 tys. zł do ponad 43 tys. zł. Sądy wybrały najkrótszy i najtańszy wariant, po dotychczasowym śladzie. SN uznał przebieg za prawidłowy, ale uchylił postanowienie sądu okręgowego w całości z powodu wynagrodzenia. Sąd okręgowy oparł się na wycenie sprzed prawie 6 lat i powielił wadliwe wyliczenia wynagrodzenia z sądu rejonowego. SN przypomniał:"
+  ],
+  [
+   "quote",
+   "„Wynagrodzenie za ustanowienie służebności drogi koniecznej powinno odpowiadać uszczerbkowi, którego doznaje właściciel nieruchomości obciążonej w dacie ustanowienia służebności.”"
+  ],
+  [
+   "p",
+   "W tym samym postanowieniu SN wskazał, że wyznaczenie drogi to rachunek korzyści i strat dla obu stron, a o pieniądzach sąd decyduje sam:"
+  ],
+  [
+   "quote",
+   "„Sąd ustanawiając służebność orzeka o wynagrodzeniu z urzędu, niezależnie od wniosku właścicieli nieruchomości służebnych, chyba że zrzekli się wynagrodzenia.”"
+  ],
+  [
+   "p",
+   "**Jednorazowo, wyjątkowo okresowo.** W [postanowieniu z 23.12.2025, I CSK 1748/25](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=Eu5FdJwBI1fBOG9X7fXa) SN odmówił przyjęcia do rozpoznania skargi kasacyjnej wnioskodawców, którzy chcieli obniżenia wynagrodzenia, rat albo świadczenia okresowego (płatności powtarzanej, np. co rok). Argumentowali, że grunt ich poprzedników wywłaszczono, a podmiot, który go przejął, nie zapewnił dojazdu. SN potwierdził, że wynagrodzenie „może mieć charakter świadczenia okresowego”. Obniżenie kwoty z powodu zasad współżycia społecznego (art. 5 k.c.) dopuścił tylko wyjątkowo:"
+  ],
+  [
+   "quote",
+   "„Mogłoby to nastąpić tylko w okolicznościach wyjątkowych (…)”"
+  ],
+  [
+   "p",
+   "**Najpierw własny dostęp.** W [postanowieniu z 24.01.2023, II CSKP 692/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=UlyBRpcBZvGrB8P_ncc3) SN uchylił postanowienie sądu okręgowego utrzymujące drogę konieczną dla działki, która graniczyła z drogą wojewódzką, i przekazał sprawę do ponownego rozpoznania. Po rozbudowie domu właściciele dojeżdżali do garażu przez działkę sąsiadów i nie wystąpili o nowy zjazd. SN:"
+  ],
+  [
+   "quote",
+   "„W sytuacji, gdy dostęp do drogi publicznej nie jest odpowiedni, zainteresowani właściciele nieruchomości powinni najpierw podjąć działania zmierzające do jego zapewnienia zamiast żądać od razu obciążenia nieruchomości sąsiedniej, chyba, że uczynienie dostępu do drogi publicznej właściwym jest niemożliwe lub wymaga niewspółmiernych nakładów (…)”"
+  ],
+  [
+   "p",
+   "Zestawienie kwot z innych spraw znajdziesz w tekście Ile sądy przyznają za drogę konieczną? 17 orzeczeń z kwotami i ceną za m²."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy naprawdę nie masz dostępu.** Jeżeli działka graniczy z drogą publiczną, najpierw ustal, czy da się urządzić zjazd albo dojazd na własnym gruncie. Piszę o tym w tekście Zjazd z drogi publicznej na działkę: zezwolenie, zgłoszenie, szerokość i odmowa zarządcy.",
+    "**Ustal wszystkie działki, przez które droga mogłaby prowadzić.** Wniosek musi wskazywać właścicieli wszystkich takich nieruchomości, nie tylko sąsiada, który odmówił (art. 626 § 1 k.p.c.). W sprawie z przykładu krąg uczestników poszerzano w toku sprawy, po oględzinach i po wnioskach uczestników.",
+    "**Udokumentuj dotychczasowy przejazd.** Mapa z zaznaczonym szlakiem, zdjęcia, informacja, od kiedy i kto z niego korzystał. W sprawie z przykładu dawny ślad dojazdu był głównym argumentem za wybranym wariantem.",
+    "**Złóż wniosek do sądu rejonowego.** Opłata wynosi 200 zł. Sąd co do zasady przeprowadzi oględziny (art. 626 § 2 k.p.c.). W sprawie z przykładu sąd dopuścił też opinie biegłego geodety i rzeczoznawcy.",
+    "**Zaplanuj budżet.** Oprócz wynagrodzenia dla sąsiadów licz się z zaliczkami na biegłych. W sprawie z przykładu wnioskodawca wpłacił ok. 2 tys. zł zaliczki, a ok. 9,5 tys. zł sąd nakazał od niego pobrać w postanowieniu kończącym sprawę.",
+    "**Sprawdź opinię przed rozprawą.** Zobacz, na jaką datę biegły wycenił wynagrodzenie i czy wyliczenia się zgadzają. Wycena sprzed lat i błędy w wyliczeniach były w sprawie V CSK 551/18 podstawą uchylenia postanowienia.",
+    "**Pilnuj terminów po postanowieniu.** Na wniosek o doręczenie postanowienia z uzasadnieniem masz tydzień od jego ogłoszenia. Jeżeli sąd wydał postanowienie na posiedzeniu niejawnym i doręcza je z urzędu, tydzień liczy się od doręczenia (art. 328 § 1–2 k.p.c.). Wniosek kosztuje 100 zł, a ta kwota zalicza się na poczet opłaty od apelacji (art. 25b u.k.s.c.). Nieopłacony wniosek sąd odrzuca (art. 328 § 4 k.p.c.). Na apelację masz 2 tygodnie od doręczenia postanowienia z uzasadnieniem (art. 369 § 1 k.p.c.). Opłata od apelacji wynosi 200 zł."
+   ]
+  ],
+  [
+   "h2",
+   "6. Droga konieczna a wynagrodzenie: ile i na co uważać"
+  ],
+  [
+   "p",
+   "**Sąd orzeka o wynagrodzeniu, nawet gdy sąsiad o nie nie wnosi.** Robi to z urzędu, czyli sam, bez wniosku. Nie zasądzi wynagrodzenia tylko wtedy, gdy właściciel oświadczy, że z niego rezygnuje, tak jak dwoje sąsiadów w sprawie z przykładu."
+  ],
+  [
+   "p",
+   "**Kwota nie zależy od tego, ile żąda sąsiad.** Liczy się uszczerbek, czyli strata właściciela gruntu w dniu ustanowienia drogi, ustalona przez rzeczoznawcę dla konkretnego pasa. Dlatego każdy wariant trasy ma inną cenę. Jak rzeczoznawca liczy tę kwotę, opisuję w tekście Jak obliczyć wynagrodzenie za służebność drogi koniecznej?"
+  ],
+  [
+   "p",
+   "**Obniżenie kwoty „bo sąsiad zawinił” to wyjątek.** Sąd Najwyższy w sprawie I CSK 1748/25 dopuścił obniżenie wynagrodzenia na podstawie art. 5 k.c. tylko w okolicznościach wyjątkowych."
+  ],
+  [
+   "p",
+   "**Wynagrodzenie okresowe jest możliwe, ale rzadkie.** Zasadą jest jedna płatność. O formie decyduje sąd w realiach konkretnej sprawy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sąd ustanowi drogę konieczną, jeśli sąsiad się nie zgadza?"
+  ],
+  [
+   "p",
+   "Tak. Zgoda sąsiada nie jest potrzebna. Jeżeli działka nie ma odpowiedniego dostępu do drogi publicznej, o przebiegu drogi i wynagrodzeniu decyduje sąd."
+  ],
+  [
+   "h3",
+   "Ile zapłacę sąsiadowi za drogę konieczną?"
+  ],
+  [
+   "p",
+   "Tyle, ile wyceni rzeczoznawca dla konkretnego pasa gruntu, według stanu w dniu ustanowienia drogi. W sprawie z przykładu było to ok. 13,5 tys. zł dla jednego sąsiada, przy pasie ok. 4,2 ara na trzech działkach."
+  ],
+  [
+   "h3",
+   "Czy wynagrodzenie płaci się jednorazowo?"
+  ],
+  [
+   "p",
+   "Co do zasady tak. Sąd może wyjątkowo przyznać świadczenie okresowe, jeżeli uzna to za właściwe w danej sprawie."
+  ],
+  [
+   "h3",
+   "Kto płaci za biegłych?"
+  ],
+  [
+   "p",
+   "Co do zasady każdy uczestnik ponosi koszty swojego udziału. Zaliczki na biegłych wpłaca zwykle wnioskodawca, bo to on wnosi o opinię. W sprawie z przykładu opinie kosztowały ok. 11,5 tys. zł i całość sąd włożył na wnioskodawcę. Przy sprzecznych interesach sąd może rozdzielić koszty inaczej."
+  ],
+  [
+   "h3",
+   "Czy sąd zawsze wybiera najkrótszą drogę?"
+  ],
+  [
+   "p",
+   "Nie. Sąd waży potrzeby działki bez dostępu i obciążenie gruntów sąsiadów. W praktyce mocnym argumentem jest dawny ślad przejazdu, a wybrany wariant bywa korygowany, np. odsunięty od podwórka przed domem."
+  ]
+ ]
+},
+{
+ "slug": "droga-konieczna-po-podziale-dzialki",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz akt notarialny sprzedaży, mapę podziału oraz numery ksiąg wieczystych, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Droga konieczna po podziale działki. Sprzedałeś przód i nie masz dojazdu",
+ "metaTitle": "Droga konieczna po podziale działki: przez kogo?",
+ "metaDesc": "Sprzedałeś przód działki i nie masz dojazdu? Pokazuję, dlaczego sąd co do zasady poprowadzi drogę konieczną przez działkę sprzedaną, nie przez sąsiada.",
+ "excerpt": "Właściciel sprzedał przód działki bez służebności i stracił dojazd. Pokazuję, przez czyją działkę sąd poprowadzi drogę konieczną i kogo wskazać we wniosku.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Służebności",
+ "tags": [
+  "droga konieczna",
+  "podział działki",
+  "art. 145 k.c.",
+  "służebność drogowa",
+  "brak dostępu do drogi",
+  "sprzedaż części działki"
+ ],
+ "cover": "/assets/blog-droga-konieczna-po-podziale-dzialki.jpg",
+ "coverAlt": "Okładka wpisu: „Sprzedany przód – bez dojazdu?”, obok długa działka z nowym ogrodzeniem z przodu i domem w głębi",
+ "related": [
+  "droga-konieczna"
+ ],
+ "faq": [
+  {
+   "q": "Czy tracę prawo do drogi koniecznej, skoro sam sprzedałem przód działki?",
+   "a": "Nie. Roszczenie z art. 145 § 1 k.c. przysługuje każdemu właścicielowi nieruchomości bez odpowiedniego dostępu do drogi. Sprzedaż przesądza natomiast kierunek: droga ma iść przez sprzedany grunt."
+  },
+  {
+   "q": "Czy sąd może poprowadzić drogę przez działkę sąsiada, który nie brał udziału w sprzedaży?",
+   "a": "Tylko wyjątkowo. Sąd może to zrobić, gdy przejazd przez sprzedany grunt jest fizycznie niemożliwy albo rażąco nieracjonalny, np. wymaga pokonania skarpy i wycinki drzew (II CSKP 1604/22)."
+  },
+  {
+   "q": "Czy reguła działa także po darowiźnie albo zamianie?",
+   "a": "Tak. Przepis mówi o sprzedaży „lub innej czynności prawnej”, więc obejmuje też darowiznę, zamianę i umowne zniesienie współwłasności. Według Sądu Najwyższego (III CSK 147/14) nie obejmuje wprost sądowego podziału nieruchomości. Stosuje się ją natomiast odpowiednio, gdy działkę z podziału nabyto decyzją administracyjną, np. o zwrocie wywłaszczonej nieruchomości."
+  },
+  {
+   "q": "Nowy właściciel działki frontowej nie kupował jej ode mnie. Czy też musi znosić drogę?",
+   "a": "Tak. Reguła dotyczy gruntu, a nie osoby: przepis każe prowadzić drogę przez „grunty, które były przedmiotem tej czynności prawnej”, bez względu na to, kto jest ich właścicielem dziś. Sąd Najwyższy w sprawie II CSKP 2412/22 przyjął, że skutki braku służebności przy podziale obciążają także następców prawnych właścicieli wydzielonych działek."
+  },
+  {
+   "q": "Czy droga konieczna przetrwa sprzedaż działki obciążonej w licytacji?",
+   "a": "Tak. Służebność drogi koniecznej pozostaje w mocy po przysądzeniu własności w egzekucji, czyli po sprzedaży działki przez komornika (art. 1000 § 2 pkt 3 k.p.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Droga konieczna po podziale działki staje się pilna, gdy przednią część od drogi sprzedałeś, a sam zostałeś z domem z tyłu. Przez lata jeździłeś jak dawniej, wzdłuż granicy, za zgodą nabywców. Teraz postawili bramę i zaczęli budować budynek gospodarczy na szlaku, którym dojeżdżałeś."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: poproszę sąd o drogę przez działkę sąsiada z boku, tam jest szeroki trawnik. Sąd tej drogi najpewniej nie poprowadzi. Pokażę na przykładzie, dlaczego, i co zrobić zamiast tego."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel wąskiej, długiej działki rolnej przy drodze gminnej na skraju wsi podzielił ją na dwie części: ok. 0,35 ha od drogi i ok. 0,5 ha z tyłu, z jego domem. Podział nie wymagał decyzji, bo grunt był wykorzystywany rolniczo, żadna część nie była mniejsza niż 0,3000 ha i nie wydzielano nowej drogi. Przednią część sprzedał kilka lat temu młodemu małżeństwu. W akcie notarialnym nie ustanowiono żadnej służebności. Dojazd do domu prowadził pasem wzdłuż granicy sprzedanej działki, za ustną zgodą nabywców."
+  ],
+  [
+   "p",
+   "Po kilku latach nabywcy ogrodzili działkę, zamknęli bramę i rozpoczęli budowę budynku gospodarczego na dawnym szlaku. Zakazali przejazdu."
+  ],
+  [
+   "p",
+   "Właściciel tylnej działki złożył w sądzie rejonowym wniosek o ustanowienie drogi koniecznej. Wskazał przebieg przez działkę sąsiada z boku: szerszy pas trawnika i krótszy dojazd do innej drogi. Jako uczestnika wskazał tylko tego sąsiada. Sąsiad się sprzeciwił. Nie brał udziału ani w podziale, ani w sprzedaży."
+  ],
+  [
+   "p",
+   "Sąd wezwał wnioskodawcę do wskazania właścicieli wszystkich działek, przez które mogłaby prowadzić droga. Uczestnikami stali się nabywcy przedniej działki. Biegły geodeta przygotował dwa warianty."
+  ],
+  [
+   "p",
+   "Sąd ustalił, że potrzeba drogi jest następstwem sprzedaży przedniej części. Pas 4 m wzdłuż granicy przedniej działki jest fizycznie możliwy, bo budynek da się postawić obok. Droga konieczna została ustanowiona przez działkę sprzedaną, a nie przez działkę sąsiada. Właściciel tylnej działki musi zapłacić nabywcom wynagrodzenie ustalone na podstawie opinii rzeczoznawcy. Sąsiad z boku nie został obciążony."
+  ],
+  [
+   "p",
+   "Wynik dla właściciela: dojazd jest, ale nie tam, gdzie chciał, i za wynagrodzeniem."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciel myślał o drodze koniecznej jak o wyborze najwygodniejszego wariantu. Tymczasem ustawa zawiera osobną regułę na sytuację, w której ktoś sam doprowadził do utraty dostępu do drogi przez sprzedaż części gruntu. Ta reguła kieruje drogę na grunt, który był przedmiotem sprzedaży."
+  ],
+  [
+   "p",
+   "Drugi błąd był procesowy. We wniosku wskazano tylko jednego sąsiada. Przepisy wymagają wskazania wszystkich właścicieli, przez których działki mogłaby prowadzić droga, a więc także nabywców przedniej działki."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw czytam akt notarialny sprzedaży i mapę podziału. Sprawdzam, czy podział był zatwierdzony decyzją wójta albo burmistrza, czy był podziałem gruntu rolnego bez decyzji. Potem sprawdzam w księdze wieczystej, kto dziś jest właścicielem działki frontowej. To on musi być uczestnikiem postępowania (czyli stroną sprawy o drogę konieczną). Jeżeli podział zatwierdzono decyzją, sprawdzam jeszcze, czy sama sprzedaż jest ważna."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 145 § 1 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Jeżeli nieruchomość nie ma odpowiedniego dostępu do drogi publicznej lub do należących do tej nieruchomości budynków gospodarskich, właściciel może żądać od właścicieli gruntów sąsiednich ustanowienia za wynagrodzeniem potrzebnej służebności drogowej (droga konieczna).”"
+  ],
+  [
+   "p",
+   "Kluczowe jest zdanie drugie art. 145 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli potrzeba ustanowienia drogi jest następstwem sprzedaży gruntu lub innej czynności prawnej, a między interesowanymi nie dojdzie do porozumienia, sąd zarządzi, o ile to jest możliwe, przeprowadzenie drogi przez grunty, które były przedmiotem tej czynności prawnej.”"
+  ],
+  [
+   "p",
+   "Z tego przepisu wynikają trzy rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "**Roszczenie istnieje.** To, że właściciel sam sprzedał przód działki, nie odbiera mu prawa do drogi koniecznej.",
+    "**Kierunek jest z góry wskazany.** Droga ma iść przez grunt sprzedany, a nie przez grunt osoby, która w sprzedaży nie brała udziału.",
+    "**„O ile to jest możliwe”.** Reguła nie jest bezwzględna. Jeżeli przez sprzedany grunt przejazd jest niemożliwy, sąd może szukać innego przebiegu."
+   ]
+  ],
+  [
+   "p",
+   "Art. 145 § 3 k.c. dodaje, że przeprowadzenie drogi koniecznej „powinno uwzględniać interes społeczno-gospodarczy”."
+  ],
+  [
+   "p",
+   "Po stronie procesowej obowiązuje art. 626 § 1 Kodeksu postępowania cywilnego:"
+  ],
+  [
+   "quote",
+   "„We wniosku o ustanowienie drogi koniecznej należy wskazać właścicieli wszystkich nieruchomości, przez które mogłaby prowadzić droga, aby nieruchomość wnioskodawcy miała odpowiedni dostęp do drogi publicznej.”"
+  ],
+  [
+   "p",
+   "Opłata stała od wniosku wynosi 200 zł (art. 39 ust. 1 pkt 1 ustawy o kosztach sądowych w sprawach cywilnych)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 26.06.2025, [II CSKP 359/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=a15X7ZcBZvGrB8P_XT19).** Rodzeństwo umową u notariusza zniosło współwłasność działki przez fizyczny podział i ustanowiło dla działki brata służebność przejazdu przez działkę siostry. Siostra zabudowała pas, brat to tolerował, potem zrzekł się służebności i zażądał drogi przez działkę obcego sąsiada. Sądy dwóch instancji drogę przez sąsiada ustanowiły. Sąd Najwyższy to postanowienie uchylił i przekazał sprawę do ponownego rozpoznania. Wskazał naruszenie art. 145 § 2 zdanie drugie i § 3 k.c., art. 5 k.c. oraz art. 626 § 1 k.p.c., bo siostra nie była uczestniczką postępowania:"
+  ],
+  [
+   "quote",
+   "„Kwestie dojazdu muszą być uzgadniane na etapie podziału nieruchomości i podział musi być dokonany w taki sposób, z uwzględnieniem ustanowienia służebności drogowej, aby nie powstawała konieczność ustanowienia służebności drogi koniecznej przez sąd.”"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 19.09.2024, [II CSKP 2412/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=KV0vSJcBZvGrB8P_rYlk).** Grunt dzielono w rodzinie. Właściciele działki, przez którą od lat prowadził dojazd, zaproponowali wariant przez ogródek sąsiadów spoza podziału. Sądy poprowadziły drogę przez działkę z podziału, a Sąd Najwyższy oddalił skargę kasacyjną. Reguła objęła także następców prawnych (czyli kolejnych właścicieli, np. spadkobierców lub kupujących), którzy w samym podziale nie uczestniczyli:"
+  ],
+  [
+   "quote",
+   "„Należy przyjąć, że wszelkie zaniechania ustanowienia służebności drogi koniecznej podczas dokonywania podziału nieruchomości powinny obciążać właścicieli wydzielanych części bądź ich następców prawnych.”"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 16.01.2015, [III CSK 147/14](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=mFuyQ5cBZvGrB8P_C4ZH)** (OSNC 2016, nr 1, poz. 12). Działkę z podziału nabyto tam decyzją o zwrocie wywłaszczonej nieruchomości, a nie umową. Sąd Najwyższy uznał, że regułę stosuje się wtedy odpowiednio (w drodze analogii). Sądy poprowadziły drogę przez grunt sąsiada spoza podziału, a Sąd Najwyższy uchylił postanowienie, bo nie rozważono najpierw drogi przez nieruchomość dzieloną. Jednocześnie wskazał granicę reguły:"
+  ],
+  [
+   "quote",
+   "„Nakaz ten nie jest bezwzględny, bo inny przebieg drogi może być wyznaczony w razie braku możliwości wytyczenia drogi przez grunty dzielone – bądź fizycznie, bądź wskutek absolutnej nieracjonalności takiego przebiegu, gdy uszczerbek nieruchomości dzielonej będzie nieproporcjonalnie większy niż dla nieruchomości sąsiedniej.”"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 11.06.2024, [II CSKP 1604/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=mF0JSJcBZvGrB8P_PHgZ).** To przykład wyjątku. Nabywcy działki wydzielonej z większej nieruchomości mieli umowną służebność przez grunt sprzedającej, ale jej nie wykonywali i służebność wygasła. Droga przez grunt sprzedającej wymagała pokonania skarpy i wycinki drzew. Sądy poprowadziły drogę istniejącym, płaskim szlakiem przez działkę sąsiada, a Sąd Najwyższy oddalił skargę kasacyjną. Wyjaśnił, że chodzi o:"
+  ],
+  [
+   "quote",
+   "„niemożliwość fizyczną związaną z ukształtowaniem terenu, ewentualnymi przeszkodami natury geologicznej, wodnej, przyrodniczej, jak i o nieracjonalność takiego przebiegu rozważaną z punktu widzenia interesu społeczno-gospodarczego”."
+  ],
+  [
+   "p",
+   "W tej samej sprawie Sąd Najwyższy nie uwzględnił zarzutu nadużycia prawa (art. 5 k.c.) wobec nabywców, którzy przyczynili się do utraty dostępu."
+  ],
+  [
+   "p",
+   "Linia jest więc czytelna. Zasadą jest droga przez grunt sprzedany, nawet jeżeli dla niego jest bardziej uciążliwa. Sąsiad spoza czynności jest chroniony. Wyjątek zachodzi, gdy przejazd przez grunt sprzedany jest fizycznie niemożliwy albo rażąco nieracjonalny."
+  ],
+  [
+   "h2",
+   "5. Droga konieczna po podziale działki: co zrobić krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dokumenty.** Akt notarialny sprzedaży, mapę z projektem podziału, decyzję zatwierdzającą podział (jeżeli była), odpisy ksiąg wieczystych obu działek. Zrób zdjęcia dawnego szlaku, bramy i budowy z datą.",
+    "**Ustal, jak przebiegał podział.** Podział zatwierdzany decyzją jest niedopuszczalny, jeżeli wydzielane działki nie mają dostępu do drogi publicznej. Gdy dostęp ma zapewnić służebność, podział następuje pod warunkiem jej ustanowienia przy zbyciu działki (art. 93 ust. 3 i art. 99 ustawy o gospodarce nieruchomościami). Jeżeli podział zatwierdzono decyzją pod takim warunkiem, a w akcie sprzedaży służebności nie ustanowiono, umowa może być nieważna (Sąd Najwyższy, III CSK 147/14). To trzeba ocenić przed złożeniem wniosku, bo zmienia strategię. Tych przepisów nie stosuje się do gruntów przeznaczonych w planie miejscowym na cele rolne i leśne, a bez planu do gruntów wykorzystywanych na takie cele, jeżeli podział nie wymaga nowych dróg (innych niż niezbędne drogi dojazdowe do gospodarstw rolnych) ani działek mniejszych niż 0,3000 ha (art. 92 ust. 1 u.g.n.). Tak było w opisanej sprawie: decyzji nie było, więc nikt nie pilnował dojazdu.",
+    "**Sprawdź, kto dziś jest właścicielem działki frontowej.** Jeżeli nabywca ją sprzedał lub darował, reguła obejmuje także kolejnego właściciela.",
+    "**Zaproponuj umowę.** Ustanowienie służebności drogowej u notariusza jest szybsze niż sąd. Reguła z art. 145 § 2 zdanie drugie k.c. działa wtedy, gdy „między interesowanymi nie dojdzie do porozumienia”. Wyślij nabywcom pisemną propozycję z mapą pasa i kwotą wynagrodzenia.",
+    "**Złóż wniosek do sądu rejonowego.** Wskaż właścicieli wszystkich działek, przez które mogłaby prowadzić droga, w tym nabywców przedniej działki. Opłata wynosi 200 zł. Zaproponuj przebieg przez sprzedany grunt, a wariant przez sąsiada tylko jako ewentualny, z uzasadnieniem, dlaczego pierwszy byłby niemożliwy.",
+    "**Przygotuj się na oględziny i biegłych.** Sąd co do zasady przeprowadza oględziny nieruchomości (art. 626 § 2 k.p.c.). Geodeta wyznacza warianty, rzeczoznawca wycenia wynagrodzenie. Zaliczki na biegłych zwykle wpłaca wnioskodawca."
+   ]
+  ],
+  [
+   "p",
+   "Piszę szerzej o samym postępowaniu w tekście Droga konieczna: co to jest, jak ją ustanowić w sądzie i jak się bronić, gdy sąsiad żąda przejazdu. O szerokości pasa piszę w tekście Szerokość drogi koniecznej: ile metrów musi mieć dojazd do domu i wjazd na działkę?"
+  ],
+  [
+   "h2",
+   "6. Ryzyka i wyjątki"
+  ],
+  [
+   "ul",
+   [
+    "**Wynagrodzenie należy się z mocy ustawy.** Droga konieczna jest ustanawiana „za wynagrodzeniem” dla właściciela gruntu obciążonego. Sąd Najwyższy w sprawie III CSK 147/14 określił je jako świadczenie ekwiwalentne, pełniące funkcję ceny, a nie odszkodowanie. Jak się je liczy, opisuję w tekście Jak obliczyć wynagrodzenie za służebność drogi koniecznej?",
+    "**Koszty.** Co do zasady każdy uczestnik ponosi koszty związane ze swoim udziałem. Przy sprzecznych interesach sąd może je rozdzielić stosunkowo albo obciążyć nimi jednego uczestnika (art. 520 k.p.c.).",
+    "**Zrzeczenie się służebności.** Jeżeli w akcie była służebność, a właściciel sam się jej zrzekł albo tolerował zabudowę pasa, żeby potem żądać drogi przez obcego sąsiada, ryzykuje zarzut nadużycia prawa (art. 5 k.c.). Tak było w sprawie II CSKP 359/23.",
+    "**Samoistny posiadacz.** Jeżeli nie jesteś właścicielem, a samoistnym posiadaczem tylnej działki (czyli władasz nią jak właściciel, ale nim nie jesteś), możesz żądać tylko służebności osobistej (art. 146 k.c.), czyli przysługującej tobie, a nie każdemu kolejnemu właścicielowi działki.",
+    "**Warunki zabudowy.** Bez zapewnionego dostępu do drogi publicznej nie uzyskasz decyzji o warunkach zabudowy (art. 61 ust. 1 pkt 2 u.p.z.p.). Jeżeli planujesz budowę na tylnej działce, drogę konieczną trzeba uregulować wcześniej."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy tracę prawo do drogi koniecznej, skoro sam sprzedałem przód działki?"
+  ],
+  [
+   "p",
+   "Nie. Roszczenie z art. 145 § 1 k.c. przysługuje każdemu właścicielowi nieruchomości bez odpowiedniego dostępu do drogi. Sprzedaż przesądza natomiast kierunek: droga ma iść przez sprzedany grunt."
+  ],
+  [
+   "h3",
+   "Czy sąd może poprowadzić drogę przez działkę sąsiada, który nie brał udziału w sprzedaży?"
+  ],
+  [
+   "p",
+   "Tylko wyjątkowo. Sąd może to zrobić, gdy przejazd przez sprzedany grunt jest fizycznie niemożliwy albo rażąco nieracjonalny, np. wymaga pokonania skarpy i wycinki drzew (II CSKP 1604/22)."
+  ],
+  [
+   "h3",
+   "Czy reguła działa także po darowiźnie albo zamianie?"
+  ],
+  [
+   "p",
+   "Tak. Przepis mówi o sprzedaży „lub innej czynności prawnej”, więc obejmuje też darowiznę, zamianę i umowne zniesienie współwłasności. Według Sądu Najwyższego (III CSK 147/14) nie obejmuje wprost sądowego podziału nieruchomości. Stosuje się ją natomiast odpowiednio, gdy działkę z podziału nabyto decyzją administracyjną, np. o zwrocie wywłaszczonej nieruchomości."
+  ],
+  [
+   "h3",
+   "Nowy właściciel działki frontowej nie kupował jej ode mnie. Czy też musi znosić drogę?"
+  ],
+  [
+   "p",
+   "Tak. Reguła dotyczy gruntu, a nie osoby: przepis każe prowadzić drogę przez „grunty, które były przedmiotem tej czynności prawnej”, bez względu na to, kto jest ich właścicielem dziś. Sąd Najwyższy w sprawie II CSKP 2412/22 przyjął, że skutki braku służebności przy podziale obciążają także następców prawnych właścicieli wydzielonych działek."
+  ],
+  [
+   "h3",
+   "Czy droga konieczna przetrwa sprzedaż działki obciążonej w licytacji?"
+  ],
+  [
+   "p",
+   "Tak. Służebność drogi koniecznej pozostaje w mocy po przysądzeniu własności w egzekucji, czyli po sprzedaży działki przez komornika (art. 1000 § 2 pkt 3 k.p.c.)."
+  ]
+ ]
+},
+{
+ "slug": "szerokosc-drogi-koniecznej-pod-budowe-domu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz mapę z przebiegiem dojazdu, zdjęcia szlaku oraz, jeżeli masz, opinię biegłego, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Szerokość drogi koniecznej pod dom: 5 m czy 3 m? Ile metrów przyzna sąd",
+ "metaTitle": "Szerokość drogi koniecznej pod dom: 5 m czy 3 m?",
+ "metaDesc": "Chcesz 5 m drogi koniecznej, a sąsiad daje 3 m? Pokazuję, jak sąd ustala szerokość pod dom, co z mitem o 4 m dla straży i nowymi warunkami technicznymi.",
+ "excerpt": "Właściciel działki w drugiej linii chce 5 m drogi koniecznej pod dom, sąsiad proponuje 3 m. Pokazuję, ile metrów daje w takiej sprawie sąd i od czego to zależy.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Służebności",
+ "tags": [
+  "droga konieczna",
+  "szerokość drogi koniecznej pod dom",
+  "art. 145 k.c.",
+  "warunki techniczne",
+  "dojazd do działki",
+  "droga pożarowa"
+ ],
+ "cover": "/assets/blog-szerokosc-drogi-koniecznej-pod-budowe-domu.jpg",
+ "coverAlt": "Okładka wpisu: „5 m czy 3 m – pod dom?”, obok wąski gruntowy dojazd wzdłuż ogrodzenia do działki w drugiej linii zabudowy",
+ "related": [
+  "droga-konieczna"
+ ],
+ "faq": [
+  {
+   "q": "Czy istnieje minimalna szerokość drogi koniecznej?",
+   "a": "Nie. Art. 145 k.c. nie podaje żadnej liczby. Sąd ustala szerokość według potrzeb nieruchomości i przy najmniejszym obciążeniu gruntu sąsiada."
+  },
+  {
+   "q": "Czy straż pożarna wymaga 4 m dojazdu do domu jednorodzinnego?",
+   "a": "Nie. Drogę pożarową 4 m doprowadza się tylko do budynków wymienionych w § 12 ust. 1 rozporządzenia o drogach pożarowych. Zwykłego domu jednorodzinnego tam nie ma."
+  },
+  {
+   "q": "Czy sąd musi przyznać 5 m, bo tyle wymagają warunki techniczne?",
+   "a": "Nie. Przepisy budowlane są dla sądu jednym z kryteriów, a nie wiążącym progiem (II CSKP 1537/22, II Ca 346/20). Organ wydający pozwolenie na budowę stosuje jednak warunki techniczne. Według nowego § 13 ust. 2 dojazd z ruchem dwukierunkowym ma mieć 5 m, więc węższy pas sprawdź wcześniej z projektantem."
+  },
+  {
+   "q": "Czy mogę żądać szerszej drogi, bo kiedyś chcę się budować?",
+   "a": "Liczy się przeznaczenie realne i bliskie, a nie ewentualne. Najlepiej pokaż konkretne plany i pierwsze kroki, np. projekt albo wniosek o warunki zabudowy (I CSK 2401/22)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz działkę w drugiej linii zabudowy. Dojeżdżasz do niej wąskim, gruntowym pasem wzdłuż płotu sąsiada. Chcesz postawić dom, więc we wniosku do sądu żądasz, by szerokość drogi koniecznej pod dom wynosiła 5 m. Sąsiad mówi: „3 m i ani centymetra więcej”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Do tego słyszysz od wykonawcy, że „straż pożarna wymaga 4 m”. Kto ma rację? Pokażę to na sprawie, w której każda strona miała swoją liczbę, a sąd przyjął trzecią."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupiło działkę o powierzchni ok. 1050 m² w drugiej linii zabudowy. Do działki od lat prowadzi gruntowy dojazd o szerokości ok. 3 m i długości ok. 110 m, wzdłuż granicy działki sąsiada. Dojazd nie ma żadnej podstawy prawnej. Nabywcy planują dom jednorodzinny."
+  ],
+  [
+   "p",
+   "Złożyli w sądzie rejonowym wniosek o ustanowienie drogi koniecznej pasem 5 m. Uzasadnili to tak: tyle trzeba pod pozwolenie na budowę, a straż pożarna wymaga co najmniej 4 m."
+  ],
+  [
+   "p",
+   "Sąsiad nie kwestionował samej drogi. Zaproponował 3 m po istniejącym śladzie. Pas 5 m zabierałby mu część sadu i podjazdu oraz wymagałby przestawienia ogrodzenia."
+  ],
+  [
+   "p",
+   "Biegły geodeta przygotował dwa warianty:"
+  ],
+  [
+   "ol",
+   [
+    "pas 5 m z przestawieniem ogrodzenia sąsiada,",
+    "pas ok. 3,5 m po istniejącym szlaku, z poszerzeniem na łuku przy wjeździe z ulicy."
+   ]
+  ],
+  [
+   "p",
+   "Sąd nie uwzględnił 5 m. Przyjął, że dom jednorodzinny potrzebuje przejazdu samochodem osobowym i dostawczym, śmieciarką, a w czasie budowy betonowozem. Na końcu dojazdu stoi jeden dom, więc auta rzadko muszą się tam mijać. Sąd ustanowił drogę o szerokości ok. 3,5 m po istniejącym szlaku, z poszerzeniem na łuku przy wjeździe. Nabywcy zapłacą sąsiadowi jednorazowe wynagrodzenie."
+  ],
+  [
+   "p",
+   "Argument o straży pożarnej odpadł w całości."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Obie strony szukały szerokości drogi koniecznej w przepisach. Wnioskodawcy chcieli liczby, która da im najwięcej, a sąsiad takiej, która zabierze mu najmniej."
+  ],
+  [
+   "p",
+   "Kodeks cywilny nie podaje żadnej liczby metrów. Sąd ustala szerokość według potrzeb konkretnej nieruchomości i przy najmniejszym obciążeniu gruntu sąsiada. Przepisy budowlane są dla sądu jednym z kryteriów, a nie progiem, który go wiąże."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw ustalam, jakie pojazdy naprawdę będą jeździć tą drogą i gdzie muszą skręcić. Dopiero potem sprawdzam, które warunki techniczne będą stosowane przy pozwoleniu na budowę. Szerokość broni się faktami z terenu, nie paragrafem."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 145 § 1 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Jeżeli nieruchomość nie ma odpowiedniego dostępu do drogi publicznej lub do należących do tej nieruchomości budynków gospodarskich, właściciel może żądać od właścicieli gruntów sąsiednich ustanowienia za wynagrodzeniem potrzebnej służebności drogowej (droga konieczna).”"
+  ],
+  [
+   "p",
+   "O szerokości decyduje art. 145 § 2 zd. 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Przeprowadzenie drogi koniecznej nastąpi z uwzględnieniem potrzeb nieruchomości niemającej dostępu do drogi publicznej oraz z najmniejszym obciążeniem gruntów, przez które droga ma prowadzić.”"
+  ],
+  [
+   "p",
+   "Art. 145 § 3 k.c. dodaje, że przeprowadzenie drogi koniecznej „powinno uwzględniać interes społeczno-gospodarczy”."
+  ],
+  [
+   "p",
+   "**Nowe warunki techniczne.** Od 1.12.2026 obowiązuje rozporządzenie z 20.11.2026 w sprawie warunków technicznych (Dz.U. 2026 poz. 1579). Jego § 13 ust. 2 stanowi:"
+  ],
+  [
+   "quote",
+   "„Szerokość dojazdu do działki budowlanej ma być niemniejsza niż: 1) 3 m dla ruchu jednokierunkowego; 2) 5 m dla ruchu dwukierunkowego.”"
+  ],
+  [
+   "p",
+   "Ciąg pieszo-jezdny (czyli wspólny pas dla pieszych i aut) musi mieć co najmniej 5 m (§ 13 ust. 5). Wyjątek: istniejący i urządzony ciąg pieszo-jezdny może mieć 3 m dla ruchu dwukierunkowego, m.in. przy budowie jednego domu jednorodzinnego (§ 13 ust. 6)."
+  ],
+  [
+   "p",
+   "**Stare warunki techniczne.** Do wniosku o pozwolenie na budowę albo zgłoszenia złożonego przed 1.12.2026 stosuje się co do zasady dawne rozporządzenie z 12.04.2002 (§ 394 nowego rozporządzenia). Jego § 14 wymagał 3 m jezdni dojazdu i 5 m dla ciągu pieszo-jezdnego."
+  ],
+  [
+   "p",
+   "**Mit o 4 m dla straży.** Rozporządzenie MSWiA z 24.07.2009 o drogach pożarowych mówi, że „minimalna szerokość drogi pożarowej powinna wynosić co najmniej 4 m” (§ 13 ust. 1). Ale drogę pożarową doprowadza się tylko do budynków wymienionych w § 12 ust. 1. Zwykłego, niskiego domu jednorodzinnego na tej liście nie ma. Wymóg 4 m drogi pożarowej go nie dotyczy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 20.03.2024, [II CSKP 1537/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=-F3eR5cBZvGrB8P_SGZw).** Dwa domy ze wspólną ścianą. Jedyny prawny dojazd prowadził przez podwórko sąsiadów. Sądy wybrały istniejący wjazd o szerokości 3,41 m, poszerzony w głąb do 4,5 m. Sąd Najwyższy uchylił postanowienie, bo sąd okręgowy nie rozważył m.in. uciążliwości drogi tuż przy wejściu do domu obciążonego. O roli przepisów budowlanych napisał:"
+  ],
+  [
+   "quote",
+   "„Rozważać zgodność przebiegu ustanawianej drogi z przepisami budowlanymi oraz rozporządzenia Ministra Infrastruktury z dnia 12 kwietnia 2002 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, można zatem jedynie w ramach kryteriów: interesu społeczno-gospodarczego (art. 145 § 3 k.c.) i obciążenia gruntów sąsiednich (art. 145 § 2 zd. pierwsze k.c.), jednak nie można i nie powinno się traktować przepisów budowlanych jako bezwzględnej przeszkody do przeprowadzenia drogi koniecznej przez inną nieruchomość”."
+  ],
+  [
+   "p",
+   "Orzeczenie dotyczy dawnych warunków technicznych, ale art. 145 k.c. się nie zmienił."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, postanowienie z 9.08.2022, [I CSK 2401/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=klyNRpcBZvGrB8P_Zcwu).** Wnioskodawcy chcieli szerszej drogi i powoływali się na 5 m dla ciągu pieszo-jezdnego. Sądy ustanowiły drogę po istniejącym szlaku o szerokości 3–3,70 m. Sąd Najwyższy nie przyjął skargi kasacyjnej do rozpoznania i nie dopatrzył się błędu:"
+  ],
+  [
+   "quote",
+   "„Skarżący nie wykazali w trakcie postępowania, że w odniesieniu do ich nieruchomości niezbędne jest wyznaczenie ciągu pieszo-jezdnego, umożliwiającego ruch pieszy oraz ruch i postój pojazdów. Wymóg szerokości 5 metrów odnosi się wyłącznie do takiego ciągu.”"
+  ],
+  [
+   "p",
+   "Sąd okręgowy uznał, a Sąd Najwyższy to zaaprobował, że liczy się przeznaczenie realne i bliskie, a nie ewentualne."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Lublinie, postanowienie z 30.06.2022, [II Ca 346/20](https://www.saos.org.pl/judgments/479396).** To stan faktyczny najbliższy opisanemu kazusowi. Nabywcy działki o powierzchni 1000 m² mieli dojazd istniejącą prywatną drogą 3 m o długości ok. 160 m. Sąd rejonowy ustanowił nową drogę 5 m, bo przyjął, że wymaga tego decyzja o warunkach zabudowy wydana dla działki. Sąd okręgowy uchylił to postanowienie i przekazał sprawę do ponownego rozpoznania. Decyzja o warunkach zabudowy niczego takiego nie przesądzała, a sąd cywilny nie jest nią związany co do szerokości drogi koniecznej:"
+  ],
+  [
+   "quote",
+   "„Przepisy budowlane nie mogą być traktowane z jednej strony jako bezwzględna przeszkoda do przeprowadzenia drogi koniecznej przez inną nieruchomość, a z drugiej, jako wyznacznik kryteriów, jakim powinno odpowiadać przeprowadzenie (przebieg) drogi koniecznej.”"
+  ],
+  [
+   "p",
+   "Sąd rejonowy ma zbadać wariant po istniejącym szlaku 3 m. Końcowy wynik sprawy nie jest znany."
+  ],
+  [
+   "p",
+   "**Linia „szerzej”: Sąd Okręgowy w Warszawie, postanowienie z 13.12.2023, [XXVII Ca 2197/22](https://www.saos.org.pl/judgments/515696).** Tu sądy utrzymały drogę konieczną o szerokości 5 m. Odcinek był krótki, ale samochód musiał wykonać nawrót o 180 stopni ciasnym łukiem, żeby wjechać w istniejącą bramę. W domu mieszka osoba z niepełnosprawnością, do której dojeżdża specjalny pojazd. Sąd okręgowy przytoczył ustalenia:"
+  ],
+  [
+   "quote",
+   "„Biegły przy tym uzasadnił przyjętą szerokość pasa wskazując na krótki promień skrętu o 180 stopni jaki musi wykonać pojazd chcący wjechać istniejącą bramą na przedmiotową nieruchomość.”"
+  ],
+  [
+   "p",
+   "Rozbieżność jest faktyczna, nie prawna. Sąd daje tyle metrów, ile wynika z konkretnych potrzeb: rodzaju pojazdów, łuków, długości drogi, ogrodzeń."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy spór idzie o szerokość drogi koniecznej pod dom"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, które warunki techniczne będą stosowane.** Decyduje to, czy wniosek o pozwolenie na budowę albo zgłoszenie złożysz przed 1.12.2026, czy później.",
+    "**Ustal z projektantem realne potrzeby.** Jakie pojazdy będą wjeżdżać i gdzie skręcają. Przy nowym § 13 ust. 2 ruch jednokierunkowy oznacza 3 m, a dwukierunkowy 5 m. Przepis nie mówi, jak ocenić ślepy dojazd do jednego domu. Organ może uznać go za dwukierunkowy. Zanim zgodzisz się na węższy pas, niech projektant potwierdzi, że na tej szerokości uzyskasz pozwolenie (§ 13 ust. 2 albo ust. 6).",
+    "**Zmierz istniejący szlak.** Szerokość w kilku miejscach, łuk przy wjeździe, drzewa, słupy, ogrodzenia. Zrób zdjęcia z datą.",
+    "**Nie opieraj wniosku na argumencie o straży pożarnej.** Osłabia on wiarygodność całego wniosku.",
+    "**Złóż wniosek do sądu rejonowego.** Wskaż właścicieli wszystkich nieruchomości, przez które mogłaby prowadzić droga (art. 626 § 1 k.p.c.). Opłata stała wynosi 200 zł (art. 39 ust. 1 pkt 1 ustawy o kosztach sądowych w sprawach cywilnych). Sąd co do zasady przeprowadza oględziny (art. 626 § 2 k.p.c.).",
+    "**Zgłoś wszystkie argumenty o szerokości od razu.** Karetka, szambiarka, betonowóz, śmieciarka, łuk przy bramie. Podnieś je w pierwszej instancji, w zastrzeżeniach do opinii biegłego i w apelacji. Zarzut zgłoszony dopiero w skardze kasacyjnej przychodzi za późno."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli jesteś sąsiadem, pokaż, że węższy pas po istniejącym szlaku zaspokaja potrzeby domu, a szerszy zabiera sad, podjazd albo ogrodzenie."
+  ],
+  [
+   "p",
+   "Ogólnie o metrach piszę w tekście Szerokość drogi koniecznej: ile metrów musi mieć dojazd do domu i wjazd na działkę? Samo postępowanie opisuję w tekście Droga konieczna: co to jest, jak ją ustanowić w sądzie i jak się bronić, gdy sąsiad żąda przejazdu."
+  ],
+  [
+   "h2",
+   "6. Droga konieczna a pozwolenie na budowę i warunki zabudowy"
+  ],
+  [
+   "p",
+   "Decyzja o warunkach zabudowy wymaga, aby teren miał dostęp do drogi publicznej (art. 61 ust. 1 pkt 2 u.p.z.p.). Według art. 2 pkt 14 u.p.z.p. wystarczy dostęp „przez ustanowienie odpowiedniej służebności drogowej”. Droga konieczna spełnia więc ten warunek."
+  ],
+  [
+   "p",
+   "Decyzja o warunkach zabudowy nie wiąże jednak sądu co do szerokości drogi koniecznej (II Ca 346/20). Zapis „5 m” w decyzji nie daje automatycznie 5 m w sądzie."
+  ],
+  [
+   "p",
+   "Na wniosek złożony od 1.09.2026 decyzję o warunkach zabudowy można wydać tylko w gminie, w której obowiązuje plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023). Teren musi też leżeć w obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.), z wyjątkami m.in. dla rozbudowy i nadbudowy. Zanim zaczniesz spór o metry, sprawdź, czy na działce da się uzyskać warunki zabudowy. Więcej piszę o tym w tekście Służebność a pozwolenie na budowę: czy służebność drogowa wystarczy i jak wykazać dostęp do drogi publicznej."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy istnieje minimalna szerokość drogi koniecznej?"
+  ],
+  [
+   "p",
+   "Nie. Art. 145 k.c. nie podaje żadnej liczby. Sąd ustala szerokość według potrzeb nieruchomości i przy najmniejszym obciążeniu gruntu sąsiada."
+  ],
+  [
+   "h3",
+   "Czy straż pożarna wymaga 4 m dojazdu do domu jednorodzinnego?"
+  ],
+  [
+   "p",
+   "Nie. Drogę pożarową 4 m doprowadza się tylko do budynków wymienionych w § 12 ust. 1 rozporządzenia o drogach pożarowych. Zwykłego domu jednorodzinnego tam nie ma."
+  ],
+  [
+   "h3",
+   "Czy sąd musi przyznać 5 m, bo tyle wymagają warunki techniczne?"
+  ],
+  [
+   "p",
+   "Nie. Przepisy budowlane są dla sądu jednym z kryteriów, a nie wiążącym progiem (II CSKP 1537/22, II Ca 346/20). Organ wydający pozwolenie na budowę stosuje jednak warunki techniczne. Według nowego § 13 ust. 2 dojazd z ruchem dwukierunkowym ma mieć 5 m, więc węższy pas sprawdź wcześniej z projektantem."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać szerszej drogi, bo kiedyś chcę się budować?"
+  ],
+  [
+   "p",
+   "Liczy się przeznaczenie realne i bliskie, a nie ewentualne. Najlepiej pokaż konkretne plany i pierwsze kroki, np. projekt albo wniosek o warunki zabudowy (I CSK 2401/22)."
+  ]
+ ]
+},
+{
+ "slug": "wykonawca-porzucil-budowe-odstapienie-zwrot-zaliczki",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę albo korespondencję z wykonawcą, potwierdzenia wpłat i zdjęcia budowy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wykonawca porzucił budowę domu po stanie zerowym. Odstąpienie od umowy i zwrot zaliczki",
+ "metaTitle": "Wykonawca porzucił budowę: odstąpienie od umowy i zaliczka",
+ "metaDesc": "Wykonawca zszedł z budowy z zaliczką? Pokazuję, kiedy odstąpić od umowy, jak rozlicza się zaliczkę i co zrobić, zanim wejdzie nowa firma.",
+ "excerpt": "Inwestorzy zapłacili 120 tys. zł, a wykonawca zszedł z budowy po fundamentach. Pokazuję, ile z zaliczki da się odzyskać i dlaczego liczy się inwentaryzacja.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "wykonawca porzucił budowę",
+  "odstąpienie od umowy",
+  "zwrot zaliczki",
+  "art. 635 k.c.",
+  "art. 636 k.c.",
+  "inwentaryzacja robót"
+ ],
+ "cover": "/assets/blog-wykonawca-porzucil-budowe-odstapienie-zwrot-zaliczki.jpg",
+ "coverAlt": "Okładka wpisu: „Porzucona budowa – a zaliczka?”, obok niedokończone ściany fundamentowe domu jednorodzinnego na pustej działce",
+ "related": [
+  "spory-z-wykonawca"
+ ],
+ "faq": [
+  {
+   "q": "Czy po odstąpieniu od umowy wykonawca musi oddać całą zaliczkę?",
+   "a": "Nie. Od zaliczki odejmuje się wartość robót, które wykonał. Sąd Apelacyjny w Krakowie liczył ją według stawek rynkowych i tak, jakby roboty wykonano prawidłowo, a koszty błędów i wad obciążały wykonawcę (I ACa 1007/21)."
+  },
+  {
+   "q": "Czy mogę od razu wpuścić nową firmę na budowę?",
+   "a": "Możesz, ale najpierw udokumentuj zaawansowanie robót. Bez tego wartość prac ustala dopiero biegły, a przy robotach zanikowych może to być niemożliwe."
+  },
+  {
+   "q": "Co, jeżeli wykonawca nie przyjdzie na inwentaryzację?",
+   "a": "Spisz protokół z kierownikiem budowy i świadkami, zrób zdjęcia i doręcz protokół wykonawcy. Sąd Apelacyjny w Katowicach uznał, że skutki nieobecności ponosi wykonawca, zwłaszcza gdy potem nie zakwestionował konkretnych pozycji protokołu (V AGa 425/22)."
+  },
+  {
+   "q": "Czy nowa firma może dokończyć budowę na koszt starego wykonawcy?",
+   "a": "Przy wadliwym wykonywaniu robót, po wezwaniu i bezskutecznym terminie, tak (art. 636 § 1 k.c.). Przy samym opóźnieniu art. 635 k.c. daje tylko odstąpienie, a wyższy koszt dokończenia dochodzisz jako odszkodowanie (II CSKP 120/23). Bez sądu wykonanie zastępcze jest możliwe jeszcze „w wypadkach nagłych” (art. 480 § 3 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wykonawca porzucił budowę po fundamentach, a Ty rozważasz odstąpienie od umowy. Zaliczka zapłacona, ekipa zabrała sprzęt i nie odbiera telefonów. Na działce stoją odkryte ściany fundamentowe, zbliża się jesień, a nowa firma chce wchodzić za dwa tygodnie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy odzyskasz całą zaliczkę i czy możesz od razu wpuścić nową ekipę? Odpowiedź zależy od tego, co zrobisz, zanim ktokolwiek przykryje to, co zostało zbudowane."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo buduje dom jednorodzinny według gotowego projektu. Umowy na piśmie nie podpisali. Był kosztorys w mailu i ustalenia przez telefon. Stan surowy zamknięty miał stanąć do końca roku."
+  ],
+  [
+   "p",
+   "Wykonawca wszedł na działkę wiosną. Inwestorzy zapłacili dwie zaliczki: 30 000 zł i 72 000 zł. Kolejne 18 000 zł przelali bezpośrednio hurtowni za bloczki fundamentowe, na fakturę wystawioną na firmę wykonawcy. Razem 120 000 zł."
+  ],
+  [
+   "p",
+   "Firma wylała ławy, postawiła ściany fundamentowe i zaczęła izolację. Kierownik budowy wytknął krzywe ściany. Ekipa rozebrała fragment muru, a następnego dnia zniknęła ze sprzętem."
+  ],
+  [
+   "p",
+   "Nikt nie spisał, co zostało zrobione. Inwestorzy wysłali wykonawcy oświadczenie o odstąpieniu od umowy i wezwali go do zwrotu 120 000 zł. Wykonawca odpisał, że zaliczka pokrywa wykonane roboty. Po kilku tygodniach weszła nowa firma i zaczęła murować parter."
+  ],
+  [
+   "p",
+   "Inwestorzy ocenili, że fundamenty są warte ok. 50 000 zł, i pozwali o 70 000 zł. Sąd powołał biegłego. Biegły wycenił stan zerowy (fundamenty i ściany fundamentowe do poziomu parteru) po rynkowych stawkach na ok. 74 000 zł. Liczył tak, jakby roboty wykonano prawidłowo, a koszty błędów i wad obciążały wykonawcę. Sąd zasądził 46 000 zł z odsetkami: 120 000 zł (z przelewem do hurtowni) minus 74 000 zł."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Pierwszy problem to oczekiwanie, że po odstąpieniu wraca cała zaliczka. Nie wraca. Od zaliczki odejmuje się wartość robót, które wykonawca faktycznie wykonał. Stan zerowy ma swoją wartość, nawet jeżeli wykonawca zszedł z budowy w złej wierze."
+  ],
+  [
+   "p",
+   "Drugi to brak inwentaryzacji. Wartość stanu zerowego ustalał dopiero biegły w procesie. Przy robotach zanikowych (fundamenty, izolacje, zbrojenie, czyli to, co po chwili przykrywa następny etap) biegły po czasie może nie mieć już czego ocenić."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję rozliczenie po porzuconej budowie, zaczynam od trzech pytań: co zapłacono i komu, co stoi na działce i czy ktoś to udokumentował przed wejściem nowej ekipy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Sądy traktowały umowę o budowę domu jako umowę o roboty budowlane (art. 647 k.c.), np. w sprawie I ACa 1007/21. Do opóźnienia wykonawcy, wadliwego wykonywania robót i odstąpienia przed ukończeniem obiektu art. 656 § 1 k.c. każe stosować „odpowiednio przepisy o umowie o dzieło”."
+  ],
+  [
+   "p",
+   "Przy porzuceniu budowy (opóźnieniu) podstawą jest art. 635 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przyjmujący zamówienie opóźnia się z rozpoczęciem lub wykończeniem dzieła tak dalece, że nie jest prawdopodobne, żeby zdołał je ukończyć w czasie umówionym, zamawiający może bez wyznaczenia terminu dodatkowego od umowy odstąpić jeszcze przed upływem terminu do wykonania dzieła.”"
+  ],
+  [
+   "p",
+   "Przy wadliwym wykonywaniu robót (krzywe ściany) działa art. 636 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przyjmujący zamówienie wykonywa dzieło w sposób wadliwy albo sprzeczny z umową, zamawiający może wezwać go do zmiany sposobu wykonania i wyznaczyć mu w tym celu odpowiedni termin. Po bezskutecznym upływie wyznaczonego terminu zamawiający może od umowy odstąpić albo powierzyć poprawienie lub dalsze wykonanie dzieła innej osobie na koszt i niebezpieczeństwo przyjmującego zamówienie.”"
+  ],
+  [
+   "p",
+   "Rozliczenie po odstąpieniu reguluje art. 494 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Strona, która odstępuje od umowy wzajemnej, obowiązana jest zwrócić drugiej stronie wszystko, co otrzymała od niej na mocy umowy, a druga strona obowiązana jest to przyjąć. Strona, która odstępuje od umowy, może żądać nie tylko zwrotu tego, co świadczyła, lecz również na zasadach ogólnych naprawienia szkody wynikłej z niewykonania zobowiązania.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Zaliczka minus wartość tego, co zbudowano.** Sąd Apelacyjny w Krakowie w [wyroku z 17.03.2023, I ACa 1007/21](https://www.saos.org.pl/judgments/521585) rozliczał inwestora, który zapłacił zaliczki i część materiału bezpośrednio dostawcy. Wykonawca po fundamentach zszedł z budowy. Wartość prac sąd liczył według średnich stawek rynkowych. Inwestor płaci „równowartość wykonanych przez niego prac – przy założeniu, że prace byłyby wykonane w sposób prawidłowy, a wszelkie nieprawidłowości obciążają pozwanego”. Sąd podwyższył zasądzoną kwotę, ale nie do pełnej zaliczki. Podstawą zwrotu nadwyżki był art. 494 § 1 k.c."
+  ],
+  [
+   "p",
+   "**Art. 635 i art. 636 to różne drogi.** Sąd Najwyższy w [wyroku z 4.07.2024, II CSKP 120/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=dl0VSJcBZvGrB8P_BX23) wyjaśnił, że przy wadliwym wykonywaniu zamawiający może albo powierzyć dalsze wykonanie innej osobie, albo odstąpić. „Są to uprawnienia alternatywne”. Art. 635 k.c. wykonania zastępczego nie przewiduje. Po odstąpieniu koszty dokończenia budowy przez nową firmę „mogą być objęte roszczeniem odszkodowawczym zgodnie z art. 494 § 1 in fine k.c., o ile w danym przypadku roszczenie to powstało”. „In fine” to końcowa część przepisu. Sprawa dotyczyła dużego kontraktu, ale teza jest ogólna."
+  ],
+  [
+   "p",
+   "**Inwentaryzacja bez wykonawcy, który nie przyszedł.** Sąd Apelacyjny w Katowicach w [wyroku z 23.04.2025, V AGa 425/22](https://www.saos.org.pl/judgments/533392) ocenił sprawę inwestora, który po odstąpieniu wezwał wykonawców na inwentaryzację. Nie przyszli. Osoby po stronie inwestora, w tym inspektor nadzoru, spisały protokół i rozliczenie, i doręczyły je wykonawcom. Sąd: „Pozwani nie uczestniczyli w nim wyłącznie w sposób od nich zależny, gdyż nie stawili się w celu inwentaryzacji robót. Konsekwencje tego zaniechania ponoszą zatem wyłącznie oni.” Równie ważne było to, że wykonawcy nie odnieśli się do konkretnych pozycji protokołów, tylko ogólnie zaprzeczali. Sąd zasądził zwrot nadpłaty. Sąd pierwszej instancji powództwo oddalił, bo uznał prywatne protokoły za niewystarczające bez opinii biegłego."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: porzucenie trzeba udowodnić.** Sąd Rejonowy Szczecin-Centrum w Szczecinie w [wyroku w sprawie XI GC 850/20](https://www.saos.org.pl/judgments/443669) (uzasadnienie z 6.08.2021) oddalił powództwo inwestora o zwrot zaliczki przy przebudowie poddasza. Inwestor twierdził, że wykonawczyni zeszła z budowy. Sąd ustalił, że opóźnienie wynikało też ze zmian projektu i sporu o obowiązki inwestora. Powód nie wnioskował o biegłego i „nie wykazał przesłanek skuteczności odstąpienia w trybie art. 635 k.c.”. Sąd potraktował odstąpienie jako odstąpienie z art. 644 k.c., za zapłatą wynagrodzenia, i oddalił także żądanie zwrotu zaliczki."
+  ],
+  [
+   "h2",
+   "5. Wykonawca porzucił budowę: odstąpienie od umowy krok po kroku"
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw zabezpieczam dowody, a dopiero potem piszę o pieniądzach. Po zakryciu fundamentów części dowodów nie da się już odtworzyć."
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dowody porzucenia.** Daty ostatniej obecności ekipy, zdjęcia pustej budowy, SMS-y i maile bez odpowiedzi, wpisy w dzienniku budowy. Dodaj dowody, że płaciłeś w terminie i nie zmieniałeś projektu, bo wykonawca często zrzuca winę na inwestora.",
+    "**Wyślij wezwanie z terminem.** Wezwij wykonawcę do powrotu i usunięcia wad w odpowiednim terminie, np. 7–10 dni, pod rygorem odstąpienia (art. 636 § 1 i art. 491 § 1 k.c.). Art. 635 k.c. pozwala odstąpić bez terminu dodatkowego, ale tylko przed upływem umówionego terminu wykonania. Po jego upływie potrzebny jest termin dodatkowy z art. 491 § 1 k.c.",
+    "**W tym samym piśmie zaproś na inwentaryzację.** Podaj datę, godzinę i miejsce. Wyślij pismo listem poleconym i mailem.",
+    "**Spisz protokół inwentaryzacji.** Z kierownikiem budowy i świadkami: pomiary, zdjęcia każdego elementu, opis wad, lista materiałów na placu budowy. Protokół doręcz wykonawcy. Gdy się nie zgodzi, poproś o wskazanie spornych pozycji.",
+    "**Rozważ wniosek o zabezpieczenie dowodu.** Sąd zabezpiecza dowód, gdy jego przeprowadzenie może stać się niewykonalne lub zbyt utrudnione albo gdy trzeba stwierdzić istniejący stan rzeczy (art. 310 Kodeksu postępowania cywilnego, k.p.c.). Przed procesem wniosek składasz w sądzie rejonowym, w którego okręgu dowód ma być przeprowadzony (art. 311 k.p.c.). Opłata wynosi 100 zł (art. 23 pkt 4 ustawy o kosztach sądowych w sprawach cywilnych, u.k.s.c.). Sąd nie ma jednak terminu na rozpoznanie wniosku, a opinia biegłego trwa zwykle tygodnie. Wniosek ma sens, gdy możesz wstrzymać roboty zanikowe do oględzin. W innym wypadku podstawą zostaje Twoja inwentaryzacja.",
+    "**Złóż oświadczenie o odstąpieniu.** Po upływie terminu. Wskaż podstawę (art. 635 albo art. 636 § 1 w zw. z art. 656 § 1 k.c.) i fakty: od kiedy nikt nie pracuje, jakie wady wytknąłeś, jaki termin minął.",
+    "**Wezwij do zwrotu nadpłaty.** Podaj kwotę: wszystkie zaliczki i płatności za materiał minus wartość robót z protokołu. Wyznacz termin. Od dnia po jego upływie należą się odsetki ustawowe za opóźnienie (art. 455 i art. 481 § 1 k.c.).",
+    "**Zmień kierownika budowy, jeżeli odchodzi razem z wykonawcą.** Inwestor dołącza do dokumentacji budowy oświadczenie nowego kierownika o przejęciu obowiązków (art. 44 Prawa budowlanego)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli wykonawca nie zwróci nadpłaty, zostaje pozew. Od pozwu o 70 000 zł opłata stosunkowa wynosi 5% wartości, czyli 3 500 zł (art. 13 ust. 2 u.k.s.c.)."
+  ],
+  [
+   "p",
+   "Szerzej o samym trybie piszę w tekście Odstąpienie od umowy z wykonawcą: kiedy możesz, jak to zrobić i co z zapłatą."
+  ],
+  [
+   "h2",
+   "6. Na co uważać"
+  ],
+  [
+   "p",
+   "**Zaliczka czy zadatek.** Sprawdź, jak nazwano wpłatę. Zadatek to kwota dana przy zawarciu umowy. Gdy wykonawca nie wykona umowy, możesz odstąpić bez terminu dodatkowego i żądać sumy dwukrotnie wyższej (art. 394 § 1 k.c.). Zaliczka podlega tylko rozliczeniu."
+  ],
+  [
+   "p",
+   "**Materiał, który dostarczyłeś sam.** Jeżeli sam dostarczyłeś materiał, po odstąpieniu możesz żądać jego zwrotu i wydania rozpoczętego dzieła (art. 636 § 2 k.c.). Przelew do hurtowni za materiał kupiony przez wykonawcę to co innego, ale też wchodzi do rozliczenia, nawet gdy faktura była na wykonawcę (I ACa 1007/21)."
+  ],
+  [
+   "p",
+   "**Umowa bez papieru też jest umową.** Umowa o roboty budowlane powinna być stwierdzona pismem (art. 648 § 1 k.c.). Brak pisma nie unieważnia jej, ale utrudnia dowód. W sprawie I ACa 1007/21 sąd rozliczył odstąpienie mimo braku podpisanej umowy. O tym, co zapisać, żeby takich sporów było mniej, piszę w tekście Umowa o roboty budowlane: co to jest i co musi zawierać, żeby chroniła inwestora. Jeżeli umowa przewiduje kary za zwłokę, zobacz też Kary umowne w umowie z wykonawcą: jak je zapisać, kiedy się należą i kiedy sąd je obniży."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po odstąpieniu od umowy wykonawca musi oddać całą zaliczkę?"
+  ],
+  [
+   "p",
+   "Nie. Od zaliczki odejmuje się wartość robót, które wykonał. Sąd Apelacyjny w Krakowie liczył ją według stawek rynkowych i tak, jakby roboty wykonano prawidłowo, a koszty błędów i wad obciążały wykonawcę (I ACa 1007/21)."
+  ],
+  [
+   "h3",
+   "Czy mogę od razu wpuścić nową firmę na budowę?"
+  ],
+  [
+   "p",
+   "Możesz, ale najpierw udokumentuj zaawansowanie robót. Bez tego wartość prac ustala dopiero biegły, a przy robotach zanikowych może to być niemożliwe."
+  ],
+  [
+   "h3",
+   "Co, jeżeli wykonawca nie przyjdzie na inwentaryzację?"
+  ],
+  [
+   "p",
+   "Spisz protokół z kierownikiem budowy i świadkami, zrób zdjęcia i doręcz protokół wykonawcy. Sąd Apelacyjny w Katowicach uznał, że skutki nieobecności ponosi wykonawca, zwłaszcza gdy potem nie zakwestionował konkretnych pozycji protokołu (V AGa 425/22)."
+  ],
+  [
+   "h3",
+   "Czy nowa firma może dokończyć budowę na koszt starego wykonawcy?"
+  ],
+  [
+   "p",
+   "Przy wadliwym wykonywaniu robót, po wezwaniu i bezskutecznym terminie, tak (art. 636 § 1 k.c.). Przy samym opóźnieniu art. 635 k.c. daje tylko odstąpienie, a wyższy koszt dokończenia dochodzisz jako odszkodowanie (II CSKP 120/23). Bez sądu wykonanie zastępcze jest możliwe jeszcze „w wypadkach nagłych” (art. 480 § 3 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "upadlosc-generalnego-wykonawcy-podwykonawca-inwestor",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę z generalnym wykonawcą, pisma i e-maile o podwykonawcach oraz wezwanie albo pozew, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Upadłość generalnego wykonawcy: kiedy inwestor płaci podwykonawcy drugi raz",
+ "metaTitle": "Upadłość generalnego wykonawcy a podwykonawca i inwestor",
+ "metaDesc": "Generalny wykonawca upadł, a podwykonawca pozywa inwestora. Pokazuję, kiedy art. 647¹ k.c. każe inwestorowi zapłacić i dlaczego e-mail to nie zgłoszenie.",
+ "excerpt": "Inwestor zapłacił generalnemu wykonawcy, a po jego upadłości podwykonawca żąda pieniędzy drugi raz. Pokazuję, od czego zależy wynik takiej sprawy.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "podwykonawca",
+  "art. 647¹ k.c.",
+  "upadłość generalnego wykonawcy",
+  "solidarna odpowiedzialność inwestora",
+  "zgłoszenie podwykonawcy",
+  "sprzeciw inwestora"
+ ],
+ "cover": "/assets/blog-upadlosc-generalnego-wykonawcy-podwykonawca-inwestor.jpg",
+ "coverAlt": "Okładka wpisu: „Wykonawca upadł – kto płaci?”, obok nowa hala magazynowa z zamkniętymi bramami i ogrodzonym placem budowy",
+ "related": [
+  "spory-z-wykonawca"
+ ],
+ "faq": [
+  {
+   "q": "Czy inwestor odpowiada, jeżeli wiedział o podwykonawcy na budowie?",
+   "a": "Sama wiedza nie wystarcza. Dla umów zawartych od 1.06.2017 r. potrzebne jest pisemne zgłoszenie szczegółowego przedmiotu robót przed ich rozpoczęciem albo wskazanie podwykonawcy w pisemnej umowie z generalnym wykonawcą (I AGa 217/23). Gdy umowa główna jest starsza, sądy różnią się co do tego, które brzmienie stosować."
+  },
+  {
+   "q": "Czy e-mail od generalnego wykonawcy to zgłoszenie podwykonawcy?",
+   "a": "Według Sądu Apelacyjnego w Łodzi (I AGa 217/23) nie, jeżeli nie ma kwalifikowanego podpisu elektronicznego. Sąd Apelacyjny w Poznaniu w I AGa 25/21 uznał jednak za zgłoszenie e-mail ze skanem umowy, który wysłał inspektor samego inwestora. Bezpieczniej odpowiedzieć na niego pisemnym sprzeciwem w terminie."
+  },
+  {
+   "q": "Zapłaciłem generalnemu wykonawcy całość. Czy to mnie chroni?",
+   "a": "Nie, jeżeli podwykonawca został skutecznie zgłoszony. Przy solidarności podwykonawca może żądać całości od inwestora (art. 366 § 1 k.c.), a inwestor dochodzi potem zwrotu od wykonawcy."
+  },
+  {
+   "q": "Ile mam czasu na sprzeciw wobec podwykonawcy?",
+   "a": "30 dni od doręczenia zgłoszenia. Umowa z generalnym wykonawcą może przewidzieć krótszy termin (art. 647¹ § 1¹ k.c.). Sprzeciw musi mieć formę pisemną pod rygorem nieważności."
+  },
+  {
+   "q": "Od kiedy podwykonawca może liczyć odsetki od inwestora?",
+   "a": "Dopiero gdy inwestor nie zapłaci po skutecznym wezwaniu, zwykle od dnia po upływie terminu z wezwania. Nie od terminu z faktury wystawionej generalnemu wykonawcy (SN, II CSKP 108/25)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Budynek stoi, odbiór podpisany, wszystkie faktury generalnego wykonawcy zapłacone. Kilka tygodni później wykonawca ogłasza upadłość. A do Ciebie, inwestora, przychodzi pozew od podwykonawcy, który robił elektrykę. Żąda 180 tys. zł. Z tą firmą nigdy nie podpisywałeś umowy."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: „Nie wiedziałem o żadnym podwykonawcy, zapłaciłem za wszystko”. Druga: „A może jednak kierownik budowy coś o nich wiedział”. Od 2017 r. ani wiedza, ani niewiedza inwestora nie rozstrzyga sprawy. Rozstrzyga papier. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Spółka rodzinna buduje halę magazynową z częścią biurową. Zawiera umowę z generalnym wykonawcą. Umowa dopuszcza podwykonawców „po zgłoszeniu inwestorowi”, ale żadnego z nazwy nie wymienia."
+  ],
+  [
+   "p",
+   "Generalny wykonawca podzleca firmie instalacyjnej roboty elektryczne i sterowanie bramami za ok. 240 tys. zł. Ekipa pracuje na budowie kilka miesięcy. Kierownik budowy inwestora ją zna, wpuszcza na teren, podpisuje listy obecności. Generalny wykonawca przesyła inwestorowi e-mailem dane podwykonawcy i skan umowy. E-mail nie ma kwalifikowanego podpisu elektronicznego. Nikt nie wysyła pisma z podpisem."
+  ],
+  [
+   "p",
+   "Inwestor płaci generalnemu wykonawcy wszystkie faktury. Po odbiorze sąd ogłasza upadłość generalnego wykonawcy. Podwykonawca zgłasza wierzytelność (roszczenie o zapłatę) syndykowi, czyli zarządcy majątku upadłego, a równolegle pozywa inwestora o 180 tys. zł na podstawie art. 647¹ k.c. Ewentualnie żąda zwrotu bezpodstawnego wzbogacenia (korzyści uzyskanej cudzym kosztem bez podstawy prawnej)."
+  ],
+  [
+   "p",
+   "Sąd oddala powództwo w obu instancjach. E-mail nie jest zgłoszeniem w formie pisemnej. Wiedza kierownika i przepustki nie zastępują zgłoszenia. Bezpodstawne wzbogacenie odpada, bo inwestor uzyskał roboty na podstawie ważnej umowy z generalnym wykonawcą (i zapłacił mu). Podwykonawca zostaje z wierzytelnością w upadłości."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor odpowiada za dług, którego nie zaciągał. Art. 647¹ k.c. każe mu zapłacić podwykonawcy, jeżeli spełnione są warunki z ustawy. Zapłata generalnemu wykonawcy go przed tym nie chroni."
+  ],
+  [
+   "p",
+   "Spór w takiej sprawie toczy się więc o jedno: czy podwykonawca został skutecznie zgłoszony inwestorowi. Nie o to, czy inwestor „wiedział”, czy ekipę widział na budowie ani czy się na nią zgodził w rozmowie."
+  ],
+  [
+   "p",
+   "W takiej sprawie najpierw układam wszystkie pisma i e-maile o podwykonawcy w jedną tabelę: data, nadawca, forma, podpis, zakres robót. Obok wpisuję datę wejścia ekipy na budowę. Odpowiedź zwykle widać w różnicy tych dwóch kolumn."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 647¹ § 1 k.c. w brzmieniu obowiązującym od 4.12.2025 r.:"
+  ],
+  [
+   "quote",
+   "„Inwestor odpowiada solidarnie z wykonawcą (generalnym wykonawcą) za zapłatę wynagrodzenia należnego podwykonawcy z tytułu wykonanych przez niego robót budowlanych, których szczegółowy przedmiot został zgłoszony inwestorowi przez wykonawcę lub podwykonawcę przed przystąpieniem do wykonywania tych robót, chyba że inwestor złożył podwykonawcy i wykonawcy sprzeciw wobec wykonywania tych robót przez podwykonawcę.”"
+  ],
+  [
+   "p",
+   "Termin na sprzeciw jest w § 1¹:"
+  ],
+  [
+   "quote",
+   "„Sprzeciw, o którym mowa w § 1, składa się w ciągu trzydziestu dni od dnia doręczenia inwestorowi zgłoszenia, o którym mowa w tym przepisie. W umowie inwestor i wykonawca (generalny wykonawca) mogą zastrzec krótszy termin na złożenie sprzeciwu.”"
+  ],
+  [
+   "p",
+   "Forma jest w § 4:"
+  ],
+  [
+   "quote",
+   "„Zgłoszenie oraz sprzeciw, o których mowa w § 1, wymagają zachowania formy pisemnej pod rygorem nieważności.”"
+  ],
+  [
+   "p",
+   "Z tych przepisów wynikają cztery warunki odpowiedzialności inwestora:"
+  ],
+  [
+   "ol",
+   [
+    "**Zgłoszenie szczegółowego przedmiotu robót.** Nie sama nazwa firmy, ale zakres prac podwykonawcy.",
+    "**Przed przystąpieniem do robót.** Zgłoszenie ma wyprzedzić wejście ekipy.",
+    "**Forma pisemna.** Czyli własnoręczny podpis (art. 78 § 1 k.c.) albo dokument elektroniczny z kwalifikowanym podpisem elektronicznym (art. 78¹ k.c.). Zwykły e-mail tego nie spełnia.",
+    "**Brak pisemnego sprzeciwu** inwestora w 30 dni od doręczenia zgłoszenia albo w krótszym terminie z umowy z generalnym wykonawcą."
+   ]
+  ],
+  [
+   "p",
+   "Zgłoszenie nie jest potrzebne, jeżeli umowa inwestora z wykonawcą, zawarta na piśmie pod rygorem nieważności, określa szczegółowy przedmiot robót oznaczonego podwykonawcy (§ 2)."
+  ],
+  [
+   "p",
+   "Kwota też ma granicę. Inwestor płaci wynagrodzenie z umowy podwykonawczej, ale nie więcej niż wynagrodzenie należne generalnemu wykonawcy za te same roboty (§ 3). Zasady stosuje się odpowiednio do dalszych podwykonawców (§ 5). Umowa nie może tej odpowiedzialności wyłączyć. Postanowienia sprzeczne z § 1–5 są nieważne (§ 6)."
+  ],
+  [
+   "p",
+   "Solidarność oznacza, że wierzyciel może żądać całości od każdego z dłużników z osobna (art. 366 § 1 k.c.). Dlatego podwykonawca nie musi czekać na wynik upadłości. Inwestor, który zapłaci, może żądać zwrotu od generalnego wykonawcy (art. 376 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "Skąd w internecie tyle tekstów o „zgodzie dorozumianej”? Model zgłoszenia i sprzeciwu obowiązuje od 1.06.2017 r. Do umów zawartych wcześniej stosuje się dawne brzmienie (art. 12 ustawy z 7.04.2017 r.), w którym wystarczała zgoda inwestora, także wyrażona w sposób dorozumiany. Sądy różnią się co do tego, o którą umowę chodzi. Według Sądu Apelacyjnego w Łodzi (I AGa 217/23) decyduje data umowy podwykonawczej. Według Sądu Apelacyjnego w Warszawie ([wyrok z 9.06.2022 r., VII AGa 96/22](https://www.saos.org.pl/judgments/480267)) przy umowie inwestora z generalnym wykonawcą zawartej przed 1.06.2017 r. stosuje się dawne brzmienie bez względu na datę umowy podwykonawczej."
+  ],
+  [
+   "p",
+   "Zmiana z 4.12.2025 r. przeniosła termin sprzeciwu do § 1¹ i pozwoliła go skrócić w umowie z generalnym wykonawcą. Termin w umowach podwykonawczych nie może być krótszy niż w umowie głównej (§ 1²). Nowe brzmienie dotyczy także umów zawartych wcześniej (art. 2 ustawy z 9.10.2025 r.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Apelacyjny w Łodzi, wyrok z 31.07.2024 r., [I AGa 217/23](https://www.saos.org.pl/judgments/544202).** To sprawa najbliższa kazusowi. Podwykonawca wynajmował żuraw przy modernizacji elektrofiltrów w elektrowni. Inwestor wiedział o nim, wystawiał przepustki i dostawał e-maile z jego danymi. Sądy oddaliły powództwo. Sąd Apelacyjny podkreślił:"
+  ],
+  [
+   "quote",
+   "„Zawiadomienie o danych podwykonawcy, a następnie treść umowy najmu żurawia wieżowego zostały bowiem przesłane przedstawicielowi inwestora jedynie drogą elektroniczną, a wiadomość ta nie była opatrzona kwalifikowanym podpisem elektronicznym (art. 78¹ k.c.).”"
+  ],
+  [
+   "p",
+   "Sąd Okręgowy, którego ocenę podzielił Sąd Apelacyjny, ujął to krótko: „W obecnym stanie prawnym nie jest zatem wystarczające wykazanie, że inwestor miał świadomość wykonywania przez podwykonawcę oznaczonych prac oraz wyrażenie przez niego, choćby w sposób konkludentny, zgody na taki stan rzeczy.” Sądy odrzuciły też roszczenie z bezpodstawnego wzbogacenia. Podwykonawca świadczył na rzecz generalnego wykonawcy, a nie inwestora, a inwestor uzyskał roboty na podstawie ważnej umowy z generalnym wykonawcą."
+  ],
+  [
+   "p",
+   "**Sąd Apelacyjny w Szczecinie, wyrok z 20.08.2020 r., [I AGa 139/19](https://www.saos.org.pl/judgments/429858).** Tu inwestor przegrał. Generalny wykonawca zszedł z budowy i ogłoszono jego upadłość likwidacyjną. Inwestor dalej płacił wykonawcy, choć wiedział o zaległościach wobec podwykonawcy. Sąd Okręgowy zasądził od inwestora 168 613,32 zł z odsetkami, a Sąd Apelacyjny oddalił jego apelację:"
+  ],
+  [
+   "quote",
+   "„Ogłoszenie upadłości generalnego wykonawcy nie może być zatem poczytywane jako podstawa do wygaśnięcia, czy ograniczenia, ciążącej na inwestorze odpowiedzialności solidarnej wobec podwykonawcy.”"
+  ],
+  [
+   "p",
+   "Umowa w tej sprawie była z 2015 r., więc sąd stosował dawne brzmienie. Teza o upadłości pozostaje aktualna, bo wynika z samej solidarności."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, wyrok z 8.04.2026 r., [II CSKP 108/25](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=PO-QdZ0BI1fBOG9XMALt).** Zleceniodawca podwykonawcy złożył wniosek o upadłość i nie zapłacił. Inwestorzy odpowiadali za należność główną, bo umowy zawarto przed 1.06.2017 r., więc wystarczyła ich zgoda. Sąd Najwyższy uchylił jednak wyrok w części odsetek i wyjaśnił, od kiedy inwestor jest w opóźnieniu:"
+  ],
+  [
+   "quote",
+   "„Inwestor popada więc w opóźnienie (własne) dopiero po skutecznym wezwaniu go przez podwykonawcę do zapłaty wynagrodzenia”."
+  ],
+  [
+   "p",
+   "Ta teza dotyczy każdego brzmienia przepisu. Odsetki od inwestora nie biegną od terminu z faktury wystawionej generalnemu wykonawcy."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: Sąd Apelacyjny w Poznaniu, wyrok z 5.01.2022 r., [I AGa 25/21](https://www.saos.org.pl/judgments/517724).** Prezes zarządu inwestora polecił inspektorowi nadzoru zebrać informacje o podwykonawcach. Inspektor przesłał mu e-mailem skan umowy podwykonawczej, i to już po rozpoczęciu robót. Prezes nie złożył sprzeciwu, bo zgłoszenie nie przeszło procedury z umowy inwestora z generalnym wykonawcą. Sąd uznał, że doszło do zgłoszenia, i utrzymał zasądzenie 232 000 zł od inwestora i jego wspólników solidarnie. W uzasadnieniu czytamy, że zgłoszenie rodzi obowiązek sprzeciwu „(…) w stosunku do każdego pisma, które w swej treści zawiera zgłoszenie podwykonawcy, nawet gdyby nie spełniało merytorycznych wymogów z art. 647¹ § 1 kc”."
+  ],
+  [
+   "p",
+   "Sąd Najwyższy nie przyjął skargi kasacyjnej pozwanych do rozpoznania ([postanowienie z 5.08.2024 r., I CSK 815/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=2F0sSJcBZvGrB8P_uIeZ)), ale nie rozstrzygnął merytorycznie pytania o formę e-mailową. W sprawie poznańskiej e-mail wysłał inspektor samego inwestora, na jego polecenie. To odróżnia ją od e-maila od generalnego wykonawcy. Linia łódzka trzyma się brzmienia § 4: forma pisemna pod rygorem nieważności. Stanowisko poznańskie pokazuje jednak, że inwestor, który milczy, bo uważa zgłoszenie za wadliwe, ryzykuje."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś inwestorem i dostałeś pozew albo wezwanie od podwykonawcy:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz umowę z generalnym wykonawcą.** Sprawdź, czy wymienia podwykonawcę z nazwy i zakres jego robót. Jeżeli tak, zgłoszenie nie było potrzebne (§ 2).",
+    "**Zbierz każde pismo i każdy e-mail o podwykonawcach.** Przy każdym ustal: kto wysłał, kiedy doręczono, czy ma własnoręczny albo kwalifikowany podpis elektroniczny, czy opisuje szczegółowy przedmiot robót.",
+    "**Ustal datę umowy z generalnym wykonawcą, datę umowy podwykonawczej i datę wejścia ekipy na budowę.** Przepis wymaga zgłoszenia przed przystąpieniem do robót, choć w I AGa 25/21 sąd obciążył inwestora także po zgłoszeniu spóźnionym. Daty obu umów pokażą też, czy stosuje się model z 2017 r. Jeżeli umowa główna jest sprzed 1.06.2017 r., a podwykonawcza późniejsza, sądy są podzielone (punkt 3).",
+    "**Sprawdź, czy i kiedy złożyłeś sprzeciw.** Jeżeli tak, potrzebny jest dowód doręczenia podwykonawcy i wykonawcy.",
+    "**Zestaw zapłaty na rzecz generalnego wykonawcy za te same roboty.** Limit z § 3 liczy się od wynagrodzenia należnego wykonawcy za zgłoszony zakres.",
+    "**Sprawdź odsetki.** Inwestor jest w opóźnieniu dopiero wtedy, gdy nie zapłaci po skutecznym wezwaniu go do zapłaty, zwykle od dnia po upływie terminu wyznaczonego w wezwaniu (II CSKP 108/25, art. 455 k.c.). Odsetki ustawowe za opóźnienie to stopa referencyjna NBP plus 5,5 punktu procentowego (art. 481 § 2 k.c.).",
+    "**Zgłoś własne roszczenia w upadłości generalnego wykonawcy.** Na przykład kary umowne i koszty usunięcia wad. Termin to 30 dni od obwieszczenia postanowienia o ogłoszeniu upadłości w Krajowym Rejestrze Zadłużonych. Zgłoszenie składa się przez system teleinformatyczny (art. 51 ust. 1 pkt 4 i art. 236 ust. 1 Prawa upadłościowego)."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli budowa jeszcze trwa:**"
+  ],
+  [
+   "ol",
+   [
+    "Na każde pismo albo e-mail o podwykonawcy odpowiedz w 30 dni, albo w krótszym terminie z umowy. Albo pisemny sprzeciw, albo świadoma akceptacja.",
+    "Jeżeli akceptujesz podwykonawcę, kontroluj płatności. Przy każdej fakturze generalnego wykonawcy żądaj oświadczenia podwykonawcy o otrzymaniu zapłaty. Jeżeli umowa z generalnym wykonawcą to przewiduje, zatrzymuj część jego wynagrodzenia albo płać podwykonawcy bezpośrednio.",
+    "Sprzeciw wysyłaj na piśmie z podpisem do obu: podwykonawcy i wykonawcy. Tak brzmi § 1: sprzeciw składa się „podwykonawcy i wykonawcy”."
+   ]
+  ],
+  [
+   "p",
+   "Jak zapisać te mechanizmy w umowie, piszę w tekście Umowa o roboty budowlane: co to jest i co musi zawierać, żeby chroniła inwestora."
+  ],
+  [
+   "h2",
+   "6. Upadłość generalnego wykonawcy: kiedy inwestor jednak płaci podwykonawcy"
+  ],
+  [
+   "p",
+   "Kazus z punktu 1 kończy się dla inwestora dobrze, bo nikt nie wysłał pisma z podpisem. Wystarczy jedna zmiana, żeby wynik się odwrócił."
+  ],
+  [
+   "p",
+   "Jeżeli generalny wykonawca wysłał pisemne zgłoszenie przed wejściem ekipy, a inwestor nie złożył sprzeciwu w terminie, inwestor płaci podwykonawcy. Nie ma znaczenia, że zapłacił już wykonawcy (I AGa 139/19). Upadłość wykonawcy też go nie zwalnia. Zwrotu może żądać od wykonawcy (art. 376 § 1 k.c.), ale to już wierzytelność wobec upadłego, zgłaszana w postępowaniu upadłościowym. Inwestor jako współdłużnik może ją zgłosić jeszcze przed zapłatą podwykonawcy. Trafi wtedy na listę jako wierzytelność warunkowa (art. 248 ust. 2 Prawa upadłościowego)."
+  ],
+  [
+   "p",
+   "Inwestor odpowiada jednak tylko za zgłoszony zakres i do limitu z § 3. Aneksów i zleceń dodatkowych, których nikt mu nie zgłosił, zgłoszenie nie obejmuje."
+  ],
+  [
+   "p",
+   "Perspektywę podwykonawcy i generalnego wykonawcy opisuję w tekście Podwykonawca nie dostał zapłaty: odpowiedzialność inwestora i generalnego wykonawcy. Jeżeli jesteś wykonawcą i obawiasz się o zapłatę od samego inwestora, zobacz tekst Gwarancja zapłaty za roboty budowlane: kiedy wykonawca może jej żądać i co zrobić, gdy inwestor jej nie da."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy inwestor odpowiada, jeżeli wiedział o podwykonawcy na budowie?"
+  ],
+  [
+   "p",
+   "Sama wiedza nie wystarcza. Dla umów zawartych od 1.06.2017 r. potrzebne jest pisemne zgłoszenie szczegółowego przedmiotu robót przed ich rozpoczęciem albo wskazanie podwykonawcy w pisemnej umowie z generalnym wykonawcą (I AGa 217/23). Gdy umowa główna jest starsza, sądy różnią się co do tego, które brzmienie stosować."
+  ],
+  [
+   "h3",
+   "Czy e-mail od generalnego wykonawcy to zgłoszenie podwykonawcy?"
+  ],
+  [
+   "p",
+   "Według Sądu Apelacyjnego w Łodzi (I AGa 217/23) nie, jeżeli nie ma kwalifikowanego podpisu elektronicznego. Sąd Apelacyjny w Poznaniu w I AGa 25/21 uznał jednak za zgłoszenie e-mail ze skanem umowy, który wysłał inspektor samego inwestora. Bezpieczniej odpowiedzieć na niego pisemnym sprzeciwem w terminie."
+  ],
+  [
+   "h3",
+   "Zapłaciłem generalnemu wykonawcy całość. Czy to mnie chroni?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli podwykonawca został skutecznie zgłoszony. Przy solidarności podwykonawca może żądać całości od inwestora (art. 366 § 1 k.c.), a inwestor dochodzi potem zwrotu od wykonawcy."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na sprzeciw wobec podwykonawcy?"
+  ],
+  [
+   "p",
+   "30 dni od doręczenia zgłoszenia. Umowa z generalnym wykonawcą może przewidzieć krótszy termin (art. 647¹ § 1¹ k.c.). Sprzeciw musi mieć formę pisemną pod rygorem nieważności."
+  ],
+  [
+   "h3",
+   "Od kiedy podwykonawca może liczyć odsetki od inwestora?"
+  ],
+  [
+   "p",
+   "Dopiero gdy inwestor nie zapłaci po skutecznym wezwaniu, zwykle od dnia po upływie terminu z wezwania. Nie od terminu z faktury wystawionej generalnemu wykonawcy (SN, II CSKP 108/25)."
+  ]
+ ]
+},
+{
+ "slug": "najemca-lokalu-uzytkowego-nie-placi-4-miesiace",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę najmu, zestawienie zaległości oraz pisma wysłane do najemcy z dowodami nadania, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Najemca lokalu użytkowego nie płaci od 4 miesięcy. Jak odzyskać czynsz i lokal",
+ "metaTitle": "Najemca lokalu użytkowego nie płaci. Jak odzyskać czynsz",
+ "metaDesc": "Najemca lokalu użytkowego nie płaci od 4 miesięcy i nie odbiera listów? Pokazuję, dlaczego samo wypowiedzenie nie wystarcza i co zrobić po kolei.",
+ "excerpt": "Przy lokalu użytkowym wypowiedzenie ze skutkiem natychmiastowym bez miesięcznego terminu do zapłaty może skończyć się oddaleniem pozwu o eksmisję. Pokazuję, jak przejść to po kolei.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Najem",
+ "tags": [
+  "najem lokalu użytkowego",
+  "zaległy czynsz",
+  "wypowiedzenie najmu",
+  "art. 687 k.c.",
+  "nakaz zapłaty",
+  "opróżnienie lokalu",
+  "doręczenie"
+ ],
+ "cover": "/assets/blog-najemca-lokalu-uzytkowego-nie-placi-4-miesiace.jpg",
+ "coverAlt": "Okładka wpisu: „Najemca nie płaci od 4 miesięcy”, obok zamknięty lokal usługowy na parterze kamienicy",
+ "related": [
+  "windykacja-czynszu",
+  "eksmisja"
+ ],
+ "faq": [
+  {
+   "q": "Po ilu miesiącach zaległości mogę wypowiedzieć najem lokalu użytkowego bez terminu?",
+   "a": "Gdy zaległość obejmuje co najmniej dwa pełne okresy płatności (art. 672 i 687 k.c.). Przed wypowiedzeniem musisz na piśmie uprzedzić najemcę i dać mu miesiąc na zapłatę."
+  },
+  {
+   "q": "Czy w umowie mogę zapisać, że wypowiadam po jednym miesiącu zaległości?",
+   "a": "Taki zapis nie uchyli art. 687 k.c. Sąd Okręgowy Warszawa-Praga w Warszawie (IV Ca 1333/20) uznał, że umowa nie może pogorszyć sytuacji najemcy w tym zakresie."
+  },
+  {
+   "q": "Najemca nie odbiera listów. Czy wypowiedzenie jest skuteczne?",
+   "a": "Co do zasady tak, jeżeli najemca mógł list odebrać (SN, II CSK 454/09). Zachowaj dowód nadania i kopertę ze zwrotu z adnotacją o awizowaniu."
+  },
+  {
+   "q": "Czy nakaz zapłaty zmusi najemcę do opuszczenia lokalu?",
+   "a": "Nie. Nakaz zapłaty dotyczy roszczeń pieniężnych (art. 480¹ § 1 k.p.c.). O opróżnienie lokalu trzeba wnieść pozew; w zwykłym trybie można go połączyć z żądaniem zapłaty."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wynajmujesz lokal użytkowy pod gastronomię. Przez kilka miesięcy przelewy przychodzą w terminie, potem przestają. Najemca lokalu użytkowego nie płaci od czterech miesięcy, zaległość to 24 000 zł. Nie odbiera telefonów ani listów, a w lokalu dalej stoi jego sprzęt."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwszy odruch to pismo „rozwiązuję umowę ze skutkiem natychmiastowym”. Przy lokalu użytkowym takie pismo może skończyć się przegranym procesem o eksmisję."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel lokalu usługowego na parterze kamienicy wynajął go przedsiębiorcy na punkt gastronomiczny. Umowa pisemna, na czas nieoznaczony, czynsz 6000 zł płatny z góry do 10. dnia miesiąca. Najemca nie poddał się egzekucji w akcie notarialnym."
+  ],
+  [
+   "p",
+   "Po kilku miesiącach najemca przestał płacić. Po czterech zaległość wyniosła 24 000 zł, a najemca przestał odbierać listy."
+  ],
+  [
+   "p",
+   "Właściciel wysłał jedno pismo: „rozwiązuję umowę ze skutkiem natychmiastowym, proszę wydać lokal w 7 dni”. List wrócił z adnotacją „nie podjęto w terminie”. Właściciel pozwał o opróżnienie lokalu. Do pozwu dołączył to pismo i dowód nadania."
+  ],
+  [
+   "p",
+   "Najemca nie odpowiedział na pozew. Sąd wydał wyrok zaoczny, ale powództwo oddalił. W aktach nie było pisma z dodatkowym miesięcznym terminem do zapłaty ani potwierdzenia doręczenia wypowiedzenia. Milczenie najemcy nie zwolniło właściciela z wykazania skutecznego wypowiedzenia."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciel zrobił trzy błędy:"
+  ],
+  [
+   "ol",
+   [
+    "**Pominął art. 687 k.c.** Przy najmie lokalu sama zaległość za dwa okresy nie wystarcza. Najpierw trzeba na piśmie uprzedzić najemcę i dać mu miesiąc na zapłatę.",
+    "**Nie zabezpieczył dowodu doręczenia.** Sam dowód nadania może nie wystarczyć. W tej sprawie sąd uznał doręczenie za niewykazane. Bezpieczniej mieć w aktach zwrotkę albo kopertę z adnotacją poczty.",
+    "**Nie pozwał o pieniądze.** Pozew o opróżnienie lokalu nie daje tytułu do ściągnięcia 24 000 zł."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przeglądam taką sprawę, najpierw układam chronologię: terminy płatności czynszu, daty pism, daty nadania i zwrotu listów. Z tej tabeli widać, czy wypowiedzenie w ogóle było skuteczne i od kiedy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawowy przepis o zaległym czynszu to art. 672 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli najemca dopuszcza się zwłoki z zapłatą czynszu co najmniej za dwa pełne okresy płatności, wynajmujący może najem wypowiedzieć bez zachowania terminów wypowiedzenia.”"
+  ],
+  [
+   "p",
+   "Lokal użytkowy to jednak lokal. Art. 680 k.c. stosuje do najmu lokali przepisy ogólne o najmie, ale „z zachowaniem przepisów poniższych”. Jednym z nich jest art. 687 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli najemca lokalu dopuszcza się zwłoki z zapłatą czynszu co najmniej za dwa pełne okresy płatności, a wynajmujący zamierza najem wypowiedzieć bez zachowania terminów wypowiedzenia, powinien on uprzedzić najemcę na piśmie, udzielając mu dodatkowego terminu miesięcznego do zapłaty zaległego czynszu.”"
+  ],
+  [
+   "p",
+   "Przy czynszu miesięcznym dwa pełne okresy płatności to dwa pełne miesiące zaległości. Cztery miesiące spełniają ten warunek. Brakowało pisma z miesięcznym terminem."
+  ],
+  [
+   "p",
+   "Co z najemcą, który nie odbiera poczty? Art. 61 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Oświadczenie woli, które ma być złożone innej osobie, jest złożone z chwilą, gdy doszło do niej w taki sposób, że mogła zapoznać się z jego treścią.”"
+  ],
+  [
+   "p",
+   "Drugi tor to pieniądze. Nakaz zapłaty sąd wydaje, gdy powód dochodzi roszczenia pieniężnego albo świadczenia innych rzeczy zamiennych (art. 480¹ § 1 k.p.c.). Nakaz nie obejmie więc wydania lokalu. O opróżnienie trzeba wnieść pozew. W zwykłym trybie można w jednym pozwie żądać zapłaty i opróżnienia lokalu (art. 191 k.p.c.)."
+  ],
+  [
+   "p",
+   "Przy najmie między przedsiębiorcami szybszą drogę daje postępowanie nakazowe z art. 485 § 2¹ k.p.c. (krok 5 niżej)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wypowiedzenie bez uprzedzenia nie jest nieważne.** Sąd Najwyższy w [wyroku z 17.06.2011, II CSK 587/10](https://www.saos.org.pl/judgments/95205), rozpoznał sprawę lokali użytkowych wynajętych spółce. Wynajmujący wypowiedzieli najem niezwłocznie, bez miesięcznego terminu do zapłaty, i pozwali o eksmisję. Sąd apelacyjny oddalił powództwo, m.in. z powodu braku uprzedzenia. SN uchylił ten wyrok i przekazał sprawę do ponownego rozpoznania. Pismo o natychmiastowym wypowiedzeniu potraktował jak uprzedzenie: umowa nie mogła się rozwiązać przed upływem miesiąca od tego pisma, a dalsze działania wynajmujących, łącznie z pozwem, ujawniły wolę jej rozwiązania. SN podkreślił przy tym, że pozwana nie kwestionowała, że oświadczenie o wypowiedzeniu do niej doszło."
+  ],
+  [
+   "p",
+   "**Umowa nie może pogorszyć sytuacji najemcy.** Sąd Okręgowy Warszawa-Praga w Warszawie w [wyroku z 19.11.2020, IV Ca 1333/20](https://orzeczenia.ms.gov.pl/details/$N/154510000002003_IV_Ca_001333_2020_Uz_2020-11-19_001), rozpoznał najem budynku biurowego przez spółkę. Wynajmujący wypowiedział najem bez terminu po jednym miesiącu zaległości, bez pisemnego uprzedzenia, i zażądał kary umownej. Sąd zmienił wyrok i oddalił powództwo. Napisał: „Z uwagi na jednostronnie bezwzględnie obowiązujący charakter art. 687 k.c., postanowienia umowy najmu (§ 11 ust. 2) nie mogły uchylić wynikających z tego przepisu warunków skuteczności wypowiedzenia.” Znaczy to: umowa może dać najemcy więcej, ale nie mniej."
+  ],
+  [
+   "p",
+   "**Bez dowodów sąd wypowiedzenia nie ratuje.** Sąd Rejonowy dla Łodzi-Widzewa w Łodzi w [wyroku zaocznym z 3.02.2022, II C 1479/21](https://orzeczenia.ms.gov.pl/details/$N/152510150001003_II_C_001479_2021_Uz_2022-02-03_002), oddalił powództwo o opróżnienie lokalu użytkowego wynajętego przedsiębiorczyni na catering. Pozwana nie odpowiedziała na pozew. Wynajmujący dołączył pismo o „przesunięciu terminu rozwiązania umowy” i dowód nadania. Sąd wskazał: „Powód nie przedłożył do akt wezwania do zapłaty z wyznaczonym dodatkowym 30 dniowym terminem na zapłatę zaległości ani też potwierdzenia doręczenia wypowiedzenia umowy pozwanej.” Na tym wyroku oparłem kazus."
+  ],
+  [
+   "p",
+   "**Nieodebrany list polecony też się liczy.** Sąd Najwyższy w [wyroku z 17.03.2010, II CSK 454/09](https://www.saos.org.pl/judgments/92058), rozpoznał sprawę o wypowiedzenie dzierżawy nieruchomości rolnej pismem poleconym z dodatkowym terminem do zapłaty. Sądy niższych instancji uznały sam dowód nadania za niewystarczający. SN uchylił wyrok sądu okręgowego i przekazał sprawę do ponownego rozpoznania. Napisał: „Jeżeli takiej przesyłki adresat z własnej woli nie odbiera z urzędu pocztowego, należy uznać, że miał możliwość zapoznania się z jej treścią i z możliwości takiej z własnej woli nie skorzystał”. Zastrzegł jednak, że dowód nadania nie zawsze wystarcza do udowodnienia doręczenia. Domniemanie doręczenia oparł na tym, że poczta nie zwróciła przesyłki nadawcy. Gdy list wrócił, do akt trzeba dołączyć kopertę z adnotacją o awizowaniu."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** SN (II CSK 587/10, za uchwałą III CZP 113/66) pozwala uznać pismo o natychmiastowym wypowiedzeniu za uprzedzenie, jeżeli doszło do najemcy. Sądy niższych instancji oddalają jednak powództwo, gdy wynajmujący nie wykaże uprzedzenia ani doręczenia (II C 1479/21). Co do samego dowodu nadania sąd rejonowy był tu surowszy niż SN w II CSK 454/09. Wniosek: nie licz na ratowanie wypowiedzenia w procesie. Najpierw wyślij osobne pismo z miesięcznym terminem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić po kolei"
+  ],
+  [
+   "p",
+   "Po oddaleniu powództwa procedurę z art. 687 k.c. trzeba przeprowadzić od początku. W takich sprawach prowadzę ją dwoma torami naraz: wypowiedzenie i lokal osobno, pieniądze osobno."
+  ],
+  [
+   "ol",
+   [
+    "**Ustal adresy.** Adres z umowy, adres z CEIDG albo KRS. Wysyłaj na każdy z nich. E-mail to tylko kanał dodatkowy: bez kwalifikowanego podpisu elektronicznego nie zachowuje formy pisemnej (art. 78 § 1 i art. 78¹ k.c.).",
+    "**Wyślij uprzedzenie z art. 687 k.c.** Podpisane pismo: kwota zaległości (tu 24 000 zł), miesięczny termin do zapłaty, zapowiedź wypowiedzenia bez zachowania terminów. Listem poleconym za potwierdzeniem odbioru.",
+    "**Zachowaj dowody doręczenia.** Dowód nadania, zwrotkę, kopertę z adnotacją „nie podjęto w terminie”.",
+    "**Po miesiącu bez zapłaty wypowiedz najem bez zachowania terminów.** Miesiąc liczy się od dnia, w którym uprzedzenie doszło do najemcy, nie od nadania. Przy nieodebranym poleconym bezpieczniej liczyć od ostatniego dnia na odbiór z poczty (zwykle 14 dni od pierwszego awizo) i dodać kilka dni zapasu. W tym samym piśmie wezwij do wydania lokalu w konkretnej dacie.",
+    "**Pozwij o zapłatę od razu, nie czekaj na wypowiedzenie.** Jeżeli najem jest transakcją handlową (umową przedsiębiorców zawartą w związku z ich działalnością), a masz umowę, dowód spełnienia świadczenia niepieniężnego (np. protokół wydania lokalu) i dowody doręczenia faktur, wnieś o nakaz zapłaty w postępowaniu nakazowym (art. 485 § 2¹ k.p.c.). Nakaz z chwilą wydania stanowi tytuł zabezpieczenia, wykonalny bez klauzuli wykonalności (art. 492 § 1 k.p.c.). Na tej podstawie można np. zająć rachunek najemcy.",
+    "**Jeżeli nie masz dowodu doręczenia faktur, złóż zwykły pozew albo skorzystaj z elektronicznego postępowania upominawczego (EPU).** Po zwykłym pozwie sąd sam wyda nakaz zapłaty w postępowaniu upominawczym, chyba że według treści pozwu roszczenie jest oczywiście bezzasadne, twierdzenia co do faktów budzą wątpliwość albo zaspokojenie roszczenia zależy od świadczenia wzajemnego (art. 499 k.p.c.). Najemca ma dwa tygodnie od doręczenia nakazu na zapłatę albo sprzeciw (art. 480² § 2 pkt 1 k.p.c.).",
+    "**Dolicz rekompensatę i odsetki.** Jeżeli najem jest transakcją handlową, wierzycielowi przysługuje bez wezwania rekompensata za koszty odzyskiwania należności (art. 10 ust. 1 ustawy o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych). Przy świadczeniu powyżej 5000 zł i poniżej 50 000 zł to 70 euro. Przy czynszu płatnym co miesiąc przysługuje od każdej niezapłaconej części (art. 11 ust. 2). Tu: 4 × 70 euro.",
+    "**Pozwij o opróżnienie lokalu.** Dołącz umowę, uprzedzenie, wypowiedzenie, dowody nadania i zwrotki oraz zestawienie zaległości.",
+    "**Korzystaj z ustawowego zastawu.** Na rzeczach ruchomych najemcy wniesionych do lokalu wynajmującemu przysługuje ustawowe prawo zastawu dla zabezpieczenia czynszu, z którym najemca zalega nie dłużej niż rok (art. 670 § 1 k.c.). Zastaw wygasa, gdy rzeczy zostaną z lokalu usunięte. Wynajmujący może się sprzeciwić ich usunięciu i zatrzymać je na własne niebezpieczeństwo, dopóki zaległy czynsz nie będzie zapłacony lub zabezpieczony (art. 671 § 1–2 k.c.).",
+    "**Nie zmieniaj zamków i nie odcinaj mediów na własną rękę.** Taki ruch może skończyć się sprawą o naruszenie posiadania przeciwko Tobie."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o samym piśmie piszę w tekście Wypowiedzenie najmu lokalu użytkowego: terminy, tryb natychmiastowy i co musi zawierać pismo."
+  ],
+  [
+   "h2",
+   "6. Doręczenia w sądzie, koszty i różnice wobec mieszkania"
+  ],
+  [
+   "p",
+   "**Najemca nie odbiera pism z sądu.** Poczta awizuje pismo dwukrotnie, za każdym razem na 7 dni (art. 139 § 1 k.p.c.). Jeżeli pozwany jest osobą fizyczną i nie odbierze pozwu, sąd zobowiązuje powoda do doręczenia go przez komornika, chyba że aktualność adresu nie budzi wątpliwości. Powód ma dwa miesiące na doręczenie przez komornika albo na dowód na piśmie, że pozwany mieszka pod tym adresem (art. 139¹ § 1–2 k.p.c.). Przedsiębiorcy z CEIDG, który nie ujawnił zmiany adresu, pierwsze pismo doręcza się na adres zamieszkania (art. 139 § 2¹ k.p.c.). Spółce z KRS, która nie ujawniła zmiany adresu, pismo zostaje w aktach ze skutkiem doręczenia, chyba że nowy adres jest sądowi znany (art. 139 § 3 k.p.c.)."
+  ],
+  [
+   "p",
+   "**Opłaty sądowe przy dochodzonej kwocie 24 000 zł:**"
+  ],
+  [
+   "table",
+   [
+    [
+     "Pismo",
+     "Opłata",
+     "Przepis u.k.s.c."
+    ],
+    [
+     "Pozew o zapłatę (zwykły, upominawczy)",
+     "1200 zł (5%)",
+     "art. 13 ust. 2"
+    ],
+    [
+     "Pozew w postępowaniu nakazowym albo w EPU",
+     "300 zł (1/4)",
+     "art. 19 ust. 2"
+    ],
+    [
+     "Zarzuty od nakazu w postępowaniu nakazowym (płaci najemca)",
+     "900 zł (3/4)",
+     "art. 19 ust. 4"
+    ],
+    [
+     "Pozew o opróżnienie lokalu o innym przeznaczeniu",
+     "200 zł",
+     "art. 27 pkt 11"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Opłatę liczy się od kwoty dochodzonej. Przy czynszu z VAT dochodzisz kwot brutto z faktur, więc opłaty od pozwu o zapłatę będą wyższe."
+  ],
+  [
+   "p",
+   "**Lokal użytkowy to nie mieszkanie.** Ustawa o ochronie praw lokatorów rozumie przez „lokal” lokal służący do zaspokajania potrzeb mieszkaniowych albo pracownię twórcy (art. 2 ust. 1 pkt 4). Lokal gastronomiczny się w tym nie mieści. Nie ma więc lokalu socjalnego. Nie działa też zakaz wykonywania eksmisji od 1 listopada do 31 marca (art. 16 tej ustawy). Przy mieszkaniu zasady są inne. Opisuję je w tekście Lokator nie płaci czynszu: co możesz zrobić krok po kroku (wezwanie, wypowiedzenie, nakaz zapłaty)."
+  ],
+  [
+   "p",
+   "**Na przyszłość: akt notarialny.** Tytułem egzekucyjnym jest akt notarialny, w którym dłużnik poddał się egzekucji. Przy wydaniu lokalu akt wskazuje termin wykonania albo zdarzenie, od którego wykonanie zależy. Przy zapłacie do kwoty wprost określonej akt wskazuje takie zdarzenie i termin, do którego wierzyciel może wystąpić o klauzulę wykonalności (art. 777 § 1 pkt 4–5 k.p.c.). Przy nowej umowie o tym myślę najpierw. Więcej o zabezpieczeniach piszę w tekście Umowa najmu lokalu użytkowego: co musi zawierać, na co uważać i jak się zabezpieczyć."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Po ilu miesiącach zaległości mogę wypowiedzieć najem lokalu użytkowego bez terminu?"
+  ],
+  [
+   "p",
+   "Gdy zaległość obejmuje co najmniej dwa pełne okresy płatności (art. 672 i 687 k.c.). Przed wypowiedzeniem musisz na piśmie uprzedzić najemcę i dać mu miesiąc na zapłatę."
+  ],
+  [
+   "h3",
+   "Czy w umowie mogę zapisać, że wypowiadam po jednym miesiącu zaległości?"
+  ],
+  [
+   "p",
+   "Taki zapis nie uchyli art. 687 k.c. Sąd Okręgowy Warszawa-Praga w Warszawie (IV Ca 1333/20) uznał, że umowa nie może pogorszyć sytuacji najemcy w tym zakresie."
+  ],
+  [
+   "h3",
+   "Najemca nie odbiera listów. Czy wypowiedzenie jest skuteczne?"
+  ],
+  [
+   "p",
+   "Co do zasady tak, jeżeli najemca mógł list odebrać (SN, II CSK 454/09). Zachowaj dowód nadania i kopertę ze zwrotu z adnotacją o awizowaniu."
+  ],
+  [
+   "h3",
+   "Czy nakaz zapłaty zmusi najemcę do opuszczenia lokalu?"
+  ],
+  [
+   "p",
+   "Nie. Nakaz zapłaty dotyczy roszczeń pieniężnych (art. 480¹ § 1 k.p.c.). O opróżnienie lokalu trzeba wnieść pozew; w zwykłym trybie można go połączyć z żądaniem zapłaty."
+  ]
+ ]
+},
+{
+ "slug": "eksmisja-bylego-partnera-corki-bez-umowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpis księgi wieczystej oraz pisma wysłane do osoby, która zajmuje lokal, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Eksmisja lokatora bez umowy. Były partner córki został w domu – ile trwała sprawa",
+ "metaTitle": "Eksmisja lokatora bez umowy: ile trwa po rozstaniu",
+ "metaDesc": "Były partner córki mieszka w Twoim domu bez umowy i nie płaci? Pokazuję, ile trwała taka eksmisja, co ją skróciło i od kiedy należą się pieniądze.",
+ "excerpt": "Rok czekania, aż były partner córki sam się wyprowadzi, to rok bez pieniędzy. Pokazuję, jak przebiegła taka eksmisja i co skróciło sprawę.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Najem",
+ "tags": [
+  "eksmisja",
+  "lokator bez umowy",
+  "użyczenie",
+  "opróżnienie lokalu",
+  "odszkodowanie za bezumowne korzystanie",
+  "lokal socjalny"
+ ],
+ "cover": "/assets/blog-eksmisja-bylego-partnera-corki-bez-umowy.jpg",
+ "coverAlt": "Okładka wpisu: „Eksmisja bez umowy – ile trwa?”, obok dwupoziomowy dom jednorodzinny z zasłoniętymi oknami na piętrze",
+ "related": [
+  "eksmisja"
+ ],
+ "faq": [
+  {
+   "q": "Czy partner córki, który mieszka bez umowy, jest lokatorem?",
+   "a": "Tak. Wszedł za zgodą właścicieli, więc używał lokalu na podstawie użyczenia, a ustawa obejmuje każdego, kto używa lokalu na innej podstawie niż własność."
+  },
+  {
+   "q": "Ile trwa eksmisja byłego partnera?",
+   "a": "Ustawa nie podaje terminu. W opisanej sprawie od wypowiedzenia do wyprowadzki minęło ok. 10 miesięcy, z apelacją. Lokal socjalny, zima albo czekanie komornika na tymczasowe pomieszczenie mogą ten czas wydłużyć."
+  },
+  {
+   "q": "Czy dostanę pieniądze za cały rok, w którym czekałem?",
+   "a": "Co do zasady nie. Dopóki trwało użyczenie, korzystanie było bezpłatne. Pieniądze liczy się od końca użyczenia, najczęściej od terminu z wypowiedzenia."
+  },
+  {
+   "q": "Czy wystarczy, że córka się wyprowadziła?",
+   "a": "W sprawie I C 978/18 sąd uznał, że cel użyczenia odpadł, ale pieniądze zasądził dopiero od terminu z wypowiedzenia. Pisemne wypowiedzenie daje więc pewną datę. Sąd w sprawie I C 467/21 przyjął, że bez niego skutek następuje najpóźniej z doręczeniem pozwu, ale to stanowisko jednego sądu."
+  },
+  {
+   "q": "Czy pozwany może zostać, dopóki nie oddam mu pieniędzy za kuchnię?",
+   "a": "Nie. Art. 461 § 2 k.c. wyłącza przy zwrocie rzeczy użyczonej prawo zatrzymania, czyli odmowę wydania lokalu do czasu zwrotu wydatków. O zwrot wydatków może pozwać osobno."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Córka rozstała się z partnerem i wyprowadziła. On został na piętrze Twojego domu. Nie ma żadnej umowy, nie płaci ani za mieszkanie, ani za prąd. Czekasz od roku, aż sam się wyniesie. Prawnie to eksmisja lokatora bez umowy, a pierwsze pytanie brzmi: ile trwa."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Ustawa nie podaje terminu na wyrok. Są za to decyzje właściciela, które ten czas wydłużają albo skracają. Pokażę je na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo po sześćdziesiątce ma dom dwupoziomowy. Kilka lat temu oddali piętro z poddaszem córce i jej partnerowi. Za darmo, „żeby młodzi stanęli na nogi”. Umowy na piśmie nie było. Para sama urządziła kuchnię i kupiła sprzęt AGD."
+  ],
+  [
+   "p",
+   "Po rozstaniu córka się wyprowadziła. Partner został. Rodzice przez blisko rok czekali, aż wyprowadzi się sam. Nie płacił nic, także za media. Nie odbierał telefonów."
+  ],
+  [
+   "p",
+   "Dopiero wtedy wysłali mu pismo. Wypowiedzieli użyczenie piętra z terminem do końca następnego miesiąca i uprzedzili, że po tym terminie zażądają zapłaty za korzystanie z lokalu. Termin minął, partner został."
+  ],
+  [
+   "p",
+   "Dalej sprawa potoczyła się tak:"
+  ],
+  [
+   "ol",
+   [
+    "**Pozew o opróżnienie lokalu.** Złożony zaraz po upływie terminu z wypowiedzenia, osobno od żądania pieniędzy. Sąd zawiadomił gminę. Pozwany się bronił: twierdził, że inwestował w piętro.",
+    "**Wyrok pierwszej instancji po kilku miesiącach.** Sąd nakazał opróżnienie piętra i orzekł, że pozwanemu nie przysługuje prawo do lokalu socjalnego. Był młody, pracował, nie miał szczególnej sytuacji rodzinnej ani zdrowotnej.",
+    "**Apelacja oddalona po kolejnych kilku miesiącach.** W dniu wyroku sądu drugiej instancji pozwany wyprowadził się sam. Komornik nie był potrzebny. Od wypowiedzenia do odzyskania piętra minęło ok. 10 miesięcy.",
+    "**Osobny pozew o pieniądze.** Biegły wycenił rynkowy czynsz za piętro na ok. 1600 zł miesięcznie, bez mebli i sprzętu należących do pozwanego. Sąd zasądził ok. 13 600 zł za ok. 8,5 miesiąca, czyli od dnia po terminie z wypowiedzenia do dnia wyprowadzki. Oddalił część żądania, bo właściciele liczyli wyższą stawkę. Oddalił też powództwo wzajemne, czyli żądanie pozwanego zgłoszone w tej samej sprawie, o zwrot części wydatków. Ta sprawa trwała ok. 2,5 roku."
+   ]
+  ],
+  [
+   "p",
+   "Rodzice odzyskali piętro i dostali pieniądze. Ale nie za cały rok czekania."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "„Lokator bez umowy” to sformułowanie z życia, nie z ustawy. Partner wprowadził się za zgodą właścicieli. Prawnie była to umowa użyczenia zawarta ustnie albo w sposób dorozumiany, przez samo wpuszczenie do domu. Użyczenie jest z natury bezpłatne. Dopóki trwało, właściciele nie mogli żądać pieniędzy za mieszkanie."
+  ],
+  [
+   "p",
+   "Stąd dwa ryzyka, które w takich sprawach widzę najczęściej:"
+  ],
+  [
+   "ol",
+   [
+    "**Czekanie bez pisma.** Rok bez wypowiedzenia to tu ok. 19 000 zł (12 × 1600 zł), których nie da się odzyskać.",
+    "**Łączenie eksmisji z pieniędzmi w jednej sprawie.** Spór o stawkę, biegły i powództwo wzajemne zajęły tu ok. 2,5 roku, sama eksmisja ok. 10 miesięcy. Połączenie obu żądań może wydłużyć odzyskanie lokalu."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw ustalam, na jakiej podstawie ta osoba w ogóle weszła do lokalu. Od tego zależy, kiedy straciła prawo do mieszkania, od kiedy liczyć pieniądze i jaką ochronę daje jej ustawa o ochronie praw lokatorów."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kiedy użyczenie się kończy, mówi art. 715 k.c.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli umowa użyczenia została zawarta na czas nieoznaczony, użyczenie kończy się, gdy biorący uczynił z rzeczy użytek odpowiadający umowie albo gdy upłynął czas, w którym mógł ten użytek uczynić.”"
+  ],
+  [
+   "p",
+   "Podstawą żądania wydania jest art. 222 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Właściciel może żądać od osoby, która włada faktycznie jego rzeczą, ażeby rzecz została mu wydana, chyba że osobie tej przysługuje skuteczne względem właściciela uprawnienie do władania rzeczą.”"
+  ],
+  [
+   "p",
+   "Partner córki jest przy tym „lokatorem” w rozumieniu ustawy o ochronie praw lokatorów (dalej: u.o.p.l.). Art. 2 ust. 1 pkt 1 tej ustawy obejmuje osobę używającą lokal na podstawie innego tytułu prawnego niż prawo własności. Z tego wynikają trzy rzeczy."
+  ],
+  [
+   "p",
+   "**Lokal socjalny.** Art. 14 ust. 1 u.o.p.l. nakazuje sądowi w każdym wyroku eksmisyjnym orzec, czy osobie eksmitowanej przysługuje prawo do najmu socjalnego lokalu. Sąd bada to z urzędu, także gdy mieszkanie jest prywatne."
+  ],
+  [
+   "p",
+   "**Zakaz zimowy.** Art. 16 u.o.p.l.:"
+  ],
+  [
+   "quote",
+   "„Wyroków sądowych nakazujących opróżnienie lokalu nie wykonuje się w okresie od 1 listopada do 31 marca roku następnego włącznie, jeżeli osobie eksmitowanej nie wskazano lokalu, do którego ma nastąpić przekwaterowanie.”"
+  ],
+  [
+   "p",
+   "Art. 17 ust. 1 u.o.p.l. wyłącza ten zakaz i orzekanie o lokalu socjalnym m.in. przy zajęciu lokalu bez tytułu prawnego, czyli bez zgody właściciela. Partner córki wszedł za zgodą, więc ta ochrona go obejmuje."
+  ],
+  [
+   "p",
+   "**Pieniądze.** Art. 18 ust. 1 i 2 u.o.p.l.:"
+  ],
+  [
+   "quote",
+   "„Osoby zajmujące lokal bez tytułu prawnego są obowiązane do dnia opróżnienia lokalu co miesiąc uiszczać odszkodowanie. (…) Odszkodowanie, o którym mowa w ust. 1, odpowiada wysokości czynszu, jaki właściciel mógłby otrzymać z tytułu najmu lokalu.”"
+  ],
+  [
+   "p",
+   "Drugą, ogólną podstawą jest wynagrodzenie za korzystanie z rzeczy (art. 224 § 2 i 225 k.c., stosowane przez art. 230 k.c.). Sąd Najwyższy uważa jednak art. 18 u.o.p.l. za przepis szczególny, który ma pierwszeństwo (III CZP 28/19). Roszczenie z kodeksu przedawnia się po roku od zwrotu rzeczy (art. 229 § 1 k.c.). Odszkodowanie z art. 18 jest płatne co miesiąc, a SN wiąże z tą okresowością termin przedawnienia. Dla świadczeń okresowych art. 118 k.c. przewiduje 3 lata."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Rejonowy w Gdyni, wyrok z 2.06.2021, [I C 978/18](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000978_2018_Uz_2021-07-19_001)** (prawomocny). Teściowie użyczyli córce i zięciowi piętro budynku. Po rozstaniu córka się wyprowadziła, zięć został. Eksmisja zapadła wcześniej w odrębnej sprawie, bez prawa do lokalu socjalnego. W tej sprawie sąd zasądził wynagrodzenie za korzystanie z piętra za okres od terminu z wypowiedzenia do wyprowadzki. O celu użyczenia napisał:"
+  ],
+  [
+   "quote",
+   "„W związku z powyższym po ostatecznym ustaniu wspólnego pożycia i wyprowadzeniu się córki powodów od pozwanego, cel ten odpadł.”"
+  ],
+  [
+   "p",
+   "Sąd odrzucił też argument, że do wypowiedzenia użyczenia trzeba stosować terminy jak przy najmie. Uznał, że do nieodpłatnego użyczenia nie znajdują zastosowania zasady z art. 11 u.o.p.l."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, uchwała z 8.11.2019, [III CZP 28/19](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=jVvgRJcBZvGrB8P_hfx-).** SN wyjaśnił charakter odszkodowania z art. 18 u.o.p.l.:"
+  ],
+  [
+   "quote",
+   "„Odszkodowanie przewidziane przez art. 18 ust. 1-3 u.o.p.l. zastępuje zatem czynsz i pełni jego rolę.”"
+  ],
+  [
+   "p",
+   "Właściciel nie musi więc dowodzić szkody. Wystarczy wykazać, ile wynosi czynsz rynkowy za ten lokal."
+  ],
+  [
+   "p",
+   "**Sąd Rejonowy w Gdyni, wyrok z 24.07.2023, [I C 31/23](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000031_2023_Uz_2023-08-14_001)** (prawomocny; opisuję wyrok I instancji). Pozwany przez 25 lat żył z właścicielką mieszkania bez ślubu. Po jej śmierci następcy prawni pozwali go o eksmisję. Sąd nakazał opróżnienie lokalu. Ze względu na wiek, chorobę i brak innego lokalu przyznał jednak pozwanemu prawo do lokalu socjalnego, choć mieszkanie było prywatne:"
+  ],
+  [
+   "quote",
+   "„Powołany przepis art. 14 ust. 7 nie wyłącza natomiast obowiązku sądu rozważenia przytoczonych wyżej przesłanek przyznania lokalu socjalnego określonych w art. 14 ust. 3 ustawy.”"
+  ],
+  [
+   "p",
+   "Sąd odrzucił zarzut pozwanego, że może zatrzymać lokal do zwrotu nakładów (tzw. prawo zatrzymania). Wskazał, że art. 461 § 2 k.c. wprost wyłącza ten zarzut przy zwrocie rzeczy użyczonych. Ten sam sąd uznał natomiast, że do terminu wypowiedzenia użyczenia lokalu stosuje się odpowiednio przepisy o najmie (art. 688 k.c.). Użyczenie ustało więc po 3 miesiącach od doręczenia wypowiedzenia. To stanowisko przeciwne do sprawy I C 978/18."
+  ],
+  [
+   "p",
+   "**Sąd Rejonowy w Gdyni, wyrok z 7.11.2022, [I C 467/21](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000467_2021_Uz_2022-11-07_004)** (prawomocny; opisuję wyrok I instancji). To linia przeciwna, w której właściciel przegrał. Pozwana, 67-letnia partnerka zmarłego ojca powoda, mieszkała w lokalu od 1998 r. Ojciec w testamencie polecił, by mogła w nim mieszkać. Sąd uznał, że użyczenie zostało skutecznie wypowiedziane:"
+  ],
+  [
+   "quote",
+   "„(…) jeśli nawet nie w piśmie przedprocesowym wysłanym pozwanej przez powoda, to najpóźniej w chwili doręczenia pozwu.”"
+  ],
+  [
+   "p",
+   "Mimo to oddalił powództwo z powodu sprzeczności z zasadami współżycia społecznego (art. 5 k.c.). Przesądziły wola spadkodawcy i duża różnica w sytuacji stron."
+  ],
+  [
+   "h2",
+   "5. Eksmisja lokatora bez umowy: ile trwa i co ją skraca"
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew o eksmisję w takiej sprawie, skupiam się na tym, co skraca czas. Obietnicy szybkiego wyroku nie ma, ale kolejność działań ma znaczenie."
+  ],
+  [
+   "ol",
+   [
+    "**Wypowiedz użyczenie na piśmie, od razu.** Listem poleconym, z kopią i dowodem nadania. Napisz, że po terminie zażądasz zapłaty w wysokości czynszu rynkowego. Ze względu na rozbieżność sądów licz się z tym, że sąd przyjmie 3 miesiące na koniec miesiąca kalendarzowego. Krótszy termin nie unieważnia wypowiedzenia, ale sąd może wtedy policzyć pieniądze od późniejszej daty. Gdy zależy Ci na pewności kwoty, daj 3 miesiące.",
+    "**Złóż pozew o opróżnienie lokalu osobno od pieniędzy.** Opłata od pozwu wynosi 200 zł (art. 27 pkt 11 ustawy o kosztach sądowych w sprawach cywilnych). O pieniądze możesz pozwać równolegle albo później.",
+    "**Dołącz dowody od razu.** Odpis księgi wieczystej, wypowiedzenie z dowodem nadania, wiadomości o rozstaniu i wyprowadzce córki, wniosek o przesłuchanie córki jako świadka.",
+    "**Wskaż adres, pod którym pozwany faktycznie mieszka.** Jeżeli pozwany nie odbiera pierwszego listu z sądu, powód co do zasady musi doręczyć mu pozew przez komornika w ciągu 2 miesięcy. Art. 139¹ k.p.c. tego obowiązku nie nakłada, gdy aktualność adresu nie budzi wątpliwości. Gdy pozwany mieszka piętro wyżej, można to wykazać.",
+    "**Pokaż fakty ważne dla lokalu socjalnego.** Sąd bada je z urzędu, ale możesz wykazać, że pozwany pracuje, jest zdrowy i ma gdzie zamieszkać.",
+    "**Przygotuj dowody także na wypadek wyroku zaocznego.** W sprawie o opróżnienie lokalu wyrok zaoczny zapada tylko po postępowaniu dowodowym (art. 15 ust. 4 u.o.p.l.). Jeżeli uwzględnia powództwo, sąd z urzędu nadaje mu rygor natychmiastowej wykonalności, czyli można go wykonać przed uprawomocnieniem (art. 333 § 1 pkt 3 k.p.c.).",
+    "**Pilnuj terminu na pieniądze.** Najbezpieczniej pozwij w ciągu roku od zwrotu lokalu (art. 229 § 1 k.c.). Dla odszkodowania z art. 18 u.o.p.l. termin jest co do zasady dłuższy, ale nie warto na tym polegać. Przy kwocie ponad 10 000 do 15 000 zł opłata od pozwu wynosi 750 zł (art. 13 ust. 1 pkt 6 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Pełny kalendarz etapów opisuję w tekście Ile trwa eksmisja lokatora bez tytułu prawnego? Kalendarz 2026."
+  ],
+  [
+   "h2",
+   "6. Co może sprawę wydłużyć"
+  ],
+  [
+   "p",
+   "**Lokal socjalny.** Jeżeli pozwany jest w podeszłym wieku, chory albo bez dochodu, sąd może przyznać mu prawo do lokalu socjalnego. Wtedy wykonanie wyroku czeka na ofertę gminy, jak w sprawie I C 31/23, i nie wiadomo, jak długo."
+  ],
+  [
+   "p",
+   "**Zima.** Zakaz z art. 16 u.o.p.l. może przesunąć eksmisję nawet o 5 miesięcy, jeżeli pozwanemu nie wskazano lokalu do przekwaterowania."
+  ],
+  [
+   "p",
+   "**Komornik i tymczasowe pomieszczenie.** Jeżeli wyrok nie przyznaje prawa do lokalu socjalnego, a pozwany nie ma gdzie zamieszkać, komornik wstrzymuje się z eksmisją do czasu, gdy gmina wskaże mu tymczasowe pomieszczenie (art. 1046 § 4 k.p.c.). Nie wstrzyma się, jeżeli takie pomieszczenie wskaże wierzyciel, dłużnik albo osoba trzecia (art. 1046 § 5)."
+  ],
+  [
+   "p",
+   "**Art. 5 k.c.** Sąd może oddalić powództwo jako sprzeczne z zasadami współżycia społecznego, jak w sprawie I C 467/21. To sytuacje wyjątkowe. Były partner córki po kilku latach zwykle nie jest w takiej sytuacji."
+  ],
+  [
+   "p",
+   "**Samopomoc.** Wymiana zamków czy wyniesienie rzeczy pod nieobecność pozwanego to droga, która obraca się przeciw właścicielowi. Wyjaśniam to w tekście 5 nielegalnych sposobów na wyrzucenie niechcianego lokatora – jak działają „czyściciele” i dlaczego to pułapka?"
+  ],
+  [
+   "p",
+   "Jeżeli w lokalu został były małżonek, a nie partner, zasady są inne. Opisuję je w tekście Eksmisja lokatora krok po kroku: najemca, lokator bez umowy, były małżonek."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy partner córki, który mieszka bez umowy, jest lokatorem?"
+  ],
+  [
+   "p",
+   "Tak. Wszedł za zgodą właścicieli, więc używał lokalu na podstawie użyczenia, a ustawa obejmuje każdego, kto używa lokalu na innej podstawie niż własność."
+  ],
+  [
+   "h3",
+   "Ile trwa eksmisja byłego partnera?"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje terminu. W opisanej sprawie od wypowiedzenia do wyprowadzki minęło ok. 10 miesięcy, z apelacją. Lokal socjalny, zima albo czekanie komornika na tymczasowe pomieszczenie mogą ten czas wydłużyć."
+  ],
+  [
+   "h3",
+   "Czy dostanę pieniądze za cały rok, w którym czekałem?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Dopóki trwało użyczenie, korzystanie było bezpłatne. Pieniądze liczy się od końca użyczenia, najczęściej od terminu z wypowiedzenia."
+  ],
+  [
+   "h3",
+   "Czy wystarczy, że córka się wyprowadziła?"
+  ],
+  [
+   "p",
+   "W sprawie I C 978/18 sąd uznał, że cel użyczenia odpadł, ale pieniądze zasądził dopiero od terminu z wypowiedzenia. Pisemne wypowiedzenie daje więc pewną datę. Sąd w sprawie I C 467/21 przyjął, że bez niego skutek następuje najpóźniej z doręczeniem pozwu, ale to stanowisko jednego sądu."
+  ],
+  [
+   "h3",
+   "Czy pozwany może zostać, dopóki nie oddam mu pieniędzy za kuchnię?"
+  ],
+  [
+   "p",
+   "Nie. Art. 461 § 2 k.c. wyłącza przy zwrocie rzeczy użyczonej prawo zatrzymania, czyli odmowę wydania lokalu do czasu zwrotu wydatków. O zwrot wydatków może pozwać osobno."
+  ]
+ ]
+},
+{
+ "slug": "zwrot-kaucji-za-mieszkanie-pozew-brak-protokolu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę najmu, zdjęcia mieszkania z dnia wprowadzenia się i wyprowadzki oraz korespondencję z wynajmującym, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zwrot kaucji za mieszkanie: pozew, gdy wynajmujący potrąca „zużycie”, a protokołu nie ma",
+ "metaTitle": "Zwrot kaucji za mieszkanie: pozew bez protokołu",
+ "metaDesc": "Wynajmujący zatrzymał kaucję „za zużycie”, a protokołu nie było? Pokazuję, kto co musi udowodnić, jak potrącić należności i kiedy złożyć pozew.",
+ "excerpt": "Właścicielka oddaje z 6 000 zł kaucji tylko 1 000 zł, a potem żąda 14 000 zł za „zniszczone mieszkanie”. Pokazuję, dlaczego bez protokołu liczą się zdjęcia z datą.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Najem",
+ "tags": [
+  "zwrot kaucji",
+  "kaucja za mieszkanie",
+  "pozew o zwrot kaucji",
+  "protokół zdawczo-odbiorczy",
+  "art. 6 u.o.p.l.",
+  "art. 675 k.c."
+ ],
+ "cover": "/assets/blog-zwrot-kaucji-za-mieszkanie-pozew-brak-protokolu.jpg",
+ "coverAlt": "Okładka wpisu: „Zwrot kaucji – bez protokołu?”, obok puste umeblowane mieszkanie z kluczami na blacie kuchennym",
+ "related": [
+  "kaucja-najem"
+ ],
+ "faq": [
+  {
+   "q": "Czy brak protokołu zdawczego oznacza, że wynajmujący musi oddać całą kaucję?",
+   "a": "Nie. Wynajmujący może wykazać szkodę innymi dowodami: zdjęciami, świadkami, fakturą. Musi jednak udowodnić, że szkoda istniała w dniu zwrotu lokalu i ile wynosi."
+  },
+  {
+   "q": "Kiedy wynajmujący musi zwrócić kaucję?",
+   "a": "W ciągu miesiąca od dnia opróżnienia lokalu (art. 6 ust. 4 u.o.p.l., w najmie okazjonalnym art. 19a ust. 5 u.o.p.l.). Po tym terminie należą się odsetki ustawowe za opóźnienie."
+  },
+  {
+   "q": "Czy wynajmujący może potrącić z kaucji normalne zużycie mieszkania?",
+   "a": "Nie. Najemca nie odpowiada za zużycie będące następstwem prawidłowego używania (art. 675 § 1 k.c.). Sąd ocenia jednak, co jest normalnym zużyciem, biorąc pod uwagę m.in. długość najmu i wiek wyposażenia."
+  },
+  {
+   "q": "Ile kosztuje pozew o zwrot kaucji?",
+   "a": "Przy kwocie ponad 4 000 do 7 500 zł opłata wynosi 400 zł, ponad 7 500 do 10 000 zł – 500 zł, ponad 10 000 do 15 000 zł – 750 zł (art. 13 ust. 1 u.k.s.c.). W e-sądzie pobiera się czwartą część opłaty, przy 400 zł to 100 zł."
+  },
+  {
+   "q": "Czy mogę potrącić kaucję z ostatnim czynszem?",
+   "a": "Nie w ten sposób. Dopóki nie minie miesiąc od opróżnienia lokalu, zwrot kaucji nie jest wymagalny i nie możesz jej potrącić, a niezapłacony czynsz to zaległość. Po tym terminie możesz złożyć wynajmującemu pisemne oświadczenie o potrąceniu (art. 498 § 1 i art. 499 k.c.). W sprawie przed Sądem Okręgowym w Bydgoszczy najemca przegrał spór o czynsz, bo takiego oświadczenia w ogóle nie złożył."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Oddajesz klucze, mieszkanie jest posprzątane, a właściciel mówi, że z kaucji odda ci najwyżej jedną szóstą. Powód: „zużycie”. Protokołu zdawczego nie spisaliście ani przy wprowadzce, ani przy wyprowadzce. Tydzień później przychodzi wezwanie do zapłaty na kwotę wyższą niż cała kaucja. Zastanawiasz się, czy zwrot kaucji za mieszkanie da się wywalczyć pozwem."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Brak protokołu nie oznacza, że przegrałeś. Nie oznacza też, że wygrałeś. W sądzie wygrywa ta strona, która udowodni stan mieszkania w dniu wydania i w dniu zwrotu. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Para wynajmuje umeblowane dwupokojowe mieszkanie na rok za 3 000 zł miesięcznie. Wpłaca 6 000 zł kaucji. Protokołu przy wydaniu nie ma. W umowie jest jedno zdanie: „najemca nie wnosi zastrzeżeń do stanu technicznego lokalu”."
+  ],
+  [
+   "p",
+   "Trzeciego dnia najemcy robią telefonem zdjęcia. Widać na nich rysy i dziury po kołkach w ścianie sypialni, pękniętą płytkę w łazience przykrytą koszem na pranie, przetartą tapicerkę dwóch krzeseł i opadające drzwiczki szafki kuchennej."
+  ],
+  [
+   "p",
+   "Po roku najemcy sprzątają mieszkanie i znów fotografują każde pomieszczenie. Odbiór trwa dziesięć minut. Właścicielka wskazuje chwiejący się stół, zapach z lodówki i drzwiczki szafki. Mówi, że „za zużycie” odda tylko 1 000 zł."
+  ],
+  [
+   "p",
+   "Tydzień później przysyła wezwanie na 14 000 zł za „zniszczone mieszkanie”. Dołącza zdjęcia z dawnego ogłoszenia i wycenę według cen nowych mebli. W tym samym czasie z rozliczenia spółdzielni wynika, że najemcy mają do dopłaty 1 400 zł za ogrzewanie."
+  ],
+  [
+   "p",
+   "Gdy mija miesiąc od wyprowadzki, najemcy składają właścicielce na piśmie oświadczenie o potrąceniu 1 400 zł niedopłaty z kaucją. Wzywają do zwrotu 4 600 zł. Właścicielka pozywa ich o odszkodowanie. Najemcy wnoszą powództwo wzajemne (własny pozew w tej samej sprawie) o resztę kaucji."
+  ],
+  [
+   "p",
+   "Sąd oddala powództwo właścicielki i zasądza najemcom 4 600 zł z odsetkami ustawowymi za opóźnienie oraz koszty procesu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Obie strony miały ten sam kłopot: nikt nie spisał protokołu. Każda ze stron próbowała więc udowodnić stan mieszkania czymś innym."
+  ],
+  [
+   "p",
+   "Właścicielka miała zdjęcia bez daty, zrobione do ogłoszenia, i wycenę według cen rzeczy nowych. Najemcy mieli zdjęcia z trzeciego dnia najmu i z dnia wyprowadzki. To przesądziło sprawę."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew o zwrot kaucji, zaczynam od trzech pytań. Jaki był stan mieszkania w dniu wydania i czym da się to wykazać? Jaki był stan w dniu zwrotu? Które potrącenia mają pokrycie w dowodach, a które są tylko kwotą w wezwaniu?"
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą zwrotu jest art. 6 ust. 4 ustawy o ochronie praw lokatorów (dalej: u.o.p.l.):"
+  ],
+  [
+   "quote",
+   "„Kaucja podlega zwrotowi w ciągu miesiąca od dnia opróżnienia lokalu lub nabycia jego własności przez najemcę, po potrąceniu należności wynajmującego z tytułu najmu lokalu.”"
+  ],
+  [
+   "p",
+   "Termin biegnie od dnia opróżnienia lokalu. Nie od końca umowy i nie od podpisania protokołu. W najmie okazjonalnym ten sam miesięczny termin wynika z art. 19a ust. 5 u.o.p.l."
+  ],
+  [
+   "p",
+   "Kaucja podlega waloryzacji. Według art. 6 ust. 3 u.o.p.l. zwrot następuje w kwocie równej iloczynowi miesięcznego czynszu obowiązującego w dniu zwrotu i krotności czynszu przyjętej przy pobieraniu kaucji, „jednak w kwocie nie niższej niż kaucja pobrana”. Art. 19e u.o.p.l. stosuje to także do najmu okazjonalnego, o ile właściciel zgłosił umowę do urzędu skarbowego."
+  ],
+  [
+   "p",
+   "O tym, za co najemca odpowiada, mówi art. 675 kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„§ 1. Po zakończeniu najmu najemca obowiązany jest zwrócić rzecz w stanie niepogorszonym; jednakże nie ponosi odpowiedzialności za zużycie rzeczy będące następstwem prawidłowego używania.”"
+  ],
+  [
+   "quote",
+   "„§ 3. Domniemywa się, że rzecz była wydana najemcy w stanie dobrym i przydatnym do umówionego użytku.”"
+  ],
+  [
+   "p",
+   "I przepis o dowodach, art. 6 k.c.:"
+  ],
+  [
+   "quote",
+   "„Ciężar udowodnienia faktu spoczywa na osobie, która z faktu tego wywodzi skutki prawne.”"
+  ],
+  [
+   "p",
+   "W praktyce wygląda to tak. Bez protokołu działa domniemanie (sąd to przyjmuje, dopóki ktoś nie wykaże inaczej), że mieszkanie wydano w dobrym stanie. To pomaga wynajmującemu. Najemca może je obalić, np. zdjęciami z datą. Wynajmujący, który potrąca z kaucji koszt szkody, musi wykazać, że szkoda istniała w dniu zwrotu i ile wynosi."
+  ],
+  [
+   "p",
+   "Potrącenie to oświadczenie złożone drugiej stronie (art. 499 k.c.). Obie wierzytelności (roszczenia o zapłatę) umarzają się wtedy do wysokości niższej (art. 498 § 2 k.c.). Warunek: obie są wymagalne (art. 498 § 1 k.c.), a zwrot kaucji staje się wymagalny dopiero miesiąc po opróżnieniu lokalu."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Rejonowy w Gdyni, wyrok z 19.03.2026, [I C 543/23](https://www.saos.org.pl/judgments/549635).** Na tej sprawie oparty jest opis powyżej. Najemcy wynajęli umeblowane mieszkanie bez protokołu przy wydaniu. Wynajmująca chciała oddać część kaucji, a potem zażądała kilkunastu tysięcy złotych odszkodowania. Sąd oddalił jej powództwo i zasądził najemcom resztę kaucji po potrąceniu ich rzeczywistej niedopłaty za ogrzewanie. O zdjęciach najemców sąd napisał: „W toku niniejszego postępowania strona pozwana zdołała wzruszyć wyżej wskazane domniemanie, przedkładając dowody w postaci zdjęć lokalu wykonanych niewątpliwie w dniu 10 lipca 2022 roku.” O ciężarze dowodu: „obowiązkiem powódki było w niniejszym postępowaniu udowodnić, że przedmiotowe uszkodzenia istniały w dacie zwrotu lokalu”. Wyceny według cen nowych rzeczy, bez uwzględnienia zużycia, sąd nie uznał za dowód szkody."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Bydgoszczy, wyrok z 25.04.2023, [II Ca 1428/22](https://www.saos.org.pl/judgments/487223).** Wynajmujący rozliczył całą kaucję fakturą za „wykonanie prac remontowych” i zdjęciami ze smartfona. Sąd rejonowy uznał, a sąd okręgowy podzielił tę ocenę, że to nie dowodzi potrzeby remontu. Sąd Okręgowy napisał: „Ciężar dowodu, że wierzytelność z tytułu kaucji zabezpieczającej została potrącona z wierzytelnością powoda z tytułu szkód w przedmiocie najmu powstałych z winy najemcy obciąża wynajmującego – powoda.” Najemca i tak przegrał tę sprawę o czynsz, bo nie złożył skutecznego oświadczenia o potrąceniu kaucji. Samo przypominanie o kaucji w sporze nie wystarczy."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: Sąd Okręgowy w Lublinie, wyrok z 19.02.2026, [II Ca 111/25](https://www.saos.org.pl/judgments/544246).** Tu nie spisano protokołu przy zwrocie lokalu (przy wydaniu protokół był), a wynajmująca przy oddaniu kluczy nie zgłosiła uwag. Mimo to sąd okręgowy zmienił wyrok i oddalił powództwo najemcy w całości. Wynajmująca miała zdjęcia, świadka i fakturę firmy sprzątającej. Sąd uznał, że tapicerka krzeseł była zniszczona ponad zwykłe zużycie. Podkreślił, że protokół leży w interesie obu stron: „najemca powinien być zainteresowany tym, aby uzyskać oświadczenie wynajmującego, czy lokal mieszkalny został zwrócony w stanie niepogorszonym”. Ten sam sąd przypomniał, że termin zwrotu kaucji wynika z art. 6 ust. 4 u.o.p.l., więc „nie zależał on od wezwania do zapłaty”."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Łodzi, wyrok z 26.06.2026, [III Ca 2562/25](https://www.saos.org.pl/judgments/557485).** Najem okazjonalny nowego mieszkania trwał rok, był protokół. Po wyprowadzce zostały plamy na meblach i materacach, rysy na biurku i ściany do malowania. Sąd okręgowy uznał, że przy rocznym najmie nowego lokalu to nie jest normalne zużycie, i zasądził od najemcy koszty ponad kaucję. Napisał: „Ciężar udowodnienia, że zużycie było następstwem prawidłowego używania spoczywa na najemcy.”"
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków jest prosty. „Zużycie” nie jest workiem na wszystko. Sąd porównuje stan z dnia wydania i z dnia zwrotu, długość najmu i wiek wyposażenia. Wygrywa strona, która ma lepsze dowody. Protokół jest najmocniejszym z nich, ale nie jedynym."
+  ],
+  [
+   "h2",
+   "5. Zwrot kaucji za mieszkanie: pozew krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Policz termin.** Kaucja ma wrócić w ciągu miesiąca od dnia opróżnienia lokalu. Po tym terminie wynajmujący jest w opóźnieniu i należą się odsetki ustawowe za opóźnienie (art. 481 § 1 k.c.).",
+    "**Zbierz dowody stanu mieszkania.** Zdjęcia i nagrania z dnia wprowadzenia się i z dnia wyprowadzki, z datą w pliku. Korespondencję z wynajmującym. Świadków odbioru. W sprawie z Gdyni sąd dopuścił też nagranie odbioru lokalu zrobione bez wiedzy wynajmującej. Wcześniej dokładnie sprawdził, w jakich okolicznościach i po co je zrobiono, i odsłuchał całe nagranie. Sąd ocenia taki dowód w konkretnej sprawie.",
+    "**Rozlicz to, co rzeczywiście jesteś winien.** Jeżeli masz zaległość za czynsz albo media, możesz ją potrącić z kaucją po upływie miesiąca od opróżnienia lokalu. Zrób to pisemnym oświadczeniem skierowanym do wynajmującego. Potem wezwij do zapłaty reszty z terminem.",
+    "**Poproś o rozliczenie potrąceń.** Wynajmujący, który zatrzymuje kaucję na naprawy, powinien wskazać konkretną szkodę i jej koszt. Ogólnikowa faktura „prace remontowe” albo wycena według cen nowych mebli to za mało.",
+    "**Złóż pozew.** Sprawa o zwrot kaucji do 20 000 zł toczy się w postępowaniu uproszczonym (szybszy tryb dla mniejszych kwot, art. 505¹ § 1 k.p.c.). Opłata od pozwu o kwotę ponad 4 000 do 7 500 zł wynosi 400 zł (art. 13 ust. 1 pkt 4 u.k.s.c.). W elektronicznym postępowaniu upominawczym (e-sąd) pobiera się czwartą część opłaty, czyli 100 zł (art. 19 ust. 2 pkt 2 u.k.s.c.).",
+    "**Napisz w pozwie o próbie porozumienia i o dacie wymagalności.** Pozew musi zawierać informację, czy strony podjęły próbę mediacji lub innego pozasądowego rozwiązania sporu. Jeśli nie, trzeba wyjaśnić dlaczego (art. 187 § 1 pkt 3 k.p.c.). Wezwanie do zapłaty z odpowiedzią wynajmującego jest tu naturalnym dowodem. Podaj też datę wymagalności roszczenia (art. 187 § 1 pkt 1¹ k.p.c.). Przy kaucji to dzień po upływie miesiąca od opróżnienia lokalu."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli to wynajmujący pierwszy pozwie o odszkodowanie, reszty kaucji możesz dochodzić w powództwie wzajemnym, jak w opisanej sprawie. Pilnuj wtedy terminów na zgłoszenie dowodów. W sprawie z Gdyni sąd pominął spóźnione wnioski dowodowe wynajmującej."
+  ],
+  [
+   "p",
+   "Piszę szerzej o samych limitach i zasadach rozliczenia w tekście Kaucja za mieszkanie: ile może wynosić, kiedy zwrot i jakie potrącenia. Jak przygotować dowody na przyszłość, opisuję w tekście Protokół zdawczo-odbiorczy mieszkania: co wpisać przy wydaniu i zwrocie lokalu (wzór)."
+  ],
+  [
+   "h2",
+   "6. Ryzyka dla najemcy"
+  ],
+  [
+   "p",
+   "**Obowiązek odnowienia lokalu.** W najmie zwykłym art. 6e ust. 1 u.o.p.l. nakłada na najemcę obowiązek odnowienia lokalu po jego opróżnieniu, chyba że umowa stanowi inaczej (w lokalach spoza publicznego zasobu pozwala na to art. 6f u.o.p.l.). Chodzi głównie o odmalowanie: malowanie ścian i sufitów oraz naprawę tynków ustawa zalicza do obowiązków najemcy (art. 6b ust. 2 pkt 9 lit. a u.o.p.l.). Do najmu okazjonalnego art. 6e nie stosuje się, co Sąd Okręgowy w Łodzi wskazał wprost. Tam decyduje art. 675 k.c. i umowa."
+  ],
+  [
+   "p",
+   "**Postanowienia umowy o malowaniu.** Umowa może przewidywać, że po zakończeniu najmu odmalujesz ściany. Wynajmujący, który potrąca „koszt malowania”, musi jednak wykazać, że ściany wymagały malowania ponad normalne zużycie i ile to kosztuje. Ogólnikowa kwota w rozliczeniu nie wystarczy."
+  ],
+  [
+   "p",
+   "**Rodzaj umowy.** Limity kaucji są różne: w najmie zwykłym do dwunastokrotności miesięcznego czynszu (art. 6 ust. 1 u.o.p.l.), w okazjonalnym do sześciokrotności (art. 19a ust. 4 u.o.p.l.). Różnice między rodzajami umów opisuję w tekście Umowa najmu mieszkania: zwykła, okazjonalna czy instytucjonalna – co wybrać."
+  ],
+  [
+   "p",
+   "**Roczny termin wynajmującego.** Roszczenia wynajmującego o naprawienie szkody z powodu uszkodzenia lub pogorszenia rzeczy przedawniają się z upływem roku od dnia zwrotu rzeczy (art. 677 k.c.). Nie oznacza to jednak, że po roku wynajmujący traci prawo do potrącenia z kaucją. Przedawnioną wierzytelność można potrącić, jeżeli potrącenie stało się możliwe przed upływem przedawnienia (art. 502 k.c.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy brak protokołu zdawczego oznacza, że wynajmujący musi oddać całą kaucję?"
+  ],
+  [
+   "p",
+   "Nie. Wynajmujący może wykazać szkodę innymi dowodami: zdjęciami, świadkami, fakturą. Musi jednak udowodnić, że szkoda istniała w dniu zwrotu lokalu i ile wynosi."
+  ],
+  [
+   "h3",
+   "Kiedy wynajmujący musi zwrócić kaucję?"
+  ],
+  [
+   "p",
+   "W ciągu miesiąca od dnia opróżnienia lokalu (art. 6 ust. 4 u.o.p.l., w najmie okazjonalnym art. 19a ust. 5 u.o.p.l.). Po tym terminie należą się odsetki ustawowe za opóźnienie."
+  ],
+  [
+   "h3",
+   "Czy wynajmujący może potrącić z kaucji normalne zużycie mieszkania?"
+  ],
+  [
+   "p",
+   "Nie. Najemca nie odpowiada za zużycie będące następstwem prawidłowego używania (art. 675 § 1 k.c.). Sąd ocenia jednak, co jest normalnym zużyciem, biorąc pod uwagę m.in. długość najmu i wiek wyposażenia."
+  ],
+  [
+   "h3",
+   "Ile kosztuje pozew o zwrot kaucji?"
+  ],
+  [
+   "p",
+   "Przy kwocie ponad 4 000 do 7 500 zł opłata wynosi 400 zł, ponad 7 500 do 10 000 zł – 500 zł, ponad 10 000 do 15 000 zł – 750 zł (art. 13 ust. 1 u.k.s.c.). W e-sądzie pobiera się czwartą część opłaty, przy 400 zł to 100 zł."
+  ],
+  [
+   "h3",
+   "Czy mogę potrącić kaucję z ostatnim czynszem?"
+  ],
+  [
+   "p",
+   "Nie w ten sposób. Dopóki nie minie miesiąc od opróżnienia lokalu, zwrot kaucji nie jest wymagalny i nie możesz jej potrącić, a niezapłacony czynsz to zaległość. Po tym terminie możesz złożyć wynajmującemu pisemne oświadczenie o potrąceniu (art. 498 § 1 i art. 499 k.c.). W sprawie przed Sądem Okręgowym w Bydgoszczy najemca przegrał spór o czynsz, bo takiego oświadczenia w ogóle nie złożył."
+  ]
+ ]
+},
+{
+ "slug": "uchwala-wspolnoty-zakaz-najmu-krotkoterminowego-zaskarzenie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz uchwałę, zawiadomienie o jej treści z datą doręczenia oraz listę głosów, jeżeli ją masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Przy takiej uchwale liczy się każdy z 6 tygodni na pozew.",
+ "title": "Uchwała wspólnoty zakazująca najmu krótkoterminowego: jak ją zaskarżyć w 6 tygodni",
+ "metaTitle": "Uchwała wspólnoty o zakazie najmu krótkoterminowego: pozew",
+ "metaDesc": "Wspólnota uchwaliła zakaz najmu na doby? Pokazuję, co orzekł Sąd Najwyższy, jak liczyć 6 tygodni na pozew i co zmienia się od 7.01.2027 i od 1.01.2028.",
+ "excerpt": "Właściciel od trzech lat wynajmuje mieszkanie na doby, a wspólnota uchwala zakaz. Pokazuję, dlaczego dziś taka uchwała wykracza poza kompetencje wspólnoty i co się zmieni w 2028 r.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Najem",
+ "tags": [
+  "najem krótkoterminowy",
+  "uchwała wspólnoty",
+  "zaskarżenie uchwały",
+  "art. 25 u.w.l.",
+  "usługi hotelarskie",
+  "wspólnota mieszkaniowa"
+ ],
+ "cover": "/assets/blog-uchwala-wspolnoty-zakaz-najmu-krotkoterminowego-zaskarzenie.jpg",
+ "coverAlt": "Okładka wpisu: „Zakaz najmu na doby – czy wiąże?”, obok klatka schodowa kamienicy z walizką przy drzwiach mieszkania",
+ "related": [
+  "obsluga-prawna-wspolnot"
+ ],
+ "faq": [
+  {
+   "q": "Czy wspólnota może dziś zakazać najmu na doby?",
+   "a": "Sąd Najwyższy w wyroku z 12.01.2021 (IV CSKP 20/21) uznał, że wspólnota nie ma takiej kompetencji. Wyraźną podstawę w ustawie wspólnota dostaje dopiero od 1.01.2028 (art. 39b u.u.h.)."
+  },
+  {
+   "q": "Ile mam czasu na zaskarżenie uchwały?",
+   "a": "6 tygodni od dnia podjęcia uchwały na zebraniu albo od dnia powiadomienia o treści uchwały podjętej w trybie indywidualnego zbierania głosów (art. 25 ust. 1a u.w.l.)."
+  },
+  {
+   "q": "Czy do wyroku muszę przestrzegać zakazu?",
+   "a": "Zaskarżona uchwała podlega wykonaniu, chyba że sąd wstrzyma jej wykonanie (art. 25 ust. 2 u.w.l.). Dlatego wniosek o wstrzymanie wykonania składam razem z pozwem."
+  },
+  {
+   "q": "Czy wspólnota może podnieść mi opłaty za najem na doby?",
+   "a": "Sąd Najwyższy wskazał art. 12 ust. 3 u.w.l. jako możliwość obciążenia lokali wykorzystywanych komercyjnie wyższymi kosztami. Przepis mówi jednak o lokalach użytkowych, więc jego zastosowanie do mieszkania jest sporne."
+  },
+  {
+   "q": "Czy uchwała z 2028 r. obejmie też najem na miesiąc?",
+   "a": "Uchwała z art. 39b u.u.h. dotyczy usług hotelarskich. Od 7.01.2027 są to wynajmy krótsze niż 30 dni jednorazowo jednemu klientowi."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Od trzech lat wynajmujesz mieszkanie na doby. Goście mają kod do drzwi, sprzątanie jest ustawione, rezerwacje są na pół roku do przodu. Nagle przychodzi pismo od zarządu: wspólnota przyjęła uchwałę, która zakazuje najmu krótkoterminowego. Zarząd dopisuje, że „od przyszłego miesiąca wynajem jest nielegalny”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Taka uchwała nie zamyka sprawy. Według Sądu Najwyższego wspólnota nie ma dziś kompetencji do takiego zakazu. Żeby go uchylić, trzeba jednak zdążyć z pozwem w 6 tygodni. Od 1.01.2028 sytuacja się odwraca. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Kamienica w miejscowości turystycznej ma 8 mieszkań. Właściciel jednego z nich od trzech lat wynajmuje je na doby przez portal. Część sąsiadów skarży się na walizki w nocy, śmieci na klatce i obcych z kodem do drzwi wejściowych."
+  ],
+  [
+   "p",
+   "Zarząd zbiera głosy mailem. W kilka dni właściciele mający około 3/4 udziałów przyjmują uchwałę: „zakazuje się wykorzystywania lokali na wynajem krótkoterminowy i cele pensjonatowe”. Tego samego dnia druga uchwała podnosi zaliczkę na koszty zarządu dla mieszkań „wykorzystywanych komercyjnie”."
+  ],
+  [
+   "p",
+   "Właściciel dostaje na piśmie zawiadomienie o treści obu uchwał. W ciągu 6 tygodni od tego zawiadomienia wnosi pozew o uchylenie uchwały zakazującej najmu. Pisze w nim, że wynajmował dotąd i zamierza wynajmować dalej z zachowaniem porządku domowego."
+  ],
+  [
+   "p",
+   "Wspólnota broni się tak: najem na doby to usługi hotelarskie, czyli zmiana sposobu użytkowania lokalu, a goście niszczą części wspólne."
+  ],
+  [
+   "p",
+   "Sąd okręgowy uchyla uchwałę zakazującą najmu. Sąd apelacyjny oddala apelację wspólnoty. Sąd Najwyższy oddala jej skargę kasacyjną. Uchwała o wyższej zaliczce nie była przedmiotem tego sporu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takich sprawach ścierają się dwie rzeczy. Wspólnota zarządza nieruchomością wspólną: klatką, dachem, windą, podwórkiem. Właściciel ma odrębną własność lokalu i sam decyduje, jak z niego korzysta. Pytanie brzmi: czy większość właścicieli może uchwałą zdecydować, co jeden z nich robi we własnym mieszkaniu?"
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pozew o uchylenie takiej uchwały, zaczynam od trzech dokumentów. Pierwszy to sama uchwała z datą podjęcia. Drugi to zawiadomienie o jej treści, jeżeli głosy zbierano indywidualnie. Trzeci to lista głosów z udziałami. Z tych trzech kartek wynika, do kiedy jest termin na pozew i czy uchwała w ogóle zapadła prawidłowo."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Prawo do korzystania z lokalu wynika z art. 140 kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„W granicach określonych przez ustawy i zasady współżycia społecznego właściciel może, z wyłączeniem innych osób, korzystać z rzeczy zgodnie ze społeczno-gospodarczym przeznaczeniem swego prawa, w szczególności może pobierać pożytki i inne dochody z rzeczy.”"
+  ],
+  [
+   "p",
+   "Kompetencje wspólnoty określa art. 22 ustawy o własności lokali (dalej: u.w.l.). Przepis dotyczy zarządu nieruchomością wspólną. Do 31.12.2027 nie ma w nim słowa o zakazie najmu lokali."
+  ],
+  [
+   "p",
+   "Drogę do sądu daje art. 25 u.w.l.:"
+  ],
+  [
+   "quote",
+   "„1. Właściciel lokalu może zaskarżyć uchwałę do sądu z powodu jej niezgodności z przepisami prawa lub z umową właścicieli lokali albo jeśli narusza ona zasady prawidłowego zarządzania nieruchomością wspólną lub w inny sposób narusza jego interesy. 1a. Powództwo, o którym mowa w ust. 1, może być wytoczone przeciwko wspólnocie mieszkaniowej w terminie 6 tygodni od dnia podjęcia uchwały na zebraniu ogółu właścicieli lokali albo od dnia powiadomienia wytaczającego powództwo o treści uchwały podjętej w trybie indywidualnego zbierania głosów. 2. Zaskarżona uchwała podlega wykonaniu, chyba że sąd wstrzyma jej wykonanie do czasu zakończenia sprawy.”"
+  ],
+  [
+   "p",
+   "Przy uchwale z głosowania indywidualnego art. 23 ust. 3 u.w.l. wymaga, aby każdy właściciel został powiadomiony o jej treści na piśmie. Od tego powiadomienia biegnie termin 6 tygodni."
+  ],
+  [
+   "p",
+   "Obowiązki właściciela też są w ustawie. Art. 13 ust. 1 u.w.l. każe mu przestrzegać porządku domowego i korzystać z nieruchomości wspólnej „w sposób nieutrudniający korzystania przez innych współwłaścicieli”. Art. 144 k.c. zakazuje zakłócania korzystania z nieruchomości sąsiednich ponad przeciętną miarę."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, wyrok z 12.01.2021, [IV CSKP 20/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=-1xLRZcBZvGrB8P_NDNC).** Na tej sprawie oparty jest opis powyżej. Wspólnota budynku z 9 lokalami w miejscowości turystycznej w trybie indywidualnego zbierania głosów wyłączyła wykorzystywanie lokali na cele pensjonatowe i wynajem krótkoterminowy. Właściciel wygrał w trzech instancjach. Sąd Najwyższy napisał: „Wspólnota nie ma kompetencji do wyrażania zgody na zmianę przeznaczenia lokalu (chyba żeby pociągała za sobą konieczność przebudowy nieruchomości wspólnej) oraz zakazywania prowadzenia w nim działalności w zakresie najmu krótkoterminowego.” Argument o zmianie sposobu użytkowania sąd uznał za nieistotny dla oceny uchwały. To sprawa dla organów administracji, nie dla wspólnoty."
+  ],
+  [
+   "p",
+   "Ten sam wyrok pokazuje, co wspólnota może. Sąd Najwyższy wskazał: „Wspólnota ma tutaj jednak możliwość obciążenia właścicieli lokali wykorzystywanych komercyjnie zwiększonymi kosztami utrzymania nieruchomości wspólnej, jeżeli uzasadnia to sposób korzystania z takich lokali (art. 12 ust. 3 u.w.l.).” Wymienił też regulamin porządku domowego, roszczenia z art. 144 k.c., a w skrajnych przypadkach sprzedaż lokalu w trybie art. 16 u.w.l. Uwaga: art. 12 ust. 3 u.w.l. mówi o właścicielach lokali użytkowych. Czy obejmuje mieszkanie wynajmowane na doby, jest sporne."
+  ],
+  [
+   "p",
+   "**Sąd Okręgowy w Krakowie, wyrok z 11.04.2016, [I C 1809/15](https://orzeczenia.ms.gov.pl/content/$N/152010000000503_I_C_001809_2015_Uz_2016-04-11_001).** W nowym budynku na pierwszym zebraniu, przed nabyciem mieszkań przez powodów, przy 100% reprezentowanych udziałów przyjęto zakaz m.in. najmu krótkoterminowego w lokalach mieszkalnych. Nabywcy dwóch mieszkań kupionych pod wynajem zaskarżyli uchwałę w terminie. Sąd ją uchylił: „Zakaz prowadzenia najmu jest sprzeczny zarówno z przeznaczeniem lokalu mieszkalnego, jak i z interesem właścicieli.” Sąd uznał też, że pojęcie „najem krótkoterminowy” w uchwale jest niedookreślone. To wyrok pierwszej instancji, bez informacji o prawomocności. Traktuję go pomocniczo."
+  ],
+  [
+   "p",
+   "**Sąd Najwyższy, uchwała z 27.02.2020, [III CZP 59/19](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=81zzRJcBZvGrB8P_3AQj).** Tu chodziło o tryb głosowania, nie o najem. Członek zarządu zbierał głosy mailem tylko od tych, którzy mieli poprzeć uchwały, i przerwał po uzyskaniu większości. Sąd Najwyższy odpowiedział: „Niezapewnienie wszystkim właścicielom lokali udziału w głosowaniu nad uchwałą podejmowaną w trybie indywidualnego zbierania głosów może uzasadniać uchylenie przez sąd uchwały, jeżeli miało lub mogło mieć wpływ na jej treść.” Zakazy najmu bywają uchwalane właśnie tak, mailowo, w kilka dni."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Nie znalazłem wyroku sądu powszechnego ani Sądu Najwyższego, który utrzymałby w mocy uchwałę wspólnoty zakazującą najmu krótkoterminowego w lokalach mieszkalnych. Nie pisałbym jednak o „ugruntowanej linii”. Wprost o najmie na doby wypowiedział się jeden wyrok Sądu Najwyższego. Oparł się on na wcześniejszym orzecznictwie, które nie pozwala wspólnocie zakazywać działalności w lokalach ani sprzeciwiać się zmianie ich przeznaczenia. Prawdziwa zmiana kierunku przychodzi z ustawy, od 1.01.2028."
+  ],
+  [
+   "h2",
+   "5. Jak zaskarżyć uchwałę wspólnoty o zakazie najmu krótkoterminowego"
+  ],
+  [
+   "ol",
+   [
+    "**Policz termin.** Uchwała z zebrania: 6 tygodni od dnia zebrania. Uchwała z głosowania indywidualnego: 6 tygodni od dnia, w którym dostałeś powiadomienie o jej treści. Jeżeli część głosów zebrano dopiero po zebraniu, licz termin od powiadomienia o treści uchwały. Nie czekaj, aż zarząd zacznie egzekwować zakaz.",
+    "**Sprawdź, jak zbierano głosy.** Czy każdy właściciel mógł zagłosować? Czy udziały na liście sumują się do większości? Czy uchwałę podjęto na zebraniu, czy indywidualnie? Każda nieprawidłowość to dodatkowy zarzut.",
+    "**Złóż pozew o uchylenie uchwały przeciwko wspólnocie.** W obu opisanych sprawach o zakaz najmu w pierwszej instancji orzekał sąd okręgowy. Opłata sądowa od pozwu wynosi 200 zł (art. 27 pkt 9 ustawy o kosztach sądowych w sprawach cywilnych). W pozwie wskazujesz, że uchwała wykracza poza zarząd nieruchomością wspólną (art. 22 u.w.l.), ingeruje w twoją własność (art. 140 k.c.) i narusza twój interes (art. 25 ust. 1 u.w.l.).",
+    "**Wnieś o wstrzymanie wykonania uchwały.** Bez tego uchwała podlega wykonaniu aż do wyroku (art. 25 ust. 2 u.w.l.).",
+    "**Uporządkuj swoją stronę.** Regulamin dla gości, cisza nocna, zasady korzystania z klatki i śmietnika. Im mniej uciążliwości, tym słabsze są roszczenia z art. 144 k.c. i argumenty o naruszaniu art. 13 ust. 1 u.w.l. Piszę o tym szerzej w tekście Uciążliwy najem krótkoterminowy w bloku: co mogą zrobić sąsiedzi i wspólnota."
+   ]
+  ],
+  [
+   "p",
+   "Staż najmu sam w sobie niczego nie chroni. Trzy lata wynajmu nie dają żadnych „praw nabytych”. Liczy się termin na pozew i treść uchwały."
+  ],
+  [
+   "p",
+   "Gdy 6 tygodni już minęło, zostaje powództwo o ustalenie nieważności uchwały (art. 189 k.p.c. w zw. z art. 58 § 1 k.c.). Sądy dopuszczają je tylko w sytuacjach zupełnie wyjątkowych, przy rażącym naruszeniu podstawowych zasad porządku prawnego. Tak napisał Sąd Apelacyjny w Katowicach w wyroku z 18.12.2014, [I ACa 600/14](https://www.saos.org.pl/judgments/126489), i w tamtej sprawie powództwo oddalił. Nie planowałbym sprawy pod tę drogę."
+  ],
+  [
+   "h2",
+   "6. Co zmienia się od 7.01.2027 i od 1.01.2028"
+  ],
+  [
+   "p",
+   "Ustawa z 19.11.2026 (Dz.U. 2026 poz. 1775) zmienia ustawę o usługach hotelarskich (dalej: u.u.h.) w dwóch etapach."
+  ],
+  [
+   "p",
+   "**Od 7.01.2027.** Usługi hotelarskie to wynajmowanie „trwające krócej niż 30 dni jednorazowo w stosunku do jednego klienta” (art. 3 ust. 1 pkt 8 u.u.h.). Mieszkanie na doby nadal musi mieć wpis do ewidencji prowadzonej przez wójta, burmistrza albo prezydenta miasta (art. 38 ust. 3 u.u.h.). Nowe są kary: za świadczenie usług bez wpisu do 50 000 zł (art. 45e u.u.h.), za brak numeru identyfikacyjnego w ofercie także do 50 000 zł (art. 45f ust. 2 u.u.h.). Opłata skarbowa za wpis wynosi 40 zł. Wspólnota i sąsiedzi mogą zgłosić obiekt do kontroli (art. 40 ust. 4a u.u.h.). Gdy Policja, straż gminna lub inne służby stwierdzą w ciągu 6 miesięcy trzy naruszenia bezpieczeństwa lub porządku publicznego, wójt wykreśla obiekt z ewidencji, a ponowne zgłoszenie jest możliwe po roku (art. 41b u.u.h.). Kto wynajmuje na doby już w dniu wejścia zmian w życie, ma od tego dnia 4 miesiące na przedłożenie wójtowi projektu regulaminu porządkowego (art. 6 ust. 2 ustawy zmieniającej). Wpisy niedostosowane w tym terminie tracą ważność z mocy prawa (art. 6 ust. 1). Piszę o tym szerzej w tekście Kara do 50 000 zł za najem krótkoterminowy: za co, od kiedy i kto ją nakłada."
+  ],
+  [
+   "p",
+   "**Od 1.01.2028.** Wspólnota dostaje wprost to, czego Sąd Najwyższy jej odmówił. Nowy art. 39b ust. 1 u.u.h. stanowi, że właściciele lokali wspólnoty mieszkaniowej „mogą podjąć uchwałę zakazującą świadczenia usług hotelarskich w obiektach, o których mowa w art. 35 ust. 2” (to obiekty inne niż hotele i pensjonaty, m.in. mieszkania wynajmowane na doby). W u.w.l. taki zakaz staje się czynnością przekraczającą zakres zwykłego zarządu (art. 22 ust. 3 pkt 11). Uchwała zapada więc co do zasady większością głosów liczoną według udziałów (art. 23 ust. 2 u.w.l.)."
+  ],
+  [
+   "p",
+   "Po takiej uchwale właściciel nie traci wynajmu z dnia na dzień. Art. 39b ust. 3 u.u.h.:"
+  ],
+  [
+   "quote",
+   "„Przedsiębiorca, który świadczy usługi hotelarskie w obrębie nieruchomości zarządzanej przez spółdzielnię albo w nieruchomości, w której istnieje wspólnota mieszkaniowa, o których mowa w ust. 1, może świadczyć te usługi najpóźniej do dnia, w którym upływa 6 miesięcy od dnia podjęcia uchwały, o której mowa w ust. 1.”"
+  ],
+  [
+   "p",
+   "Po tych 6 miesiącach wspólnota może wnieść o wykreślenie obiektu z ewidencji (art. 40 ust. 4d–4e u.u.h.)."
+  ],
+  [
+   "p",
+   "Dwie praktyczne uwagi. Po pierwsze, teza z wyroku IV CSKP 20/21 dotyczy stanu prawnego do 31.12.2027. Uchwała podjęta od 1.01.2028 zgodnie z art. 39b u.u.h. będzie miała podstawę w ustawie. Po drugie, w przepisach przejściowych ustawy zmieniającej nie ma reguły, która nadawałaby moc uchwałom podjętym wcześniej. Uchwała z 2027 r. nie staje się więc ważna tylko dlatego, że minie 1.01.2028. Szerzej o całości piszę w tekście Zakaz najmu krótkoterminowego we wspólnocie, spółdzielni i gminie: co wolno dziś, a co od 2028 r."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wspólnota może dziś zakazać najmu na doby?"
+  ],
+  [
+   "p",
+   "Sąd Najwyższy w wyroku z 12.01.2021 (IV CSKP 20/21) uznał, że wspólnota nie ma takiej kompetencji. Wyraźną podstawę w ustawie wspólnota dostaje dopiero od 1.01.2028 (art. 39b u.u.h.)."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zaskarżenie uchwały?"
+  ],
+  [
+   "p",
+   "6 tygodni od dnia podjęcia uchwały na zebraniu albo od dnia powiadomienia o treści uchwały podjętej w trybie indywidualnego zbierania głosów (art. 25 ust. 1a u.w.l.)."
+  ],
+  [
+   "h3",
+   "Czy do wyroku muszę przestrzegać zakazu?"
+  ],
+  [
+   "p",
+   "Zaskarżona uchwała podlega wykonaniu, chyba że sąd wstrzyma jej wykonanie (art. 25 ust. 2 u.w.l.). Dlatego wniosek o wstrzymanie wykonania składam razem z pozwem."
+  ],
+  [
+   "h3",
+   "Czy wspólnota może podnieść mi opłaty za najem na doby?"
+  ],
+  [
+   "p",
+   "Sąd Najwyższy wskazał art. 12 ust. 3 u.w.l. jako możliwość obciążenia lokali wykorzystywanych komercyjnie wyższymi kosztami. Przepis mówi jednak o lokalach użytkowych, więc jego zastosowanie do mieszkania jest sporne."
+  ],
+  [
+   "h3",
+   "Czy uchwała z 2028 r. obejmie też najem na miesiąc?"
+  ],
+  [
+   "p",
+   "Uchwała z art. 39b u.u.h. dotyczy usług hotelarskich. Od 7.01.2027 są to wynajmy krótsze niż 30 dni jednorazowo jednemu klientowi."
+  ]
+ ]
+},
+{
+ "slug": "zniesienie-wspolwlasnosci-domu-po-rodzicach-brat-mieszka",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie o stwierdzeniu nabycia spadku albo akt poświadczenia dziedziczenia oraz korespondencję z rodzeństwem o domu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zniesienie współwłasności domu po rodzicach, gdy brat w nim mieszka i nie chce spłacić",
+ "metaTitle": "Zniesienie współwłasności domu po rodzicach: brat nie spłaca",
+ "metaDesc": "Brat mieszka w domu po rodzicach, nie chce sprzedać ani spłacić? Pokazuję, komu sąd przyzna dom, kiedy zarządzi licytację i kiedy należy się czynsz.",
+ "excerpt": "Rodzeństwo dziedziczy dom po połowie, brat w nim mieszka i nie chce ani sprzedać, ani spłacić siostry. Pokazuję, jak sąd dzieli taki dom i kiedy brat płaci za mieszkanie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Współwłasność i spadki",
+ "tags": [
+  "zniesienie współwłasności",
+  "dom po rodzicach",
+  "dział spadku",
+  "spłata rodzeństwa",
+  "wynagrodzenie za korzystanie",
+  "art. 212 k.c."
+ ],
+ "cover": "/assets/blog-zniesienie-wspolwlasnosci-domu-po-rodzicach-brat-mieszka.jpg",
+ "coverAlt": "Okładka wpisu: „Dom po rodzicach – brat nie spłaca?”, obok starszy dom jednorodzinny z kluczami w furtce",
+ "related": [
+  "dzial-spadku"
+ ],
+ "faq": [
+  {
+   "q": "Czy brat może nie zgodzić się na podział domu po rodzicach?",
+   "a": "Co do zasady może nie zgodzić się na sprzedaż. Nie może zablokować zniesienia współwłasności, bo każdy współwłaściciel może żądać zniesienia współwłasności (art. 210 § 1 k.c.)."
+  },
+  {
+   "q": "Czy sąd przyzna dom temu, kto w nim mieszka?",
+   "a": "Nie automatycznie. Sąd bierze pod uwagę przede wszystkim to, czy dana osoba chce domu i realnie może spłacić rodzeństwo w określonym czasie. Jeżeli nikt nie może, sąd może zarządzić sprzedaż."
+  },
+  {
+   "q": "Na ile lat sąd może rozłożyć spłatę?",
+   "a": "Łącznie najwyżej na 10 lat (art. 212 § 3 k.c.). Sąd określa też odsetki i w razie potrzeby zabezpieczenie spłaty."
+  },
+  {
+   "q": "Czy brat musi mi płacić za to, że mieszka w domu?",
+   "a": "Tylko za czas, w którym nie pozwalał ci korzystać z domu, i tylko do wysokości twojego udziału. Samo mieszkanie za twoją zgodą, nawet milczącą, takiego obowiązku nie rodzi."
+  },
+  {
+   "q": "Czy mogę żądać wynagrodzenia osobno, po dziale spadku?",
+   "a": "Nie. Roszczenia z tytułu posiadania trzeba zgłosić w postępowaniu działowym. Po prawomocnym postanowieniu przepadają, nawet jeżeli nikt ich nie zgłosił (art. 618 § 3 w zw. z art. 688 k.p.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Rodzice nie żyją, dom jest po połowie twój i brata. Brat mieszka w nim od zawsze. Na sprzedaż się nie zgadza, spłacić cię nie chce, a na każdą rozmowę odpowiada: „to mój dom, tu mieszkam”. Ty płacisz za swoje mieszkanie w innym mieście, a twoja połowa domu stoi. Wyjściem jest zniesienie współwłasności domu po rodzicach w sądzie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Brat może co do zasady zablokować sprzedaż domu. Nie może zablokować wyjścia ze współwłasności. Sąd zniesie współwłasność także bez jego zgody, tylko wynik nie zawsze jest taki, jakiego spodziewa się któreś z rodzeństwa. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Po śmierci obojga rodziców dom jednorodzinny dziedziczy dwoje dzieci, każde po połowie. Brat mieszkał z rodzicami i został w domu. Siostra od lat mieszka w innym mieście."
+  ],
+  [
+   "p",
+   "Siostra przyjeżdżała na święta i miała klucze. Gdy zaproponowała sprzedaż, brat odmówił. Spłacić siostry też nie chciał. Mówił, że nie ma pieniędzy, a jeśli już, to w ratach przez 10 lat i za kwotę „jak z licytacji”."
+  ],
+  [
+   "p",
+   "Siostra złożyła wniosek do sądu. Zażądała podziału domu i zapłaty „czynszu” za wszystkie lata, w których brat mieszkał w nim sam. Biegły wycenił dom na 480 000 zł, a czynsz rynkowy za cały dom na 2 400 zł miesięcznie."
+  ],
+  [
+   "p",
+   "Domu nie dało się podzielić fizycznie, bo to jeden lokal. Brat chciał domu dla siebie, ale nie wykazał, skąd weźmie 240 000 zł spłaty. Siostra domu nie chciała. Sąd zarządził więc sprzedaż domu według przepisów Kodeksu postępowania cywilnego i podział uzyskanej sumy po połowie."
+  ],
+  [
+   "p",
+   "Wniosek o „czynsz” sąd oddalił. Brat nigdy nie wyzuł siostry z posiadania (czyli nie odebrał jej możliwości korzystania z domu): miała klucze, przyjeżdżała, nie żądała dopuszczenia do domu. Sąd rozliczył za to na korzyść brata połowę zapłaconego podatku od nieruchomości i koniecznych napraw."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy pytania i każde ma inną odpowiedź."
+  ],
+  [
+   "ol",
+   [
+    "**Czy brat może zablokować sprzedaż?** Co do zasady tak. Sprzedaż całego domu wymaga zgody obojga. Bez niej współwłaściciel z co najmniej połową udziałów może prosić sąd o rozstrzygnięcie (art. 199 k.c.).",
+    "**Czy brat może zablokować zniesienie współwłasności?** Nie. Każdy współwłaściciel może żądać wyjścia ze współwłasności. Sąd wybierze sposób podziału, a to, że brat w domu mieszka, samo niczego nie przesądza.",
+    "**Czy brat musi płacić za mieszkanie w domu?** Nie za sam fakt mieszkania. Dopiero od chwili, gdy nie pozwala drugiemu współwłaścicielowi korzystać z domu."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam, czy był już dział spadku i skąd wzięła się współwłasność (spadek po obojgu rodzicach, wspólność majątkowa rodziców). Potem pytam, czy i kiedy klient żądał dopuszczenia do domu: pismem, SMS-em, przy świadkach. Potem sprawdzam, czy druga strona ma realne pieniądze na spłatę: kredyt, oszczędności. Dopiero wtedy wybieram, o co wnosić: o przyznanie domu sobie, o przyznanie go bratu ze spłatą z krótkim terminem i zabezpieczeniem albo o sprzedaż."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Sprzedaż wymaga zgody wszystkich albo orzeczenia sądu.** Art. 199 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Do rozporządzania rzeczą wspólną oraz do innych czynności, które przekraczają zakres zwykłego zarządu, potrzebna jest zgoda wszystkich współwłaścicieli. W braku takiej zgody współwłaściciele, których udziały wynoszą co najmniej połowę, mogą żądać rozstrzygnięcia przez sąd, który orzeknie mając na względzie cel zamierzonej czynności oraz interesy wszystkich współwłaścicieli.”"
+  ],
+  [
+   "p",
+   "Siostra z połową udziałów może więc prosić sąd o zgodę na sprzedaż. Gdy jednak chodzi o trwałe rozstanie z domem, naturalną drogą jest dział spadku albo zniesienie współwłasności."
+  ],
+  [
+   "p",
+   "**Zablokować wyjścia ze współwłasności nie można.** Art. 210 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Każdy ze współwłaścicieli może żądać zniesienia współwłasności.”"
+  ],
+  [
+   "p",
+   "To uprawnienie można wyłączyć czynnością prawną najwyżej na 5 lat, z możliwością przedłużenia."
+  ],
+  [
+   "p",
+   "**Dział spadku czy zniesienie współwłasności.** Dom odziedziczony i jeszcze niepodzielony należy do wspólności majątku spadkowego (czyli jest wspólny dla spadkobierców do czasu działu). Stosuje się do niej odpowiednio przepisy o współwłasności (art. 1035 k.c.), dlatego do sądu idzie zwykle wniosek o dział spadku. Oba postępowania można połączyć (art. 689 k.p.c.), a przy zgodzie wszystkich dział można zrobić u notariusza (art. 1037 k.c.)."
+  ],
+  [
+   "p",
+   "Przed działem możesz bez zgody brata sprzedać swój udział w spadku u notariusza (art. 1051 i 1052 § 3 k.c.). Zbycie udziału w samym domu bez jego zgody może być wobec niego bezskuteczne (art. 1036 k.c.)."
+  ],
+  [
+   "p",
+   "**Sposoby podziału.** Sąd najpierw bada podział fizyczny (art. 211 k.c.), ale nie podzieli domu, jeżeli istotnie zmieniłoby to rzecz albo znacznie obniżyło jej wartość. Dalej art. 212 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Rzecz, która nie daje się podzielić, może być przyznana stosownie do okoliczności jednemu ze współwłaścicieli z obowiązkiem spłaty pozostałych albo sprzedana stosownie do przepisów kodeksu postępowania cywilnego.”"
+  ],
+  [
+   "p",
+   "**Raty.** Sąd oznacza termin i sposób zapłaty spłaty, odsetki, a w razie potrzeby zabezpieczenie. Art. 212 § 3 k.c.:"
+  ],
+  [
+   "quote",
+   "„W razie rozłożenia dopłat i spłat na raty terminy ich uiszczenia nie mogą łącznie przekraczać lat dziesięciu.”"
+  ],
+  [
+   "p",
+   "**Korzystanie z domu.** Każdy współwłaściciel może korzystać z rzeczy wspólnej w takim zakresie, jaki daje się pogodzić z korzystaniem z niej przez pozostałych (art. 206 k.c.)."
+  ],
+  [
+   "p",
+   "**Wszystkie rozliczenia w jednym postępowaniu.** W dziale spadku sąd rozstrzyga także o wzajemnych roszczeniach z tytułu posiadania, pobranych pożytków (np. czynszu od najemcy), nakładów (czyli wydatków na dom, np. remontu dachu) i spłaconych długów (art. 686 k.p.c.). Art. 618 § 3 k.p.c., stosowany w dziale spadku przez art. 688 k.p.c., zamyka drogę na później:"
+  ],
+  [
+   "quote",
+   "„Po zapadnięciu prawomocnego postanowienia o zniesieniu współwłasności uczestnik nie może dochodzić roszczeń przewidzianych w paragrafie pierwszym, chociażby nie były one zgłoszone w postępowaniu o zniesienie współwłasności.”"
+  ],
+  [
+   "p",
+   "Gdy sąd zarządza sprzedaż, może od razu rozliczyć te roszczenia albo odłożyć rozliczenie i podział ceny do czasu sprzedaży (art. 625 k.p.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Podstawa roszczenia o „czynsz” od brata.** Sąd Najwyższy w składzie 7 sędziów w uchwale z 19.03.2013 r., [III CZP 88/12](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=HV3hSJcBZvGrB8P_c9dG), przyjął:"
+  ],
+  [
+   "quote",
+   "„Współwłaściciel może domagać się od pozostałych współwłaścicieli, korzystających z rzeczy wspólnej z naruszeniem art. 206 k.c. w sposób wyłączający jego współposiadanie, wynagrodzenia za korzystanie z tej rzeczy na podstawie art. 224 § 2 lub art. 225 k.c.”"
+  ],
+  [
+   "p",
+   "Współposiadanie to prawo każdego współwłaściciela do korzystania z rzeczy. W uzasadnieniu SN wyjaśnił, że dopóki współwłaściciele korzystają z rzeczy zgodnie ze swoją wolą, choćby wyrażoną w sposób dorozumiany, art. 206 k.c. nie jest naruszony. Wysokość wynagrodzenia liczy się według stawek rynkowych za korzystanie z rzeczy tego rodzaju i czasu bezprawnego korzystania."
+  ],
+  [
+   "p",
+   "**Komu sąd przyzna dom.** W postanowieniu z 22.01.2026 r., [II CSKP 45/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=G-7V_ZsBI1fBOG9XX-5E), dom wart 610 000 zł chcieli oboje byli małżonkowie. Sądy przyznały go żonie, która udokumentowała oszczędności, kredyt na spłatę i zarobki. Mąż swojej sytuacji finansowej nie przedstawił. Żona w domu stale mieszkała, ale sądy podkreśliły przede wszystkim, kto realnie spłaci drugą stronę. SN oddalił jego skargę kasacyjną i napisał:"
+  ],
+  [
+   "quote",
+   "„Jednym z ważniejszych aspektów jest ocena istnienia po stronie uczestników możliwości realnej spłaty w konkretnym okresie.”"
+  ],
+  [
+   "p",
+   "To sprawa o podział majątku wspólnego, ale art. 212 § 2 k.c. stosuje się w niej tak samo jak w dziale spadku. SN zaznaczył też, że nikomu nie przyznaje się nieruchomości wbrew jego woli."
+  ],
+  [
+   "p",
+   "**Licytacja zamiast przyznania domu mieszkającej siostrze.** Sąd Rejonowy w Tarnowie (I instancja) w postanowieniu z 26.08.2020 r., [I Ns 289/17](https://www.saos.org.pl/judgments/425605), dzielił mieszkanie dwóch sióstr po połowie. Jedna mieszkała w nim od dziesięcioleci, druga wyprowadziła się i przez 30 lat nie zgłaszała pretensji. Mieszkająca siostra chciała lokal, ale ze spłatą rozłożoną na 10 lat albo obniżoną. Sąd zarządził sprzedaż i podział sumy po połowie. Oddalił też żądanie 41 000 zł wynagrodzenia za wyłączne korzystanie, bo nikt nikogo nie pozbawił dostępu do lokalu:"
+  ],
+  [
+   "quote",
+   "„Aby bowiem można było skutecznie dochodzić rzeczonego roszczenia to współwłaściciel, przeciwko któremu skierowane jest takie roszczenie musi doprowadzić do pozbawienia dochodzącego tego roszczenia współwłaściciela możliwości współposiadania i korzystania z rzeczy wspólnej w sposób określony w art. 206 k.c.”"
+  ],
+  [
+   "p",
+   "**Gdy wynagrodzenie zasądzono: zmienione zamki i pismo.** Inaczej skończyła się sprawa przed Sądem Okręgowym w Szczecinie, postanowienie z 14.12.2023 r., [II Ca 1126/23](https://www.saos.org.pl/judgments/527381). Po rozwodzie mąż wymienił zamki i mimo pisma żony nie dał jej kluczy. Sąd przyjął wyzucie z posiadania od stycznia 2019 r. i zasądził wynagrodzenie, ale tylko w wysokości połowy rynkowego czynszu: 1 270 zł z 2 540 zł miesięcznie, czyli tyle, ile odpowiadało udziałowi żony. Razem 68 850 zł. Sąd podkreślił:"
+  ],
+  [
+   "quote",
+   "„Nie jest zatem tak, że wnioskodawczyni pozostawała bierna na działania uczestnika i nie domagała się dopuszczenia jej do korzystania ze wspólnej nieruchomości.”"
+  ],
+  [
+   "p",
+   "Zasada w obu sprawach jest ta sama. O wyniku zdecydował dowód: zmienione zamki i pisemne wezwanie."
+  ],
+  [
+   "h2",
+   "5. Zniesienie współwłasności domu po rodzicach: co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal, co dokładnie jest do podziału.** Potrzebujesz postanowienia o stwierdzeniu nabycia spadku albo aktu poświadczenia dziedziczenia i dowodu, że dom należał do rodziców (art. 680 k.p.c.). Sprawdź, czy dział już był i czy dom był w majątku wspólnym rodziców. Od tego zależy, czy składasz wniosek o dział spadku, czy połączony ze zniesieniem współwłasności. Jeżeli dom należał do majątku wspólnego rodziców, wniosek obejmuje zwykle także podział tego majątku. Piszę o tym szerzej w tekście Dział spadku: u notariusza czy w sądzie, spłaty rodzeństwa, koszty i ile to trwa.",
+    "**Jeżeli chcesz korzystać z domu albo dostać za to pieniądze, wezwij brata na piśmie.** Zażądaj dopuszczenia do domu i kluczy w konkretnym terminie. Zachowaj dowód doręczenia. Bez takiego żądania i odmowy roszczenie o wynagrodzenie jest słabe.",
+    "**Zdecyduj, czego chcesz.** Dom dla siebie: wtedy przygotuj dowody, skąd weźmiesz spłatę (dokument z banku o kredycie, oszczędności). Dom dla brata: wtedy wnoś o krótki termin spłaty, odsetki i zabezpieczenie. Sprzedaż: wtedy pokaż, że nikt z was nie może realnie spłacić drugiego.",
+    "**Złóż wniosek do sądu.** Opłata od wniosku o dział spadku to 500 zł, a przy zgodnym projekcie 300 zł (art. 51 ust. 1 u.k.s.c.). Dział spadku połączony ze zniesieniem współwłasności to 1 000 zł, przy zgodnym projekcie 600 zł (art. 51 ust. 2 u.k.s.c.). Samo zniesienie współwłasności to 1 000 zł, przy zgodnym projekcie 300 zł (art. 41 u.k.s.c.).",
+    "**Zgłoś wszystkie roszczenia w tym samym postępowaniu.** Wynagrodzenie za korzystanie, nakłady, podatek, pożytki. Po prawomocnym postanowieniu nie wrócisz do nich osobnym pozwem (art. 618 § 3 w zw. z art. 688 k.p.c.).",
+    "**Licz się z rozliczeniem w drugą stronę.** Brat, który płacił podatek od nieruchomości i robił konieczne naprawy, może żądać zwrotu połowy tych kwot (art. 207 k.c.). Przygotuj się na to, zanim policzysz, ile ci się należy."
+   ]
+  ],
+  [
+   "p",
+   "Sąd w toku sprawy nakłania do zgodnego podziału, a wasz zgodny wniosek co do sposobu podziału co do zasady uwzględni (art. 622 k.p.c.)."
+  ],
+  [
+   "h2",
+   "6. Wynagrodzenie za korzystanie („czynsz”) od brata: ile i od kiedy"
+  ],
+  [
+   "p",
+   "Wynagrodzenie za korzystanie z domu to nie pełny czynsz rynkowy, lecz czynsz za czas, w którym brat nie dopuszczał cię do domu, przemnożony przez twój udział. W naszym przykładzie: połowa z 2 400 zł, czyli 1 200 zł miesięcznie, i to dopiero od chwili wyzucia."
+  ],
+  [
+   "p",
+   "Lata, w których współwłaściciel godził się na to, że brat mieszka sam, zwykle nie dają podstawy do zapłaty. Milczenie i przyjazdy na święta z własnym kluczem to w oczach sądu raczej zgoda niż wyzucie. Dlatego datę pierwszego pisemnego żądania dopuszczenia do domu warto mieć w dokumentach: od niej najłatwiej wykazać wyzucie. Roszczenie o wynagrodzenie się przedawnia (ogólny termin to 6 lat z końcem roku kalendarzowego, art. 118 k.c.), więc nie obejmie dowolnie długiego okresu wstecz. Więcej o rozliczeniach kosztów piszę w tekście Współwłaściciel nie płaci i nie mieszka: kto ponosi koszty domu, rozliczenie nakładów i wynagrodzenie za korzystanie."
+  ],
+  [
+   "p",
+   "Jeżeli brat nie wykaże, że zapłaci, a ty domu nie chcesz, realnym scenariuszem jest sprzedaż licytacyjna. Wtedy dzielicie cenę z licytacji, a nie kwotę z wyceny biegłego. Na pierwszej licytacji dom można kupić już za 3/4 sumy oszacowania, na drugiej za 2/3 (art. 965 i 983 w zw. z art. 1066 k.p.c.). O tym, kiedy warto zamiast tego porozumieć się u notariusza, piszę w tekście Zniesienie współwłasności: u notariusza czy w sądzie, koszty i co gdy brak zgody."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy brat może nie zgodzić się na podział domu po rodzicach?"
+  ],
+  [
+   "p",
+   "Co do zasady może nie zgodzić się na sprzedaż. Nie może zablokować zniesienia współwłasności, bo każdy współwłaściciel może żądać zniesienia współwłasności (art. 210 § 1 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy sąd przyzna dom temu, kto w nim mieszka?"
+  ],
+  [
+   "p",
+   "Nie automatycznie. Sąd bierze pod uwagę przede wszystkim to, czy dana osoba chce domu i realnie może spłacić rodzeństwo w określonym czasie. Jeżeli nikt nie może, sąd może zarządzić sprzedaż."
+  ],
+  [
+   "h3",
+   "Na ile lat sąd może rozłożyć spłatę?"
+  ],
+  [
+   "p",
+   "Łącznie najwyżej na 10 lat (art. 212 § 3 k.c.). Sąd określa też odsetki i w razie potrzeby zabezpieczenie spłaty."
+  ],
+  [
+   "h3",
+   "Czy brat musi mi płacić za to, że mieszka w domu?"
+  ],
+  [
+   "p",
+   "Tylko za czas, w którym nie pozwalał ci korzystać z domu, i tylko do wysokości twojego udziału. Samo mieszkanie za twoją zgodą, nawet milczącą, takiego obowiązku nie rodzi."
+  ],
+  [
+   "h3",
+   "Czy mogę żądać wynagrodzenia osobno, po dziale spadku?"
+  ],
+  [
+   "p",
+   "Nie. Roszczenia z tytułu posiadania trzeba zgłosić w postępowaniu działowym. Po prawomocnym postanowieniu przepadają, nawet jeżeli nikt ich nie zgłosił (art. 618 § 3 w zw. z art. 688 k.p.c.)."
+  ]
+ ]
+},
+{
+ "slug": "dzial-spadku-naklady-na-dom-remont",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz to, co masz z remontu: faktury, potwierdzenia przelewów, zdjęcia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Dział spadku a nakłady na nieruchomość. Ile sąd zwróci za remont domu",
+ "metaTitle": "Dział spadku a nakłady na nieruchomość: ile zwróci sąd",
+ "metaDesc": "Remontowałeś dom rodziców, a rodzeństwo kwestionuje nakłady? Pokazuję, jak sąd rozlicza remont w dziale spadku i jakie dowody zebrać.",
+ "excerpt": "Syn wyremontował dom matki za 150 000 zł, a siostra mówi, że to był prezent. Pokazuję, jak sąd rozlicza nakłady w dziale spadku i dlaczego liczy się wzrost wartości domu, a nie rachunki.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Współwłasność i spadki",
+ "tags": [
+  "dział spadku",
+  "nakłady na nieruchomość",
+  "remont domu",
+  "dom po rodzicach",
+  "art. 686 k.p.c.",
+  "przedawnienie"
+ ],
+ "cover": "/assets/blog-dzial-spadku-naklady-na-dom-remont.jpg",
+ "coverAlt": "Okładka wpisu: „Remont domu – kto odzyska?”, obok wyremontowany stary dom na wsi",
+ "related": [
+  "dzial-spadku"
+ ],
+ "faq": [
+  {
+   "q": "Czy odzyskam wszystkie pieniądze wydane na remont domu rodziców?",
+   "a": "Co do zasady nie. Sąd rozlicza wzrost wartości domu ustalony przez biegłego, a nie sumę wydatków. Zwrot obejmuje część tego wzrostu odpowiadającą udziałom pozostałych spadkobierców."
+  },
+  {
+   "q": "Faktury są wystawione na mamę. Czy to przekreśla rozliczenie?",
+   "a": "Nie przekreśla, ale utrudnia. Trzeba wykazać, że płaciłeś ty: przelewami z twojego konta, zeznaniami wykonawców i świadków."
+  },
+  {
+   "q": "Rodzeństwo mówi, że remont był prezentem dla rodzica. Kto ma rację?",
+   "a": "Zależy od dowodów. Sąd bada, czy remontowałeś we własnym interesie, w przekonaniu, że dom przypadnie tobie, czy tylko z poczucia obowiązku. W pierwszym przypadku nakład się rozlicza, w drugim nie."
+  },
+  {
+   "q": "Czy mogę pozwać rodzeństwo o zwrot nakładów po dziale spadku?",
+   "a": "Roszczeń o nakłady na spadek po śmierci rodzica nie: po prawomocnym postanowieniu o dziale przepadają, nawet jeżeli nikt ich nie zgłosił (art. 618 § 3 w zw. z art. 688 k.p.c.). Remontu za życia rodzica, który jest długiem spadkowym, też nie zostawiaj na później: zgłoś go w dziale, bo późniejszy pozew jest ryzykowny."
+  },
+  {
+   "q": "Czy roszczenie o nakłady się przedawnia?",
+   "a": "Przy wydatkach na dom używany wspólnie po śmierci rodzica tak: po 6 latach, z końcem roku kalendarzowego. Ma to znaczenie głównie wtedy, gdy dom przypada rodzeństwu albo żądasz zwrotu w pieniądzu, bo dom przyznany tobie sąd co do zasady wyceni bez remontu zrobionego po śmierci rodzica. Przy domu, z którego korzystałeś sam za zgodą rodzeństwa, sąd rozlicza wzrost wartości przy dziale."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przez lata remontowałeś dom rodziców. Nowy dach, okna, łazienka, ogrzewanie. Faktury szły na mamę, bo to był jej dom. Teraz, w dziale spadku, rodzeństwo mówi: „to był prezent dla mamy, nie ma czego rozliczać”. Czy dział spadku uwzględni twoje nakłady na nieruchomość?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Remont da się rozliczyć w dziale spadku. Tylko sąd nie zwraca sumy z rachunków. Rozlicza to, o ile remont podniósł wartość domu, i tylko w części, która przypada pozostałym spadkobiercom. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Po śmierci matki spadek dziedziczą po połowie syn i córka. W spadku jest stary dom na wsi i pole. Syn całe życie mieszkał z matką. Córka od lat mieszka w innym mieście."
+  ],
+  [
+   "p",
+   "Kilka lat przed śmiercią matki, za jej zgodą, syn przeprowadził kapitalny remont: nowy dach, okna, łazienka, centralne ogrzewanie, szambo, tynki. Płacił ekipom, kupował materiały, część prac zrobił sam. Faktury wystawiano na matkę, bo to ona była właścicielką. Matka powtarzała, że dom będzie dla syna, a pole dla córki."
+  ],
+  [
+   "p",
+   "W dziale spadku syn zażądał rozliczenia remontu. Twierdził, że wydał ok. 150 000 zł. Córka odpowiedziała, że to był prezent dla mamy, faktury są na mamę i nie ma czego rozliczać."
+  ],
+  [
+   "p",
+   "Sąd rejonowy przyznał rację córce. Uznał remont za darowiznę na rzecz matki i oddalił żądanie."
+  ],
+  [
+   "p",
+   "Sąd okręgowy to zmienił. Syn nie remontował domu z samego poczucia obowiązku wobec matki, tylko we własnym interesie, w przekonaniu, że dom przypadnie jemu. Matka odniosła z tego korzyść, więc roszczenie syna wobec niej weszło do spadku jako dług spadkowy."
+  ],
+  [
+   "p",
+   "Biegły budowlany i rzeczoznawca majątkowy ustalili, że remont podniósł wartość domu o 80 000 zł, a nie o 150 000 zł. Prace robiono systemem gospodarczym (bez firmy prowadzącej całą budowę, częściowo własnymi siłami), część materiałów była tania. Sąd przyznał dom synowi, pole córce, a wartość domu w dziale obniżył o wzrost wartości wynikający z remontu."
+  ],
+  [
+   "table",
+   [
+    [
+     "",
+     "Bez rozliczenia remontu",
+     "Z rozliczeniem remontu"
+    ],
+    [
+     "Dom (wycena biegłego)",
+     "300 000 zł",
+     "300 000 − 80 000 = 220 000 zł"
+    ],
+    [
+     "Pole",
+     "60 000 zł",
+     "60 000 zł"
+    ],
+    [
+     "Spadek razem",
+     "360 000 zł",
+     "280 000 zł"
+    ],
+    [
+     "Połowa dla każdego",
+     "180 000 zł",
+     "140 000 zł"
+    ],
+    [
+     "Dopłata syna dla siostry",
+     "120 000 zł",
+     "80 000 zł"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Syn nie odzyskał 150 000 zł. Jego dopłata zmalała o 40 000 zł, czyli o połowę wzrostu wartości domu. Druga połowa i tak była jego, bo dziedziczył połowę spadku."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy osobne pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy remont za życia rodzica to w ogóle nakład do rozliczenia w dziale?** Spadek powstaje z chwilą śmierci. Remont sprzed śmierci to roszczenie spadkobiercy wobec rodzica, które po jego śmierci staje się długiem spadkowym. Sąd może je rozliczyć w dziale, jeżeli spadkobierca jest jedynym wierzycielem tego długu. Tak zrobił sąd w sprawie, na której oparty jest kazus.",
+    "**Czy to była darowizna albo pomoc z obowiązku moralnego?** Jeżeli sąd tak uzna, rozliczenia nie będzie. Rozstrzyga to, w czyim interesie i w jakim przekonaniu remontowano dom.",
+    "**Ile?** Nie koszt remontu, tylko wzrost wartości domu, i to w części odpowiadającej udziałom pozostałych spadkobierców."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek o rozliczenie nakładów w dziale spadku, najpierw ustalam dwie daty: kiedy robiono remont i kiedy zmarł rodzic. Od tego zależy podstawa roszczenia i ryzyko przedawnienia (w sprawie, na której oparty jest kazus, przedawnienie nie było przedmiotem sporu). Potem sprawdzam, kto faktycznie płacił i czym da się to wykazać. Liczę dopiero na końcu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Sąd w dziale spadku rozlicza nakłady.** Art. 686 Kodeksu postępowania cywilnego:"
+  ],
+  [
+   "quote",
+   "„W postępowaniu działowym sąd rozstrzyga także o istnieniu zapisów zwykłych, których przedmiotem są rzeczy lub prawa należące do spadku, jak również o wzajemnych roszczeniach pomiędzy współspadkobiercami z tytułu posiadania poszczególnych przedmiotów spadkowych, pobranych pożytków i innych przychodów, poczynionych na spadek nakładów i spłaconych długów spadkowych.”"
+  ],
+  [
+   "p",
+   "**Po prawomocnym dziale jest za późno.** Do działu spadku stosuje się odpowiednio przepisy o zniesieniu współwłasności (art. 688 k.p.c.). Art. 618 § 3 k.p.c. stanowi:"
+  ],
+  [
+   "quote",
+   "„Po zapadnięciu prawomocnego postanowienia o zniesieniu współwłasności uczestnik nie może dochodzić roszczeń przewidzianych w paragrafie pierwszym, chociażby nie były one zgłoszone w postępowaniu o zniesienie współwłasności.”"
+  ],
+  [
+   "p",
+   "Z chwilą wszczęcia działu odrębny proces o te roszczenia jest niedopuszczalny (art. 618 § 2 w zw. z art. 688 k.p.c.). Nakłady na spadek zgłaszasz więc w dziale spadku albo wcale."
+  ],
+  [
+   "p",
+   "**Wartość ustala sąd.** Art. 684 k.p.c.: „Skład i wartość spadku ulegającego podziałowi ustala sąd.” W praktyce robi to przez biegłego."
+  ],
+  [
+   "p",
+   "**Wydatki po śmierci rodzica.** Do wspólności majątku spadkowego stosuje się odpowiednio przepisy o współwłasności w częściach ułamkowych (art. 1035 Kodeksu cywilnego). Według art. 207 k.c. współwłaściciele ponoszą wydatki i ciężary związane z rzeczą wspólną w stosunku do wielkości udziałów."
+  ],
+  [
+   "p",
+   "**Remont za życia rodzica.** Tu sądy najczęściej sięgają po przepisy o bezpodstawnym wzbogaceniu (art. 405 i 408 k.c.). Orzecznictwo nie jest jednolite: w części spraw podstawą są przepisy o zwrocie nakładów na rzecz (art. 226 w zw. z art. 230 k.c.). Roszczenie przechodzi na spadkobierców jako dług spadkowy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Remont u matki to dług spadkowy, a miarą jest wzrost wartości.** Kazus opiera się na postanowieniu Sądu Okręgowego we Wrocławiu z 4.06.2025 r., [II Ca 724/23](https://orzeczenia.ms.gov.pl/details/$N/155025000001003_II_Ca_000724_2023_Uz_2025-07-10_002). Sąd okręgowy zmienił w części dotyczącej nakładów postanowienie sądu rejonowego, który uznał remont za darowiznę. O roszczeniu syna napisał:"
+  ],
+  [
+   "quote",
+   "„Jest to niezaspokojony dług spadkowy, który podlegał rozliczeniu w tej sprawie.”"
+  ],
+  [
+   "p",
+   "Biegli ustalili, o ile nakłady podniosły wartość budynku. O tę kwotę sąd obniżył wartość domu w dziale, według stanu na dzień otwarcia spadku, czyli dzień śmierci matki. Sąd zaznaczył też, że pomoc świadczona rodzicowi tylko z poczucia obowiązku moralnego rozliczeniu nie podlega."
+  ],
+  [
+   "p",
+   "**Dom ocenia się według stanu z dnia śmierci, ale cen z dnia działu.** Sąd Najwyższy w postanowieniu z 24.03.2022 r., [II CSKP 213/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=61wwRpcBZvGrB8P_K6Bw), uchylił postanowienie, w którym dom wyceniono na podstawie operatu sprzed blisko czterech lat. W tej sprawie o dział spadku i podział majątku wspólnego SN wyjaśnił, że od chwili ustania wspólności:"
+  ],
+  [
+   "quote",
+   "„(…) wszelkie zmiany stanu składników mające miejsce między tą chwilą a chwilą działu, związane z ich zużyciem, ze wzrostem lub spadkiem wartości na skutek dokonanych nakładów bądź sytuacji rynkowej, pociągające za sobą skutki majątkowe w postaci różnicy wartości tego majątku, mogą być rozliczane i odpowiednio wyrównywane w postaci spłat lub dopłat (…)”"
+  ],
+  [
+   "p",
+   "**Remont po śmierci: przedawnienie albo rozliczenie przy podziale.** Sąd Najwyższy w postanowieniu z 6.06.2023 r., [II CSKP 1590/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=R100R5cBZvGrB8P_cBjJ), rozpoznawał zniesienie współwłasności, nie dział spadku. Zasady są jednak te same (art. 1035 k.c. i art. 688 k.p.c.). Brat przez lata budował na wspólnej nieruchomości i dopiero we wniosku o podział zażądał zwrotu. Nakłady na część używaną wspólnie trzeba było rozliczać na bieżąco, najpóźniej w 10 lat, i starsze się przedawniły. Inaczej z mieszkaniem, w którym brat mieszkał sam za milczącą zgodą pozostałych. Tu SN wskazał bezpodstawne wzbogacenie, przywołując wcześniejsze orzecznictwo:"
+  ],
+  [
+   "quote",
+   "„Pozostali współwłaściciele, którzy nakładów tych nie dokonali, a zwiększyły one wartość całej rzeczy, nie mogą być przy zniesieniu współwłasności bezpodstawnie wzbogaceni kosztem ponoszącego nakłady, jeżeli wartość nieruchomości ustalona została z uwzględnieniem tych nakładów i tak też określono wysokość dopłat wyrównujących udziały.”"
+  ],
+  [
+   "p",
+   "SN uchylił postanowienie w części dotyczącej nakładów i przekazał sprawę do ponownego rozpoznania."
+  ],
+  [
+   "p",
+   "**Bez dat i kwot żądanie się nie obroni.** Sąd Okręgowy w Olsztynie w postanowieniu z 16.10.2024 r., [IX Ca 602/24](https://www.saos.org.pl/judgments/509221), uchylił w całości postanowienie o dziale spadku. Sąd rejonowy oddalił tam żądania rozliczenia nakładów z braku dowodów, kto płacił. Przy nakładach jednej ze spadkobierczyń faktury za prąd i gaz były wystawione na spadkodawców, a potwierdzenia przelewów nie wskazywały nadawcy. Co do nakładów drugiej sąd okręgowy polecił doprecyzować żądanie:"
+  ],
+  [
+   "quote",
+   "„Sąd Rejonowy zobowiąże pełnomocnika wnioskodawczyni do wskazania konkretnie w jakiej dacie i wysokości były czynione rzekome nakłady z pkt 4 wniosku, albowiem na chwilę obecną stopień niejasności żądania jest na tyle duży, że nie poddaje się ono jakiejkolwiek merytorycznej ocenie.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Remont u rodzica za jego życia bywa oceniany jak darowizna, tak jak w sądzie rejonowym w sprawie z kazusu. Pomoc z samego obowiązku moralnego nie daje roszczenia. O wyniku decydują więc dowody, w czyim interesie i w jakim przekonaniu remontowano dom."
+  ],
+  [
+   "h2",
+   "5. Nakłady na nieruchomość w dziale spadku: co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal daty.** Kiedy robiono prace, kiedy zmarł rodzic, kiedy wszczęto dział.",
+    "**Zbierz dowody płatności.** Faktury i umowy z wykonawcami, także wystawione na rodzica, razem z dowodem, kto płacił. Wyciągi bankowe z danymi nadawcy. Jeżeli płaciłeś gotówką, szukaj świadków: wykonawców, sąsiadów, rodziny.",
+    "**Zbierz dowody zakresu prac.** Zdjęcia „przed i po”, pozwolenia i zgłoszenia robót, opis tego, co zrobiłeś sam.",
+    "**Zbierz dowody na to, po co remontowałeś.** Wypowiedzi rodzica o tym, komu ma przypaść dom, świadkowie takich rozmów. To odpowiedź na zarzut darowizny.",
+    "**Sformułuj żądanie konkretnie.** Każdy nakład z datą i kwotą. Ogólne „wyremontowałem dom za 150 000 zł” może nie wystarczyć.",
+    "**Wnieś o biegłych.** Biegły budowlany opisze zakres i stan prac. Rzeczoznawca majątkowy wyceni dom z remontem i bez remontu. Różnica to miara rozliczenia. Pilnuj, żeby wycena była aktualna na chwilę orzekania.",
+    "**Zgłoś wszystko przed prawomocnym działem.** Nakłady, spłacone długi, pożytki. Do nakładów na spadek nie wrócisz później osobnym pozwem (art. 618 § 3 w zw. z art. 688 k.p.c.). Remont za życia rodzica też zgłoś w dziale, żeby nie ryzykować sporu o dopuszczalność późniejszego pozwu."
+   ]
+  ],
+  [
+   "p",
+   "We wniosku o dział spadku powołujesz postanowienie o stwierdzeniu nabycia spadku albo zarejestrowany akt poświadczenia dziedziczenia. Przy nieruchomości dołączasz dowody, że należała do spadkodawcy (art. 680 k.p.c.). Opłata od wniosku o dział spadku to 500 zł, a przy zgodnym projekcie działu 300 zł (art. 51 ust. 1 u.k.s.c.). O wyborze między sądem a notariuszem piszę szerzej w tekście Dział spadku: u notariusza czy w sądzie, spłaty rodzeństwa, koszty i ile to trwa."
+  ],
+  [
+   "p",
+   "Jeżeli wszyscy zgadzają się co do rozliczenia remontu, dział z nieruchomością można zrobić umową. Musi mieć formę aktu notarialnego (art. 1037 § 2 k.c.)."
+  ],
+  [
+   "h2",
+   "6. Remont po śmierci rodzica: przedawnienie i rozliczenie w drugą stronę"
+  ],
+  [
+   "p",
+   "Przy remoncie po śmierci rodzica liczy się to, jak rodzeństwo korzysta z domu."
+  ],
+  [
+   "p",
+   "**Dom używany wspólnie.** Wydatki na rzecz wspólną współwłaściciele ponoszą w stosunku do udziałów (art. 207 k.c.). Roszczenie o zwrot części wydatków jest wymagalne z chwilą nakładu. Przedawnia się po 6 latach, a koniec terminu to ostatni dzień roku kalendarzowego (art. 118 i art. 120 § 1 k.c.). Roszczenia o nakłady sprzed 9.07.2018 r. przedawniły się co do zasady najpóźniej z końcem 2024 r., a wcześniej, jeżeli wcześniej minęło 10 lat od nakładu (chyba że bieg przedawnienia przerwano). Czekanie latami z wnioskiem o dział może więc kosztować część roszczenia."
+  ],
+  [
+   "p",
+   "**Dom, w którym mieszkasz sam za zgodą rodzeństwa** (także milczącą, np. brak sprzeciwu przez lata). Wtedy wzrost wartości domu sąd rozlicza przy dziale jako bezpodstawne wzbogacenie (II CSKP 1590/22). Granica między tymi sytuacjami bywa sporna."
+  ],
+  [
+   "p",
+   "**Dom wycenia się według stanu z dnia śmierci.** Jeżeli dostajesz dom, a remont zrobiłeś po śmierci rodzica, wartość domu do działu liczy się co do zasady bez twojego remontu, ale według cen z dnia działu. Dopłatę dla rodzeństwa płacisz od tej niższej wartości. Dlatego przedawnienie ma znaczenie przede wszystkim wtedy, gdy dom przypada rodzeństwu albo gdy żądasz zwrotu w pieniądzu."
+  ],
+  [
+   "p",
+   "**Rodzeństwo może odpowiedzieć własnym żądaniem.** Na zarzut nakładów często pada żądanie wynagrodzenia za korzystanie z domu ponad udział. Sąd rozlicza oba roszczenia w tym samym postępowaniu. Jeżeli pozostali zgadzali się na twoje wyłączne korzystanie, takie żądanie może zostać oddalone. Tak orzekły sądy w sprawie, którą potem rozpoznawał SN (II CSKP 1590/22). Szerzej o rozliczeniach kosztów domu piszę w tekście Współwłaściciel nie płaci i nie mieszka: kto ponosi koszty domu, rozliczenie nakładów i wynagrodzenie za korzystanie."
+  ],
+  [
+   "p",
+   "Gdy w spadku jest mieszkanie, a nie dom, zasady są te same. Piszę o tym w tekście Mieszkanie po rodzicach: kto dziedziczy, jak spłacić rodzeństwo i sprzedać."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy odzyskam wszystkie pieniądze wydane na remont domu rodziców?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd rozlicza wzrost wartości domu ustalony przez biegłego, a nie sumę wydatków. Zwrot obejmuje część tego wzrostu odpowiadającą udziałom pozostałych spadkobierców."
+  ],
+  [
+   "h3",
+   "Faktury są wystawione na mamę. Czy to przekreśla rozliczenie?"
+  ],
+  [
+   "p",
+   "Nie przekreśla, ale utrudnia. Trzeba wykazać, że płaciłeś ty: przelewami z twojego konta, zeznaniami wykonawców i świadków."
+  ],
+  [
+   "h3",
+   "Rodzeństwo mówi, że remont był prezentem dla rodzica. Kto ma rację?"
+  ],
+  [
+   "p",
+   "Zależy od dowodów. Sąd bada, czy remontowałeś we własnym interesie, w przekonaniu, że dom przypadnie tobie, czy tylko z poczucia obowiązku. W pierwszym przypadku nakład się rozlicza, w drugim nie."
+  ],
+  [
+   "h3",
+   "Czy mogę pozwać rodzeństwo o zwrot nakładów po dziale spadku?"
+  ],
+  [
+   "p",
+   "Roszczeń o nakłady na spadek po śmierci rodzica nie: po prawomocnym postanowieniu o dziale przepadają, nawet jeżeli nikt ich nie zgłosił (art. 618 § 3 w zw. z art. 688 k.p.c.). Remontu za życia rodzica, który jest długiem spadkowym, też nie zostawiaj na później: zgłoś go w dziale, bo późniejszy pozew jest ryzykowny."
+  ],
+  [
+   "h3",
+   "Czy roszczenie o nakłady się przedawnia?"
+  ],
+  [
+   "p",
+   "Przy wydatkach na dom używany wspólnie po śmierci rodzica tak: po 6 latach, z końcem roku kalendarzowego. Ma to znaczenie głównie wtedy, gdy dom przypada rodzeństwu albo żądasz zwrotu w pieniądzu, bo dom przyznany tobie sąd co do zasady wyceni bez remontu zrobionego po śmierci rodzica. Przy domu, z którego korzystałeś sam za zgodą rodzeństwa, sąd rozlicza wzrost wartości przy dziale."
+  ]
+ ]
+},
+{
+ "slug": "brat-sprzedal-udzial-w-domu-po-rodzicach-bez-zgody",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz odpis księgi wieczystej oraz pismo od nabywcy albo akt sprzedaży, jeżeli go masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Brat sprzedał udział w domu po rodzicach inwestorowi bez zgody rodzeństwa. Co teraz?",
+ "metaTitle": "Brat sprzedał udział w domu po rodzicach. Co teraz?",
+ "metaDesc": "Współwłaściciel sprzedał udział inwestorowi bez pytania rodziny? Pokazuję, kiedy sprzedaż jest skuteczna, a kiedy sąd w dziale spadku może ją pominąć.",
+ "excerpt": "Brat sprzedał spółce udział w domu po matce, a spółka chce przejąć cały budynek. Pokazuję, kiedy art. 1036 k.c. chroni rodzinę i co zrobić, gdy spadek jest już podzielony.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Współwłasność i spadki",
+ "tags": [
+  "sprzedaż udziału bez zgody",
+  "dział spadku",
+  "art. 1036 k.c.",
+  "zniesienie współwłasności",
+  "dom po rodzicach",
+  "inwestor współwłaściciel"
+ ],
+ "cover": "/assets/blog-brat-sprzedal-udzial-w-domu-po-rodzicach-bez-zgody.jpg",
+ "coverAlt": "Okładka wpisu: „Udział sprzedany – bez zgody?”, obok stary dwukondygnacyjny dom z kilkoma mieszkaniami",
+ "related": [
+  "dzial-spadku"
+ ],
+ "faq": [
+  {
+   "q": "Czy brat mógł sprzedać udział w domu bez mojej zgody?",
+   "a": "Przy zwykłej współwłasności tak (art. 198 k.c.). Jeżeli dom jest w niepodzielonym spadku, a brat sprzedał udział w samym domu, sprzedaż może być wobec ciebie bezskuteczna (art. 1036 k.c.)."
+  },
+  {
+   "q": "Czy sprzedaż bez mojej zgody jest nieważna?",
+   "a": "Nie. Jest ważna, ale w dziale spadku sąd może ją pominąć w zakresie, w jakim narusza twoje prawa. Musisz wskazać, na czym to naruszenie polega."
+  },
+  {
+   "q": "Co dostanie inwestor, jeżeli sąd przyzna dom mnie?",
+   "a": "Spłatę liczoną od wartości udziału, ale pomniejszoną lub powiększoną o rozliczenia sprzedającego brata w dziale spadku. Ewentualne roszczenia wobec brata z umowy sprzedaży to osobna sprawa."
+  },
+  {
+   "q": "Czy inwestor może mieszkać w domu albo go wynajmować?",
+   "a": "Jako współwłaściciel może współposiadać dom i z niego korzystać w granicach, które da się pogodzić z prawami pozostałych (art. 206 k.c.). Ponosi też wydatki według udziału (art. 207 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dostajesz list od spółki, o której nikt w rodzinie nie słyszał. Okazuje się, że brat sprzedał udział w domu po rodzicach, a spółka proponuje ci odkupienie twojej części. Nikt cię nie pytał o zgodę."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsze pytanie brzmi zwykle: czy tak można? Odpowiedź zależy od tego, czy spadek po rodzicach był już podzielony. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Matka zostawiła dom z czterema mieszkaniami. Spadek nabyli po połowie syn i córka. Mają postanowienie o stwierdzeniu nabycia spadku i wpis w księdze wieczystej. Działu spadku nigdy nie przeprowadzili."
+  ],
+  [
+   "p",
+   "Przez kilkanaście lat trzymali się nieformalnego podziału. Córka zarządzała domem: wynajmowała mieszkania, płaciła podatki, zlecała drobne remonty. Syn korzystał z innych rzeczy po matce i w dom się nie wtrącał."
+  ],
+  [
+   "p",
+   "Po kłótni o rozliczenia syn, bez słowa siostrze, sprzedał spółce zajmującej się takimi budynkami jedną trzecią swojego udziału w domu, czyli 1/6 całości. Cena wyniosła 250 000 zł. Spółka przed zakupem wiedziała, że spadek nie jest podzielony. Znała też nieformalny podział, bo dostała od brata umowy najmu."
+  ],
+  [
+   "p",
+   "Spółka zaproponowała siostrze odkupienie jej części, a potem złożyła wniosek o zniesienie współwłasności. Chciała przyznania sobie całego domu albo wyodrębnienia mieszkań."
+  ],
+  [
+   "p",
+   "Siostra złożyła wniosek o dział spadku i zażądała uznania sprzedaży za bezskuteczną wobec niej. Wskazała konkretnie, czym sprzedaż narusza jej prawa: wieloletni podział do korzystania, zarząd domem, rodzinny charakter budynku, konflikt ze spółką. Wykazała też, że ma pieniądze na szybką spłatę."
+  ],
+  [
+   "p",
+   "Sąd uznał sprzedaż za bezskuteczną wobec siostry. Przyznał jej cały dom, bratu pozostałe składniki spadku. Spółka nie dostała domu, tylko pieniądze: siostra miała jej zapłacić w 14 dni ok. 330 000 zł. Spłatę policzono od wartości kupionego udziału według biegłego, skorygowanej o rozliczenia brata z siostrą w dziale. Wniosek spółki o zniesienie współwłasności sąd oddalił. Sąd drugiej instancji zmienił tylko wysokość spłaty."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw ustalam, w jakiej sytuacji prawnej jest rodzina. Są trzy możliwości i każda prowadzi do innego wyniku."
+  ],
+  [
+   "ol",
+   [
+    "**Zwykła współwłasność.** Spadek został już podzielony albo udział pochodzi z darowizny lub zakupu. Wtedy każdy współwłaściciel sprzedaje swój udział bez niczyjej zgody. Inwestor staje się pełnoprawnym współwłaścicielem.",
+    "**Niepodzielony spadek i sprzedaż udziału w konkretnym domu.** Tak było w kazusie. Sprzedaż nie jest nieważna, ale może okazać się bezskuteczna wobec rodzeństwa. To najmocniejsza pozycja rodziny.",
+    "**Sprzedaż udziału w spadku.** Spadkobierca może zbyć cały swój udział w spadku. Wtedy nabywca wchodzi w jego miejsce i bierze udział w dziale spadku. Ochrona z punktu 2 nie działa."
+   ]
+  ],
+  [
+   "p",
+   "Dlatego najpierw czytam odpis księgi wieczystej i akt notarialny sprzedaży."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Zasada: udział sprzedajesz bez zgody.** Art. 198 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Każdy ze współwłaścicieli może rozporządzać swoim udziałem bez zgody pozostałych współwłaścicieli.”"
+  ],
+  [
+   "p",
+   "Sprzedaż udziału w nieruchomości wymaga aktu notarialnego (art. 158 k.c.). Pozostali współwłaściciele nie mają prawa pierwokupu. Wyjątek dotyczy nieruchomości rolnej, gdy pozostali prowadzą gospodarstwo rolne na gruncie wspólnym (art. 166 § 1 k.c.)."
+  ],
+  [
+   "p",
+   "**Wyjątek: udział w rzeczy ze spadku przed działem.** Do wspólności spadkowej stosuje się przepisy o współwłasności, ale z zachowaniem przepisów o spadku (art. 1035 k.c.). Jednym z nich jest art. 1036 k.c.:"
+  ],
+  [
+   "quote",
+   "„Spadkobierca może za zgodą pozostałych spadkobierców rozporządzić udziałem w przedmiocie należącym do spadku. W braku zgody któregokolwiek z pozostałych spadkobierców rozporządzenie jest bezskuteczne o tyle, o ile naruszałoby uprawnienia przysługujące temu spadkobiercy na podstawie przepisów o dziale spadku.”"
+  ],
+  [
+   "p",
+   "Bez zgody sprzedaż nie znika. Jest bezskuteczna tylko „o tyle, o ile” narusza prawa rodzeństwa w dziale spadku. To trzeba wykazać."
+  ],
+  [
+   "p",
+   "**Udział w spadku to co innego.** Art. 1051 k.c.: „Spadkobierca, który spadek przyjął, może spadek ten zbyć w całości lub w części. To samo dotyczy zbycia udziału spadkowego.”"
+  ],
+  [
+   "p",
+   "**Co może inwestor.** Przede wszystkim może żądać podziału. Art. 210 § 1 k.c.: „Każdy ze współwłaścicieli może żądać zniesienia współwłasności.” Rzecz, której nie da się podzielić, sąd może przyznać jednemu współwłaścicielowi ze spłatą pozostałych albo sprzedać (art. 212 § 2 k.c.). Raty spłat mogą łącznie trwać najwyżej 10 lat (art. 212 § 3 k.c.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sprzedaż udziału w domu ze spadku może zostać pominięta w dziale.** Kazus opiera się na postanowieniu Sądu Okręgowego w Łodzi z 31.01.2023 r., [III Ca 1255/22](https://www.saos.org.pl/judgments/505565). Spółka kupiła 1/4 udziału w rodzinnej kamienicy od skłóconej z rodziną spadkobierczyni. Sąd rejonowy uznał sprzedaż za bezskuteczną wobec brata, który od ponad 20 lat korzystał z wydzielonej części budynku w ramach nieformalnego podziału do korzystania. Przyznał mu cały spadkowy udział w kamienicy, a spółce spłatę. Sąd okręgowy zmienił tylko wysokość spłaty. Stwierdził:"
+  ],
+  [
+   "quote",
+   "„Zbycie udziału w nieruchomości na rzecz apelującego narusza niewątpliwie uprawnienia wnioskodawcy.”"
+  ],
+  [
+   "p",
+   "Sąd okręgowy przyjął za własną ocenę sądu rejonowego, że spółka nie może zasłaniać się niewiedzą o stosunkach w budynku:"
+  ],
+  [
+   "quote",
+   "„Nie sposób przyjąć, aby przedsiębiorca (profesjonalista) decydujący się na inwestycję środków w konkretną nieruchomość nie podjął uprzednio czynności mających na celu weryfikację panujących faktycznie na niej stosunków (…)”"
+  ],
+  [
+   "p",
+   "**Nabywcy nie chroni księga wieczysta.** Sąd Najwyższy w postanowieniu z 29.10.2021 r., [IV CSKP 94/21](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=AFwPRpcBZvGrB8P_SpBN), rozpoznawał sprawę, w której spadkobierca przed działem podarował córce udział w nieruchomości spadkowej, a ona obciążyła go użytkowaniem. SN uchylił postanowienie sądu okręgowego. Bezskuteczność obejmuje także dalsze obciążenia udziału. Nabywca nie może powołać się na wpis w księdze wieczystej:"
+  ],
+  [
+   "quote",
+   "„Wie on bowiem (lub powinien wiedzieć), że stosunek współuprawnienia powstał na podstawie dziedziczenia, musiał się zatem liczyć z powstaniem skutków z art. 1036 k.c.”"
+  ],
+  [
+   "p",
+   "SN dodał, że spadkobierca nie musi wytaczać osobnej sprawy o uznanie sprzedaży za bezskuteczną. Sąd bierze to pod uwagę w każdym postępowaniu, w którym ma to znaczenie."
+  ],
+  [
+   "p",
+   "**Liczy się, co dokładnie sprzedano.** Sąd Najwyższy w wyroku z 14.03.2019 r., [IV CSK 207/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=d1ugRJcBZvGrB8P_P9rk), oddalił skargę kasacyjną spółki. Odróżnił zbycie udziału w spadku od zbycia udziału w konkretnej nieruchomości spadkowej:"
+  ],
+  [
+   "quote",
+   "„Nabywca udziału w przedmiocie należącym do spadku staje się współwłaścicielem nie wyodrębnionej masy majątkowej, lecz konkretnego przedmiotu; przysługują mu uprawnienia wynikające ze współwłasności, a więc m.in. prawo do korzystania z rzeczy i pobierania pożytków.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna: zwykła współwłasność nie daje takiej ochrony.** Sąd Najwyższy w postanowieniu z 8.02.2024 r., [II CSKP 1458/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=PF3LR5cBZvGrB8P_kF9R), rozpoznawał sprawę kamienicy, w której spółka kupiła udział 1/2. Drugą połowę miała współwłaścicielka z rodziny, która dostała ją w darowiźnie. Sądy obu instancji przyznały kamienicę tej współwłaścicielce ze spłatą spółki, m.in. ze względu na rodzinny charakter nieruchomości. SN uchylił oba postanowienia. Sąd musiał najpierw zbadać podział przez wyodrębnienie lokali:"
+  ],
+  [
+   "quote",
+   "„Dopiero wtedy, gdy podział nieruchomości przez wyodrębnienie w niej lokali okaże się niemożliwy, należy rozważyć jej przyznanie jednemu ze współwłaścicieli ze spłatą drugiego.”"
+  ],
+  [
+   "p",
+   "Różnica między obiema sprawami polegała m.in. na tym, że w pierwszej udział był jeszcze w niepodzielonym spadku, a w drugiej nie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Pobierz odpis księgi wieczystej.** W dziale II sprawdź podstawę wpisu: dziedziczenie czy dział.",
+    "**Zdobądź akt notarialny sprzedaży.** Od tego, czy sprzedano udział w spadku, czy w domu, zależy, czy możesz powołać się na art. 1036 k.c.",
+    "**Nie wyrażaj zgody na sprzedaż, także po fakcie.** Zgoda wyrażona po sprzedaży ma moc wsteczną (art. 63 § 1 k.c.). Powinna mieć formę aktu notarialnego (art. 63 § 2 k.c.). Mimo to nie podpisuj niczego, co nabywca mógłby przedstawić jako akceptację.",
+    "**Zbierz dowody naruszenia swoich praw.** Nieformalny podział do korzystania, zarząd domem, opłacone podatki i wydatki, umowy najmu, świadkowie. Sąd wymaga konkretów, nie poczucia krzywdy.",
+    "**Policz, czy masz na spłatę.** Przyznanie domu jednej osobie oznacza spłatę. W kazusie sąd dał 14 dni, bo siostra wykazała, że ma pieniądze. Przygotuj na to dowody.",
+    "**Złóż wniosek o dział spadku.** Zażądaj w nim uwzględnienia bezskuteczności sprzedaży wobec siebie. Możesz wnosić, żeby sąd rozstrzygnął tę kwestię na początku postanowieniem wstępnym (art. 685 k.p.c.). Sąd może, ale nie musi go wydać. Opłata od wniosku o dział spadku to 500 zł, przy zgodnym projekcie działu 300 zł. Dział spadku połączony ze zniesieniem współwłasności to 1 000 zł, przy zgodnym projekcie 600 zł (art. 51 u.k.s.c.). Piszę o tym szerzej w tekście Dział spadku: u notariusza czy w sądzie, spłaty rodzeństwa, koszty i ile to trwa.",
+    "**Zgłoś wszystkie rozliczenia w dziale.** Nakłady, pożytki z najmu, wydatki. Po prawomocnym postanowieniu nie wrócisz do nich osobnym pozwem (art. 618 § 3 w zw. z art. 688 k.p.c.)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Gdy spadek był już podzielony"
+  ],
+  [
+   "p",
+   "Jeżeli rodzeństwo podzieliło wcześniej spadek, sytuacja jest trudniejsza. Brat mógł sprzedać udział bez zgody (art. 198 k.c.). Sprzedaż jest skuteczna i nie da się jej pominąć."
+  ],
+  [
+   "p",
+   "Wtedy zostaje ci:"
+  ],
+  [
+   "ol",
+   [
+    "**Ustalenie zasad korzystania i zarządu.** Umową albo przez sąd. Piszę o tym w tekście Współwłasność nieruchomości: kto decyduje, jak dzielić korzystanie i co gdy współwłaściciel nie chce sprzedać.",
+    "**Wykup udziału od inwestora.** Na warunkach, które sami wynegocjujecie.",
+    "**Zniesienie współwłasności.** Możesz złożyć wniosek i zażądać przyznania domu ze spłatą rozłożoną na raty, najwyżej na 10 lat. Inwestor może zrobić to samo w każdej chwili. Umową da się wyłączyć żądanie zniesienia współwłasności najwyżej na 5 lat, z możliwością przedłużenia na kolejne 5 lat (art. 210 § 1 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Kolejność jest jednak taka, jak w sprawie II CSKP 1458/22: najpierw podział fizyczny, także przez wyodrębnienie lokali, potem przyznanie całości jednemu ze spłatą, a na końcu sprzedaż. SN zaznaczył też: „Na przyznanie mu rzeczy ze spłatami pozostałych musi zgodzić się ten współwłaściciel, który ma stać się jej jedynym właścicielem.” Bez pieniędzy na spłatę realne jest, że dom trafi do inwestora albo na licytację."
+  ],
+  [
+   "p",
+   "Nie licz na to, że sąd oddali wniosek inwestora jako nadużycie prawa (art. 5 k.c.). SN wspomniał o tej granicy tylko ogólnie. Grunt rolny ma dodatkowe ograniczenia z ustawy o kształtowaniu ustroju rolnego. To temat na osobny tekst."
+  ],
+  [
+   "p",
+   "Jeżeli to ty chcesz sprzedać udział, przeczytaj tekst Sprzedaż udziału w nieruchomości: czy potrzebna zgoda współwłaściciela i jak to zrobić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy brat mógł sprzedać udział w domu bez mojej zgody?"
+  ],
+  [
+   "p",
+   "Przy zwykłej współwłasności tak (art. 198 k.c.). Jeżeli dom jest w niepodzielonym spadku, a brat sprzedał udział w samym domu, sprzedaż może być wobec ciebie bezskuteczna (art. 1036 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy sprzedaż bez mojej zgody jest nieważna?"
+  ],
+  [
+   "p",
+   "Nie. Jest ważna, ale w dziale spadku sąd może ją pominąć w zakresie, w jakim narusza twoje prawa. Musisz wskazać, na czym to naruszenie polega."
+  ],
+  [
+   "h3",
+   "Co dostanie inwestor, jeżeli sąd przyzna dom mnie?"
+  ],
+  [
+   "p",
+   "Spłatę liczoną od wartości udziału, ale pomniejszoną lub powiększoną o rozliczenia sprzedającego brata w dziale spadku. Ewentualne roszczenia wobec brata z umowy sprzedaży to osobna sprawa."
+  ],
+  [
+   "h3",
+   "Czy inwestor może mieszkać w domu albo go wynajmować?"
+  ],
+  [
+   "p",
+   "Jako współwłaściciel może współposiadać dom i z niego korzystać w granicach, które da się pogodzić z prawami pozostałych (art. 206 k.c.). Ponosi też wydatki według udziału (art. 207 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "podzial-majatku-mieszkanie-z-kredytem-splata",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę kredytu, zaświadczenie z banku o saldzie i wycenę mieszkania, jeżeli ją masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Podział majątku po rozwodzie: mieszkanie z kredytem. Kto zostaje i ile musi spłacić",
+ "metaTitle": "Podział majątku po rozwodzie: mieszkanie z kredytem",
+ "metaDesc": "Oboje chcecie mieszkania z kredytem? Pokazuję, jak sąd liczy spłatę, czy odejmuje kredyt od wartości i co dzieje się z długiem w banku.",
+ "excerpt": "Po rozwodzie oboje chcą mieszkania, na którym zostało 320 tys. zł kredytu. Pokazuję, komu sąd je przyzna, dlaczego co do zasady nie odejmuje kredytu od wartości i co z bankiem.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Współwłasność i spadki",
+ "tags": [
+  "podział majątku",
+  "rozwód",
+  "kredyt hipoteczny",
+  "spłata",
+  "mieszkanie",
+  "art. 212 k.c."
+ ],
+ "cover": "/assets/blog-podzial-majatku-mieszkanie-z-kredytem-splata.jpg",
+ "coverAlt": "Okładka wpisu: „Mieszkanie z kredytem – kto zostaje?”, obok nowoczesny blok mieszkalny w polskim mieście",
+ "related": [
+  "podzial-majatku-po-rozwodzie"
+ ],
+ "faq": [
+  {
+   "q": "Czy sąd odejmie kredyt od wartości mieszkania przy podziale majątku?",
+   "a": "Co do zasady nie. Sąd ustala wartość z pominięciem hipoteki, chyba że przemawiają przeciwko temu ważne względy (SN, III CZP 21/18)."
+  },
+  {
+   "q": "Płacę raty sam od rozstania. Czy dostanę przez to mieszkanie?",
+   "a": "Nie z tego powodu. Samodzielne płacenie rat nie daje pierwszeństwa do mieszkania. Te raty sąd rozlicza w podziale majątku, jeżeli je zgłosisz."
+  },
+  {
+   "q": "Czy po podziale majątku bank zwolni mnie z kredytu?",
+   "a": "Nie automatycznie. Sąd nie zwalnia nikogo z długu wobec banku. Potrzebna jest zgoda banku, np. na przejęcie długu przez byłego małżonka (art. 519 § 2 pkt 2 k.c.) albo aneks do umowy, albo spłata kredytu."
+  },
+  {
+   "q": "Na ile rat sąd może rozłożyć spłatę?",
+   "a": "Sąd oznacza termin i sposób zapłaty. Przy rozłożeniu na raty łączny termin nie może przekroczyć 10 lat (art. 212 § 3 k.c.)."
+  },
+  {
+   "q": "Co się stanie, jeśli żadne z nas nie ma pieniędzy na spłatę?",
+   "a": "Sąd może zarządzić sprzedaż licytacyjną mieszkania. Z ceny, po potrąceniu kosztów, co do zasady najpierw spłaca się kredyt, a resztę dzieli między byłych małżonków."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Rozwód już był, teraz czeka was podział majątku po rozwodzie: mieszkanie z kredytem hipotecznym, który braliście razem. Oboje chcecie w nim zostać. On mówi: „mieszkanie jest warte tyle, ile zostało po odjęciu kredytu, więc oddam ci połowę z tego”. Ona mówi: „to ja mam dziecko, mieszkanie powinno być moje”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "W takim sporze sąd odpowiada na trzy pytania: komu przyznać mieszkanie, jaką wartość przyjąć do spłaty i co zrobić z ratami płaconymi po rozstaniu. Kredyt w banku zostaje osobnym problemem, bo sąd w podziale majątku go nie dzieli. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupili mieszkanie za 450 tys. zł. 400 tys. zł pochodziło ze wspólnego kredytu hipotecznego. Po rozstaniu w mieszkaniu został mąż i sam płacił raty. Żona z kilkuletnią córką wynajęła lokal. Rozwód zapadł, a w sprawie o podział majątku oboje wnieśli o przyznanie im mieszkania ze spłatą drugiego."
+  ],
+  [
+   "p",
+   "Biegły wycenił mieszkanie na 640 tys. zł. Do spłaty zostało 320 tys. zł kredytu. Mąż chciał, żeby sąd odjął kredyt od wartości. Wtedy mieszkanie byłoby „warte” 320 tys. zł, a spłata dla żony wyniosłaby 160 tys. zł. Twierdził też, że mieszkanie należy się jemu, bo to on spłaca bank."
+  ],
+  [
+   "p",
+   "Żona przedstawiła wyciągi z rachunku z oszczędnościami i promesę banku (pisemne przyrzeczenie, że bank udzieli kredytu) na kredyt, z którego chciała spłacić męża. Mąż przedstawił tylko symulację kredytu z internetu."
+  ],
+  [
+   "p",
+   "Sąd przyznał mieszkanie żonie. Przyjął pełną wartość 640 tys. zł, bez odliczenia kredytu. Spłata dla męża wyniosła 320 tys. zł, rozłożona na dwie raty płatne w ciągu kilku miesięcy, z terminem wydania mieszkania. W tym samym postanowieniu sąd rozliczył raty, które mąż zapłacił sam od ustania wspólności (co do zasady od dnia, w którym wyrok rozwodowy stał się prawomocny) do podziału: połową tych rat obciążył żonę."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Tu zderzają się dwa błędne przekonania. Pierwsze: kto mieszka w lokalu i płaci raty, ten ma pierwszeństwo. Drugie: spłatę liczy się od wartości mieszkania pomniejszonej o kredyt."
+  ],
+  [
+   "p",
+   "Oba prowadzą do złego stanowiska w sądzie. Kiedy przygotowuję stanowisko w takiej sprawie, zaczynam od trzech dokumentów: umowy kredytu (kto jest kredytobiorcą), zaświadczenia z banku o saldzie zadłużenia i dowodów, skąd klient weźmie pieniądze na spłatę drugiej strony. Od tych trzech rzeczy zależy prawie wszystko."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kodeks rodzinny i opiekuńczy odsyła do przepisów o dziale spadku. Art. 46 k.r.o.:"
+  ],
+  [
+   "quote",
+   "„W sprawach nieunormowanych w artykułach poprzedzających od chwili ustania wspólności ustawowej do majątku, który był nią objęty, jak również do podziału tego majątku, stosuje się odpowiednio przepisy o wspólności majątku spadkowego i o dziale spadku.”"
+  ],
+  [
+   "p",
+   "Punkt wyjścia to równe udziały. Art. 43 § 1 k.r.o.: „Oboje małżonkowie mają równe udziały w majątku wspólnym.”"
+  ],
+  [
+   "p",
+   "Mieszkania nie da się podzielić na pół. Sąd stosuje wtedy art. 212 § 2 k.c.:"
+  ],
+  [
+   "quote",
+   "„Rzecz, która nie daje się podzielić, może być przyznana stosownie do okoliczności jednemu ze współwłaścicieli z obowiązkiem spłaty pozostałych albo sprzedana stosownie do przepisów kodeksu postępowania cywilnego.”"
+  ],
+  [
+   "p",
+   "Art. 212 § 3 k.c. każe sądowi oznaczyć termin i sposób zapłaty spłaty i pozwala rozłożyć ją na raty:"
+  ],
+  [
+   "quote",
+   "„W razie rozłożenia dopłat i spłat na raty terminy ich uiszczenia nie mogą łącznie przekraczać lat dziesięciu.”"
+  ],
+  [
+   "p",
+   "Kredyt to osobny stosunek z bankiem. Umowa kredytu podpisana przez oboje małżonków zwykle przewiduje odpowiedzialność solidarną (art. 369 k.c.). Art. 366 § 2 k.c.: „Aż do zupełnego zaspokojenia wierzyciela wszyscy dłużnicy solidarni pozostają zobowiązani.” Z długu wobec banku zwalnia dopiero zgoda banku, np. na przejęcie długu (jedno z was zostaje jedynym dłużnikiem, art. 519 § 2 pkt 2 k.c.) albo aneks do umowy, albo spłata kredytu, np. z nowego kredytu."
+  ],
+  [
+   "p",
+   "Raty zapłacone przez jedno z was po ustaniu wspólności sąd rozlicza w sprawie o podział majątku (art. 686 w zw. z art. 567 § 3 k.p.c.). Art. 618 § 3 k.p.c., stosowany przez art. 688 k.p.c.:"
+  ],
+  [
+   "quote",
+   "„Po zapadnięciu prawomocnego postanowienia o zniesieniu współwłasności uczestnik nie może dochodzić roszczeń przewidzianych w paragrafie pierwszym, chociażby nie były one zgłoszone w postępowaniu o zniesienie współwłasności.”"
+  ],
+  [
+   "p",
+   "Przepis stosuje się także do podziału majątku."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wartość mieszkania co do zasady bez odliczenia kredytu.** Sąd Najwyższy w uchwale z 28.03.2019, [III CZP 21/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=BVupRJcBZvGrB8P_u948), przyjął:"
+  ],
+  [
+   "quote",
+   "„W sprawie o podział majątku wspólnego małżonków, obejmującego nieruchomość obciążoną hipoteką zabezpieczającą udzielony małżonkom kredyt bankowy, sąd – przydzielając tę nieruchomość na własność jednego z małżonków - ustala jej wartość, jeżeli nie przemawiają przeciwko temu ważne względy, z pominięciem wartości obciążenia hipotecznego.”"
+  ],
+  [
+   "p",
+   "Dlaczego? Bo oboje nadal odpowiadacie wobec banku. Jeżeli sąd odejmie kredyt i zasądzi niższą spłatę, osoba, która odchodzi z mieszkania, dostaje mniej, a w banku dalej jest dłużnikiem."
+  ],
+  [
+   "p",
+   "**Sąd, który odejmuje kredyt, musi wskazać ważne względy.** W postanowieniu z 8.07.2022, [II CSKP 359/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=4FyHRpcBZvGrB8P_wskV), sądy obu instancji odjęły od wartości domu niespłacony kredyt i zasądziły żonie niewielką spłatę. Sąd Najwyższy uchylił to postanowienie. Wskazał:"
+  ],
+  [
+   "quote",
+   "„Faktyczne obciążenie spłatą kredytu uczestnika jako małżonka, któremu przyznano prawo do nieruchomości o wartości obniżonej o wartość tego kredytu nie powoduje wygaśnięcia zobowiązania wnioskodawczyni wobec banku do spłaty kredytu ze względu na otrzymanie przez nią spłaty stosownie obniżonej.”"
+  ],
+  [
+   "p",
+   "W tej samej sprawie sąd rejonowy rozliczył raty, które mąż spłacał sam po ustaniu wspólności, a przed podziałem. Połowę tej kwoty odliczył od spłaty dla żony."
+  ],
+  [
+   "p",
+   "**Komu mieszkanie: dziecko i realna możliwość spłaty.** Sąd Okręgowy Warszawa-Praga w Warszawie w postanowieniu z 5.01.2022, [IV Ca 2307/19](https://www.saos.org.pl/judgments/460171), rozpoznawał sprawę bardzo podobną do opisanej. Oboje chcieli lokalu kupionego na wspólny kredyt. Żona, u której mieszkało dziecko, wykazała zgromadzone środki. Mąż przedstawił symulację kredytu. Sąd przyznał lokal żonie, wycenił go bez odliczenia hipoteki i rozłożył spłatę na dwie raty. Napisał:"
+  ],
+  [
+   "quote",
+   "„decydując któremu z małżonków przyznać nieruchomość służącą uprzednio zaspakajaniu mieszkaniowych potrzeb rodziny, należało mieć na uwadze, w pierwszej kolejności, potrzeby mieszkaniowe wnioskodawczyni i wspólnego dziecka stron.”"
+  ],
+  [
+   "p",
+   "Sąd uznał też, że dla sposobu podziału nie ma znaczenia, kto bardziej zaangażował się w zakup i wykończenie lokalu ani kto zawinił rozkład pożycia. Co do kredytu dodał:"
+  ],
+  [
+   "quote",
+   "„Także po dokonanym prawomocnie podziale majątku wspólnego, obowiązek ten mają oboje małżonkowie, a spłata tego długu w tym okresie tylko przez jednego z nich uprawnia go do wystąpienia z odpowiednimi roszczeniami regresowymi wobec drugiego.”"
+  ],
+  [
+   "p",
+   "Roszczenie regresowe to prawo żądania od drugiej osoby zwrotu części spłaconego długu."
+  ],
+  [
+   "p",
+   "**Płacenie rat nie daje pierwszeństwa. Brak pieniędzy na spłatę może skończyć się licytacją.** Sąd Okręgowy w Warszawie w postanowieniu z 12.11.2024, [XXVII Ca 1435/22](https://www.saos.org.pl/judgments/548706), miał sprawę, w której mieszkania z kredytem chciał były mąż, a była żona ostatecznie wniosła o sprzedaż licytacyjną. Mieszkał w nim i sam płacił raty. Bank odmówił zwolnienia żony z kredytu, bo mąż sam nie miał zdolności kredytowej. Sąd utrzymał sprzedaż licytacyjną mieszkania. O mężu napisał:"
+  ],
+  [
+   "quote",
+   "„Uczestnik powinien wykazać, że dysponuje kwotą w ww. wysokości lub że ma możliwość spłacenia jej w racjonalnych ratach, czego jednak nie uczynił, a jego deklaracje i zapewnienia w kontekście sytuacji finansowej były gołosłowne […]”"
+  ],
+  [
+   "p",
+   "I dalej: „Ponoszenie samodzielnie przez uczestnika kosztów kredytu nie skutkuje tym, że nieruchomość mieszkalna powinna zostać przyznana na wyłączną własność uczestnika.”"
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź umowę kredytu.** Ustal, czy kredytobiorcami jesteście oboje. Poproś bank o zaświadczenie o saldzie zadłużenia na dzień złożenia wniosku.",
+    "**Przygotuj dowody, skąd weźmiesz pieniądze na spłatę.** Wyciągi z rachunków, promesa lub decyzja banku o kredycie, a jeżeli masz, zgoda banku na zwolnienie byłego małżonka z długu. Deklaracja „dam radę” nie wystarczy.",
+    "**Zgłoś raty zapłacone po ustaniu wspólności.** Zestawienie przelewów z rachunku, z którego płaciłeś bank, od daty ustania wspólności. Zgłoś je w piśmie procesowym, najpóźniej przed zamknięciem rozprawy. Żądania zgłoszonego tylko ustnie w głosach końcowych sąd może nie rozpoznać (tak w sprawie IV Ca 2307/19). Po prawomocnym postanowieniu nie dochodzisz ich osobno (art. 618 § 3 w zw. z art. 688 i art. 567 § 3 k.p.c.).",
+    "**Zajmij stanowisko co do wartości.** Co do zasady sąd przyjmie wartość bez odliczenia kredytu. Jeżeli chcesz odliczenia, musisz pokazać ważne względy albo uzgodnić to z drugą stroną.",
+    "**Pokaż sytuację dziecka.** Jeżeli dziecko mieszka z tobą, opisz jego szkołę, przedszkole, lekarzy i drogę do nich. Art. 58 § 4 k.r.o. mówi, że orzekając o wspólnym mieszkaniu małżonków, sąd uwzględnia przede wszystkim potrzeby dzieci i małżonka, któremu powierza wykonywanie władzy rodzicielskiej. Sądy stosują tę regułę także w podziale majątku (IV Ca 2307/19).",
+    "**Złóż wniosek i wnioski o terminy spłaty.** Opłata od wniosku o podział majątku wynosi 1000 zł, a przy zgodnym projekcie podziału 300 zł (art. 38 ustawy o kosztach sądowych w sprawach cywilnych). Jeżeli potrzebujesz czasu, wnieś o rozłożenie spłaty na raty. Łącznie nie dłużej niż 10 lat (art. 212 § 3 k.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Podział majątku sąd może przeprowadzić już w wyroku rozwodowym, na wniosek jednego z małżonków, jeżeli nie spowoduje to nadmiernej zwłoki (art. 58 § 3 k.r.o.). Porównanie drogi sądowej i notarialnej opisuję w tekście Podział majątku po rozwodzie: u notariusza czy w sądzie, spłata, koszty i podatek."
+  ],
+  [
+   "h2",
+   "6. Podział majątku po rozwodzie a mieszkanie z kredytem: kiedy sąd odejmie kredyt i co z bankiem"
+  ],
+  [
+   "p",
+   "Uchwała III CZP 21/18 zostawia furtkę: „jeżeli nie przemawiają przeciwko temu ważne względy”. W postanowieniu II CSKP 359/22 Sąd Najwyższy wskazał, że takie względy mogą wynikać z nietypowej sytuacji osobistej lub majątkowej byłych małżonków albo z proporcji długu do wartości nieruchomości. Kredyt można też odliczyć, gdy małżonkowie zgodnie ustalą, jak rozliczają dług. Sąd musi te względy wskazać w uzasadnieniu. Inaczej postanowienie może zostać uchylone, jak w sprawie II CSKP 359/22."
+  ],
+  [
+   "p",
+   "Jeżeli nikt z was nie wykaże, że ma pieniądze na spłatę, sąd może zarządzić sprzedaż licytacyjną. Tak było w sprawie XXVII Ca 1435/22: cena z licytacji miała najpierw pokryć kredyt. Wzajemne rozliczenia sąd może wtedy odłożyć do czasu sprzedaży (art. 625 k.p.c.)."
+  ],
+  [
+   "p",
+   "Postanowienie o podziale majątku nie zmienia umowy z bankiem. Po podziale oboje nadal odpowiadacie za cały kredyt, dopóki bank nie zwolni jednego z was z długu albo kredyt nie zostanie spłacony. Jeżeli osoba, która dostała mieszkanie, spłaci kredyt sama, może żądać od drugiej zwrotu części. Art. 376 § 1 k.c. mówi, że jeżeli ze stosunku między dłużnikami nie wynika nic innego, zwrot należy się „w częściach równych”. Więcej o wychodzeniu z kredytu piszę w tekście Kredyt hipoteczny po rozwodzie: kto spłaca, jak wyjść z kredytu i co z mieszkaniem."
+  ],
+  [
+   "p",
+   "Szersze omówienie kryteriów, którymi sąd kieruje się przy wyborze, komu przyznać lokal, jest w tekście Podział nieruchomości po rozwodzie: komu sąd przyzna mieszkanie lub dom?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sąd odejmie kredyt od wartości mieszkania przy podziale majątku?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sąd ustala wartość z pominięciem hipoteki, chyba że przemawiają przeciwko temu ważne względy (SN, III CZP 21/18)."
+  ],
+  [
+   "h3",
+   "Płacę raty sam od rozstania. Czy dostanę przez to mieszkanie?"
+  ],
+  [
+   "p",
+   "Nie z tego powodu. Samodzielne płacenie rat nie daje pierwszeństwa do mieszkania. Te raty sąd rozlicza w podziale majątku, jeżeli je zgłosisz."
+  ],
+  [
+   "h3",
+   "Czy po podziale majątku bank zwolni mnie z kredytu?"
+  ],
+  [
+   "p",
+   "Nie automatycznie. Sąd nie zwalnia nikogo z długu wobec banku. Potrzebna jest zgoda banku, np. na przejęcie długu przez byłego małżonka (art. 519 § 2 pkt 2 k.c.) albo aneks do umowy, albo spłata kredytu."
+  ],
+  [
+   "h3",
+   "Na ile rat sąd może rozłożyć spłatę?"
+  ],
+  [
+   "p",
+   "Sąd oznacza termin i sposób zapłaty. Przy rozłożeniu na raty łączny termin nie może przekroczyć 10 lat (art. 212 § 3 k.c.)."
+  ],
+  [
+   "h3",
+   "Co się stanie, jeśli żadne z nas nie ma pieniędzy na spłatę?"
+  ],
+  [
+   "p",
+   "Sąd może zarządzić sprzedaż licytacyjną mieszkania. Z ceny, po potrąceniu kosztów, co do zasady najpierw spłaca się kredyt, a resztę dzieli między byłych małżonków."
+  ]
+ ]
+},
+{
+ "slug": "zasiedzenie-czesci-dzialki-sasiada-plot-30-lat",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz pismo sąsiada, mapę od geodety i to, co masz o dacie postawienia płotu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zasiedzenie części działki sąsiada. Płot stoi od 1990 r., a nowy sąsiad żąda przesunięcia",
+ "metaTitle": "Zasiedzenie części działki sąsiada: płot stoi 30 lat",
+ "metaDesc": "Płot stoi na działce sąsiada od ponad 30 lat, a nowy sąsiad żąda przesunięcia? Pokazuję, kiedy pas jest już twój i jak bronić się zarzutem zasiedzenia.",
+ "excerpt": "Geodeta wskazał, że płot z 1990 r. stoi do 1,5 m na działce sąsiada. Pokazuję, dlaczego pomiar i wezwanie nic nie zmieniają i kiedy sąd oddala żądanie wydania pasa.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Zasiedzenie",
+ "tags": [
+  "zasiedzenie",
+  "zasiedzenie pasa gruntu",
+  "płot na działce sąsiada",
+  "wydanie nieruchomości",
+  "dobra i zła wiara",
+  "art. 172 k.c."
+ ],
+ "cover": "/assets/blog-zasiedzenie-czesci-dzialki-sasiada-plot-30-lat.jpg",
+ "coverAlt": "Okładka wpisu: „Płot od 1990 – czyj to pas?”, obok stary płot z siatki z rzędem tui między dwiema działkami",
+ "related": [
+  "zasiedzenie-nieruchomosci"
+ ],
+ "faq": [
+  {
+   "q": "Czy pomiar geodety i pismo od sąsiada przerywają zasiedzenie?",
+   "a": "Nie. Bieg zasiedzenia przerywa czynność przed sądem, komornikiem lub sądem polubownym w celu dochodzenia roszczenia albo uznanie prawa sąsiada przez posiadacza (art. 123 § 1 i art. 175 k.c.). Pomiar i wezwanie do wydania to ani jedno, ani drugie."
+  },
+  {
+   "q": "Czy mogę doliczyć lata, gdy płot był w posiadaniu rodziców?",
+   "a": "Tak. Spadkobierca dolicza czas posiadania spadkodawcy (art. 176 § 2 k.c.). Jeżeli rodzice byli w złej wierze, łącznie musi wyjść co najmniej 30 lat."
+  },
+  {
+   "q": "Sąsiad kupił działkę niedawno. Czy to coś zmienia?",
+   "a": "Może zmienić. Jeżeli kupił ją od osoby wpisanej w księdze wieczystej i nie wiedział ani nie mógł łatwo się dowiedzieć o zasiedzeniu, chroni go rękojmia wiary publicznej ksiąg wieczystych (art. 5 i 6 u.k.w.h.). Kto działkę odziedziczył albo dostał w darowiźnie, takiej ochrony nie ma."
+  },
+  {
+   "q": "Skąd wiadomo, czy byłem w dobrej, czy w złej wierze?",
+   "a": "Dobrą wiarę się domniemywa (art. 7 k.c.). Liczy się chwila objęcia posiadania: czy okoliczności usprawiedliwiały przekonanie, że płot stoi na własnym gruncie. Płot w miejscu starego, pokazanego przez sprzedającego, zwykle przemawia za dobrą wiarą."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Płot stoi tak, jak postawili go rodzice. Tuje wzdłuż niego mają po kilka metrów. Nikt przez ponad 30 lat nie mówił, że coś jest nie tak. Aż działkę obok przejmuje ktoś nowy, zamawia geodetę i przysyła pismo: płot stoi na jego gruncie, masz 30 dni na przesunięcie. Tak zaczyna się większość sporów o zasiedzenie części działki sąsiada."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Takie pismo brzmi groźnie, ale samo niczego nie przesądza. Po tylu latach pas za płotem może być już twój. Zasiedzenie następuje z mocy prawa, bez niczyjej zgody i bez wyroku."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Wiosną 1990 r. małżonkowie kupują dom z ogrodem. Sprzedająca pokazuje im granicę: stary drewniany płot. Jeszcze tego samego roku stawiają w tym samym miejscu płot z siatki na podmurówce. Sadzą wzdłuż niego tuje, koszą i grabią trawę aż do płotu. Geodety nikt nie wzywa, bo nikt nie ma wątpliwości."
+  ],
+  [
+   "p",
+   "W 2015 r. umiera ostatni z rodziców, a dom dziedziczy córka. Mieszka w nim dalej, płot zostaje na miejscu."
+  ],
+  [
+   "p",
+   "W 2024 r. umiera sąsiadka zza płotu, a jej działkę dziedziczy syn. Zamawia geodetę, który wznawia znaki graniczne. Wychodzi, że płot stoi na działce sąsiada pasem od 0,4 do 1,5 m na długości ok. 45 m. To ok. 40 m²."
+  ],
+  [
+   "p",
+   "Nowy sąsiad wysyła pismo z żądaniem przesunięcia płotu w 30 dni. Córka nie przesuwa. Sąsiad pozywa ją o wydanie pasa i usunięcie ogrodzenia."
+  ],
+  [
+   "p",
+   "Córka podnosi zarzut zasiedzenia. Sąd oddala powództwo. Pas przestał należeć do sąsiadki na długo przed tym, jak jej syn odziedziczył działkę."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są cztery pytania:"
+  ],
+  [
+   "ol",
+   [
+    "**Czy to było posiadanie samoistne?** Czyli czy rodzice władali pasem jak właściciele, a nie za czyjąś zgodą albo z umowy.",
+    "**Dobra czy zła wiara?** Od tego zależy, czy wystarczy 20 lat, czy trzeba 30.",
+    "**Czy ktoś przerwał bieg zasiedzenia przed upływem terminu?** Pomiar geodety i pismo sąsiada to za mało.",
+    "**Jak nowy sąsiad nabył działkę?** Spadkobierca dostaje ją w takim stanie, w jakim miała ją matka, czyli bez zasiedzianego pasa. Kupujący od osoby wpisanej w księdze wieczystej może być w lepszej sytuacji."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw ustalam datę postawienia płotu, kto go stawiał i jak sąsiad nabył swoją działkę. Dopiero wtedy liczę terminy i odpowiadam na wezwanie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Zasiedzenie.** Art. 172 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„§ 1. Posiadacz nieruchomości niebędący jej właścicielem nabywa własność, jeżeli posiada nieruchomość nieprzerwanie od lat dwudziestu jako posiadacz samoistny, chyba że uzyskał posiadanie w złej wierze (zasiedzenie). § 2. Po upływie lat trzydziestu posiadacz nieruchomości nabywa jej własność, choćby uzyskał posiadanie w złej wierze.”"
+  ],
+  [
+   "p",
+   "**Domniemania działają na korzyść posiadacza.** Kto faktycznie włada rzeczą, jest domniemanym posiadaczem samoistnym (art. 339 k.c.). Domniemywa się ciągłość posiadania (art. 340 k.c.). Domniemywa się też dobrą wiarę (art. 7 k.c.). To sąsiad musi wykazać, że było inaczej."
+  ],
+  [
+   "p",
+   "**Doliczenie posiadania rodziców.** Art. 176 § 1 k.c. pozwala doliczyć czas posiadania poprzednika. Jeżeli poprzednik uzyskał posiadanie w złej wierze, doliczenie jest możliwe tylko wtedy, gdy łącznie wychodzi co najmniej 30 lat. Art. 176 § 2 k.c. stosuje to samo do spadkobiercy."
+  ],
+  [
+   "p",
+   "**Płot z 1990 r. a zmiana terminów.** Do 30.09.1990 r. terminy zasiedzenia nieruchomości wynosiły 10 i 20 lat. Od 1.10.1990 r. wynoszą 20 i 30 lat. Art. 9 ustawy z 28.07.1990 r. o zmianie ustawy – Kodeks cywilny stanowi:"
+  ],
+  [
+   "quote",
+   "„Do zasiedzenia, którego bieg rozpoczął się przed dniem wejścia w życie niniejszej ustawy, stosuje się od tej chwili przepisy niniejszej ustawy (…)”"
+  ],
+  [
+   "p",
+   "W kazusie bieg ruszył wiosną 1990 r. Stosujemy więc terminy 20 i 30 lat. Przy dobrej wierze pas został zasiedziany w 2010 r., jeszcze za życia rodziców. Przy złej wierze w 2020 r., z doliczeniem czasu posiadania rodziców (art. 176 § 2 k.c.). W obu wariantach przed 2024 r."
+  ],
+  [
+   "p",
+   "**Roszczenie sąsiada.** Właściciel może żądać wydania rzeczy i usunięcia naruszeń (art. 222 § 1 i 2 k.c.). Przy nieruchomości te roszczenia się nie przedawniają (art. 223 § 1 k.c.). Tyle że po zasiedzeniu sąsiadka przestała być właścicielką pasa. Syn odziedziczył działkę już bez pasa, więc nie ma czego żądać."
+  ],
+  [
+   "p",
+   "**Gdy sąsiad działkę kupił.** Art. 5 ustawy o księgach wieczystych i hipotece stanowi, że w razie niezgodności księgi z rzeczywistym stanem prawnym:"
+  ],
+  [
+   "quote",
+   "„(…) treść księgi rozstrzyga na korzyść tego, kto przez czynność prawną z osobą uprawnioną według treści księgi nabył własność lub inne prawo rzeczowe (rękojmia wiary publicznej ksiąg wieczystych).”"
+  ],
+  [
+   "p",
+   "Rękojmia nie chroni rozporządzeń nieodpłatnych ani nabywcy w złej wierze, czyli takiego, który wiedział o niezgodności albo z łatwością mógł się o niej dowiedzieć (art. 6 ust. 1 i 2 u.k.w.h.). Spadek i darowizna nie dają więc tej ochrony. Zakup w dobrej wierze może ją dać."
+  ],
+  [
+   "p",
+   "**Co przerywa bieg.** Do biegu zasiedzenia stosuje się odpowiednio przepisy o przedawnieniu (art. 175 k.c.). Bieg przerywa czynność przed sądem lub innym organem powołanym do egzekwowania roszczeń (np. komornikiem) albo przed sądem polubownym, przedsięwzięta bezpośrednio w celu dochodzenia roszczenia. Przerywa go też uznanie roszczenia przez posiadacza (art. 123 § 1 pkt 1 i 2 k.c.). Po przerwaniu termin biegnie od nowa (art. 124 k.c.). Pismo sąsiada i pomiar geodety nie są żadną z tych czynności."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Płot postawiony w miejscu starego: dobra wiara i 20 lat.** Kazus opiera się na wyroku Sądu Okręgowego w Piotrkowie Trybunalskim z 15.11.2021 r., [II Ca 540/21](https://www.saos.org.pl/judgments/547677). Małżonkowie kupili dom w 1993 r., a w 1997 r. postawili nowy płot w miejscu starego, który poprzednia właścicielka wskazała jako granicę. Po pomiarze z 2015 r. sąsiad pozwał w 2017 r. o wydanie pasa. Sądy przyjęły dobrą wiarę od 1993 r. i zasiedzenie najpóźniej z końcem 2013 r. O płocie sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Posadowienie ogrodzenia jest wyjątkowo czytelną dla otoczenia manifestacją woli władania nieruchomością wyłącznie dla siebie.”"
+  ],
+  [
+   "p",
+   "I o skutku dla powództwa:"
+  ],
+  [
+   "quote",
+   "„W chwili wytoczenia powództwa przez powoda pozwani dysponowali już wobec powoda skutecznym prawem do dysponowania spornym fragmentem nieruchomości co w istocie unicestwia żądanie powoda o wydanie mu fragmentu tej nieruchomości.”"
+  ],
+  [
+   "p",
+   "Sąd okręgowy oddalił apelację sąsiada. Zasiedzenie zbadał przesłankowo, czyli jako podstawę oddalenia pozwu, bez osobnego rozstrzygnięcia o własności."
+  ],
+  [
+   "p",
+   "**Nowa właścicielka nie odzyskała pasa zasiedzianego za poprzedników.** Sąd Rejonowy w Kętrzynie w wyroku z 12.01.2021 r., [I C 26/20](https://www.saos.org.pl/judgments/445709), oddalił powództwo sąsiadki, która żądała rozebrania starego płotu. Działkę dostała w 2016 r. w sądowym zniesieniu współwłasności, czyli nie przez zakup. Po rozgraniczeniu i wznowieniu znaków granicznych okazało się, że płot stoi na jej gruncie. Sąd uznał:"
+  ],
+  [
+   "quote",
+   "„Wskutek zasiedzenia własność spornego gruntu przylegającego do ogrodzenia po stronie pozwanego została utracona przez poprzedników prawnych powódki zanim jeszcze powódka stała się właścicielką (…)”"
+  ],
+  [
+   "p",
+   "**Linia ryzyka: kupujący w dobrej wierze.** Sąd Najwyższy w postanowieniu z 16.02.2012 r., [IV CSK 272/11](https://www.saos.org.pl/judgments/97240), ocenił sprawę, w której sąsiedzi zasiedzieli przygraniczne pasy, ale nie ujawnili tego w księdze wieczystej. Działkę kupili potem nabywcy w dobrej wierze. Chodziło o użytkowanie wieczyste, ale zasada jest ta sama. SN uznał, że nabywcy:"
+  ],
+  [
+   "quote",
+   "„(…) nabyli prawo użytkowania wieczystego w zakresie wynikającym z wpisów w księdze wieczystej, a nie tylko w takim zakresie, w jakim przysługiwało ono w chwili zawarcia umowy zbywcom.”"
+  ],
+  [
+   "p",
+   "W efekcie w mocy zostało rozstrzygnięcie sądu rejonowego, który nakazał wydać pasy nabywcom."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: zła wiara i za mało lat.** Sąd Rejonowy w Kielcach w wyroku z 30.07.2020 r., [VIII C 2027/16](https://www.saos.org.pl/judgments/452026), nakazał wydać pas i usunąć ogrodzenie. Sąsiedzi postawili murek i płot w 1993 r., bez pomiarów i mimo sprzeciwu właściciela działki obok. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Ogrodzenie pozwani stawiali bez pomiarów, nie zostało przeprowadzone rozgraniczenie. Zatem nie może być mowy o objęciu części działki sąsiedniej w posiadanie poprzez jej „przygrodzenie” w dobrej wierze.”"
+  ],
+  [
+   "p",
+   "Przy złej wierze potrzeba 30 lat, a te upłynęłyby dopiero w 2023 r. Pozew z 2016 r. był więc na czas."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy sąsiad żąda przesunięcia płotu"
+  ],
+  [
+   "ol",
+   [
+    "**Nie przesuwaj płotu i nie podpisuj zgody na przesunięcie**, zanim policzysz terminy. Pisemne przyznanie, że pas należy do sąsiada, złożone przed upływem terminu, może być uznaniem i przerwać bieg (art. 123 § 1 pkt 2 k.c.).",
+    "**Ustal datę postawienia płotu.** W takich sprawach sięgam po ortofotomapy i zdjęcia lotnicze z geoportalu, stare mapy, zdjęcia rodzinne, faktury za siatkę i podmurówkę. Najważniejsi bywają świadkowie: dawni sąsiedzi, wykonawcy.",
+    "**Ustal, kto i na jakiej podstawie stawiał płot.** Płot w miejscu starego, wskazanego przez sprzedającego, przemawia za dobrą wiarą. Płot postawiony na własną rękę, wbrew protestom sąsiada, za złą.",
+    "**Sprawdź, czy ktoś przed upływem terminu wystąpił do sądu albo komornika.** Pozew o wydanie, zawezwanie do próby ugodowej, egzekucja z nieruchomości. Sprawdź też, czy toczyło się rozgraniczenie, także przed wójtem, i czy ktoś z rodziny nie podpisał kiedyś zgody na przesunięcie płotu.",
+    "**Sprawdź historię działki sąsiada.** Kiedy i jak ją nabył: spadek, darowizna, zakup. Jeżeli przed 1.10.1990 r. grunt był państwowy, termin liczy się od tej daty, ze skróceniem z art. 10 ustawy z 28.07.1990 r.",
+    "**Odpowiedz na wezwanie pisemnie.** Krótko: od kiedy płot stoi, że posiadasz pas samoistnie, i że przysługuje ci zarzut zasiedzenia.",
+    "**W procesie podnieś zarzut zasiedzenia i zgłoś dowody.** Sąd, przed którym toczy się sprawa o wydanie nieruchomości albo jej części, jest właściwy również do przeprowadzenia rozgraniczenia, jeżeli ustalenie przebiegu granic jest potrzebne do rozstrzygnięcia sprawy (art. 36 Prawa geodezyjnego i kartograficznego).",
+    "**Złóż wniosek o stwierdzenie zasiedzenia i nie zwlekaj.** Wyrok oddalający powództwo nie trafia do księgi wieczystej. Do tego potrzebne jest postanowienie o stwierdzeniu zasiedzenia. Wniosek może złożyć każdy zainteresowany (art. 609 § 1 k.p.c.). Dołączasz mapę od geodety, na której pas jest wydzielony. Opłata od wniosku wynosi 2000 zł (art. 40 u.k.s.c.). Potem wniosek o wpis do księgi wieczystej, opłata 200 zł (art. 42 ust. 1 u.k.s.c.), i o odłączenie pasa z księgi sąsiada, opłata 100 zł (art. 44 ust. 1 pkt 3 u.k.s.c.)."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o tym szerzej w tekście Zasiedzenie nieruchomości: po ilu latach, dobra i zła wiara, jak złożyć wniosek."
+  ],
+  [
+   "h2",
+   "6. Kiedy zasiedzenie części działki sąsiada nie obroni płotu"
+  ],
+  [
+   "p",
+   "Ten sam spór może skończyć się odwrotnie. Wystarczy zmienić dwie daty."
+  ],
+  [
+   "p",
+   "Załóżmy, że płot postawiono w 2000 r., na oko, bez geodety, mimo protestu sąsiada. To zła wiara, jak w sprawie z Kielc. Termin 30 lat mija dopiero w 2030 r. Pozew o wydanie wniesiony teraz przerywa bieg, a sąd nakaże wydać pas i usunąć ogrodzenie. Przy dobrej wierze 20 lat minęłoby w 2020 r. Dlatego przy płotach z lat 1997–2006 spór o dobrą i złą wiarę rozstrzyga sprawę."
+  ],
+  [
+   "p",
+   "Drugie ryzyko to dowód. Zarzut upada, jeżeli nie da się wykazać, od kiedy płot stoi w tym miejscu i jaki dokładnie pas był w twoim posiadaniu."
+  ],
+  [
+   "p",
+   "Trzecie ryzyko to sprzedaż działki sąsiada. Dopóki zasiedzenia nie ma w księdze wieczystej, pas formalnie figuruje w księdze sąsiada. Jeżeli sąsiad sprzeda działkę kupującemu w dobrej wierze, ten może powołać się na rękojmię, jak w sprawie rozstrzygniętej przez SN. Wpis zasiedzenia chroni przed tym skutkiem. Brak wpisu utrudnia też sprzedaż twojego domu."
+  ],
+  [
+   "p",
+   "Gdy spór dotyczy samego przebiegu granicy, a nie tylko płotu, zobacz tekst Zasiedzenie działki sąsiada: pas gruntu za płotem, spór o granicę i jak przerwać bieg zasiedzenia."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy pomiar geodety i pismo od sąsiada przerywają zasiedzenie?"
+  ],
+  [
+   "p",
+   "Nie. Bieg zasiedzenia przerywa czynność przed sądem, komornikiem lub sądem polubownym w celu dochodzenia roszczenia albo uznanie prawa sąsiada przez posiadacza (art. 123 § 1 i art. 175 k.c.). Pomiar i wezwanie do wydania to ani jedno, ani drugie."
+  ],
+  [
+   "h3",
+   "Czy mogę doliczyć lata, gdy płot był w posiadaniu rodziców?"
+  ],
+  [
+   "p",
+   "Tak. Spadkobierca dolicza czas posiadania spadkodawcy (art. 176 § 2 k.c.). Jeżeli rodzice byli w złej wierze, łącznie musi wyjść co najmniej 30 lat."
+  ],
+  [
+   "h3",
+   "Sąsiad kupił działkę niedawno. Czy to coś zmienia?"
+  ],
+  [
+   "p",
+   "Może zmienić. Jeżeli kupił ją od osoby wpisanej w księdze wieczystej i nie wiedział ani nie mógł łatwo się dowiedzieć o zasiedzeniu, chroni go rękojmia wiary publicznej ksiąg wieczystych (art. 5 i 6 u.k.w.h.). Kto działkę odziedziczył albo dostał w darowiźnie, takiej ochrony nie ma."
+  ],
+  [
+   "h3",
+   "Skąd wiadomo, czy byłem w dobrej, czy w złej wierze?"
+  ],
+  [
+   "p",
+   "Dobrą wiarę się domniemywa (art. 7 k.c.). Liczy się chwila objęcia posiadania: czy okoliczności usprawiedliwiały przekonanie, że płot stoi na własnym gruncie. Płot w miejscu starego, pokazanego przez sprzedającego, zwykle przemawia za dobrą wiarą."
+  ]
+ ]
+},
+{
+ "slug": "rozgraniczenie-dzialek-przed-sadem-spor-o-2-metry",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokół geodety, mapę i zdjęcia płotu z różnych lat, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rozgraniczenie działek przed sądem. Spór o 2 metry przy starym płocie",
+ "metaTitle": "Rozgraniczenie działek w sądzie: spór o 2 m i stary płot",
+ "metaDesc": "Geodeta wskazał granicę 2 m za płotem, a sąsiad żąda jego przesunięcia? Pokazuję, jak sąd rozgranicza działki i kiedy uwzględnia zasiedzenie pasa.",
+ "excerpt": "Płot stoi od 1978 r., a geodeta wskazuje granicę 2 m dalej. Pokazuję, jak sprawa o rozgraniczenie trafia do sądu i dlaczego sąd może wyznaczyć granicę wzdłuż płotu.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Zasiedzenie",
+ "tags": [
+  "rozgraniczenie działek",
+  "spór o granicę",
+  "zasiedzenie pasa gruntu",
+  "wznowienie znaków granicznych",
+  "art. 153 k.c.",
+  "płot na granicy"
+ ],
+ "cover": "/assets/blog-rozgraniczenie-dzialek-przed-sadem-spor-o-2-metry.jpg",
+ "coverAlt": "Okładka wpisu: „Spór o 2 metry – płot czy mapa?”, obok stary płot z siatki między dwiema działkami na wsi",
+ "related": [
+  "zasiedzenie-nieruchomosci"
+ ],
+ "faq": [
+  {
+   "q": "Czy wznowienie znaków granicznych przez geodetę rozstrzyga, gdzie jest granica?",
+   "a": "Nie. To czynność techniczna na zlecenie. Jeżeli wyniknie spór co do położenia znaków, rozstrzyga go sąd albo postępowanie rozgraniczeniowe."
+  },
+  {
+   "q": "Czy sąd w sprawie o rozgraniczenie może uwzględnić zasiedzenie pasa przy płocie?",
+   "a": "Tak, zasiedzenie należy do stanu prawnego z art. 153 k.c. i sąd może je wziąć pod uwagę z urzędu. Część sądów wymaga jednak, żeby najpierw dało się ustalić granicę z dokumentów. Wtedy przy starym płocie granicę wyznacza zwykle ostatni spokojny stan posiadania."
+  },
+  {
+   "q": "Sąsiad postawił nowy płot kilka lat temu. Czy to on wyznacza granicę?",
+   "a": "Co do zasady nie. Jeżeli płot stoi krócej niż 20 lat, a wcześniej sąsiad nie korzystał z pasa, zasiedzenia nie będzie. Jeżeli postawił go bez twojej zgody albo w czasie sporu, sąd ustali granicę według dokumentów albo stanu posiadania sprzed jego postawienia."
+  },
+  {
+   "q": "Czy mogę od razu złożyć wniosek o rozgraniczenie do sądu?",
+   "a": "Co do zasady nie. Rozgraniczenia dokonuje wójt, burmistrz albo prezydent miasta, a sprawa trafia do sądu po umorzeniu postępowania albo na żądanie strony po decyzji. Wyjątek: sprawa o własność albo o wydanie nieruchomości, w której sąd rozgranicza sam."
+  },
+  {
+   "q": "Ile kosztuje rozgraniczenie w sądzie?",
+   "a": "Opłata od wniosku wynosi 200 zł. Do tego dochodzą wydatki na biegłego geodetę."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Płot stoi w tym samym miejscu, odkąd pamiętasz. Nowy sąsiad zamawia geodetę, a ten wbija paliki 2 m za ogrodzeniem, po twojej stronie. Sąsiad mówi: „mapa nie kłamie, przesuń płot”. Ty nie zgadzasz się z pomiarem i nie wiesz, co dalej. Czy rozgraniczenie działek w sądzie przesądzi, że płot musi zniknąć?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Taki spór rzadko kończy się na geodecie. Zwykle zaczyna się w gminie, a kończy w sądzie, w sprawie o rozgraniczenie. Sąd nie patrzy tylko na mapę. Bierze pod uwagę także to, jak długo płot stoi w tym samym miejscu. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Dwie sąsiednie działki siedliskowe na wsi. Rodzice obecnej właścicielki kupili swoją działkę w latach 70. W 1978 r. ojciec postawił ogrodzenie z siatki na betonowych słupkach i podmurówce. W latach 80. w linii płotu stanęły garaż i komórka. Płotu nikt nigdy nie przesuwał."
+  ],
+  [
+   "p",
+   "Po śmierci sąsiada jego działkę kupił nowy właściciel. W 2025 r. zlecił geodecie wznowienie znaków granicznych. Geodeta oparł się na starej mapie i wskazał punkty graniczne od 1,2 do 2 m za płotem, po stronie właścicielki. Sporny pas miał ok. 60 m² i obejmował narożnik garażu. Właścicielka nie podpisała protokołu."
+  ],
+  [
+   "p",
+   "Sąsiad zażądał przesunięcia płotu i złożył do burmistrza wniosek o rozgraniczenie. Geodeta upoważniony przez burmistrza nie doprowadził do ugody. Dawnego pomiaru nie dało się pewnie odtworzyć, bo nie nawiązywał do osnowy geodezyjnej (czyli sieci punktów, od których mierzy się położenie granic). Burmistrz umorzył postępowanie i przekazał sprawę do sądu."
+  ],
+  [
+   "p",
+   "Sąd dopuścił dowód z opinii biegłego geodety, przesłuchał świadków i obejrzał zdjęcia oraz ortofotomapy (zdjęcia lotnicze) z różnych lat. Ustalił, że ogrodzenie stoi w tym samym miejscu ponad 40 lat, a rodzina właścicielki korzystała z pasa jak właściciel. Sąd wyznaczył granicę wzdłuż płotu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sąsiad ma w ręku protokół geodety i starą mapę. Właścicielka ma płot, garaż i ponad 40 lat spokojnego korzystania z pasa. Pytanie brzmi: co jest ważniejsze, mapa czy płot?"
+  ],
+  [
+   "p",
+   "W takich sprawach powtarzają się dwa nieporozumienia:"
+  ],
+  [
+   "ol",
+   [
+    "**Wznowienie znaków granicznych nie rozstrzyga sporu o granicę.** To czynność techniczna wykonywana na zlecenie właściciela. Jeżeli sąsiad się z nią nie zgadza, potrzebne jest rozgraniczenie. Różnicę między tymi czynnościami opisuję w tekście Wznowienie granic działki czy rozgraniczenie: co wybrać, gdy sąsiad przesunął płot.",
+    "**Powierzchnia działki z księgi wieczystej albo ewidencji gruntów nie przesądza, gdzie biegnie granica.** To liczba w dokumencie, a nie linia na gruncie."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw ustalam, od kiedy płot stoi w tym miejscu i czy ktoś go przesuwał. Od tego zależy, czy w grę wchodzi zasiedzenie pasa przy płocie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Rozgraniczenie reguluje ustawa – Prawo geodezyjne i kartograficzne (dalej: p.g.k.). Art. 29 ust. 1 p.g.k.:"
+  ],
+  [
+   "quote",
+   "„Rozgraniczenie nieruchomości ma na celu ustalenie przebiegu ich granic przez określenie położenia punktów i linii granicznych, utrwalenie tych punktów znakami granicznymi na gruncie oraz sporządzenie odpowiednich dokumentów.”"
+  ],
+  [
+   "p",
+   "Rozgraniczenia dokonują wójtowie (burmistrzowie, prezydenci miast), a w wypadkach określonych w ustawie sądy (art. 29 ust. 3 p.g.k.). Sprawa zaczyna się więc co do zasady w gminie. Do sądu trafia w dwóch sytuacjach:"
+  ],
+  [
+   "ol",
+   [
+    "**Nie ma ugody ani podstaw do decyzji.** Geodeta tymczasowo utrwala punkty graniczne według ostatniego stanu spokojnego posiadania (czyli przebiegu, który sąsiedzi przez dłuższy czas akceptowali bez sporu), dokumentów i wskazań stron, sporządza opinię i przekazuje dokumentację wójtowi. Wójt umarza postępowanie i przekazuje sprawę sądowi z urzędu (art. 34 ust. 1 i 2 p.g.k.).",
+    "**Wójt wydał decyzję, a strona się z nią nie zgadza.** Może w terminie 14 dni od doręczenia decyzji żądać przekazania sprawy sądowi (art. 33 ust. 3 p.g.k.)."
+   ]
+  ],
+  [
+   "p",
+   "Sąd rozpatruje sprawę w trybie postępowania nieprocesowego, czyli na wniosek, bez pozwu (art. 34 ust. 3 p.g.k.). Właściwy jest sąd położenia nieruchomości (art. 606 k.p.c.). Etapy postępowania w gminie opisuję w tekście Rozgraniczenie działek: gmina czy sąd, kto płaci i jak przebiega krok po kroku."
+  ],
+  [
+   "p",
+   "Według czego sąd ustala granicę, mówi art. 153 kodeksu cywilnego (dalej: k.c.):"
+  ],
+  [
+   "quote",
+   "„Jeżeli granice gruntów stały się sporne, a stanu prawnego nie można stwierdzić, ustala się granice według ostatniego spokojnego stanu posiadania. Gdyby również takiego stanu nie można było stwierdzić, a postępowanie rozgraniczeniowe nie doprowadziło do ugody między interesowanymi, sąd ustali granice z uwzględnieniem wszelkich okoliczności; może przy tym przyznać jednemu z właścicieli odpowiednią dopłatę pieniężną.”"
+  ],
+  [
+   "p",
+   "Kolejność kryteriów jest stała:"
+  ],
+  [
+   "ol",
+   [
+    "stan prawny,",
+    "ostatni spokojny stan posiadania,",
+    "wszelkie okoliczności, z ewentualną dopłatą pieniężną."
+   ]
+  ],
+  [
+   "p",
+   "Do stanu prawnego należy także zasiedzenie. Według art. 172 k.c. posiadacz nieruchomości niebędący jej właścicielem nabywa własność, jeżeli posiada ją nieprzerwanie od 20 lat jako posiadacz samoistny (czyli korzysta z gruntu jak właściciel), chyba że uzyskał posiadanie w złej wierze. Po 30 latach nabywa własność, choćby uzyskał posiadanie w złej wierze. Jeżeli posiadanie przeszło z rodziców na dzieci, do swojego czasu posiadania można doliczyć czas posiadania poprzednika (art. 176 k.c.)."
+  ],
+  [
+   "p",
+   "Przy wznowieniu znaków granicznych ustawa przewiduje drogę sądową na wypadek sporu. Art. 39 ust. 1 p.g.k.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli jednak wyniknie spór co do położenia znaków, strony mogą wystąpić do sądu o rozstrzygnięcie sprawy.”"
+  ],
+  [
+   "p",
+   "Ustawa nie mówi, jaki to ma być środek. W praktyce taki spór rozstrzyga się w rozgraniczeniu: wniosek składasz do wójta (burmistrza), a do sądu sprawa trafia po umorzeniu albo po decyzji. Sąd może też rozgraniczyć w procesie o wydanie pasa (art. 36 p.g.k.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Zasiedzenie pasa przy płocie to część stanu prawnego.** Sąd Okręgowy w Kielcach rozpoznawał sprawę bardzo podobną do opisanej. Ogrodzenie stało od 1974 r., w jego linii stanęły budynki, a dawnego pomiaru nie dało się odtworzyć, bo nie nawiązywał do osnowy. Sąd oddalił apelację co do przebiegu granicy i utrzymał granicę wzdłuż płotu. W postanowieniu z 27.08.2024, [II Ca 789/24](https://www.saos.org.pl/judgments/502216), napisał:"
+  ],
+  [
+   "quote",
+   "„Nie budzi wątpliwości, że jako stan prawny określony w regulacji art. 153 k.c. należy uwzględniać również stan wynikający z zasiedzenia przygranicznych pasów gruntu.”"
+  ],
+  [
+   "p",
+   "Sądy przyjęły też za biegłym, że sama powierzchnia działek nie ma znaczenia dla ustalenia przebiegu granicy."
+  ],
+  [
+   "p",
+   "**Sąd bierze zasiedzenie pod uwagę z urzędu.** Sąd Najwyższy w postanowieniu z 11.10.2019, [V CSK 304/18](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=yVvjRJcBZvGrB8P_z_3a), oddalił skargę kasacyjną (odwołanie do Sądu Najwyższego). Utrzymał rozgraniczenie według zasiedzenia pasa gruntu pod zabudowaniami, z którego wnioskodawczyni korzystała od 1967 r., choć dokumentacja geodezyjna była sprzeczna. SN powtórzył przy tym utrwaloną tezę:"
+  ],
+  [
+   "quote",
+   "„Ze względu na publicznoprawny aspekt prawidłowego określenia przebiegu granic, zmiany zasięgu prawa własności wynikające z zasiedzenia sąd uwzględnia z urzędu, bez potrzeby powoływania się na nie przez strony postępowania o rozgraniczenie (…)”"
+  ],
+  [
+   "p",
+   "**Pomiar geodety nie przesądza granicy.** Sąd Okręgowy w Łodzi w wyroku z 8.11.2022, [III Ca 309/22](https://www.saos.org.pl/judgments/506509) ([uzasadnienie](https://www.saos.org.pl/judgments/506510)), oddalił apelację sąsiada, który na podstawie pracy geodety chciał usunąć płot na koszt pozwanego. Powód przede wszystkim nie wykazał, że jest właścicielem działki. Sąd dodał jednak, że nawet gdyby to wykazał, powództwo i tak by nie przeszło. Pozwany twierdził, że płot zastępuje ogrodzenie z lat 70., i podniósł zarzut zasiedzenia. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Skoro więc pozwany podnosi zarzut zasiedzenia przygranicznego pasa gruntu to jest oczywistym, że pomiędzy stronami istnieje spór co do przebiegu granicy prawnej pomiędzy ich nieruchomościami.”"
+  ],
+  [
+   "p",
+   "Za sądem rejonowym przyjął, że przy takim sporze wznowienie znaków nie wystarczy. Potrzebne jest rozgraniczenie."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: najpierw dokumenty, a nowy płot nie wystarczy.** Sąd Okręgowy w Kielcach w postanowieniu z 8.01.2026, [II Ca 1973/25](https://www.saos.org.pl/judgments/548104), oddalił apelację właścicieli, którzy usunęli kamień wyznaczający zasięg użytkowania działek i w 2017 r. postawili płot bliżej działki sąsiadów. Sąd ustalił granicę według spokojnego posiadania sprzed 2017 r. Zasiedzenia nie przyjął: nie dało się ustalić zakresu własności z dokumentów, nie upłynęło 30 lat, a pozew o wydanie z 2018 r. przerwał bieg zasiedzenia. Za wcześniejszym orzecznictwem SN sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Tym samym warunkiem możliwości rozważania kwestii zasiedzenia przygranicznych pasów ziemi w ramach kryterium stanu prawnego granic gruntów jest uprzednie ustalenie przebiegu linii granicznej według dokumentów zaświadczających o zasięgu prawa własności sąsiadujących ze sobą właścicieli.”"
+  ],
+  [
+   "p",
+   "W orzecznictwie jest więc napięcie. Część sądów, za SN w sprawie V CSK 304/18, uwzględnia zasiedzenie także przy niepewnych dokumentach. Część wymaga najpierw ustalenia granicy z dokumentów. Przy płocie stojącym kilkadziesiąt lat wynik bywa podobny, bo granica i tak idzie linią spokojnego posiadania. Przy płocie postawionym niedawno albo w czasie sporu zasiedzenia nie będzie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Bądź przy pomiarze.** Geodeta wzywa strony na grunt za zwrotnym poświadczeniem odbioru, najpóźniej 7 dni przed terminem. Twoje nieusprawiedliwione niestawiennictwo nie wstrzymuje czynności. Jeżeli nie możesz przyjść z ważnego powodu, zgłoś to: geodeta wstrzyma czynności, najwyżej na miesiąc (art. 32 ust. 1, 3 i 4 p.g.k., przy wznowieniu znaków w zw. z art. 39 ust. 3 p.g.k.).",
+    "**Nie podpisuj protokołu, z którym się nie zgadzasz.** Z wznowienia znaków sporządza się protokół (art. 39 ust. 4 p.g.k.). Zgłoś do niego swoje zastrzeżenia: od kiedy stoi płot i że kwestionujesz wskazane punkty.",
+    "**Nie zawieraj ugody pod presją.** Ugoda zawarta przed geodetą ma moc ugody sądowej (art. 31 ust. 4 p.g.k.).",
+    "**Zbierz dowody wieku płotu.** Zdjęcia rodzinne, ortofotomapy z geoportalu z różnych lat, faktury za materiały, świadkowie, którzy pamiętają budowę. W takich sprawach od tego zaczynam.",
+    "**Sprawdź, czy bieg zasiedzenia nie został przerwany.** Szukam wcześniejszych pism, wezwań i spraw sądowych między sąsiadami. Sprawdzam też, czy płot nie był przestawiany.",
+    "**Pilnuj terminu.** Jeżeli wójt wyda decyzję o rozgraniczeniu, masz 14 dni od jej doręczenia na żądanie przekazania sprawy sądowi (art. 33 ust. 3 p.g.k.).",
+    "**W sądzie zgłoś dowody.** Wniosek o biegłego geodetę, świadkowie, zdjęcia. Opłata stała od wniosku o rozgraniczenie wynosi 200 zł (art. 39 ust. 1 pkt 2 ustawy o kosztach sądowych w sprawach cywilnych)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli sąsiad pozwie o wydanie pasa, sąd w tej sprawie przeprowadza także rozgraniczenie, jeżeli to potrzebne do rozstrzygnięcia, i zamieszcza rozstrzygnięcie o nim w orzeczeniu (art. 36 p.g.k.)."
+  ],
+  [
+   "p",
+   "Po zakończeniu sprawy orzeczenie wykonuje się z udziałem geodety (art. 37 ust. 1 p.g.k.). Sąd w ciągu 30 dni przesyła prawomocne orzeczenie z urzędu do sądu prowadzącego księgę wieczystą i do starosty, w celu ujawnienia go w księdze i w ewidencji gruntów i budynków (art. 37 ust. 2 p.g.k.)."
+  ],
+  [
+   "h2",
+   "6. Rozgraniczenie działek w sądzie to nie stwierdzenie zasiedzenia"
+  ],
+  [
+   "p",
+   "W sentencji (czyli rozstrzygnięciu) postanowienia o rozgraniczeniu nie ma „stwierdzenia zasiedzenia”. Jest przebieg granicy. Sąd nie podaje daty zasiedzenia ani nabywcy, bo zasiedzenie jest tylko przesłanką rozstrzygnięcia. Jego ocena w rozgraniczeniu nie wiąże w innych sprawach (V CSK 304/18)."
+  ],
+  [
+   "p",
+   "Jeżeli potrzebujesz orzeczenia o nabyciu własności pasa przez zasiedzenie, np. do księgi wieczystej albo do wydzielenia pasa, składasz osobny wniosek o stwierdzenie zasiedzenia (art. 609 § 1 k.p.c.). Opłata stała od takiego wniosku wynosi 2000 zł (art. 40 ustawy o kosztach sądowych w sprawach cywilnych). Więcej o samym zasiedzeniu piszę w tekście Zasiedzenie działki sąsiada: pas gruntu za płotem, spór o granicę i jak przerwać bieg zasiedzenia."
+  ],
+  [
+   "p",
+   "Koszty samego rozgraniczenia właściciele ponoszą po połowie (art. 152 k.c.). Koszty postępowania sądowego każdy uczestnik ponosi co do zasady sam. Jeżeli interesy uczestników są sprzeczne, sąd może stosunkowo rozdzielić obowiązek zwrotu kosztów albo włożyć go na jednego z nich (art. 520 § 1 i 2 k.p.c.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wznowienie znaków granicznych przez geodetę rozstrzyga, gdzie jest granica?"
+  ],
+  [
+   "p",
+   "Nie. To czynność techniczna na zlecenie. Jeżeli wyniknie spór co do położenia znaków, rozstrzyga go sąd albo postępowanie rozgraniczeniowe."
+  ],
+  [
+   "h3",
+   "Czy sąd w sprawie o rozgraniczenie może uwzględnić zasiedzenie pasa przy płocie?"
+  ],
+  [
+   "p",
+   "Tak, zasiedzenie należy do stanu prawnego z art. 153 k.c. i sąd może je wziąć pod uwagę z urzędu. Część sądów wymaga jednak, żeby najpierw dało się ustalić granicę z dokumentów. Wtedy przy starym płocie granicę wyznacza zwykle ostatni spokojny stan posiadania."
+  ],
+  [
+   "h3",
+   "Sąsiad postawił nowy płot kilka lat temu. Czy to on wyznacza granicę?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Jeżeli płot stoi krócej niż 20 lat, a wcześniej sąsiad nie korzystał z pasa, zasiedzenia nie będzie. Jeżeli postawił go bez twojej zgody albo w czasie sporu, sąd ustali granicę według dokumentów albo stanu posiadania sprzed jego postawienia."
+  ],
+  [
+   "h3",
+   "Czy mogę od razu złożyć wniosek o rozgraniczenie do sądu?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Rozgraniczenia dokonuje wójt, burmistrz albo prezydent miasta, a sprawa trafia do sądu po umorzeniu postępowania albo na żądanie strony po decyzji. Wyjątek: sprawa o własność albo o wydanie nieruchomości, w której sąd rozgranicza sam."
+  ],
+  [
+   "h3",
+   "Ile kosztuje rozgraniczenie w sądzie?"
+  ],
+  [
+   "p",
+   "Opłata od wniosku wynosi 200 zł. Do tego dochodzą wydatki na biegłego geodetę."
+  ]
+ ]
+},
+{
+ "slug": "zgoda-kowr-nabycie-ziemi-rolnej-nierolnik-wniosek-zbywcy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wypis z ewidencji gruntów, numer księgi wieczystej i projekt umowy przedwstępnej, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zgoda KOWR na nabycie ziemi rolnej przez nierolnika. Dlaczego wniosek składa sprzedający",
+ "metaTitle": "Zgoda KOWR na nabycie ziemi rolnej przez nierolnika",
+ "metaDesc": "Chcesz kupić 2 ha ziemi rolnej, a nie jesteś rolnikiem? Pokazuję, jak wygląda wniosek sprzedającego o zgodę KOWR, ogłoszenie, cena i obowiązki po zakupie.",
+ "excerpt": "Kupujący z miasta nie ma kwalifikacji rolniczych, a działka ma ponad 1 ha. Pokazuję, dlaczego zgodę KOWR może uzyskać tylko na wniosek sprzedającego i jak to zabezpieczyć w umowie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Grunty rolne i OZE",
+ "tags": [
+  "zgoda KOWR",
+  "nabycie nieruchomości rolnej",
+  "kupno ziemi rolnej bez statusu rolnika",
+  "ogłoszenie o nieruchomości rolnej",
+  "art. 2a ust. 4 u.k.u.r.",
+  "umowa przedwstępna"
+ ],
+ "cover": "/assets/blog-zgoda-kowr-nabycie-ziemi-rolnej-nierolnik-wniosek-zbywcy.jpg",
+ "coverAlt": "Okładka wpisu: „Ziemia rolna – bez rolnika?”, obok łąka i pole pod lasem z rzędem młodych drzewek owocowych",
+ "related": [
+  "zgoda-kowr"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę kupić 2 ha ziemi rolnej, jeśli nie jestem rolnikiem?",
+   "a": "Tak, ale tylko za zgodą Dyrektora Generalnego KOWR. Bez kwalifikacji rolniczych wniosek o zgodę składa sprzedający, po ogłoszeniu sprzedaży na platformie KOWR."
+  },
+  {
+   "q": "Czy przy działce poniżej 1 ha też potrzebuję zgody KOWR?",
+   "a": "Co do zasady nie. Ograniczenie, że nabywcą może być wyłącznie rolnik indywidualny, nie dotyczy nieruchomości rolnej (wszystkich sprzedawanych działek łącznie) o powierzchni mniejszej niż 1 ha (art. 2a ust. 3 pkt 1a u.k.u.r.). Jeżeli użytki rolne mają co najmniej 0,3 ha, pozostałe przepisy ustawy nadal się stosują, np. prawo pierwokupu dzierżawcy albo KOWR (art. 3 u.k.u.r.)."
+  },
+  {
+   "q": "Czy KOWR może skorzystać z prawa pierwokupu, jeżeli mam zgodę?",
+   "a": "Nie. Przy nabyciu za zgodą z art. 2a ust. 4 prawo pierwokupu nie przysługuje ani KOWR, ani dzierżawcy (art. 3 ust. 5 pkt 2 u.k.u.r.)."
+  },
+  {
+   "q": "Jak długo ważna jest zgoda KOWR?",
+   "a": "Rok od dnia, w którym decyzja stała się ostateczna (art. 2ba u.k.u.r.). W tym czasie trzeba zawrzeć umowę sprzedaży."
+  },
+  {
+   "q": "Czy po zakupie mogę wydzierżawić ziemię sąsiadowi?",
+   "a": "Przez 5 lat od nabycia nie, chyba że uzyskasz zgodę Dyrektora Generalnego KOWR (uzasadnioną ważnym interesem nabywcy lub interesem publicznym) albo dzierżawcą jest osoba bliska. Osoba fizyczna musi w tym okresie osobiście prowadzić gospodarstwo (art. 2b u.k.u.r.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Znalazłeś kawałek ziemi pod lasem. Dwa hektary łąki i pola, sprzedający się zgadza, cena ustalona. Chcesz posadzić sad, może trzymać kilka owiec. Idziesz do notariusza i słyszysz, że umowy nie będzie, bo nie jesteś rolnikiem i potrzebujesz zgody KOWR na nabycie ziemi rolnej."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "To nie koniec sprawy. Ustawa przewiduje zgodę Krajowego Ośrodka Wsparcia Rolnictwa (KOWR) na nabycie ziemi rolnej przez osobę, która nie jest rolnikiem indywidualnym. Jest jednak haczyk: jeżeli nie masz kwalifikacji rolniczych, wniosku o zgodę nie złożysz sam. Składa go sprzedający. Pokażę na przykładzie, jak to przeprowadzić i czego pilnować."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Kupujący jest informatykiem z dużego miasta. Chce kupić 2,3 ha łąki i gruntu ornego na wsi pod mały sad i wypas kilku owiec. Nie ma wykształcenia rolniczego ani stażu pracy w rolnictwie. Nie mieszka w gminie, w której leży działka."
+  ],
+  [
+   "p",
+   "Sprzedający, starszy rolnik, zgadza się na cenę 95 tys. zł. Notariusz odmawia sporządzenia umowy sprzedaży, bo działka ma ponad 1 ha, a kupujący nie jest rolnikiem indywidualnym."
+  ],
+  [
+   "p",
+   "Strony podpisują więc umowę przedwstępną w formie aktu notarialnego. Sprzedający zobowiązuje się w niej zamieścić ogłoszenie o sprzedaży na platformie KOWR z terminem odpowiedzi 30 dni i ceną 95 tys. zł. Jeżeli żaden rolnik nie odpowie, sprzedający w ciągu 2 miesięcy złoży wniosek o zgodę, wskazując kupującego jako nabywcę. Za wycofanie się z tego obowiązku umowa przewiduje karę umowną."
+  ],
+  [
+   "p",
+   "Nikt z rolników nie odpowiada na ogłoszenie. Sprzedający składa wniosek, a kupujący zobowiązuje się prowadzić działalność rolniczą. Dyrektor Generalny KOWR wyraża zgodę. Strony zawierają umowę przyrzeczoną, czyli właściwą umowę sprzedaży u notariusza, przed upływem roku od dnia, w którym decyzja stała się ostateczna (czyli nie przysługuje już od niej odwołanie)."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Kupujący ma dwa problemy naraz."
+  ],
+  [
+   "p",
+   "Pierwszy: nie może kupić tej ziemi tak, jak kupuje się mieszkanie. Nieruchomość rolną o powierzchni co najmniej 1 ha może co do zasady nabyć tylko rolnik indywidualny. Rolnikiem indywidualnym w rozumieniu ustawy nie zostaje się przez sam zakup ziemi. Potrzebne są kwalifikacje rolnicze, 5 lat zamieszkania w gminie i 5 lat osobistego prowadzenia gospodarstwa."
+  ],
+  [
+   "p",
+   "Drugi: zgoda zależy od sprzedającego. Dla osoby fizycznej bez gospodarstwa realne są dwie drogi z art. 2a ust. 4. Własny wniosek nabywcy wymaga kwalifikacji rolniczych, których kupujący nie ma. Zostaje wniosek zbywcy, czyli sprzedającego. A sprzedającego nikt do tego wniosku nie zmusi, jeżeli strony nie zapiszą tego w umowie."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam w wypisie z ewidencji gruntów powierzchnię użytków rolnych i przeznaczenie działki w miejscowym planie. Od tych dwóch danych zależy, czy ustawa w ogóle ma zastosowanie. Dopiero potem układam umowę przedwstępną."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zasadę wyraża art. 2a ust. 1 ustawy o kształtowaniu ustroju rolnego (dalej: u.k.u.r.):"
+  ],
+  [
+   "quote",
+   "„Nabywcą nieruchomości rolnej może być wyłącznie rolnik indywidualny, chyba że ustawa stanowi inaczej.”"
+  ],
+  [
+   "p",
+   "Zgodę przewiduje art. 2a ust. 4. Wydaje ją Dyrektor Generalny KOWR w drodze decyzji administracyjnej, na wniosek:"
+  ],
+  [
+   "quote",
+   "„1) zbywcy nieruchomości rolnej, jeżeli: a) wykaże, że nie było możliwości sprzedaży nieruchomości rolnej podmiotom, o których mowa w ust. 1 (…), b) nabywca nieruchomości rolnej zobowiąże się do prowadzenia działalności rolniczej na nabywanej nieruchomości rolnej, c) w wyniku nabycia nieruchomości rolnej nie dojdzie do nadmiernej koncentracji gruntów rolnych, d) cena sprzedaży nieruchomości rolnej nie jest niższa niż 95 % ceny zawartej w ogłoszeniu o zamiarze sprzedaży nieruchomości rolnej (…)”"
+  ],
+  [
+   "p",
+   "Druga ścieżka to wniosek samej osoby fizycznej, która zamierza utworzyć gospodarstwo rodzinne (art. 2a ust. 4 pkt 2). Składa go osoba, która „posiada kwalifikacje rolnicze”, zobowiąże się prowadzić działalność rolniczą i mieszkać przez 5 lat w gminie położenia jednej z nieruchomości."
+  ],
+  [
+   "p",
+   "Jak wykazać, że nie dało się sprzedać ziemi rolnikowi? Art. 2a ust. 4b wskazuje, kiedy uważa się ten warunek za spełniony, w tym:"
+  ],
+  [
+   "quote",
+   "„1) żaden rolnik indywidualny nie złożył odpowiedzi na ogłoszenie o nieruchomości rolnej zamieszczone w systemie teleinformatycznym (…)”"
+  ],
+  [
+   "p",
+   "Ten sam przepis dodaje próg ceny. Cena ziemi niezabudowanej i bez nasadzeń podana w ogłoszeniu nie może przewyższać o 50% lub więcej średniej ceny sprzedaży gruntów ornych za 1 ha w obrocie prywatnym w danym województwie, podanej przez GUS za poprzedni kwartał, chyba że zbywca ma operat szacunkowy (wycenę rzeczoznawcy majątkowego) wykazujący wyższą wartość (art. 2a ust. 4b pkt 2)."
+  ],
+  [
+   "p",
+   "Termin na odpowiedź w ogłoszeniu nie może być krótszy niż 30 dni od zamieszczenia (art. 2a ust. 4d pkt 5). Odpowiedź rolnika nie liczy się, jeżeli zaproponował cenę niższą o ponad 5% od ceny z ogłoszenia albo spóźnił się z odpowiedzią (art. 2a ust. 4c)."
+  ],
+  [
+   "p",
+   "Najważniejszy termin dla sprzedającego zawiera art. 2a ust. 4h:"
+  ],
+  [
+   "quote",
+   "„Jeżeli wniosek, o którym mowa w ust. 4, został złożony po upływie 6 miesięcy od dnia upływu terminu, o którym mowa w ust. 4d pkt 5, Dyrektor Generalny Krajowego Ośrodka odmawia wyrażenia zgody na nabycie nieruchomości rolnej.”"
+  ],
+  [
+   "p",
+   "Przy nabyciu za zgodą KOWR nie przysługuje prawo pierwokupu (art. 3 ust. 5 pkt 2)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Sprzedający nie ma obowiązku występować o zgodę.** Sąd Apelacyjny w Krakowie w wyroku z 5.11.2021, [I AGa 153/21](https://www.saos.org.pl/judgments/454692), oddalił apelację nabywcy niebędącego rolnikiem, który wygrał konkurs ofert syndyka i zapłacił cenę, ale umowy przenoszącej własność nie zawarto. Nabywca zarzucał, że to sprzedający mógł wystąpić do KOWR o zgodę. Sąd zauważył na marginesie: „Ubocznie zatem jedynie zauważyć należy, że art. 2a ust. 4 pkt 1 u.k.u.r. nie nakłada na zbywcę obowiązku występowania o zgodę na sprzedaż nieruchomości.” Sprawa dotyczyła brzmienia ustawy z 2016 r. Dziś taka sprzedaż (udział w gruncie poniżej 1 ha, przez syndyka) w ogóle nie wymagałaby zgody (art. 2a ust. 3 pkt 1a i 9). Reguła się nie zmieniła: wniosek z art. 2a ust. 4 pkt 1 nadal składa wyłącznie zbywca."
+  ],
+  [
+   "p",
+   "**KOWR może przejąć działkę, jeżeli nabywca nie wykona zobowiązania.** Sąd Okręgowy w Olsztynie w wyroku z 27.06.2024, [I C 355/23](https://www.saos.org.pl/judgments/525121), uwzględnił powództwo KOWR: KOWR nabył od pozwanego działkę rolną o powierzchni ok. 4 ha za wartość rynkową ustaloną przez biegłego. Pozwany uzyskał zgodę na nabycie w celu utworzenia gospodarstwa rodzinnego i zobowiązał się mieszkać 5 lat w gminie. Kontrola wykazała, że tam nie mieszka. Tłumaczył to ślubem, narodzinami dziecka i pandemią. Sąd uznał: „Z całą pewnością wstąpienie w związek małżeński czy też urodzenie się dziecka nie są zdarzeniami nagłymi czy też losowymi.” Sprawa dotyczyła dawnego brzmienia art. 9 ust. 3. Obecne obejmuje też zobowiązanie do prowadzenia działalności rolniczej i nie przewiduje już wyjątku dla ważnych względów gospodarczych, społecznych lub losowych."
+  ],
+  [
+   "p",
+   "**Obejście ustawy nie działa.** Sąd Okręgowy w Olsztynie w postanowieniu z 19.02.2024, [IX Ca 596/23](https://www.saos.org.pl/judgments/509220), oddalił apelację od odmowy wpisu własności do księgi wieczystej. Umowa sprzedaży 8 ha gruntu rolnego zawarta bez zgody KOWR była nieważna, mimo że na działce realizowano farmę fotowoltaiczną na podstawie warunków zabudowy i pozwolenia na budowę wydanych spółce-inwestorowi. Sąd rejonowy, a za nim sąd okręgowy, przyjął, że „wydanie decyzji o warunkach zabudowy nie powoduje w odniesieniu do nieruchomości rolnych wyłączenia stosowania przepisów o kształtowaniu ustroju rolnego”. Sąd wieczystoksięgowy sam bada, czy grunt jest rolny."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, żeby uzyskać zgodę KOWR na nabycie ziemi rolnej przez nierolnika"
+  ],
+  [
+   "p",
+   "Kolejność jest ważna. Każdy krok ma swój termin."
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy ustawa ma zastosowanie.** Ustawy nie stosuje się do nieruchomości, w których powierzchnia użytków rolnych jest mniejsza niż 0,3 ha (art. 1a pkt 1 lit. b). Ograniczenia co do nabywcy nie dotyczą nieruchomości (łącznie wszystkich sprzedawanych działek) o powierzchni mniejszej niż 1 ha (art. 2a ust. 3 pkt 1a). Poza ustawą są też grunty przeznaczone w miejscowym planie na cele inne niż rolne (art. 2 pkt 1).",
+    "**Podpisz umowę przedwstępną, która zobowiązuje sprzedającego.** Zawrzyj ją w formie aktu notarialnego. Wtedy, gdy zgoda zostanie wydana, możesz żądać zawarcia umowy przyrzeczonej, a nie tylko odszkodowania (art. 390 § 2 k.c.). Zapisz w niej: obowiązek zamieszczenia ogłoszenia na platformie KOWR z określoną ceną i terminem odpowiedzi co najmniej 30 dni, obowiązek złożenia wniosku o zgodę ze wskazaniem ciebie jako nabywcy, konkretny termin na wniosek (krótszy niż ustawowe 6 miesięcy), zakaz wycofania wniosku i karę umowną. Bez takich zapisów zostajesz z tym, co opisał Sąd Apelacyjny w Krakowie.",
+    "**Ustal cenę zgodną z ogłoszeniem.** Cena w umowie nie może być niższa niż 95% ceny z ogłoszenia. Cena w ogłoszeniu musi mieścić się w progu z art. 2a ust. 4b pkt 2 albo mieć oparcie w operacie szacunkowym.",
+    "**Przygotuj wniosek.** Wniosek zawiera uzasadnienie: cel nabycia i przewidywany sposób wykorzystania nieruchomości (art. 2a ust. 5b pkt 3). Kiedy przygotowuję taki wniosek, opisuję plan konkretnie: co będzie uprawiane, jakie zwierzęta, jak kupujący będzie osobiście prowadził gospodarstwo. Załączniki wymienia art. 2a ust. 5c, m.in. wypis z ewidencji gruntów i oświadczenie zbywcy o braku możliwości sprzedaży rolnikowi indywidualnemu.",
+    "**Pilnuj 6 miesięcy od końca terminu odpowiedzi na ogłoszenie.** Spóźniony wniosek kończy się obowiązkową odmową (art. 2a ust. 4h).",
+    "**Zawrzyj umowę przyrzeczoną w ciągu roku.** Zgoda traci ważność po roku od dnia, w którym decyzja stała się ostateczna (art. 2ba)."
+   ]
+  ],
+  [
+   "p",
+   "Jako nabywca jesteś stroną postępowania (art. 2a ust. 5a). Możesz składać wyjaśnienia i dokumenty. Od odmowy przysługuje odwołanie do ministra właściwego do spraw rozwoju wsi (art. 2a ust. 5). Wnosi się je w terminie 14 dni od doręczenia decyzji, za pośrednictwem Dyrektora Generalnego KOWR (art. 129 k.p.a.)."
+  ],
+  [
+   "p",
+   "Uwaga na jeden scenariusz. Jeżeli na ogłoszenie odpowie rolnik indywidualny z ceną niższą najwyżej o 5% od ogłoszonej, warunek braku możliwości sprzedaży rolnikowi co do zasady nie jest spełniony. Wyjątek: okoliczności wskazują, że ten rolnik utracił zainteresowanie zakupem, np. nie przystąpił do umowy (art. 2a ust. 4b pkt 3). Trzeba to udokumentować. Bez tego zgody nie będzie, a KOWR nie ma obowiązku odkupić ziemi od sprzedającego (art. 2a ust. 6a pkt 1)."
+  ],
+  [
+   "h2",
+   "6. Po zgodzie: 5 lat obowiązków"
+  ],
+  [
+   "p",
+   "Zgoda nie zamyka sprawy. Art. 2b ust. 1 u.k.u.r. stanowi:"
+  ],
+  [
+   "quote",
+   "„Nabywca nieruchomości rolnej jest obowiązany prowadzić gospodarstwo rolne, w skład którego weszła nabyta nieruchomość rolna, przez okres co najmniej 5 lat od dnia nabycia przez niego tej nieruchomości, a w przypadku osoby fizycznej prowadzić to gospodarstwo osobiście.”"
+  ],
+  [
+   "p",
+   "W tym czasie nieruchomości nie można zbyć ani oddać w posiadanie innym podmiotom (art. 2b ust. 2). Wydzierżawienie łąki sąsiadowi to właśnie oddanie w posiadanie. Wcześniej jest to możliwe tylko za zgodą Dyrektora Generalnego KOWR, wydawaną w przypadkach uzasadnionych ważnym interesem nabywcy lub interesem publicznym (art. 2b ust. 3). Zgody nie potrzeba m.in. przy zbyciu lub oddaniu w posiadanie osobie bliskiej (art. 2b ust. 4 pkt 1 lit. a)."
+  ],
+  [
+   "p",
+   "Działalność rolnicza to produkcja roślinna lub zwierzęca, w tym ogrodnicza i sadownicza (art. 2 pkt 3). Działka ma służyć produkcji, a nie tylko wypoczynkowi."
+  ],
+  [
+   "p",
+   "Jeżeli nabywca nie wykona zobowiązania albo w okresie 5 lat nie podejmie lub zaprzestanie prowadzenia gospodarstwa, KOWR może wystąpić do sądu o nabycie własności nieruchomości za cenę odpowiadającą jej wartości rynkowej według stanu z chwili nabycia (art. 9 ust. 3). Umowa zawarta bez wymaganej zgody jest nieważna (art. 9 ust. 1)."
+  ],
+  [
+   "p",
+   "Dlatego przed umową przedwstępną pytam kupującego wprost, kto i jak będzie na tej ziemi pracował przez 5 lat. Jeżeli odpowiedź brzmi „nikt, to ma być działka rekreacyjna”, ta ścieżka nie jest dla niego."
+  ],
+  [
+   "p",
+   "Więcej o samej procedurze piszę w tekście Zgoda KOWR na nabycie nieruchomości rolnej: kiedy jest potrzebna i jak ją uzyskać. O limitach powierzchni przy zakupie bez statusu rolnika przeczytasz w tekście Kupno działki rolnej bez statusu rolnika: co możesz kupić, jakie są limity i kiedy potrzebna jest zgoda. Kiedy KOWR może przejąć działkę w inny sposób, opisuję w tekście Prawo pierwokupu KOWR: kiedy KOWR może przejąć działkę, terminy i co z ceną."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę kupić 2 ha ziemi rolnej, jeśli nie jestem rolnikiem?"
+  ],
+  [
+   "p",
+   "Tak, ale tylko za zgodą Dyrektora Generalnego KOWR. Bez kwalifikacji rolniczych wniosek o zgodę składa sprzedający, po ogłoszeniu sprzedaży na platformie KOWR."
+  ],
+  [
+   "h3",
+   "Czy przy działce poniżej 1 ha też potrzebuję zgody KOWR?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Ograniczenie, że nabywcą może być wyłącznie rolnik indywidualny, nie dotyczy nieruchomości rolnej (wszystkich sprzedawanych działek łącznie) o powierzchni mniejszej niż 1 ha (art. 2a ust. 3 pkt 1a u.k.u.r.). Jeżeli użytki rolne mają co najmniej 0,3 ha, pozostałe przepisy ustawy nadal się stosują, np. prawo pierwokupu dzierżawcy albo KOWR (art. 3 u.k.u.r.)."
+  ],
+  [
+   "h3",
+   "Czy KOWR może skorzystać z prawa pierwokupu, jeżeli mam zgodę?"
+  ],
+  [
+   "p",
+   "Nie. Przy nabyciu za zgodą z art. 2a ust. 4 prawo pierwokupu nie przysługuje ani KOWR, ani dzierżawcy (art. 3 ust. 5 pkt 2 u.k.u.r.)."
+  ],
+  [
+   "h3",
+   "Jak długo ważna jest zgoda KOWR?"
+  ],
+  [
+   "p",
+   "Rok od dnia, w którym decyzja stała się ostateczna (art. 2ba u.k.u.r.). W tym czasie trzeba zawrzeć umowę sprzedaży."
+  ],
+  [
+   "h3",
+   "Czy po zakupie mogę wydzierżawić ziemię sąsiadowi?"
+  ],
+  [
+   "p",
+   "Przez 5 lat od nabycia nie, chyba że uzyskasz zgodę Dyrektora Generalnego KOWR (uzasadnioną ważnym interesem nabywcy lub interesem publicznym) albo dzierżawcą jest osoba bliska. Osoba fizyczna musi w tym okresie osobiście prowadzić gospodarstwo (art. 2b u.k.u.r.)."
+  ]
+ ]
+},
+{
+ "slug": "kowr-skorzystal-z-prawa-pierwokupu-co-z-kupujacym-i-cena",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę warunkową oraz oświadczenie KOWR, jeżeli już je masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "KOWR skorzystał z prawa pierwokupu. Co odzyska kupujący i kto spiera się o cenę",
+ "metaTitle": "KOWR skorzystał z prawa pierwokupu: co z ceną i kupującym",
+ "metaDesc": "KOWR przejął działkę z umowy warunkowej? Pokazuję, od kogo kupujący odzyskuje zaliczkę, co z kosztami notariusza i kredytu i kto spiera się o cenę.",
+ "excerpt": "Umowa warunkowa podpisana, zaliczka wpłacona, a KOWR wykonuje prawo pierwokupu. Pokazuję, co odzyskuje kupujący, czego nie odzyska i dlaczego spór o cenę toczy się bez niego.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Grunty rolne i OZE",
+ "tags": [
+  "prawo pierwokupu KOWR",
+  "umowa warunkowa",
+  "zwrot zaliczki",
+  "ustalenie ceny przez sąd",
+  "art. 3 ust. 8 u.k.u.r.",
+  "nieruchomość rolna"
+ ],
+ "cover": "/assets/blog-kowr-skorzystal-z-prawa-pierwokupu-co-z-kupujacym-i-cena.jpg",
+ "coverAlt": "Okładka wpisu: „KOWR przejął ziemię – a kupujący?”, obok rozległe pola uprawne z polną drogą i zabudowaniami gospodarstwa w tle",
+ "related": [
+  "zgoda-kowr"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę zatrzymać przejęcie działki przez KOWR?",
+   "a": "Jeżeli pierwokup przysługiwał i KOWR złożył oświadczenie w terminie i w formie aktu notarialnego, umowa powstaje między sprzedawcą a KOWR. Sprawdź jednak, czy nie zachodzi jedno z wyłączeń z części 6."
+  },
+  {
+   "q": "Czy KOWR odda mi zaliczkę?",
+   "a": "Nie. Zaliczkę wpłaciłeś sprzedawcy i od niego jej żądasz. KOWR płaci cenę sprzedawcy."
+  },
+  {
+   "q": "Czy mogę wziąć udział w sporze o cenę?",
+   "a": "Nie jesteś stroną tego sporu. Z powództwem o ustalenie ceny może wystąpić tylko wykonujący prawo pierwokupu, w 14 dni od złożenia oświadczenia. Spór toczy się między KOWR a sprzedawcą."
+  },
+  {
+   "q": "Czy sąd naprawdę obniża cenę?",
+   "a": "Tylko przy rażącej różnicy między ceną a wartością rynkową. Jeżeli różnica mieści się w granicach uczciwych negocjacji, sąd oddala powództwo i obowiązuje cena z umowy."
+  },
+  {
+   "q": "Czy dostanę zwrot kosztów notariusza?",
+   "a": "Tylko jeżeli przewiduje to umowa warunkowa. Nie znam orzeczenia, które przyznałoby kupującemu zwrot tych kosztów bez takiego zapisu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Podpisujesz u notariusza umowę kupna pól. Wpłacasz sprzedawcy zaliczkę, płacisz notariuszowi, bank liczy już prowizję od kredytu. Po miesiącu przychodzi wiadomość: Krajowy Ośrodek Wsparcia Rolnictwa (KOWR) wykonał prawo pierwokupu. Ziemię kupuje państwo, KOWR zapowiada spór o cenę, a ty zostajesz z rachunkami."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsze pytania są zawsze te same. Czy da się jeszcze walczyć o działkę? Kto odda pieniądze? I co znaczy zapowiedź KOWR, że „cena jest zawyżona”? Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo rolników prowadzące gospodarstwo rodzinne kupuje 18 ha pól za 950 tys. zł. Działka leży ok. 60 km od ich domu, w gminie, która nie graniczy z gminą ich zamieszkania. Dlatego nie działa wyjątek dla powiększenia gospodarstwa rodzinnego (o nim w części 6) i KOWR ma prawo pierwokupu. U notariusza podpisują umowę sprzedaży pod warunkiem, że KOWR nie wykona prawa pierwokupu. Przy umowie płacą sprzedawcy 250 tys. zł zaliczki. Resztę ma pokryć kredyt, o który już wystąpili w banku: jest wycena, jest prowizja. Pokrywają też taksę notarialną."
+  ],
+  [
+   "p",
+   "Umowa zawiera dwa ważne zapisy. Jeżeli KOWR wykona pierwokup, sprzedawca zwróci zaliczkę w 30 dni. W tym zakresie sprzedawca poddał się egzekucji w akcie notarialnym (czyli zgodził się, że komornik ściągnie zwrot bez procesu)."
+  ],
+  [
+   "p",
+   "Po czterech tygodniach KOWR składa w formie aktu notarialnego oświadczenie o wykonaniu prawa pierwokupu. Zapowiada, że wystąpi do sądu o ustalenie ceny, bo jego zdaniem grunt jest wart ok. 700 tys. zł. Sprzedawca zdążył już wydać część zaliczki na spłatę własnych długów."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Kupujący chcą wiedzieć trzy rzeczy: czy mogą zatrzymać transakcję, kto zwróci im pieniądze i czy mogą bronić ceny z umowy."
+  ],
+  [
+   "p",
+   "Odpowiedź na pierwsze pytanie jest prosta i niekorzystna. Na dwa pozostałe odpowiada przede wszystkim treść umowy warunkowej, którą podpisali miesiąc wcześniej."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sytuację, zaczynam od trzech dokumentów: umowy warunkowej, oświadczenia KOWR o wykonaniu pierwokupu i umowy kredytowej. Szukam w nich odpowiedzi na jedno pytanie: kto, komu i w jakim terminie ma coś zapłacić, jeżeli warunek się nie spełni."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Prawo pierwokupu KOWR wynika z art. 3 ust. 4 ustawy o kształtowaniu ustroju rolnego (dalej: u.k.u.r.):"
+  ],
+  [
+   "quote",
+   "„W przypadku braku uprawnionego do pierwokupu, o którym mowa w ust. 1, albo niewykonania przez niego tego prawa, prawo pierwokupu przysługuje z mocy ustawy Krajowemu Ośrodkowi działającemu na rzecz Skarbu Państwa.”"
+  ],
+  [
+   "p",
+   "Dlatego umowa musi być warunkowa. Art. 597 § 1 k.c. stanowi, że rzecz objętą prawem pierwokupu można sprzedać osobie trzeciej „tylko pod warunkiem, że uprawniony do pierwokupu swego prawa nie wykona”. Jeżeli pierwokup przysługuje z mocy ustawy Skarbowi Państwa, sprzedaż dokonana bezwarunkowo jest nieważna (art. 599 § 2 k.c.)."
+  ],
+  [
+   "p",
+   "O treści umowy notariusz zawiadamia uprawnionych do pierwokupu (art. 3 ust. 2). Co do nieruchomości KOWR ma na decyzję miesiąc od otrzymania zawiadomienia (art. 598 § 2 k.c.). Oświadczenie składa w formie aktu notarialnego, wysyła je sprzedawcy poleconym i publikuje w BIP (art. 3 ust. 10 i 11)."
+  ],
+  [
+   "p",
+   "Najważniejszy dla kupującego jest skutek. Art. 600 § 1 k.c.:"
+  ],
+  [
+   "quote",
+   "„Przez wykonanie prawa pierwokupu dochodzi do skutku między zobowiązanym a uprawnionym umowa sprzedaży tej samej treści, co umowa zawarta przez zobowiązanego z osobą trzecią, chyba że przepis szczególny stanowi inaczej.”"
+  ],
+  [
+   "p",
+   "Umowa powstaje więc między sprzedawcą a KOWR. Kupujący z umowy warunkowej jest w tym przepisie „osobą trzecią”."
+  ],
+  [
+   "p",
+   "Przepis szczególny o cenie to art. 3 ust. 8 u.k.u.r.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli cena sprzedawanej nieruchomości rażąco odbiega od jej wartości rynkowej, wykonujący prawo pierwokupu może, w terminie 14 dni od dnia złożenia oświadczenia o wykonaniu prawa pierwokupu, wystąpić do sądu o ustalenie ceny tej nieruchomości.”"
+  ],
+  [
+   "p",
+   "KOWR może zapłacić niesporną część ceny przed wystąpieniem do sądu (art. 3 ust. 8a). Jeżeli sąd stwierdzi rażącą różnicę, ustala cenę „odpowiadającą wartości rynkowej nieruchomości rolnej określonej zgodnie z przepisami o gospodarce nieruchomościami, z uwzględnieniem jej obciążeń” (art. 3 ust. 9)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Kupujący jest zwolniony z umowy i odzyskuje wpłatę od sprzedawcy.** Sąd Najwyższy w [wyroku z 14.12.2007, III CSK 181/07](https://www.saos.org.pl/judgments/164998) orzekał o sprzedaży warunkowej, w której pierwokup wykonał dzierżawca, a nabywcę wyłoniono w przetargu. SN uznał, że nabywca po zawiadomieniu o tym oświadczeniu „jest zwolniony z zobowiązania zaciągniętego w umowie sprzedaży zawartej pod warunkiem i należy się mu zwrot wadium” (wadium to tu wpłata nabywcy złożona w przetargu). SN podkreślił też, że nabywcy, jako osoby trzeciej, „nie łączył z nim żaden stosunek zobowiązaniowy” (z uprawnionym do pierwokupu). Skarga kasacyjna sprzedawcy została oddalona. Wyrok jest stary i nie dotyczył KOWR, ale przepisy k.c. o skutkach pierwokupu się nie zmieniły."
+  ],
+  [
+   "p",
+   "**Sprzedawca musi liczyć się ze zwrotem zaliczki.** Sąd Apelacyjny w Krakowie w [wyroku z 26.11.2025, I ACa 280/23](https://www.saos.org.pl/judgments/544876) badał sprawę bardzo podobną do opisanej. Kupujący wpłacili 400 tys. zł zaliczki, a sprzedawca zobowiązał się zwrócić ją w 30 dni od doręczenia oświadczenia KOWR i poddał się egzekucji. KOWR wykonał pierwokup, zapowiedział spór o cenę i wstrzymał zapłatę. Sprzedawca wcześniej wydał zaliczkę, więc niedoszli kupujący uzyskali nakazy zapłaty i zajęli cenę należną mu od KOWR. Sprzedawca pozwał potem KOWR o odszkodowanie i przegrał. Sąd uznał, że szkodę spowodowała jego własna decyzja o wydaniu pieniędzy, choć „powinien był liczyć się z obowiązkiem zwrotu” zaliczki. Apelacja została oddalona."
+  ],
+  [
+   "p",
+   "**Przegrany spór o cenę kosztuje KOWR odsetki.** Sąd Okręgowy w Warszawie w [wyroku z 17.05.2024, XXIV C 371/22](https://orzeczenia.ms.gov.pl/details/$N/154505000007203_XXIV_C_000371_2022_Uz_2024-06-17_001) zasądził od KOWR odsetki na rzecz sprzedawców po tym, jak KOWR prawomocnie przegrał sprawę o ustalenie ceny. Sąd napisał: „wytoczenie przez pozwanego z powództwa o ustalenie ceny nieruchomości nie zwalniało go z obowiązku zapłacenia odsetek od ceny sprzedaży określonej w umowie”. Wyrok jest nieprawomocny. Inna jest kwestia odszkodowania: w sprawie I ACa 280/23 KOWR zapłacił sprzedawcy w ugodzie cenę z odsetkami ustawowymi, a SA w Krakowie uznał, że korzystając z art. 3 ust. 8, KOWR nie popadł w zwłokę, i odmówił dalszego odszkodowania."
+  ],
+  [
+   "p",
+   "**„Rażąco” to nie każda różnica.** Sąd Apelacyjny w Szczecinie w [wyroku z 27.01.2022, I ACa 831/21](https://www.saos.org.pl/judgments/467173) oddalił apelację Skarbu Państwa w sporze o cenę gruntów przeznaczonych do zalesienia. Sprawa dotyczyła ustawy o lasach, ale tamten przepis o ustaleniu ceny zbudowano podobnie jak art. 3 ust. 8 u.k.u.r. Sąd wskazał, że za rażącą uznać należy różnicę, „która nie może być wynikiem uczciwych negocjacji”. Różnica ok. 30% nie została uznana za rażącą, a sam operat zamówiony przez uprawnionego nie wystarczył. To pogląd jednego sądu apelacyjnego."
+  ],
+  [
+   "p",
+   "Nie znalazłem orzeczenia, w którym KOWR albo sprzedawca musiałby zwrócić kupującemu koszty notariusza lub kredytu po wykonaniu pierwokupu. Piszę to wprost, bo od tego zależy, czego można realnie żądać."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Po wykonaniu pierwokupu:**"
+  ],
+  [
+   "ol",
+   [
+    "**Nie walcz o działkę z KOWR.** Umowa sprzedaży powstała między sprzedawcą a KOWR (art. 600 § 1 k.c.). Kupujący nie jest jej stroną.",
+    "**Żądaj zwrotu zaliczki od sprzedawcy, nie od KOWR.** Jeżeli umowa przewiduje termin zwrotu i poddanie się egzekucji, po jego upływie i po nadaniu klauzuli wykonalności (postanowienie sądu, które pozwala skierować akt do komornika) akt notarialny może być podstawą egzekucji. Jeżeli umowa milczy, podstawą jest świadczenie nienależne (pieniądze zatrzymane bez podstawy): „podstawa świadczenia odpadła” (art. 410 § 2 k.c.).",
+    "**Przy zadatku** co do zasady należy się zwrot w pojedynczej wysokości. Art. 394 § 3 k.c. stanowi, że tak jest, gdy niewykonanie umowy nastąpiło wskutek okoliczności, za które żadna ze stron nie ponosi odpowiedzialności. Sprzedawca nie płaci podwójnie tylko dlatego, że KOWR skorzystał ze swojego prawa.",
+    "**Jeżeli sprzedawca zwleka,** możesz zająć cenę należną mu od KOWR. Tak zrobili kupujący w sprawie z Krakowa. To pieniądze, które sprzedawca dopiero otrzyma, więc można je zająć, nawet gdy zaliczkę już wydał. W opisanej sprawie kupujący po 30 dniach kierują akt z klauzulą wykonalności do komornika, który zajmuje cenę należną sprzedawcy od KOWR.",
+    "**Koszty notariusza i kredytu** sprawdź w umowie warunkowej i w umowie kredytowej. Jeżeli nie ma w nich zapisu o tym, kto je ponosi przy pierwokupie, nie obiecuję ich odzyskania."
+   ]
+  ],
+  [
+   "p",
+   "**Przed podpisaniem umowy warunkowej** (tu jest najwięcej do zrobienia):"
+  ],
+  [
+   "ol",
+   [
+    "Zapisz termin zwrotu zaliczki liczony od doręczenia oświadczenia KOWR.",
+    "Zażądaj poddania się przez sprzedawcę egzekucji co do zwrotu zaliczki.",
+    "Ustal, kto ponosi koszty notarialne, jeżeli KOWR wykona pierwokup.",
+    "W umowie kredytowej zadbaj, aby uruchomienie kredytu zależało od spełnienia warunku.",
+    "Rozważ, czy wpłacać cokolwiek przed upływem miesiąca na decyzję KOWR."
+   ]
+  ],
+  [
+   "p",
+   "Piszę o samych terminach i procedurze szerzej w tekście Prawo pierwokupu KOWR: kiedy KOWR może przejąć działkę, terminy i co z ceną."
+  ],
+  [
+   "h2",
+   "6. Kiedy KOWR nie ma prawa pierwokupu"
+  ],
+  [
+   "p",
+   "Zanim zaczniesz liczyć straty, sprawdź, czy pierwokup w ogóle przysługiwał:"
+  ],
+  [
+   "ol",
+   [
+    "**Powiększenie gospodarstwa rodzinnego.** Pierwokup KOWR nie przysługuje, jeżeli nabywca, rolnik indywidualny, powiększa swoje gospodarstwo rodzinne do najwyżej 300 ha użytków rolnych, a nieruchomość leży w gminie jego zamieszkania albo w gminie graniczącej (art. 3 ust. 7 i art. 5 ust. 1 u.k.u.r.).",
+    "**Osoba nabywcy.** Wyłączenia obejmują m.in. nabycie przez osobę bliską zbywcy, jednostkę samorządu terytorialnego, Skarb Państwa oraz nabycie za zgodą Dyrektora Generalnego KOWR (art. 3 ust. 5).",
+    "**Mała powierzchnia użytków rolnych.** Ustawy nie stosuje się, gdy użytki rolne mają mniej niż 0,3 ha (art. 1a pkt 1 lit. b).",
+    "**Przeznaczenie w planie.** Nieruchomość położona na obszarze przeznaczonym w planach zagospodarowania przestrzennego na cele inne niż rolne nie jest nieruchomością rolną w rozumieniu ustawy (art. 2 pkt 1). Decyzja o warunkach zabudowy nie jest planem, więc tego skutku nie wywołuje."
+   ]
+  ],
+  [
+   "p",
+   "Uwaga: zwolnienie z wymogu „rolnik indywidualny” przy działkach poniżej 1 ha (art. 2a ust. 3 pkt 1a) nie wyłącza pierwokupu KOWR. O tym, kto i co może kupić, piszę w tekście Kupno działki rolnej bez statusu rolnika: co możesz kupić, jakie są limity i kiedy potrzebna jest zgoda."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę zatrzymać przejęcie działki przez KOWR?"
+  ],
+  [
+   "p",
+   "Jeżeli pierwokup przysługiwał i KOWR złożył oświadczenie w terminie i w formie aktu notarialnego, umowa powstaje między sprzedawcą a KOWR. Sprawdź jednak, czy nie zachodzi jedno z wyłączeń z części 6."
+  ],
+  [
+   "h3",
+   "Czy KOWR odda mi zaliczkę?"
+  ],
+  [
+   "p",
+   "Nie. Zaliczkę wpłaciłeś sprzedawcy i od niego jej żądasz. KOWR płaci cenę sprzedawcy."
+  ],
+  [
+   "h3",
+   "Czy mogę wziąć udział w sporze o cenę?"
+  ],
+  [
+   "p",
+   "Nie jesteś stroną tego sporu. Z powództwem o ustalenie ceny może wystąpić tylko wykonujący prawo pierwokupu, w 14 dni od złożenia oświadczenia. Spór toczy się między KOWR a sprzedawcą."
+  ],
+  [
+   "h3",
+   "Czy sąd naprawdę obniża cenę?"
+  ],
+  [
+   "p",
+   "Tylko przy rażącej różnicy między ceną a wartością rynkową. Jeżeli różnica mieści się w granicach uczciwych negocjacji, sąd oddala powództwo i obowiązuje cena z umowy."
+  ],
+  [
+   "h3",
+   "Czy dostanę zwrot kosztów notariusza?"
+  ],
+  [
+   "p",
+   "Tylko jeżeli przewiduje to umowa warunkowa. Nie znam orzeczenia, które przyznałoby kupującemu zwrot tych kosztów bez takiego zapisu."
+  ]
+ ]
+},
+{
+ "slug": "aktualizacja-oplaty-uzytkowanie-wieczyste-wniosek-sko",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wypowiedzenie z kopertą albo potwierdzeniem odbioru, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Termin 30 dni na wniosek do SKO biegnie od dnia otrzymania wypowiedzenia.",
+ "title": "Aktualizacja opłaty za użytkowanie wieczyste. Trzykrotna podwyżka i wniosek do SKO",
+ "metaTitle": "Aktualizacja opłaty za użytkowanie wieczyste: wniosek do SKO",
+ "metaDesc": "Gmina wypowiedziała opłatę i podniosła ją ponad trzy razy? Pokazuję, jak złożyć wniosek do SKO w 30 dni, co sprawdzić w operacie i kiedy iść do sądu.",
+ "excerpt": "Opłata roczna rośnie z 2 400 zł do 7 700 zł. Pokazuję, jak w 30 dni złożyć wniosek do SKO, gdzie szukać błędu w operacie i dlaczego podwyżkę rozkłada się na trzy lata.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Użytkowanie wieczyste",
+ "tags": [
+  "aktualizacja opłaty rocznej",
+  "użytkowanie wieczyste",
+  "wypowiedzenie opłaty",
+  "wniosek do SKO",
+  "operat szacunkowy",
+  "art. 78 u.g.n."
+ ],
+ "cover": "/assets/blog-aktualizacja-oplaty-uzytkowanie-wieczyste-wniosek-sko.jpg",
+ "coverAlt": "Okładka wpisu: „Opłata razy trzy – 30 dni na SKO”, obok niewielki pawilon usługowy przy ulicy w polskim mieście",
+ "related": [
+  "uzytkowanie-wieczyste",
+  "audyt-stanu-prawnego-nieruchomosci"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na wniosek do SKO po wypowiedzeniu opłaty?",
+   "a": "30 dni od dnia otrzymania wypowiedzenia. Wniosek składasz za pośrednictwem organu, który wypowiedział opłatę, nie bezpośrednio do SKO."
+  },
+  {
+   "q": "Czy w czasie sporu muszę płacić nową opłatę?",
+   "a": "Nie. Płacisz opłatę w dotychczasowej wysokości. Jeżeli spór skończy się podwyżką, różnicę dopłacasz od 1 stycznia roku następującego po roku wypowiedzenia."
+  },
+  {
+   "q": "Czy trzeba wnosić o rozłożenie podwyżki na raty?",
+   "a": "Nie. Jeżeli nowa opłata jest co najmniej dwukrotnie wyższa, w pierwszym roku płacisz dwukrotność dotychczasowej, a nadwyżkę rozkłada się na dwa kolejne lata z mocy ustawy."
+  },
+  {
+   "q": "Czy od orzeczenia SKO przysługuje odwołanie?",
+   "a": "Nie. Przysługuje sprzeciw w terminie 14 dni od doręczenia orzeczenia. Sprawa trafia wtedy do sądu powszechnego, a orzeczenie SKO traci moc."
+  },
+  {
+   "q": "Czy mogę wygrać tylko dlatego, że podwyżka jest bardzo wysoka?",
+   "a": "Nie. Liczy się to, czy wartość gruntu rzeczywiście wzrosła. Wygrywa konkretny błąd w operacie albo brak dowodu po stronie gminy."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przychodzi list z urzędu. Burmistrz wypowiada dotychczasową opłatę roczną i zapowiada aktualizację opłaty za użytkowanie wieczyste: nowa ma być ponad trzy razy wyższa. Do pisma dołączono informację o wartości gruntu i o tym, gdzie można obejrzeć operat, czyli wycenę sporządzoną przez rzeczoznawcę majątkowego. Na końcu pouczenie: 30 dni na wniosek do samorządowego kolegium odwoławczego (SKO)."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Jeżeli nic nie zrobisz, nowa opłata zacznie obowiązywać. Jeżeli złożysz wniosek do SKO, to gmina musi udowodnić, że wartość gruntu wzrosła. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Pawilon usługowy stoi na gruncie gminy, który jego właścicielka ma w użytkowaniu wieczystym. Grunt nie jest mieszkaniowy, więc stawka opłaty rocznej wynosi 3% wartości. Dotychczasowa opłata: 2 400 zł rocznie."
+  ],
+  [
+   "p",
+   "W lutym dostaje pismo burmistrza. Opłata zostaje wypowiedziana, a nowa ma wynosić 7 700 zł od 1 stycznia następnego roku. Burmistrz sam rozłożył podwyżkę: w pierwszym roku 4 800 zł, w drugim 6 250 zł, od trzeciego 7 700 zł. Operat porównuje grunt z działkami usługowymi bez żadnych ograniczeń. Tymczasem plan miejscowy przeznacza część działki pod poszerzenie ulicy i zakazuje rozbudowy oraz nadbudowy pawilonu."
+  ],
+  [
+   "p",
+   "Właścicielka przegląda operat w urzędzie. W 30 dni składa za pośrednictwem burmistrza wniosek do SKO. SKO wniosek oddala. W 14 dni wnosi sprzeciw i sprawa trafia do sądu rejonowego. Biegły sądowy uwzględnia niekorzystny potencjał inwestycyjny działki i wycenia grunt o ponad jedną trzecią niżej niż operat gminy."
+  ],
+  [
+   "p",
+   "Sąd ustala nową opłatę na 4 900 zł. W pierwszym roku właścicielka płaci 4 800 zł, w drugim 4 850 zł, a od trzeciego 4 900 zł. Podwyżka zostaje, ale jest o ponad połowę mniejsza niż w wypowiedzeniu. Koszty sąd rozlicza stosunkowo."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Podwyżka sama w sobie nie jest błędem. Gmina może aktualizować opłatę, gdy wartość gruntu się zmieniła. Błąd może tkwić w wycenie: w doborze nieruchomości do porównań, w pominięciu ograniczeń z planu miejscowego, w nieaktualnym operacie albo w stawce niezgodnej z celem z umowy."
+  ],
+  [
+   "p",
+   "Drugi problem to czas. Termin na wniosek do SKO wynosi 30 dni. Po nim nowa opłata obowiązuje i nie da się już jej zakwestionować w tym trybie."
+  ],
+  [
+   "p",
+   "Kiedy analizuję takie wypowiedzenie, zaczynam od dwóch rzeczy: daty doręczenia i operatu. Data decyduje, do kiedy mam czas. Operat decyduje, czy jest o co walczyć."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zasady aktualizacji opłaty rocznej są w ustawie o gospodarce nieruchomościami (dalej: u.g.n.). Art. 77 ust. 1 u.g.n. stanowi, że opłata podlega aktualizacji nie częściej niż raz na 3 lata, jeżeli wartość nieruchomości ulegnie zmianie. Nową opłatę liczy się według dotychczasowej stawki procentowej od wartości gruntu na dzień aktualizacji. Wartość określa rzeczoznawca majątkowy (art. 77 ust. 3 u.g.n.)."
+  ],
+  [
+   "p",
+   "Wypowiedzenie składa właściwy organ na piśmie do 31 grudnia roku poprzedzającego, ze sposobem obliczenia nowej opłaty, pouczeniem i informacją, gdzie można obejrzeć operat (art. 78 ust. 1 u.g.n.). Przy gruntach gminy właściwy organ to wójt, burmistrz albo prezydent miasta, przy gruntach Skarbu Państwa starosta, a przy gruntach powiatu i województwa ich zarząd (art. 4 pkt 9 u.g.n.)."
+  ],
+  [
+   "p",
+   "Najważniejszy jest art. 78 ust. 2 u.g.n.:"
+  ],
+  [
+   "quote",
+   "„Użytkownik wieczysty może, w terminie 30 dni od dnia otrzymania wypowiedzenia, złożyć do samorządowego kolegium odwoławczego właściwego ze względu na miejsce położenia nieruchomości, zwanego dalej „kolegium”, wniosek o ustalenie, że aktualizacja opłaty rocznej jest nieuzasadniona albo jest uzasadniona w innej wysokości. Wniosek składa się za pośrednictwem właściwego organu.”"
+  ],
+  [
+   "p",
+   "Art. 78 ust. 3 zdanie drugie u.g.n. rozkłada ciężar dowodu:"
+  ],
+  [
+   "quote",
+   "„Ciężar dowodu, że istnieją przesłanki aktualizacji opłaty rocznej, spoczywa na właściwym organie.”"
+  ],
+  [
+   "p",
+   "W czasie sporu płaci się opłatę dotychczasową. Bez wniosku obowiązuje opłata z wypowiedzenia (art. 78 ust. 4 u.g.n.). Nowa opłata ustalona ugodą, orzeczeniem SKO albo wyrokiem obowiązuje od 1 stycznia roku następującego po roku wypowiedzenia (art. 79 ust. 5 i 8 u.g.n.). Różnicę dopłaca się więc wstecz."
+  ],
+  [
+   "p",
+   "Jeżeli nowa opłata jest co najmniej dwukrotnie wyższa, w pierwszym roku płacisz dwukrotność dotychczasowej, a nadwyżkę rozkłada się na dwie równe części na kolejne dwa lata (art. 77 ust. 2a u.g.n.). Przykład: dotychczas 3 000 zł, nowa opłata 9 000 zł. W pierwszym roku płacisz 6 000 zł, w drugim 7 500 zł, w trzecim 9 000 zł. Rozłożenie działa z mocy ustawy."
+  ],
+  [
+   "p",
+   "Od orzeczenia SKO przysługuje sprzeciw, nie odwołanie. Sprzeciw przenosi sprawę do sądu, a wniosek zastępuje pozew (art. 80 u.g.n.)."
+  ],
+  [
+   "p",
+   "Piszę o samej opłacie rocznej szerzej w tekście Użytkowanie wieczyste: opłata roczna, przekształcenie we własność i bonifikaty."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pominięte ograniczenia planistyczne obniżają wartość.** Sąd Rejonowy w Gdyni rozpoznawał sprawę, na której oparłem opisany kazus. Gmina wypowiedziała użytkownikom wieczystym opłatę za małą działkę: z 2 010 zł na 6 600,96 zł. SKO oddaliło wniosek. W sądzie biegła wyceniła grunt na 136 500 zł zamiast 220 032 zł z operatu, bo uwzględniła, że plan miejscowy przeznacza działkę pod drogę i zakazuje rozbudowy oraz nadbudowy. Sąd w wyroku z 8.03.2024, [I C 499/23](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_000499_2023_Uz_2024-04-16_001), ustalił opłatę na 4 095 zł od 2026 r., z rozłożeniem na lata 2024–2026. Napisał (stroną pozwaną była tu gmina):"
+  ],
+  [
+   "quote",
+   "„W toku niniejszego postępowania, wnosząc o dopuszczenie dowodu z opinii biegłego, strona pozwana jedynie częściowo zdołała udowodnić, iż zaistniały podstawy do aktualizacji opłaty rocznej z tytułu użytkowania wieczystego (…).”"
+  ],
+  [
+   "p",
+   "**Operat z urzędu nie zastąpi opinii biegłego.** Sąd Rejonowy w Kętrzynie w wyroku z 27.03.2026, [I C 508/24](https://orzeczenia.ms.gov.pl/details/$N/150515150000503_I_C_000508_2024_Uz_2026-03-27_002), ustalił, że aktualizacja jest w całości nieuzasadniona. Organ wypowiedział opłatę 3 000 zł i zaoferował 8 790,60 zł. W sądzie właściciel gruntu nie złożył wniosku o biegłego. W bazie nie ma informacji o prawomocności wyroku. Sąd wyjaśnił:"
+  ],
+  [
+   "quote",
+   "„Operat szacunkowy dołączony do postępowania administracyjnego, na podstawie którego dokonano wypowiedzenia, nie może być uznany przez sąd za opinię biegłego, nie może być uznany za dowód w postępowaniu przed sądem.”"
+  ],
+  [
+   "p",
+   "**Spór dotyczy tylko wypowiedzenia.** Sąd Najwyższy w wyroku z 4.07.2024, [II CSKP 1167/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=t10VSJcBZvGrB8P_pH1c), oddalił skargę kasacyjną użytkownika wieczystego. Użytkownik chciał opłaty niższej niż dotychczasowa. Sądy ustaliły ją na poziomie dotychczasowym, bo granice sporu wyznaczało wypowiedzenie. SN napisał (kognicja to zakres tego, co sąd bada):"
+  ],
+  [
+   "quote",
+   "„W postępowaniu o ustalenie wysokości opłaty z tytułu użytkowania wieczystego kognicja sądu obejmuje wyłącznie dokonanie oceny skuteczności wypowiedzenia dotychczasowej wysokości opłaty.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna: ogólne zarzuty nie wystarczą.** Sąd Rejonowy w Gdyni w wyroku z 19.01.2026, [I C 1018/24](https://orzeczenia.ms.gov.pl/details/$N/151015150000503_I_C_001018_2024_Uz_2026-02-13_001), ustalił opłatę na 8 733 zł. Gmina chciała 8 743,71 zł. Użytkownicy kwestionowali dobór nieruchomości podobnych i brak trendu cen. Biegły sądowy wycenił grunt na 291 100 zł, a operat gminy mówił o 291 457 zł. Sąd stwierdził:"
+  ],
+  [
+   "quote",
+   "„Oczekiwanie przez powodów wskazania nieruchomości identycznych w tych konkretnych warunkach należało uznać za nierealne.”"
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków jest prosty. Sprawę wygrywa konkretna wada wyceny albo brak dowodu po stronie gminy. Sama wysokość podwyżki nie wystarczy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal datę doręczenia.** Zachowaj kopertę albo potwierdzenie odbioru. 30 dni liczysz od dnia otrzymania wypowiedzenia (art. 78 ust. 2 u.g.n.). Jeżeli list był awizowany, a nie odebrałeś go, doręczenie następuje z upływem 14 dni przechowywania pisma na poczcie (art. 78 ust. 1 u.g.n. w zw. z art. 44 k.p.a.).",
+    "**Obejrzyj operat.** Wypowiedzenie musi wskazywać, gdzie można się z nim zapoznać (art. 78 ust. 1 u.g.n.). Masz prawo przeglądać operat, robić notatki i odpisy (art. 156 ust. 1a u.g.n.).",
+    "**Sprawdź datę operatu.** Operat można wykorzystywać przez 12 miesięcy od daty sporządzenia, chyba że zmieniły się uwarunkowania prawne albo istotne czynniki wpływające na wartość (art. 156 ust. 3 u.g.n.). Po tym czasie wolno go użyć tylko wtedy, gdy rzeczoznawca potwierdził jego aktualność klauzulą w operacie i dołączył analizę (art. 156 ust. 4 u.g.n.). To punkt, który zawsze sprawdzam. O pozostałych wadach operatu piszę w tekście Operat szacunkowy: co to jest, ile jest ważny i jak go skutecznie podważyć.",
+    "**Porównaj operat z planem miejscowym.** Szukam przeznaczenia pod drogę, zakazu rozbudowy, ograniczeń wysokości. Rzeczoznawca, który ich nie uwzględnił, wycenił inny grunt niż ten, który masz.",
+    "**Sprawdź stawkę i cel z umowy.** Stawka ma odpowiadać celowi, na jaki grunt oddano (art. 72 ust. 3 u.g.n.). Aktualizacja nie zmienia stawki (art. 77 ust. 1 u.g.n.).",
+    "**Sprawdź rozłożenie podwyżki.** Jeżeli nowa opłata jest co najmniej dwa razy wyższa, a wypowiedzenie każe płacić całość od razu, to jest błąd (art. 77 ust. 2a u.g.n.).",
+    "**Zbierz dowody nakładów.** Na poczet różnicy między nową a dotychczasową opłatą zalicza się niezaliczone nakłady na urządzenia infrastruktury technicznej wybudowane z udziałem środków publicznych oraz nakłady konieczne, po których wzrosła wartość gruntu (art. 77 ust. 4 i 6 w zw. z art. 143 u.g.n.). To nie zarzut przeciw podwyżce, tylko pomniejszenie dopłaty.",
+    "**Złóż wniosek do SKO.** Na piśmie, w dwóch egzemplarzach, za pośrednictwem organu, który wypowiedział opłatę (art. 78 ust. 2, art. 79 ust. 1 u.g.n.). Żądanie: ustalenie, że aktualizacja jest nieuzasadniona albo uzasadniona w innej wysokości. W każdym zarzucie podaję konkret z operatu: numer strony, dobrane nieruchomości, pominięte ustalenie planu.",
+    "**Płać dotychczasową opłatę** do 31 marca każdego roku (art. 78 ust. 4, art. 71 ust. 4 u.g.n.).",
+    "**Pilnuj 14 dni na sprzeciw.** Jeżeli SKO oddali wniosek, sprzeciw wnosisz w 14 dni od doręczenia orzeczenia (art. 80 ust. 1 u.g.n.). Składasz go do SKO, które przekazuje akta do sądu (art. 80 ust. 2 u.g.n.). W sądzie wnioskuj o biegłego. Pamiętaj, że gmina też może wnieść sprzeciw."
+   ]
+  ],
+  [
+   "h2",
+   "6. Aktualizacja opłaty za użytkowanie wieczyste: czego wniosek do SKO nie załatwi"
+  ],
+  [
+   "p",
+   "**Nie obniży opłaty poniżej dotychczasowej.** Sąd ocenia tylko, czy wypowiedzenie było skuteczne i w jakiej wysokości (II CSKP 1167/22). Jeżeli wartość gruntu spadła, a organ nie podjął aktualizacji, potrzebny jest osobny wniosek użytkownika (art. 81 ust. 1 u.g.n.). Składa się go do 31 grudnia roku poprzedzającego, a ciężar dowodu spoczywa wtedy na użytkowniku (art. 81 ust. 2 u.g.n.)."
+  ],
+  [
+   "p",
+   "**Dotyczy głównie gruntów niemieszkaniowych.** Z dniem 1 stycznia 2019 r. prawo użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe przekształciło się w prawo własności (art. 1 ust. 1 ustawy o przekształceniu). W użytkowaniu wieczystym zostały jednak m.in. grunty niezabudowane oraz grunty, na których budynki inne niż mieszkalne zajmują ponad 30% powierzchni użytkowej wszystkich budynków, dopóki nie wydzieli się części mieszkaniowej (art. 1a i art. 2 ust. 1 tej ustawy). Najczęściej aktualizacja dotyczy dziś gruntów pod usługi, handel, przemysł i garaże."
+  ],
+  [
+   "p",
+   "**Nie pomoże, jeżeli minął termin.** Jeżeli 30 dni minie bez wniosku, obowiązuje opłata z wypowiedzenia (art. 78 ust. 4 u.g.n.). Kolejna aktualizacja jest możliwa nie częściej niż raz na 3 lata (art. 77 ust. 1 u.g.n.)."
+  ],
+  [
+   "p",
+   "Jeżeli kupujesz nieruchomość w użytkowaniu wieczystym, sprawdź przed zakupem, kiedy ostatnio aktualizowano opłatę i według jakiej stawki. O tym, kto sporządza operat i za co odpowiada, piszę w tekście Rzeczoznawca majątkowy: kiedy jest potrzebny, jak go wybrać i za co odpowiada."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na wniosek do SKO po wypowiedzeniu opłaty?"
+  ],
+  [
+   "p",
+   "30 dni od dnia otrzymania wypowiedzenia. Wniosek składasz za pośrednictwem organu, który wypowiedział opłatę, nie bezpośrednio do SKO."
+  ],
+  [
+   "h3",
+   "Czy w czasie sporu muszę płacić nową opłatę?"
+  ],
+  [
+   "p",
+   "Nie. Płacisz opłatę w dotychczasowej wysokości. Jeżeli spór skończy się podwyżką, różnicę dopłacasz od 1 stycznia roku następującego po roku wypowiedzenia."
+  ],
+  [
+   "h3",
+   "Czy trzeba wnosić o rozłożenie podwyżki na raty?"
+  ],
+  [
+   "p",
+   "Nie. Jeżeli nowa opłata jest co najmniej dwukrotnie wyższa, w pierwszym roku płacisz dwukrotność dotychczasowej, a nadwyżkę rozkłada się na dwa kolejne lata z mocy ustawy."
+  ],
+  [
+   "h3",
+   "Czy od orzeczenia SKO przysługuje odwołanie?"
+  ],
+  [
+   "p",
+   "Nie. Przysługuje sprzeciw w terminie 14 dni od doręczenia orzeczenia. Sprawa trafia wtedy do sądu powszechnego, a orzeczenie SKO traci moc."
+  ],
+  [
+   "h3",
+   "Czy mogę wygrać tylko dlatego, że podwyżka jest bardzo wysoka?"
+  ],
+  [
+   "p",
+   "Nie. Liczy się to, czy wartość gruntu rzeczywiście wzrosła. Wygrywa konkretny błąd w operacie albo brak dowodu po stronie gminy."
+  ]
+ ]
+},
+{
+ "slug": "linia-energetyczna-nad-dzialka-spadek-wartosci",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz korespondencję z operatorem, wycenę banku i mapę z przebiegiem linii, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Linia energetyczna nad działką: spadek wartości, bank i wynagrodzenie za służebność",
+ "metaTitle": "Linia energetyczna nad działką: spadek wartości",
+ "metaDesc": "Bank obniżył wycenę działki przez linię 110 kV, a operator nie chce rozmawiać? Pokazuję, kiedy wynagrodzenie za służebność obejmuje spadek wartości.",
+ "excerpt": "Nad działką biegnie linia 110 kV, bank obniża wycenę, a operator odpowiada, że kupiliście działkę z linią. Pokazuję, jak sądy liczą spadek wartości w wynagrodzeniu za służebność.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Służebność przesyłu",
+ "tags": [
+  "służebność przesyłu",
+  "linia 110 kV",
+  "spadek wartości działki",
+  "wynagrodzenie",
+  "biegły rzeczoznawca",
+  "kredyt hipoteczny"
+ ],
+ "cover": "/assets/blog-linia-energetyczna-nad-dzialka-spadek-wartosci.jpg",
+ "coverAlt": "Okładka wpisu: „Linia nad działką – bank tnie wycenę?”, obok dom jednorodzinny z ogrodem, nad którym przebiega napowietrzna linia wysokiego napięcia",
+ "related": [
+  "odszkodowanie-sluzebnosc-przesylu"
+ ],
+ "faq": [
+  {
+   "q": "Czy wynagrodzenie za służebność przesyłu obejmuje spadek wartości działki pod linią?",
+   "a": "Co do zasady może obejmować. SN przyjmuje, że wynagrodzenie kompensuje także ograniczenia w strefie poza pasem służebności i obniżenie wartości (II CSKP 620/22). Trzeba to jednak wykazać opinią biegłego."
+  },
+  {
+   "q": "Kupiłem działkę z linią. Czy coś mi się należy?",
+   "a": "Tak, jeżeli służebność nie została ustanowiona, a operator nie ma innego tytułu. Według SN źródłem uszczerbku jest ustanowienie służebności, a nie zakup działki. Część sądów uważała inaczej."
+  },
+  {
+   "q": "Operator w ogóle nie odpowiada. Co wtedy?",
+   "a": "Wyślij pisemne wezwanie z terminem i zachowaj dowód nadania. Przepis wymaga odmowy przedsiębiorcy, a wniosek jest dopuszczalny także przy samym sporze o wysokość wynagrodzenia (III CZP 66/10)."
+  },
+  {
+   "q": "Czy po ustanowieniu służebności bank da kredyt?",
+   "a": "Nie ma takiej gwarancji. Linia zostaje, a służebność trafia do księgi wieczystej. Wynagrodzenie rekompensuje spadek wartości, ale bank oceni zabezpieczenie na nowo."
+  },
+  {
+   "q": "Ile kosztuje wniosek do sądu?",
+   "a": "Opłata od wniosku o ustanowienie służebności przesyłu wynosi 100 zł (art. 23 pkt 1 u.k.s.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz dom z ogrodem. Nad tylną częścią działki biegnie linia 110 kV. Chcesz rozbudować dom i bierzesz kredyt. Rzeczoznawca banku obniża wartość zabezpieczenia, bo pod linią i obok niej budować nie wolno. Piszesz do operatora. Odpowiedź: linia stoi od dziesięcioleci, kupili Państwo działkę z linią, płacić nie będziemy. Potem operator przestaje odpowiadać. Linia energetyczna nad działką to spadek wartości, który bank już policzył."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Wycena banku pokazuje jedno: spadek wartości działki jest realny i da się go policzyć. Pytanie brzmi, kto za niego zapłaci. Pokażę na przykładzie, jak takie sprawy rozstrzygają sądy i co możesz zrobić."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kilka lat temu kupiło działkę o powierzchni około 1 800 m² na skraju miasta, w terenie zabudowy jednorodzinnej. Na działce stoi dom i garaż. Nad tylną częścią biegnie linia 110 kV z lat 50., przebudowana w latach 80. Słupa na działce nie ma."
+  ],
+  [
+   "p",
+   "Właściciele chcą dobudować część domu. Bank obniża wycenę, a w urzędzie gminy słyszą, że rozbudowa w pasie przy linii jest niemożliwa. Właściciele proszą operatora o umowę o ustanowienie służebności przesyłu i wynagrodzenie. Operator odmawia, a na kolejne pismo nie odpowiada."
+  ],
+  [
+   "p",
+   "Właściciele składają do sądu rejonowego wniosek o ustanowienie służebności przesyłu za wynagrodzeniem. Operator broni się dwoma argumentami. Po pierwsze, zasiedział służebność. Po drugie, spadek wartości „był w cenie” przy zakupie, więc właścicielom nic się z tego tytułu nie należy."
+  ],
+  [
+   "p",
+   "Biegły wyznacza pas techniczny szerokości około 8–9 m pod przewodami, razem około 250 m², i dojazd do linii. Strefa, w której nie da się postawić budynku mieszkalnego, ma około 35 m szerokości i zajmuje mniej więcej połowę działki. Biegły rzeczoznawca wycenia osobno: wynagrodzenie za pas i dojazd, obniżenie użyteczności (brak możliwości zabudowy w strefie) oraz obniżenie wartości działki."
+  ],
+  [
+   "p",
+   "Sąd rejonowy zarzut zasiedzenia odrzuca. Ustanawia służebność w wąskim pasie technicznym, nie w całej strefie. Zasądza około 38 tys. zł. Pomija jednak obniżenie wartości działki, około 20 tys. zł według biegłego, bo właściciele „kupili z linią”. Sąd drugiej instancji to utrzymuje. Sąd Najwyższy uchyla to rozstrzygnięcie: spadek wartości i ograniczenia w strefie trzeba ocenić w wynagrodzeniu, także wtedy, gdy działkę kupiono już z linią. Sprawa wraca do ponownego rozpoznania."
+  ],
+  [
+   "p",
+   "Opis opieram na sprawie rozstrzygniętej przez SN w 2023 r. Liczby i szczegóły zmieniłem."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór dotyczy trzech rzeczy."
+  ],
+  [
+   "ol",
+   [
+    "**Czy w ogóle jest o czym rozmawiać.** Operator milczy albo odmawia. Czy to zamyka drogę do pieniędzy?",
+    "**Za co się płaci.** Operator chce zapłacić najwyżej za wąski pas pod przewodami. Właściciel traci więcej: możliwość zabudowy dużej części działki i część jej wartości.",
+    "**Czy zakup z linią coś zmienia.** Operator twierdzi, że kupujący zapłacił mniej, więc drugi raz nie powinien dostać pieniędzy za to samo."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek w takiej sprawie, zaczynam od ustalenia, na jakiej podstawie linia stoi na działce. Dopiero potem liczę pieniądze. Jeżeli operator ma tytuł z decyzji administracyjnej, droga do wynagrodzenia z kodeksu cywilnego jest zamknięta. Wtedy sprawdzam, czy przysługuje odszkodowanie w trybie administracyjnym albo czy decyzję da się podważyć (piszę o tym w punkcie 6)."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 305² § 2 Kodeksu cywilnego:"
+  ],
+  [
+   "quote",
+   "„Jeżeli przedsiębiorca odmawia zawarcia umowy o ustanowienie służebności przesyłu, a jest ona konieczna do korzystania z urządzeń, o których mowa w art. 49 § 1, właściciel nieruchomości może żądać odpowiedniego wynagrodzenia w zamian za ustanowienie służebności przesyłu.”"
+  ],
+  [
+   "p",
+   "Linia 110 kV należy do urządzeń z art. 49 § 1 k.c., czyli urządzeń służących m.in. do doprowadzania energii elektrycznej, wchodzących w skład przedsiębiorstwa."
+  ],
+  [
+   "p",
+   "Służebność przesyłu polega na tym, że przedsiębiorca „może korzystać w oznaczonym zakresie z nieruchomości obciążonej, zgodnie z przeznaczeniem tych urządzeń” (art. 305¹ k.c.). Do służebności przesyłu stosuje się odpowiednio przepisy o służebnościach gruntowych (art. 305⁴ k.c.)."
+  ],
+  [
+   "p",
+   "Ustawa mówi o „odpowiednim wynagrodzeniu”. Nie wymienia obniżenia wartości nieruchomości. Ten składnik wynika z orzecznictwa, nie z tekstu przepisu."
+  ],
+  [
+   "p",
+   "Nie ma też przepisu, który podaje jedną szerokość strefy wokół linii 110 kV. Rozporządzenie Ministra Zdrowia z 17.12.2019 w sprawie dopuszczalnych poziomów pól elektromagnetycznych w środowisku (Dz.U. 2019 poz. 2448) określa dopuszczalne poziomy pól „dla terenów przeznaczonych pod zabudowę mieszkaniową i miejsc dostępnych dla ludności” (§ 1). Szerokości strefy w metrach nie podaje."
+  ],
+  [
+   "p",
+   "Szerokość pasa, w którym nie da się postawić domu, ustalają w sprawie biegli, na podstawie norm, standardów operatora i planu miejscowego. W sprawie rozpoznanej przez SN w 2023 r. ustalono strefę ochronną nie mniejszą niż 15 m od skrajnych przewodów i pas technologiczny około 36 m. W innych sprawach przyjmowano inne wartości."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**SN, postanowienie z 20.04.2023, [II CSKP 620/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=_F1ER5cBZvGrB8P_ax7x).** Właściciele działki z domem pod linią 110 kV żądali wynagrodzenia. Sądy dwóch instancji pominęły obniżenie wartości nieruchomości, bo właściciele kupili działkę z istniejącą linią. SN uchylił postanowienie na skargę właścicieli. Przyjął, że pas służebności słusznie jest węższy niż strefa ochronna, ale ograniczenia w strefie wpływają na wynagrodzenie:"
+  ],
+  [
+   "quote",
+   "„Ograniczenia związane ze strefą ochronną znajdującą się poza pasem służebności przesyłu mogą być, zatem kompensowane w wynagrodzeniu za ustanowienie służebności przesyłu.”"
+  ],
+  [
+   "p",
+   "O zakupie działki z linią SN napisał:"
+  ],
+  [
+   "quote",
+   "„Sąd Okręgowy pominął bowiem, że źródło rekompensowanego uszczerbku tkwi w zdarzeniu, którym jest powstanie prawa służebności przesyłu na rzecz przedsiębiorcy przesyłowego.”"
+  ],
+  [
+   "p",
+   "**SO w Poznaniu, postanowienie z 18.12.2020, [II Ca 284/20](https://www.saos.org.pl/judgments/429233).** Linia 110 kV z dwiema podporami i linia 15 kV na rozległej nieruchomości. Operator twierdził, że obniżenie wartości się nie należy, bo właściciel nabył grunt już z siecią. Sąd oddalił apelację operatora i utrzymał wynagrodzenie 127 652 zł:"
+  ],
+  [
+   "quote",
+   "„Nie ma żadnych przeszkód, by wynagrodzenie za ustanowioną służebność, zarówno ustalone przez strony umownie, jaki i określone orzeczeniem sądu, kompensowało właścicielowi ten uszczerbek w jego majątku, który jest konsekwencją obniżenia się wartości nieruchomości, jako składnika jego majątku w związku z jej obciążeniem służebnością.”"
+  ],
+  [
+   "p",
+   "Podobnie SN w sprawie gazociągu: wynagrodzenie co do zasady składa się z wynagrodzenia za współkorzystanie z nieruchomości i odszkodowania za obniżenie jej wartości (SN, postanowienie z 12.04.2024, [II CSKP 2062/22](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=bF3rR5cBZvGrB8P_Q2xL))."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: SR w Nakle nad Notecią, postanowienie z 18.06.2021, I Ns 742/15.** Jego motywy przytacza SO w Bydgoszczy w postanowieniu z 26.08.2022, [II Ca 1075/21](https://www.saos.org.pl/judgments/479823). Właściciele kupili grunty rolne ze Skarbu Państwa z istniejącymi liniami 15 kV i 110 kV. Sąd rejonowy odmówił im pieniędzy za spadek wartości:"
+  ],
+  [
+   "quote",
+   "„Przyznanie odszkodowania za obniżenie wartości nieruchomości oznaczałoby, że wnioskodawcy dwukrotnie otrzymaliby korzyść z tego samego tytułu.”"
+  ],
+  [
+   "p",
+   "Sąd okręgowy tej kwestii nie oceniał. Oddalił wniosek tych właścicieli w całości, bo uznał, że operator zasiedział służebność, licząc bieg od 1991 r. Taki sposób liczenia zasiedzenia jest dziś podważany (niżej). Argument o „podwójnej korzyści” operatorzy nadal podnoszą, ale SN w 2023 r. go nie przyjął."
+  ],
+  [
+   "p",
+   "**Zasiedzenie: SN, postanowienie z 11.06.2026, [II CSKP 85/23](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=I-Ulv54Bw1HnVDW6_pPL).** Linie 15 kV i 110 kV na gruntach rolnych. Sąd okręgowy oddalił wniosek właścicieli, bo operator miał zasiedzieć służebność. SN uchylił to postanowienie:"
+  ],
+  [
+   "quote",
+   "„Z powyższych względów należy stwierdzić, że przed wejściem w życie przepisów o służebności przesyłu (tj. przed dniem 3 sierpnia 2008 r.) zasiedzenie służebności gruntowej o treści odpowiadającej służebności przesyłu nie było możliwe.”"
+  ],
+  [
+   "p",
+   "Tak samo SN orzekł w postanowieniu z 19.03.2026, [II CSKP 1045/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=au4-Hp0BI1fBOG9XLP2o), gdzie oddalił skargę operatora. Powołał tam wyrok Trybunału Konstytucyjnego z 2.12.2025, P 10/16. TK uznał za niezgodną z Konstytucją wykładnię, która pozwalała zasiedzieć taką służebność przed wejściem w życie przepisów o służebności przesyłu. Przez lata orzecznictwo było odwrotne, więc operatorzy nadal podnoszą ten zarzut, a spór może wrócić."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Wyślij operatorowi pisemne wezwanie.** Zaproponuj zawarcie umowy o ustanowienie służebności przesyłu, opisz linię i jej przebieg, wyznacz termin na odpowiedź. Zachowaj dowód nadania.",
+    "**Spór o cenę nie blokuje wniosku.** SN w postanowieniu z 14.10.2010, [III CZP 66/10](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=QV29SJcBZvGrB8P_2Mpo), wskazał: „Właściciel nieruchomości może złożyć wniosek także wówczas, gdy jedyną przyczyną odmowy zawarcia umowy o ustanowienie służebności przesyłu jest spór co do wysokości wynagrodzenia.”",
+    "**Ustal tytuł operatora.** Poproś operatora o dokumenty, na podstawie których zbudowano linię. Sprawdź w starostwie i w archiwum, czy nie wydano decyzji ograniczającej korzystanie z nieruchomości.",
+    "**Zbierz dokumenty.** Odpis księgi wieczystej, wypis i wyrys z planu miejscowego (albo informację o przeznaczeniu w dokumentach planistycznych gminy), mapę z przebiegiem linii, operat banku, informację z gminy o braku możliwości rozbudowy, korespondencję z operatorem.",
+    "**Złóż wniosek do sądu i nie odkładaj go.** Wniosek o ustanowienie służebności przesyłu za wynagrodzeniem składasz do sądu rejonowego miejsca położenia nieruchomości. Opłata od wniosku wynosi 100 zł (art. 23 pkt 1 u.k.s.c.). Przy sprzecznych interesach uczestników sąd może inaczej rozłożyć koszty postępowania (art. 520 § 2 i 3 k.p.c.). Według aktualnego orzecznictwa SN zasiedzenie mogło zacząć biec najwcześniej 3.08.2008 r. Przy dobrej wierze operatora 20 lat upłynie więc najwcześniej 3.08.2028 r. (art. 172 § 1 w zw. z art. 292 i 305⁴ k.c.). Czy operator był w dobrej wierze, sąd oceni w konkretnej sprawie. Wniosek do sądu przerywa bieg zasiedzenia (art. 123 § 1 pkt 1 w zw. z art. 175 k.c.).",
+    "**Zadbaj o pytania do biegłych.** Biegły energetyk ma określić pas służebności i strefę ograniczeń. Biegły rzeczoznawca ma wycenić osobno: korzystanie z pasa i dojazdu, obniżenie użyteczności w strefie oraz obniżenie wartości działki. Jeżeli pytanie o spadek wartości nie padnie, biegły może go nie policzyć."
+   ]
+  ],
+  [
+   "p",
+   "Operat banku nie wiąże sądu, który opiera się na opinii biegłego. Pokazuje jednak, że rynek realnie obniża wartość działki z linią."
+  ],
+  [
+   "p",
+   "O tym, jak czytać opinię biegłego, piszę w tekście Wycena służebności przesyłu: jak liczy rzeczoznawca majątkowy, co oznacza współczynnik K i jak sprawdzić operat."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i czego służebność nie załatwi"
+  ],
+  [
+   "p",
+   "**Decyzja zamiast umowy.** Jeżeli linię zbudowano na podstawie decyzji administracyjnej, operator ma tytuł prawny. Chodzi o decyzje z dawnych ustaw wywłaszczeniowych z 1958 r. (art. 35) i z 1985 r. (art. 70) albo z art. 124 ust. 1 ustawy o gospodarce nieruchomościami. Według tego przepisu starosta „może ograniczyć, w drodze decyzji, sposób korzystania z nieruchomości” przez zezwolenie m.in. na przeprowadzenie przewodów i urządzeń służących do przesyłania lub dystrybucji energii elektrycznej. W postanowieniu z 3.03.2026, [II CSKP 212/24](https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=1u4k1pwBI1fBOG9Xs_nW), SN oddalił skargę właścicielki terenu z liniami 110 kV zbudowanymi na podstawie decyzji z 1970 r.:"
+  ],
+  [
+   "quote",
+   "„W takim stanie faktycznym i prawnym wnioskodawczyni nie mogła zatem żądać ustanowienia służebności przesyłu na podstawie przepisów kodeksu cywilnego, albowiem ustanowienie przedmiotowego ograniczonego prawa rzeczowego w drodze umowy lub orzeczenia sądu jest możliwe tylko w sytuacji, w której przedsiębiorca przesyłowy korzysta z określonej nieruchomości w zakresie posadowionych na niej urządzeń przesyłowych bez tytułu prawnego.”"
+  ],
+  [
+   "p",
+   "Decyzja nie zawsze zamyka drogę do pieniędzy. Przy decyzji z art. 124 u.g.n. przysługuje odszkodowanie. Jeżeli wartość nieruchomości spadła, „odszkodowanie powiększa się o kwotę odpowiadającą temu zmniejszeniu” (art. 128 ust. 4 u.g.n.). Ustala je starosta w odrębnej decyzji (art. 129 ust. 5 pkt 1 u.g.n.). Przy starych decyzjach z lat 50.–80. możliwość odszkodowania trzeba sprawdzić osobno. Samą decyzję można próbować podważyć w postępowaniu administracyjnym: o stwierdzenie nieważności albo o wznowienie. Dopóki decyzja obowiązuje, wiąże sąd cywilny."
+  ],
+  [
+   "p",
+   "**Pas węższy niż strefa.** Sąd ustanowi służebność w wąskim pasie technicznym, nie w kilkudziesięciometrowej strefie. Strefa wpływa na wynagrodzenie, ale nie ma tu automatyzmu. Decyduje opinia biegłego i to, czy wykażesz realne ograniczenia. Wynagrodzenie nie obejmuje szkody, którą wyrównuje się na podstawie art. 36 u.p.z.p., np. gdy ograniczenia wprowadził nowy plan miejscowy (II CSKP 2062/22)."
+  ],
+  [
+   "p",
+   "**Linia zostaje, kredyt trzeba ocenić na nowo.** Służebność nie usuwa linii. Po ustanowieniu trafia do księgi wieczystej, więc bank nadal ją zobaczy. Wynagrodzenie rekompensuje spadek wartości i ograniczenia. Nie naprawia wyceny bankowej. Usunięcia linii można co do zasady żądać tylko wtedy, gdy operator nie ma tytułu do gruntu. Przy tytule operatora zostaje porozumienie z nim w sprawie przebudowy, a jej warunki i koszty ustala się z operatorem."
+  ],
+  [
+   "p",
+   "**Przeszłość osobno.** Wynagrodzenie za służebność liczy się na przyszłość, od jej ustanowienia. Za lata, w których operator korzystał z gruntu bez tytułu, przysługuje osobne roszczenie o wynagrodzenie za bezumowne korzystanie. Piszę o tym w tekście Odszkodowanie za słupy – przedawnienie. Do kiedy żądać wynagrodzenia za służebność przesyłu i za ile lat wstecz?"
+  ],
+  [
+   "p",
+   "Co wolno budować przy linii i jakie odległości przyjmują operatorzy, opisuję w tekście Linia energetyczna na działce i gazociąg a budowa domu: odległości, strefy, odszkodowanie."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wynagrodzenie za służebność przesyłu obejmuje spadek wartości działki pod linią?"
+  ],
+  [
+   "p",
+   "Co do zasady może obejmować. SN przyjmuje, że wynagrodzenie kompensuje także ograniczenia w strefie poza pasem służebności i obniżenie wartości (II CSKP 620/22). Trzeba to jednak wykazać opinią biegłego."
+  ],
+  [
+   "h3",
+   "Kupiłem działkę z linią. Czy coś mi się należy?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli służebność nie została ustanowiona, a operator nie ma innego tytułu. Według SN źródłem uszczerbku jest ustanowienie służebności, a nie zakup działki. Część sądów uważała inaczej."
+  ],
+  [
+   "h3",
+   "Operator w ogóle nie odpowiada. Co wtedy?"
+  ],
+  [
+   "p",
+   "Wyślij pisemne wezwanie z terminem i zachowaj dowód nadania. Przepis wymaga odmowy przedsiębiorcy, a wniosek jest dopuszczalny także przy samym sporze o wysokość wynagrodzenia (III CZP 66/10)."
+  ],
+  [
+   "h3",
+   "Czy po ustanowieniu służebności bank da kredyt?"
+  ],
+  [
+   "p",
+   "Nie ma takiej gwarancji. Linia zostaje, a służebność trafia do księgi wieczystej. Wynagrodzenie rekompensuje spadek wartości, ale bank oceni zabezpieczenie na nowo."
+  ],
+  [
+   "h3",
+   "Ile kosztuje wniosek do sądu?"
+  ],
+  [
+   "p",
+   "Opłata od wniosku o ustanowienie służebności przesyłu wynosi 100 zł (art. 23 pkt 1 u.k.s.c.)."
+  ]
+ ]
+},
+{
+ "slug": "wypowiedzenie-najmu-instytucjonalnego-eksmisja",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę najmu instytucjonalnego, akt notarialny najemcy oraz korespondencję o zaległościach, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wypowiedzenie najmu instytucjonalnego i eksmisja: kiedy wynajmujący może iść do sądu",
+ "metaTitle": "Najem instytucjonalny: wypowiedzenie i eksmisja",
+ "metaDesc": "Najemca nie płaci i nie wychodzi, a masz akt notarialny? Pokazuję, jak wypowiedzieć najem instytucjonalny i przeprowadzić eksmisję bez procesu.",
+ "excerpt": "Najemca w najmie instytucjonalnym nie płaci od trzech miesięcy i nie opuszcza mieszkania. Pokazuję, jak wypowiedzieć umowę i uzyskać klauzulę wykonalności do aktu notarialnego.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Najem",
+ "tags": [
+  "najem instytucjonalny",
+  "wypowiedzenie najmu",
+  "eksmisja",
+  "klauzula wykonalności",
+  "akt notarialny",
+  "zaległy czynsz"
+ ],
+ "cover": "/assets/blog-wypowiedzenie-najmu-instytucjonalnego-eksmisja.jpg",
+ "coverAlt": "Okładka wpisu: „Najemca nie płaci i nie wychodzi?”, obok nowoczesny blok mieszkalny i klucze do mieszkania na stole",
+ "related": [
+  "eksmisja",
+  "windykacja-czynszu"
+ ],
+ "faq": [
+  {
+   "q": "Czy po trzech miesiącach zaległości mogę od razu iść do sądu po klauzulę?",
+   "a": "Nie. Najpierw pisemne uprzedzenie z dodatkowym miesięcznym terminem, potem wypowiedzenie na koniec miesiąca, potem żądanie opróżnienia z terminem co najmniej 14 dni. Dopiero po nim wniosek do sądu."
+  },
+  {
+   "q": "Czy żądanie opróżnienia mogę podpisać sam?",
+   "a": "Tak, ale podpis musi być urzędowo poświadczony, w praktyce przez notariusza. Bez tego sąd oddali wniosek, jak w sprawie II Co 931/21."
+  },
+  {
+   "q": "Czy akt notarialny pozwala ściągnąć zaległy czynsz?",
+   "a": "Oświadczenie z art. 19f ust. 3 dotyczy tylko opróżnienia lokalu. Jeżeli najemca nie poddał się w akcie egzekucji także co do zapłaty (art. 777 § 1 pkt 4 lub 5 k.p.c.), czynsz dochodzisz pozwem lub nakazem zapłaty. Przy roszczeniu 9 000 zł opłata od pozwu wynosi 500 zł, a w elektronicznym postępowaniu upominawczym czwartą część tej kwoty."
+  },
+  {
+   "q": "Czy najemcy przysługuje lokal socjalny albo tymczasowe pomieszczenie?",
+   "a": "Nie. Wyklucza to art. 19f ust. 3 i art. 25d pkt 4 u.o.p.l. Jeżeli najemca nie ma dokąd pójść, komornik usuwa go do noclegowni, schroniska lub innej placówki wskazanej przez gminę (art. 1046 § 5^1 k.p.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Wynajmujesz mieszkania w ramach działalności. Umowa jest na czas oznaczony, a najemca podpisał u notariusza, że się wyprowadzi. Od trzech miesięcy nie płaci. Na telefony nie odpowiada, z mieszkania nie wychodzi. Słyszałeś, że przy najmie instytucjonalnym „wystarczy pójść do sądu po klauzulę” i po tygodniu jest po sprawie. Najem instytucjonalny ma jednak własny tryb: wypowiedzenie, żądanie opróżnienia i eksmisja przez komornika."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Akt notarialny rzeczywiście pozwala ominąć proces o eksmisję. Sąd nie zbada jednak, czy najemca jest nieuczciwy. Sprawdzi dokumenty. Jeżeli w wypowiedzeniu albo w żądaniu opróżnienia jest błąd formalny, wniosek zostanie oddalony. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Mała spółka wynajmuje kilka mieszkań w najmie instytucjonalnym. Najemca dwupokojowego mieszkania ma umowę na 2 lata, czynsz 2 800 zł i kaucję w wysokości dwukrotności czynszu. Do umowy załączono jego oświadczenie w formie aktu notarialnego: poddał się egzekucji i zobowiązał się opróżnić lokal w terminie wskazanym w żądaniu właściciela."
+  ],
+  [
+   "p",
+   "Po pół roku najemca przestaje płacić. Po trzecim nieopłaconym miesiącu spółka wysyła mu pismo: uprzedza o zamiarze wypowiedzenia i daje dodatkowy miesiąc na zapłatę zaległych i bieżących należności. Najemca nie płaci. Spółka wypowiada umowę na koniec kolejnego miesiąca. Umowa się rozwiązuje, a najemca zostaje w mieszkaniu."
+  ],
+  [
+   "p",
+   "Pierwszy wniosek o nadanie klauzuli wykonalności spółka składa sama. Dołącza żądanie opróżnienia lokalu podpisane zwykłym podpisem. Nie dołącza odpisu z księgi wieczystej. Sąd oddala wniosek: żądanie nie ma urzędowo poświadczonego podpisu właściciela."
+  ],
+  [
+   "p",
+   "Spółka doręcza najemcy nowe żądanie z podpisem poświadczonym przez notariusza i z terminem 14 dni. Wskazuje tę samą przyczynę co w wypowiedzeniu: zwłokę z zapłatą czynszu. Po upływie terminu składa drugi wniosek, tym razem z dowodem doręczenia i odpisem z księgi wieczystej. Sąd nadaje klauzulę. Komornik wzywa najemcę do dobrowolnego opróżnienia lokalu. Najemca wyprowadza się, zanim komornik przystąpi do usunięcia go do placówki wskazanej przez gminę. Zaległy czynsz ponad kaucję spółka dochodzi osobno, nakazem zapłaty. Odcięcia prądu, które rozważała, nie zrobiła."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Przy najmie instytucjonalnym właściciel ma w ręku gotowy tytuł egzekucyjny. Ale ten tytuł zadziała dopiero po trzech krokach, z których każdy ma swoje wymogi."
+  ],
+  [
+   "ol",
+   [
+    "**Umowa musi się skończyć.** Umowa najmu instytucjonalnego jest zawsze na czas oznaczony. Przy zaległościach trzeba ją wypowiedzieć z przyczyny i w trybie, które przewiduje ustawa.",
+    "**Żądanie opróżnienia ma swoją formę.** Podpis poświadczony urzędowo, termin co najmniej 14 dni, przyczyna ustania najmu.",
+    "**Wniosek do sądu musi mieć komplet załączników.** Postępowanie klauzulowe jest formalne. Sąd nie uzupełnia braków za wynajmującego."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję taki wniosek, najpierw składam chronologię: data każdej zaległej płatności, data uprzedzenia, data wypowiedzenia, data doręczenia żądania. Dopiero gdy te daty się zgadzają, idę do sądu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest ustawa o ochronie praw lokatorów (u.o.p.l.). Art. 19f ust. 3 opisuje oświadczenie najemcy:"
+  ],
+  [
+   "quote",
+   "„Do umowy najmu instytucjonalnego lokalu załącza się oświadczenie najemcy w formie aktu notarialnego, w którym najemca poddał się egzekucji i zobowiązał się do opróżnienia i wydania lokalu używanego na podstawie umowy najmu instytucjonalnego lokalu w terminie wskazanym w żądaniu, o którym mowa w art. 19i ust. 2, oraz przyjął do wiadomości, że w razie konieczności wykonania powyższego zobowiązania prawo do najmu socjalnego lokalu ani pomieszczenia tymczasowego nie przysługuje.”"
+  ],
+  [
+   "p",
+   "**Wypowiedzenie.** Art. 19j każe stosować do najmu instytucjonalnego m.in. art. 11 ust. 2 pkt 1–3. Przy zaległościach chodzi o pkt 2. Właściciel może wypowiedzieć „nie później niż na miesiąc naprzód, na koniec miesiąca kalendarzowego”, jeżeli lokator:"
+  ],
+  [
+   "quote",
+   "„jest w zwłoce z zapłatą czynszu (...) co najmniej za trzy pełne okresy płatności pomimo uprzedzenia go na piśmie o zamiarze wypowiedzenia stosunku prawnego i wyznaczenia dodatkowego, miesięcznego terminu do zapłaty zaległych i bieżących należności”"
+  ],
+  [
+   "p",
+   "Trzy miesiące zaległości to więc dopiero moment, w którym można wysłać uprzedzenie. Nie moment wypowiedzenia."
+  ],
+  [
+   "p",
+   "**Żądanie opróżnienia.** Art. 19i ust. 2 stanowi:"
+  ],
+  [
+   "quote",
+   "„Po wygaśnięciu lub rozwiązaniu umowy najmu instytucjonalnego lokalu, jeżeli najemca dobrowolnie nie opróżnił lokalu, właściciel doręcza najemcy żądanie opróżnienia lokalu sporządzone na piśmie opatrzonym urzędowo poświadczonym podpisem właściciela.”"
+  ],
+  [
+   "p",
+   "Żądanie zawiera oznaczenie właściciela i najemcy, wskazanie umowy i przyczynę ustania najmu oraz termin „nie krótszy niż 14 dni od dnia doręczenia żądania” (art. 19i ust. 3). Wynajmujący może się potem powoływać tylko na przyczyny wskazane w tym piśmie (art. 19i ust. 4)."
+  ],
+  [
+   "p",
+   "**Wniosek o klauzulę.** Po bezskutecznym upływie terminu właściciel składa do sądu wniosek o nadanie klauzuli wykonalności aktowi notarialnemu (art. 19i ust. 5). Dołącza żądanie z dowodem doręczenia albo dowodem wysłania przesyłką poleconą oraz dokument potwierdzający tytuł prawny do lokalu (art. 19i ust. 6). Wymóg podpisu poświadczonego koresponduje z art. 786 § 1 k.p.c. Wniosek składa się do sądu rejonowego właściwości ogólnej dłużnika (art. 781 § 2 k.p.c.). Sąd ma go rozpoznać „niezwłocznie, nie później jednak niż w terminie 3 dni od dnia jego złożenia” (art. 781^1 k.p.c.)."
+  ],
+  [
+   "p",
+   "Piszę o samej konstrukcji tej umowy w tekście Najem instytucjonalny: co to jest, dla kogo i czym różni się od okazjonalnego."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Opublikowanych orzeczeń o najmie instytucjonalnym jest niewiele. Nie znalazłem orzeczenia Sądu Najwyższego o klauzuli do aktu z art. 19f ust. 3. Poniżej orzeczenia sądów rejonowych, które pokazują, gdzie wynajmujący najczęściej się potyka."
+  ],
+  [
+   "p",
+   "**Forma żądania.** Sąd Rejonowy Poznań-Nowe Miasto i Wilda w Poznaniu, postanowieniem referendarza z 9.06.2021, [II Co 931/21](https://www.saos.org.pl/judgments/443658), oddalił wniosek spółki o klauzulę. Żądanie nie miało poświadczonego podpisu, a do wniosku nie dołączono dokumentu tytułu prawnego do lokalu. Referendarz napisał:"
+  ],
+  [
+   "quote",
+   "„Wniosek należało tym niemniej oddalić, bowiem z załączonego do wniosku żądania opróżnienia lokalu nie wynikało, iż zostało sporządzone na piśmie opatrzonym urzędowo poświadczonym podpisem właściciela.”"
+  ],
+  [
+   "p",
+   "W tym samym uzasadnieniu wyliczył, co sąd bada: czy umowa wygasła, czy żądanie doręczono prawidłowo, czy upłynął termin i czy wynajmujący ma tytuł prawny do lokalu. Wniosek można ponowić. To samo stanowisko ten sąd zajął wcześniej w sprawie [II Co 4629/19](https://www.saos.org.pl/judgments/418328) z 8.11.2019."
+  ],
+  [
+   "p",
+   "**Czynsz to osobna sprawa.** Sąd Rejonowy dla Łodzi-Widzewa w Łodzi, wyrokiem z 12.01.2022, [VIII C 688/21](https://www.saos.org.pl/judgments/462653), rozpoznawał spór o zaległości z najmu instytucjonalnego. Najemczyni przestała płacić, wynajmująca rozwiązała umowę i wezwała do opróżnienia lokalu w 14 dni. Strony zawarły ugodę ratalną, najemczyni oddała klucze, ale rat nie płaciła. Sąd zasądził 7 600 zł z ugody i odrzucił zarzut nieważności umowy:"
+  ],
+  [
+   "quote",
+   "„Wobec złożonego oświadczenia o poddaniu się egzekucji (k. 72-74) Sąd uznał także, że umowa najmu instytucjonalnego lokalu została ważnie zawarta i spełniała wymogi ustawowe, w tym przewidziane w art. 19f ust. 3 ustawy o ochronie praw lokatorów.”"
+  ],
+  [
+   "p",
+   "Wniosek praktyczny: obowiązkowe oświadczenie z art. 19f ust. 3 dotyczy opróżnienia lokalu. Jeżeli najemca nie poddał się egzekucji także co do zapłaty, pieniądze trzeba dochodzić osobnym pozwem albo z kaucji."
+  ],
+  [
+   "p",
+   "**Klauzula to nie koniec sprawy.** Sąd Rejonowy w Gdyni, wyrokiem z 27.03.2023, [I C 427/22](https://www.saos.org.pl/judgments/498113), pozbawił wykonalności w całości akt notarialny najemcy, któremu nadano już klauzulę. Sprawa była nietypowa: „sprzedaż” mieszkania spółce okazała się zabezpieczeniem pożyczki, a umowa najmu była nieważna. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Mając powyższe na względzie, z uwagi na nieważność umowy najmu, Sąd w punkcie I. wyroku na podstawie art. 840 § 1 pkt 1 k.p.c. pozbawił tytuł wykonawczy wykonalności w całości.”"
+  ],
+  [
+   "p",
+   "Najemca może pozwem przeciwegzekucyjnym zaprzeczyć istnieniu obowiązku opróżnienia lokalu."
+  ],
+  [
+   "p",
+   "**Samopomoc to ryzyko.** Sąd Rejonowy Poznań-Stare Miasto w Poznaniu, wyrokiem z 27.04.2026, [I C 390/25](https://www.saos.org.pl/judgments/553647), zasądził od najemczyni 14 220,71 zł. Umowę zawarto jako najem okazjonalny, ale sąd uznał ją za zwykły najem (nie zgłoszono jej do urzędu skarbowego), więc to tylko analogia. Sąd ustalił, że firma wynajęta przez właścicielkę prowadziła negocjacje z najemczynią „m.in. poprzez naruszenie miru domowego, nękanie pozwanej oraz zniszczenie mienia”, a wcześniej zdemontowano licznik prądu. Zarzutu potrącenia 18 000 zł zadośćuczynienia sąd nie uwzględnił, bo roszczenie nie wynikało z tego samego stosunku prawnego. Ryzyko zostaje poza tą sprawą: zawiadomienie o przestępstwie z art. 191 § 1a k.k., które najemczyni złożyła, i możliwy osobny proces o zadośćuczynienie."
+  ],
+  [
+   "h2",
+   "5. Najem instytucjonalny: wypowiedzenie i eksmisja krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź umowę i akt notarialny.** Umowa wymaga formy pisemnej pod rygorem nieważności (art. 19g ust. 1). Oświadczenie najemcy musi mieć formę aktu notarialnego.",
+    "**Policz zaległość.** Potrzebujesz zwłoki za co najmniej trzy pełne okresy płatności. W trakcie najmu możesz zaspokoić zaległość z kaucji (art. 19f ust. 7).",
+    "**Wyślij pisemne uprzedzenie.** Napisz, że zamierzasz wypowiedzieć umowę, i wyznacz dodatkowy, miesięczny termin na zapłatę zaległych i bieżących należności. Zachowaj dowód doręczenia.",
+    "**Wypowiedz umowę.** Po bezskutecznym upływie terminu, na miesiąc naprzód, na koniec miesiąca kalendarzowego. Jeżeli umowa przewiduje rozwiązanie bez wypowiedzenia, nie opieram się na takiej klauzuli, bo nie znalazłem orzeczenia, które rozstrzyga jej skuteczność przy najmie instytucjonalnym. Bezpieczniejszy jest tryb z art. 11 ust. 2 pkt 2.",
+    "**Doręcz żądanie opróżnienia.** Podpis poświadcza notariusz. Termin co najmniej 14 dni od doręczenia. Przyczyna ta sama co w wypowiedzeniu.",
+    "**Złóż wniosek o klauzulę.** Do sądu rejonowego właściwego dla miejsca zamieszkania najemcy. Opłata 50 zł (art. 71 pkt 1 u.k.s.c.). Załączniki: akt notarialny, umowa, żądanie z dowodem doręczenia albo nadania poleconym, odpis z księgi wieczystej lub inny dokument tytułu prawnego.",
+    "**Złóż wniosek do komornika.** Opłata stała od wniosku o opróżnienie lokalu służącego zaspokojeniu potrzeb mieszkaniowych wynosi 1 500 zł (art. 34 ust. 1 ustawy o kosztach komorniczych). Komornik najpierw wzywa do dobrowolnego opróżnienia (art. 1046 § 1 k.p.c.).",
+    "**Zaległy czynsz dochodź osobno.** Pozew albo nakaz zapłaty. Za okres po ustaniu najmu należy się odszkodowanie w wysokości czynszu, jaki mógłbyś otrzymać (art. 18 ust. 1–2 u.o.p.l.)."
+   ]
+  ],
+  [
+   "p",
+   "Licz się z tym, że od trzeciej zaległości do wyprowadzki mija zwykle kilka miesięcy. Proces o eksmisję trwa zwykle dłużej, bo sąd bada sprawę co do istoty. Jak wygląda droga przy zwykłym najmie, opisuję w tekście Lokator nie płaci czynszu: co możesz zrobić krok po kroku (wezwanie, wypowiedzenie, nakaz zapłaty)."
+  ],
+  [
+   "h2",
+   "6. Ograniczenia, o których trzeba wiedzieć"
+  ],
+  [
+   "ol",
+   [
+    "**Nie każdy może zawrzeć najem instytucjonalny.** Wynajmujący musi prowadzić działalność gospodarczą w zakresie wynajmowania lokali (art. 19f ust. 1).",
+    "**Przyczyna z żądania wiąże.** Jeżeli w żądaniu wpiszesz jedną przyczynę, później nie zmienisz jej na inną (art. 19i ust. 4).",
+    "**Najemca może się bronić.** Powództwo z art. 840 § 1 k.p.c. pozwala mu zaprzeczyć zdarzeniom, na których oparto klauzulę. W pozwie musi przytoczyć wszystkie zarzuty, jakie mógł wtedy zgłosić (art. 843 § 3 k.p.c.).",
+    "**Okres zimowy.** Art. 16 u.o.p.l. zakazuje wykonywania „wyroków sądowych” nakazujących opróżnienie lokalu od 1 listopada do 31 marca, gdy nie wskazano lokalu do przekwaterowania. Tu tytułem jest akt notarialny, a art. 19j nie wymienia art. 16 wśród przepisów stosowanych do najmu instytucjonalnego. Z brzmienia tych przepisów wynika, że zakaz zimowy nie obejmuje opróżnienia lokalu na podstawie aktu z art. 19f ust. 3. Orzeczenia, które by to rozstrzygało, nie znalazłem.",
+    "**Żadnej samopomocy.** Odcięcie mediów, wymiana zamków, nękanie to ryzyko karne. Art. 191 § 1a k.k. przewiduje karę pozbawienia wolności do lat 3 za „przemoc innego rodzaju” stosowaną uporczywie lub w sposób istotnie utrudniający korzystanie z lokalu mieszkalnego. Ściganie następuje na wniosek pokrzywdzonego."
+   ]
+  ],
+  [
+   "p",
+   "Jak przebiega eksmisja przy innych tytułach do lokalu, opisuję w tekście Eksmisja lokatora krok po kroku: najemca, lokator bez umowy, były małżonek."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po trzech miesiącach zaległości mogę od razu iść do sądu po klauzulę?"
+  ],
+  [
+   "p",
+   "Nie. Najpierw pisemne uprzedzenie z dodatkowym miesięcznym terminem, potem wypowiedzenie na koniec miesiąca, potem żądanie opróżnienia z terminem co najmniej 14 dni. Dopiero po nim wniosek do sądu."
+  ],
+  [
+   "h3",
+   "Czy żądanie opróżnienia mogę podpisać sam?"
+  ],
+  [
+   "p",
+   "Tak, ale podpis musi być urzędowo poświadczony, w praktyce przez notariusza. Bez tego sąd oddali wniosek, jak w sprawie II Co 931/21."
+  ],
+  [
+   "h3",
+   "Czy akt notarialny pozwala ściągnąć zaległy czynsz?"
+  ],
+  [
+   "p",
+   "Oświadczenie z art. 19f ust. 3 dotyczy tylko opróżnienia lokalu. Jeżeli najemca nie poddał się w akcie egzekucji także co do zapłaty (art. 777 § 1 pkt 4 lub 5 k.p.c.), czynsz dochodzisz pozwem lub nakazem zapłaty. Przy roszczeniu 9 000 zł opłata od pozwu wynosi 500 zł, a w elektronicznym postępowaniu upominawczym czwartą część tej kwoty."
+  ],
+  [
+   "h3",
+   "Czy najemcy przysługuje lokal socjalny albo tymczasowe pomieszczenie?"
+  ],
+  [
+   "p",
+   "Nie. Wyklucza to art. 19f ust. 3 i art. 25d pkt 4 u.o.p.l. Jeżeli najemca nie ma dokąd pójść, komornik usuwa go do noclegowni, schroniska lub innej placówki wskazanej przez gminę (art. 1046 § 5^1 k.p.c.)."
   ]
  ]
 }
