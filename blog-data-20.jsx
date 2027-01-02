@@ -8965,6 +8965,2760 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "warunki-zabudowy-farma-fotowoltaiczna-plan-miejscowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wypis z rejestru gruntów z klasami oraz szkic rozmieszczenia paneli z mocą instalacji, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy a farma fotowoltaiczna: kiedy WZ jest zbędne, a kiedy nie wystarczy",
+ "metaTitle": "Warunki zabudowy a farma fotowoltaiczna 1 MW",
+ "metaDesc": "Urząd żąda WZ i decyzji środowiskowej dla farmy 1 MW na IV klasie? Pokazuję, kiedy potrzebny jest plan miejscowy, a kiedy decyzja środowiskowa.",
+ "excerpt": "Inwestor planuje farmę fotowoltaiczną 1 MW na gruncie IV klasy, a urząd żąda warunków zabudowy i decyzji środowiskowej. Pokazuję, od czego zależą te wymogi i dlaczego moc to nie wszystko.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "farma fotowoltaiczna",
+  "plan miejscowy",
+  "decyzja środowiskowa",
+  "art. 14 ust. 6a u.p.z.p."
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-farma-fotowoltaiczna-plan-miejscowy.jpg",
+ "coverAlt": "Okładka wpisu: „Farma 1 MW – WZ czy plan?”, obok rzędy paneli fotowoltaicznych na polu uprawnym",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy farma fotowoltaiczna 1 MW na IV klasie dostanie warunki zabudowy?",
+   "a": "Na wniosek złożony od 1.09.2026 co do zasady nie. Art. 14 ust. 6a pkt 2 lit. b u.p.z.p. wymaga planu miejscowego, a przepis przejściowy z art. 58 działał tylko do utraty mocy studium."
+  },
+  {
+   "q": "Czy fotowoltaika musi spełniać zasadę dobrego sąsiedztwa?",
+   "a": "Nie. Art. 61 ust. 3 pkt 3 u.p.z.p. wyłącza dla instalacji odnawialnych źródeł energii wymóg zabudowanej działki sąsiedniej, obszaru uzupełnienia zabudowy i dostępu do drogi publicznej."
+  },
+  {
+   "q": "Od jakiej wielkości farmy potrzebna jest decyzja środowiskowa?",
+   "a": "Od obrysu skrajnych modułów nie mniejszego niż 2 ha, a m.in. w obszarze Natura 2000, obszarze chronionego krajobrazu, parku krajobrazowym i rezerwacie od 0,5 ha. Moc instalacji nie jest tu kryterium."
+  },
+  {
+   "q": "Czy gmina musi uchwalić plan miejscowy pod moją farmę?",
+   "a": "Nie. Art. 14 ust. 6a u.p.z.p. wymaga planu dla farmy, ale nie zobowiązuje gminy do jego uchwalenia. O planie, także o zintegrowanym planie inwestycyjnym na wniosek inwestora, decyduje rada gminy."
+  },
+  {
+   "q": "Czy na gruncie V klasy farma 1 MW potrzebuje planu miejscowego?",
+   "a": "Na gruntach innych niż I–IV klasa i grunty leśne plan jest obowiązkowy przy mocy większej niż 1000 kW. Przy 1000 kW możliwe są warunki zabudowy, jeżeli w gminie obowiązuje plan ogólny, projekt jest z nim zgodny, a starosta uzgodni projekt decyzji. Od 1.01.2027 wnioskodawca musi też mieć prawo do dysponowania nieruchomością na cele budowlane."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz umowę dzierżawy i projekt farmy fotowoltaicznej o mocy 1 MW na gruncie IV klasy, a w urzędzie gminy słyszysz, że najpierw decyzja środowiskowa, potem warunki zabudowy. Wykonawca mówi co innego: fotowoltaika nie potrzebuje sąsiedztwa, więc to formalność."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Obie odpowiedzi pomijają najważniejsze. Najpóźniej od 1.09.2026 farma tej wielkości na IV klasie co do zasady nie dostanie warunków zabudowy. Potrzebny jest plan miejscowy. Decyzja środowiskowa zależy zaś nie od mocy, tylko od powierzchni paneli. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor dzierżawi ok. 4 ha gruntu rolnego w gminie wiejskiej. Większość to grunty orne IV klasy, przy rowie jest pas III klasy, w narożniku fragment V klasy. Planu miejscowego dla tego terenu nie ma. Gmina ma plan ogólny (nowy akt dla całej gminy, który zastąpił studium)."
+  ],
+  [
+   "p",
+   "Inwestor chce postawić naziemną farmę fotowoltaiczną o mocy zainstalowanej 1 MW i sprzedawać energię. W listopadzie 2026 r. pyta w urzędzie gminy, od czego zacząć. Słyszy, że musi złożyć wniosek o warunki zabudowy, a wcześniej uzyskać decyzję o środowiskowych uwarunkowaniach."
+  ],
+  [
+   "p",
+   "Inwestor ma w teczce analizę z 2024 r. Wynikało z niej, że warunki zabudowy dla farmy to prosta sprawa, bo instalacja odnawialnego źródła energii nie musi spełniać zasady dobrego sąsiedztwa. To nadal prawda. Zmieniło się co innego: wygasło studium gminy (dawny dokument o kierunkach zagospodarowania), a razem z nim przepis przejściowy, który pozwalał wydawać warunki zabudowy dla takich farm bez planu miejscowego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Urząd miał rację tylko częściowo. Warunki zabudowy dla farmy 1 MW na IV klasie nie są dziś drogą, która prowadzi do celu. Ustawa wymaga dla niej planu miejscowego."
+  ],
+  [
+   "p",
+   "Druga sprawa to decyzja środowiskowa. Jej potrzebę ocenia się według powierzchni zabudowy fotowoltaicznej i tego, czy teren leży w formie ochrony przyrody (np. w obszarze Natura 2000 albo parku krajobrazowym). Sama moc 1 MW niczego nie przesądza."
+  ],
+  [
+   "p",
+   "Kiedy analizuję lokalizację farmy fotowoltaicznej, zaczynam od trzech pytań: jakie klasy gruntów obejmuje projekt, jaka jest moc zainstalowana elektryczna i jaki będzie obrys skrajnych modułów (powierzchnia liczona po zewnętrznych krawędziach skrajnych paneli). Z tych trzech danych wynika, czy potrzebne są warunki zabudowy, plan miejscowy i decyzja środowiskowa."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kiedy plan miejscowy jest obowiązkowy.** Art. 14 ust. 6a ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) stanowi, że zmiana zagospodarowania terenu dotycząca:"
+  ],
+  [
+   "quote",
+   "2) niezamontowanych na budynku instalacji odnawialnych źródeł energii lokalizowanych: a) na użytkach rolnych klasy I–III i gruntach leśnych, b) na użytkach rolnych klasy IV, o mocy zainstalowanej elektrycznej większej niż 150 kW lub wykorzystywanych do prowadzenia działalności gospodarczej w zakresie wytwarzania energii elektrycznej, c) na gruntach innych niż wskazane w lit. a i b, o mocy zainstalowanej elektrycznej większej niż 1000 kW – następuje na podstawie planu miejscowego."
+  ],
+  [
+   "p",
+   "Farma 1 MW na IV klasie, z której energia ma być sprzedawana, spełnia oba warunki z lit. b. Na III klasie plan jest potrzebny zawsze, na gruntach innych niż I–IV klasa dopiero powyżej 1000 kW."
+  ],
+  [
+   "p",
+   "**Przepis przejściowy, który już nie działa.** Art. 58 ustawy z 7.07.2023 o zmianie u.p.z.p. (dalej: nowelizacja z 2023 r.) pozwalał ominąć ten wymóg:"
+  ],
+  [
+   "quote",
+   "Do dnia utraty mocy studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy w danej gminie, zmiana zagospodarowania terenu, o której mowa w art. 14 ust. 6a pkt 2 ustawy zmienianej w art. 1, może nastąpić również na podstawie decyzji o warunkach zabudowy."
+  ],
+  [
+   "p",
+   "Studia zachowywały moc do wejścia w życie planu ogólnego gminy, „jednak nie dłużej niż do dnia 31 sierpnia 2026 r.” (art. 65 ust. 1 nowelizacji z 2023 r.). W gminie z planem ogólnym pomost z art. 58 skończył się z dniem wejścia w życie tego planu, a od 1.09.2026 studium nie obowiązuje w żadnej gminie."
+  ],
+  [
+   "p",
+   "**Warunki zabudowy po 1.09.2026.** Wydanie decyzji o warunkach zabudowy na wniosek złożony od 1 września 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy (art. 59 ust. 3 nowelizacji z 2023 r.). Decyzja musi być zgodna z planem ogólnym (art. 54 ust. 1 pkt 2 w zw. z art. 64 ust. 1 u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Od 1.01.2027 – tytuł do gruntu.** Decyzję o warunkach zabudowy wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane na terenie objętym wnioskiem (art. 63 ust. 1a u.p.z.p.). Do wniosku dołączasz oświadczenie o tym prawie, pod rygorem odpowiedzialności karnej (art. 63 ust. 1b). Dzierżawca ma takie prawo tylko wtedy, gdy umowa przewiduje uprawnienie do wykonywania robót budowlanych (art. 3 pkt 11 Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "**Co daje fotowoltaice art. 61 ust. 3 u.p.z.p.** Do instalacji odnawialnego źródła energii nie stosuje się art. 61 ust. 1 pkt 1–2 (art. 61 ust. 3 pkt 3). Farma nie potrzebuje zabudowanej działki sąsiedniej, obszaru uzupełnienia zabudowy ani dostępu do drogi publicznej. Nadal muszą być spełnione pozostałe warunki, m.in. zgodność z przepisami odrębnymi (art. 61 ust. 1 pkt 5 u.p.z.p.), a takim przepisem jest art. 14 ust. 6a."
+  ],
+  [
+   "p",
+   "**Decyzja środowiskowa.** Rozporządzenie w sprawie przedsięwzięć mogących znacząco oddziaływać na środowisko w § 3 ust. 1 pkt 54a wymienia:"
+  ],
+  [
+   "quote",
+   "zabudowa systemami fotowoltaicznymi o powierzchni wyznaczanej po obrysie zewnętrznych skrajnych modułów paneli nie mniejszej niż: a) 0,5 ha na obszarach objętych formami ochrony przyrody (…) lub w otulinach form ochrony przyrody (…), b) 2 ha na obszarach innych niż wymienione w lit. a – z wyłączeniem zabudowy systemami fotowoltaicznymi lokalizowanej na dachach i elewacjach obiektów budowlanych;"
+  ],
+  [
+   "p",
+   "Dla takich przedsięwzięć decyzja o środowiskowych uwarunkowaniach jest wymagana (art. 71 ust. 2 pkt 2 ustawy o ocenach oddziaływania na środowisko, dalej: u.o.o.ś.). Uzyskuje się ją przed warunkami zabudowy i pozwoleniem na budowę i dołącza do wniosku o te decyzje (art. 72 ust. 1 pkt 1 i 3 oraz ust. 3 u.o.o.ś.)."
+  ],
+  [
+   "p",
+   "**Pozwolenie na budowę.** Bez pozwolenia i zgłoszenia można instalować urządzenia fotowoltaiczne o mocy zainstalowanej elektrycznej „niewiększej niż 150 kW” (art. 29 ust. 4 pkt 3 lit. c Prawa budowlanego). Farma 1 MW wymaga pozwolenia na budowę."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Fotowoltaika jest zwolniona z dobrego sąsiedztwa.** WSA w Kielcach w wyroku z 17.06.2026 ([II SA/Ke 356/25](https://orzeczenia.nsa.gov.pl/doc/69F5551A8F)) oddalił skargę sąsiadek na warunki zabudowy dla farmy fotowoltaicznej do 2 MW na ok. 1 ha gruntów VI klasy w obszarze chronionego krajobrazu. Sąd wskazał, że przy takiej inwestycji „organ nie bada, czy teren lokalizacji takiej inwestycji spełnia warunki zasady dobrego sąsiedztwa (art. 61 ust. 1 pkt 1), czy jest położony na obszarze uzupełnienia zabudowy i czy ma dostęp do drogi publicznej (art. 61 ust. 1 pkt 1a i 2 u.p.z.p.)”."
+  ],
+  [
+   "p",
+   "Ten sam wyrok pokazuje rolę pomostu. Wniosek złożono w 2024 r., gdy studium jeszcze obowiązywało. Sąd stwierdził, że „mimo braku uchwalenia planu miejscowego, o jakim mowa w art. 14 ust. 1 u.p.z.p., wydanie decyzji o warunkach zabudowy dla planowanej inwestycji było dopuszczalne na podstawie art. 58 ustawy nowelizującej”."
+  ],
+  [
+   "p",
+   "**IV klasa też jest chroniona.** NSA w wyroku z 13.08.2026 ([II OSK 2220/25](https://orzeczenia.nsa.gov.pl/doc/998F9D0FB0)) ocenił sprawę spółki, która wystąpiła o warunki zabudowy dla farmy na części działki rolnej. Z wniosku wyłączyła grunty II i III klasy, a objęła nim grunty IV i V klasy. Starosta, który uzgadnia projekt warunków zabudowy w zakresie ochrony gruntów rolnych, odmówił uzgodnienia. Wskazał, że działka z gruntami III klasy wymaga zgody ministra na zmianę przeznaczenia w planie miejscowym, a wniosek tylko dla części działki obchodzi przepisy o ochronie gruntów. Dodał, że teren tworzy zwarty kompleks urodzajnych gleb. WSA uchylił tę odmowę, ale NSA uchylił wyrok WSA i oddalił skargę spółki. Sąd wskazał, że brak potrzeby zgody na zmianę przeznaczenia gruntu „nie oznacza, że musi takie warunki zabudowy uzyskać, gdyż organ uzgadniający może uznać, że planowana inwestycja na gruntach rolnych jest sprzeczna z celami ochrony gruntów rolnych (…)”."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź klasy gruntów w projekcie.** Potrzebny jest podział na klasy i informacja, czy gleba jest mineralna, czy organiczna (np. torfowa, murszowa). Grunty I–III klasy, a przy farmie 1 MW także IV klasy, wymagają planu miejscowego.",
+    "**Sprawdź, czy dla terenu obowiązuje plan miejscowy.** Jeżeli jest plan, który dopuszcza farmę, warunki zabudowy nie są potrzebne. Art. 59 ust. 1 u.p.z.p. wymaga ich tylko w przypadku braku planu miejscowego. Wtedy występujesz od razu o pozwolenie na budowę, po uzyskaniu decyzji środowiskowej, jeżeli jest wymagana.",
+    "**Jeżeli planu nie ma, nie składaj wniosku o warunki zabudowy dla farmy 1 MW na IV klasie.** Zacznij od rozmowy z gminą o planie miejscowym. O przystąpieniu do planu decyduje rada gminy (art. 14 ust. 1 u.p.z.p.), więc przygotuj konkretny materiał: granice terenu, moc, obrys paneli, przyłączenie do sieci. Druga droga to wniosek o zintegrowany plan inwestycyjny (art. 37ea u.p.z.p.), czyli szczególną formę planu miejscowego. Dołączasz projekt planu, który co do zasady obejmuje też inwestycję uzupełniającą dla gminy, np. drogę albo sieć. Uchwala go rada gminy.",
+    "**Rozważ zmianę lokalizacji lub skali.** Na gruntach innych niż I–IV klasa plan miejscowy jest obowiązkowy dopiero przy mocy większej niż 1000 kW. Przy takim projekcie warunki zabudowy są możliwe, jeżeli w gminie obowiązuje plan ogólny i projekt jest z nim zgodny. Licz się z uzgodnieniem starosty, który chroni także grunty IV–VI klasy. Na wniosek złożony od 1.01.2027 warunki zabudowy dostaniesz tylko z prawem do dysponowania nieruchomością na cele budowlane (art. 63 ust. 1a i 1b u.p.z.p.). Sprawdź, czy umowa dzierżawy uprawnia do wykonywania robót budowlanych.",
+    "**Policz obrys skrajnych modułów.** Jeżeli wynosi co najmniej 2 ha, potrzebujesz decyzji środowiskowej. Próg spada do 0,5 ha m.in. w obszarze Natura 2000, obszarze chronionego krajobrazu, parku krajobrazowym, rezerwacie oraz w otulinie (pasie ochronnym wokół) parku albo rezerwatu. Pomnik przyrody na działce progu nie obniża. Obrys zależy od rodzaju modułów i rozstawu rzędów, a nie od samej mocy.",
+    "**Pilnuj terminu decyzji środowiskowej.** Wniosek o pozwolenie na budowę albo o warunki zabudowy trzeba złożyć w terminie 6 lat od dnia, w którym decyzja środowiskowa stała się ostateczna (art. 72 ust. 3 u.o.o.ś.). Termin wynosi 10 lat, jeżeli przed upływem 6 lat organ potwierdzi aktualność warunków decyzji (art. 72 ust. 4). Wniosek o potwierdzenie składasz najwcześniej po 5 latach. Od 1.01.2027 milczenie organu przez 90 dni od doręczenia wniosku oznacza potwierdzenie (art. 72 ust. 4aa).",
+    "**Przy glebach organicznych zaplanuj wyłączenie z produkcji.** Użytki rolne IV–VI klasy wytworzone z gleb organicznych wymagają decyzji o wyłączeniu z produkcji (art. 11 ust. 1 ustawy o ochronie gruntów rolnych i leśnych). Decyzji o wyłączeniu wymagają też grunty klas I–III, ale te i tak wymagają planu miejscowego. Piszę o tym w tekście Wyłączenie z produkcji rolnej: kiedy jest potrzebne, ile kosztuje i jak złożyć wniosek."
+   ]
+  ],
+  [
+   "p",
+   "Ogólnie o tym, gdzie farma w ogóle może stanąć, piszę w tekście Czy na każdej działce rolnej można postawić farmę fotowoltaiczną?"
+  ],
+  [
+   "h2",
+   "6. Kiedy warunki zabudowy dla farmy fotowoltaicznej nie są potrzebne"
+  ],
+  [
+   "p",
+   "**Teren objęty planem miejscowym.** To jedyna sytuacja, w której farma powyżej progów z art. 14 ust. 6a u.p.z.p. może powstać, także gdy planem jest zintegrowany plan inwestycyjny. Warunków zabudowy wtedy się nie wydaje."
+  ],
+  [
+   "p",
+   "**Panele na budynku.** Art. 14 ust. 6a dotyczy instalacji „niezamontowanych na budynku”. Rozporządzenie środowiskowe wyłącza z pkt 54a zabudowę fotowoltaiczną na dachach i elewacjach."
+  ],
+  [
+   "p",
+   "**Mała instalacja naziemna do 150 kW nie jest zwolniona.** Nie wymaga pozwolenia ani zgłoszenia, ale bez planu miejscowego co do zasady potrzebuje warunków zabudowy, bo art. 59 ust. 2a u.p.z.p. zwalnia z nich tylko część obiektów z art. 29 ust. 1 i obiekty z art. 29 ust. 2 Prawa budowlanego, a urządzenia fotowoltaiczne są w art. 29 ust. 4. Na IV klasie instalacja do działalności gospodarczej w zakresie wytwarzania energii elektrycznej i tak wymaga planu miejscowego."
+  ],
+  [
+   "p",
+   "Jeżeli wniosek o warunki zabudowy złożono przed utratą mocy studium, sprawę ocenia się według przepisów przejściowych. Piszę o tym w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy farma fotowoltaiczna 1 MW na IV klasie dostanie warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Na wniosek złożony od 1.09.2026 co do zasady nie. Art. 14 ust. 6a pkt 2 lit. b u.p.z.p. wymaga planu miejscowego, a przepis przejściowy z art. 58 działał tylko do utraty mocy studium."
+  ],
+  [
+   "h3",
+   "Czy fotowoltaika musi spełniać zasadę dobrego sąsiedztwa?"
+  ],
+  [
+   "p",
+   "Nie. Art. 61 ust. 3 pkt 3 u.p.z.p. wyłącza dla instalacji odnawialnych źródeł energii wymóg zabudowanej działki sąsiedniej, obszaru uzupełnienia zabudowy i dostępu do drogi publicznej."
+  ],
+  [
+   "h3",
+   "Od jakiej wielkości farmy potrzebna jest decyzja środowiskowa?"
+  ],
+  [
+   "p",
+   "Od obrysu skrajnych modułów nie mniejszego niż 2 ha, a m.in. w obszarze Natura 2000, obszarze chronionego krajobrazu, parku krajobrazowym i rezerwacie od 0,5 ha. Moc instalacji nie jest tu kryterium."
+  ],
+  [
+   "h3",
+   "Czy gmina musi uchwalić plan miejscowy pod moją farmę?"
+  ],
+  [
+   "p",
+   "Nie. Art. 14 ust. 6a u.p.z.p. wymaga planu dla farmy, ale nie zobowiązuje gminy do jego uchwalenia. O planie, także o zintegrowanym planie inwestycyjnym na wniosek inwestora, decyduje rada gminy."
+  ],
+  [
+   "h3",
+   "Czy na gruncie V klasy farma 1 MW potrzebuje planu miejscowego?"
+  ],
+  [
+   "p",
+   "Na gruntach innych niż I–IV klasa i grunty leśne plan jest obowiązkowy przy mocy większej niż 1000 kW. Przy 1000 kW możliwe są warunki zabudowy, jeżeli w gminie obowiązuje plan ogólny, projekt jest z nim zgodny, a starosta uzgodni projekt decyzji. Od 1.01.2027 wnioskodawca musi też mieć prawo do dysponowania nieruchomością na cele budowlane."
+  ]
+ ]
+},
+{
+ "slug": "maszt-telekomunikacyjny-przy-szkole-warunki-zabudowy-protest",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zawiadomienie z BIP albo decyzję z mapą, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Maszt telekomunikacyjny przy szkole: warunki zabudowy czy decyzja celu publicznego?",
+ "metaTitle": "Maszt telekomunikacyjny: warunki zabudowy czy cel publiczny?",
+ "metaDesc": "Przy szkole ma stanąć maszt, a mieszkańcy protestują? Pokazuję, jaka decyzja lokalizuje stację bazową, kto jest stroną i jak liczyć termin odwołania.",
+ "excerpt": "Dla masztu telefonii bez planu miejscowego wydaje się decyzję o lokalizacji inwestycji celu publicznego, nie warunki zabudowy. Pokazuję, kto może ją zaskarżyć i kiedy protest nie wystarczy.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "maszt telekomunikacyjny",
+  "stacja bazowa",
+  "inwestycja celu publicznego",
+  "interes prawny",
+  "decyzja celu publicznego"
+ ],
+ "cover": "/assets/blog-maszt-telekomunikacyjny-przy-szkole-warunki-zabudowy-protest.jpg",
+ "coverAlt": "Okładka wpisu: „Maszt przy szkole – kto jest stroną?”, obok wieża telekomunikacyjna z antenami na skraju wsi",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy na maszt telekomunikacyjny wydaje się warunki zabudowy?",
+   "a": "Zwykle nie. Stacja bazowa to inwestycja celu publicznego, więc bez planu miejscowego wydaje się decyzję o ustaleniu lokalizacji inwestycji celu publicznego (art. 50 ust. 1 u.p.z.p.)."
+  },
+  {
+   "q": "Czy protest mieszkańców może zablokować maszt?",
+   "a": "Sam protest nie. Nie można odmówić lokalizacji, jeżeli inwestycja jest zgodna z przepisami odrębnymi (art. 56 u.p.z.p.). Liczą się zarzuty prawne osoby, która jest stroną, albo stowarzyszenia dopuszczonego do postępowania na prawach strony."
+  },
+  {
+   "q": "Czy rodzice uczniów są stroną postępowania?",
+   "a": "Stroną jest osoba, której interesu prawnego dotyczy postępowanie (art. 28 k.p.a.). Troska o zdrowie dzieci nie wystarcza, jeżeli decyzja nie dotyka prawa do konkretnej nieruchomości."
+  },
+  {
+   "q": "Czy jest minimalna odległość masztu od szkoły?",
+   "a": "W przepisach, które przejrzałem, nie ma ustawowej minimalnej odległości stacji bazowej od szkoły. Granice wyznaczają normy pól elektromagnetycznych w miejscach dostępnych dla ludzi."
+  },
+  {
+   "q": "Dowiedziałem się o maszcie po roku. Czy coś mogę zrobić?",
+   "a": "Decyzji lokalizacyjnej po 12 miesiącach już się nie uchyli ani nie unieważni. Można żądać stwierdzenia, że wydano ją z naruszeniem prawa. Zostaje też etap pozwolenia na budowę, ale tam stroną jest tylko osoba z działką w obszarze oddziaływania obiektu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na łące za szkołą stoi tabliczka z nazwą operatora. Rodzice dowiadują się, że ma tam stanąć maszt telekomunikacyjny z antenami, wysoki na kilkadziesiąt metrów. Zbierają podpisy, piszą do wójta, pytają, kto wydał „warunki zabudowy” i jak je cofnąć."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Problem w tym, że dla masztu telefonii komórkowej zwykle nie wydaje się warunków zabudowy. Wydaje się inną decyzję, z innymi przesłankami i z innym kręgiem stron. Odwołanie pisane według reguł z warunków zabudowy trafia w próżnię."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Operator telekomunikacyjny wydzierżawił fragment działki rolnej na skraju miejscowości. Ok. 150 m dalej stoi szkoła podstawowa. Planu miejscowego nie ma. Operator złożył wniosek o ustalenie lokalizacji stacji bazowej: wieży z antenami o wysokości ok. 40 m."
+  ],
+  [
+   "p",
+   "Wójt wydał decyzję o ustaleniu lokalizacji inwestycji celu publicznego. Wcześniej uzgodnił projekt z sanepidem. Zawiadomienia o wszczęciu postępowania i o decyzji wisiały w Biuletynie Informacji Publicznej i na tablicy ogłoszeń. Odwołało się troje sąsiadów. Kolegium umorzyło postępowanie odwoławcze: według dokumentacji operatora pole elektromagnetyczne nie sięgało nad ich działki w miejscach dostępnych dla ludzi, więc nie byli stronami. Sąd administracyjny to potwierdził. Decyzja stała się ostateczna."
+  ],
+  [
+   "p",
+   "Potem starosta wydał pozwolenie na budowę. Wieża miała stanąć ok. 4 m od granicy z działką sąsiada. Gdy ruszyła budowa, kilkanaście rodzin złożyło wniosek o wznowienie postępowania, bo pominięto ich jako strony. Rodzice uczniów wysłali do wójta petycję z żądaniem cofnięcia zgody na maszt."
+  ],
+  [
+   "p",
+   "Organ odmówił uchylenia pozwolenia. Sąd administracyjny i Naczelny Sąd Administracyjny utrzymali to rozstrzygnięcie. Działki wnioskodawców nie leżały w obszarze oddziaływania wieży (czyli na terenie, na którym obiekt z mocy przepisów ogranicza możliwość zabudowy sąsiednich działek). Pole elektromagnetyczne przekraczające normy występowało tylko w miejscach niedostępnych dla ludzi."
+  ],
+  [
+   "h2",
+   "2. Problem: warunki zabudowy a maszt telekomunikacyjny"
+  ],
+  [
+   "p",
+   "W takich sprawach mieszkańcy popełniają trzy błędy naraz."
+  ],
+  [
+   "ol",
+   [
+    "**Szukają nie tej decyzji.** Stacja bazowa to inwestycja celu publicznego. Bez planu miejscowego lokalizuje ją decyzja o ustaleniu lokalizacji inwestycji celu publicznego, nie decyzja o warunkach zabudowy. Nie działa tu „dobre sąsiedztwo”, czyli wymóg, żeby w okolicy była podobna zabudowa.",
+    "**Przegapiają właściwy moment.** Decyzję lokalizacyjną ogłasza się w BIP. Kto nie śledzi BIP, dowiaduje się o maszcie z placu budowy, gdy terminy dawno minęły.",
+    "**Mylą sprzeciw z interesem prawnym.** Interes prawny oznacza, że decyzja dotyka Twojego prawa do konkretnej nieruchomości. Petycja i troska o dzieci nie dają statusu strony."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od ustalenia, jaka decyzja została wydana, kiedy ją obwieszczono i czy działka konkretnej osoby leży w zasięgu oddziaływania stacji. Dopiero potem wiadomo, czy jest jeszcze środek prawny."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Maszt to cel publiczny.** Art. 6 pkt 1 ustawy o gospodarce nieruchomościami zalicza do celów publicznych budowę obiektów i urządzeń „łączności publicznej i sygnalizacji”."
+  ],
+  [
+   "p",
+   "**Bez planu miejscowego: decyzja celu publicznego.** Art. 50 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) stanowi:"
+  ],
+  [
+   "quote",
+   "„Inwestycja celu publicznego jest lokalizowana na podstawie planu miejscowego, a w przypadku jego braku – w drodze decyzji o ustaleniu lokalizacji inwestycji celu publicznego.”"
+  ],
+  [
+   "p",
+   "To samo wprost powtarza art. 46 ust. 3 ustawy o wspieraniu rozwoju usług i sieci telekomunikacyjnych (potocznie: megaustawa). Dla łączności publicznej nie stosuje się nawet wymogu zgody na zmianę przeznaczenia gruntów rolnych i leśnych (art. 50 ust. 1a u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Urząd nie może odmówić bez podstawy w przepisach.** Art. 56 u.p.z.p.:"
+  ],
+  [
+   "quote",
+   "„Nie można odmówić ustalenia lokalizacji inwestycji celu publicznego, jeżeli zamierzenie inwestycyjne jest zgodne z przepisami odrębnymi.”"
+  ],
+  [
+   "p",
+   "Wójt nie ocenia więc, czy maszt jest mieszkańcom potrzebny. Sprawdza, czy inwestycja spełnia przepisy odrębne, m.in. normy pól elektromagnetycznych. Dlatego decyzję wydaje się po uzgodnieniu z organem Państwowej Inspekcji Sanitarnej „pod względem wymagań higienicznych i zdrowotnych” (art. 53 ust. 4 pkt 2a u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Zawiadomienia przez BIP.** Według art. 53 ust. 1 u.p.z.p. strony zawiadamia się o wszczęciu postępowania i o decyzji przez udostępnienie zawiadomienia w BIP i w sposób zwyczajowo przyjęty w miejscowości. Indywidualnie zawiadamia się tylko inwestora oraz właścicieli i użytkowników wieczystych nieruchomości, na których inwestycja ma powstać."
+  ],
+  [
+   "p",
+   "**Kto jest stroną.** U.p.z.p. nie definiuje kręgu stron tej decyzji. Decyduje art. 28 Kodeksu postępowania administracyjnego (dalej: k.p.a.):"
+  ],
+  [
+   "quote",
+   "„Stroną jest każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek.”"
+  ],
+  [
+   "p",
+   "**Stowarzyszenie mieszkańców.** Stowarzyszenie może zażądać dopuszczenia do postępowania lokalizacyjnego, jeżeli uzasadniają to jego cele statutowe i interes społeczny, a wtedy uczestniczy w nim na prawach strony (art. 31 § 1 pkt 2 i § 3 k.p.a.). Urząd nie musi go sam zawiadamiać (art. 53 ust. 2 u.p.z.p.). W postępowaniu o pozwolenie na budowę art. 31 k.p.a. się nie stosuje (art. 28 ust. 3 Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "**Terminy ostateczne.** Art. 53 ust. 7 i 8 u.p.z.p. mocno ograniczają drogę po roku:"
+  ],
+  [
+   "quote",
+   "„7. Nie stwierdza się nieważności decyzji o ustaleniu lokalizacji inwestycji celu publicznego, jeżeli od dnia jej doręczenia lub ogłoszenia upłynęło 12 miesięcy. Art. 158 § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.”"
+  ],
+  [
+   "p",
+   "Po 12 miesiącach decyzja zostaje więc w obrocie, a organ może najwyżej stwierdzić, że wydano ją z naruszeniem prawa. Tak samo przy wznowieniu z powodu pominięcia strony (art. 145 § 1 pkt 4 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Co do zasady bez decyzji środowiskowej.** Od czerwca 2022 r. instalacje radiokomunikacyjne nie są na liście przedsięwzięć mogących znacząco oddziaływać na środowisko (Dz.U. 2022 poz. 1071). Stacja bazowa zwykle nie wymaga więc decyzji o środowiskowych uwarunkowaniach (wyjątkiem może być obszar Natura 2000). Nie działa też reguła 100 m, która wyznacza krąg stron w tamtym postępowaniu (art. 74 ust. 3a ustawy o ocenach oddziaływania na środowisko)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 12.12.2023, II OSK 773/21.** Sąsiedzi odwołali się od decyzji o lokalizacji stacji bazowej. Kolegium umorzyło postępowanie odwoławcze, bo nie byli stronami. Sąd wojewódzki kazał sprawę zbadać jeszcze raz, ale NSA uchylił ten wyrok i oddalił skargę sąsiadki:"
+  ],
+  [
+   "quote",
+   "„Oznacza to, że właściciel nieruchomości położonej w sąsiedztwie nieruchomości, na której planowana jest inwestycja może mieć interes prawny, jednakże nie oznacza to, że taki przymiot posiada każdy właściciel nieruchomości znajdującej się w sąsiedztwie.”"
+  ],
+  [
+   "p",
+   "O wyniku przesądził zasięg pól z dokumentacji inwestora: „Skoro poziomy pól elektromagnetycznych w miejscu dostępnym dla ludności nie znajdują się nad działkami odwołujących, planowana inwestycja nie będzie oddziaływać na ich nieruchomości.” NSA dodał, że interes prawny musi wykazać odwołujący."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 15.09.2026, II OSK 1332/24.** Stacja bazowa ok. 110 m od szkoły. Kolegium umorzyło postępowanie z odwołań czterech sąsiadów, bo stacja nie oddziaływała na ich działki. Stroną uznało tylko właściciela działki, nad którą sięgało pole, choć w przestrzeni niedostępnej dla ludzi. Sąd wojewódzki to potwierdził, a sprzeciw mieszkańców i brak konsultacji społecznych uznał za bez znaczenia dla interesu prawnego. NSA oddalił skargę kasacyjną właściciela tej działki: organ mógł oprzeć się na dokumentacji pól od inwestora, bez biegłego. O zmianie z 2022 r. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Skoro inwestycje te nie są kwalifikowane jako przedsięwzięcia znacząco oddziałujące na środowisko i nie ma obowiązku sporządzania oceny oddziaływania ich na środowisko to znaczy, że ustawodawca odstąpił od potrzeby szerokiej kontroli społecznej, która występuje w sprawach oceny odziaływania inwestycji na środowisko.”"
+  ],
+  [
+   "p",
+   "**Linia szersza.** Sąd wojewódzki w sprawie II OSK 773/21 wymagał, żeby organ zbadał zasięg oddziaływania dla każdego odwołującego, także poza działkami graniczącymi. NSA przypomniał, że krąg stron „winien być określony w jak najszerszym zakresie, z uwzględnieniem zasięgu oddziaływania planowanej inwestycji na sąsiednie nieruchomości”. Sąsiad nie musi więc graniczyć z działką inwestycji, ale musi pokazać realne oddziaływanie stacji na swoją nieruchomość."
+  ],
+  [
+   "p",
+   "**WSA w Bydgoszczy, wyrok z 7.10.2025, II SA/Bd 24/25.** Sąsiedzi z działki ok. 73 m od wieży odwołali się od decyzji lokalizacyjnej ogłoszonej w BIP. Kolegium rozpoznało odwołanie, ale nie ustaliło, kiedy je wniesiono, więc sąd uchylił jego decyzję. Decyzję udostępniono w BIP 3 czerwca 2024 r., zawiadomienie uznano za dokonane 17 czerwca, a sąd dodał:"
+  ],
+  [
+   "quote",
+   "„Oznacza to, że ostatni dzień czternastodniowego terminu na wniesienie odwołania przypadał dla skarżących w dniu 1 lipca 2024 r.”"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 4.02.2026, [II OSK 2037/23](https://orzeczenia.nsa.gov.pl/doc/7B0F7F809B).** Na tym wyroku oparłem etap pozwolenia na budowę z części 1. NSA oddalił skargę kasacyjną sąsiadki:"
+  ],
+  [
+   "quote",
+   "„Samo legitymowanie się prawem własności nieruchomości graniczącej z terenem inwestycji nie jest wystarczające do przyjęcia, że jej właściciel powinien być stroną postępowania w przedmiocie udzielenia pozwolenia na budowę”."
+  ],
+  [
+   "p",
+   "Na tym etapie krąg stron wyznacza obszar oddziaływania obiektu (art. 28 ust. 2 i art. 3 pkt 20 Prawa budowlanego). Chodzi o ograniczenia w zabudowie sąsiednich działek wynikające z przepisów. NSA podkreślił, że zabudowa to pojęcie węższe niż zagospodarowanie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś mieszkańcem i postępowanie lokalizacyjne trwa albo decyzja jest świeża:**"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź BIP urzędu gminy.** Znajdź zawiadomienie o wszczęciu postępowania albo o decyzji. Zapisz datę udostępnienia. Zawiadomienie uważa się za dokonane po 14 dniach od udostępnienia w BIP (art. 49 § 2 k.p.a.). Od tego dnia masz 14 dni na odwołanie (art. 129 § 2 k.p.a.). Liczy się data z BIP, nie dzień, w którym sam się o niej dowiesz.",
+    "**Ustal, czy masz interes prawny.** Kluczowe jest położenie Twojej działki względem anten: odległość, wysokość, kierunek. Poproś o wgląd w akta i sprawdź, czy jest w nich analiza rozkładu pól elektromagnetycznych. Interes prawny musisz wykazać sam. Dołącz numer działki i numer księgi wieczystej albo wypis z rejestru gruntów.",
+    "**Pisz konkretne zarzuty.** Art. 53 ust. 6 u.p.z.p. wymaga, żeby odwołanie zawierało zarzuty wobec decyzji, określało istotę i zakres żądania oraz wskazywało dowody. Skuteczne są zarzuty merytoryczne: błąd w analizie pól (najlepiej poparty własnym dowodem, np. opinią specjalisty, bo urząd może oprzeć się na dokumentacji operatora), brak uzgodnienia z sanepidem, niezgodność z planem ogólnym, jeśli gmina go już ma.",
+    "**Nie opieraj odwołania na sprzeciwie społecznym.** Art. 56 u.p.z.p. nie pozwala odmówić lokalizacji, gdy inwestycja spełnia przepisy odrębne. Petycja może być sygnałem dla gminy, ale nie zastąpi zarzutu prawnego.",
+    "**Rozważ wejście przez stowarzyszenie.** Stowarzyszenie, którego cele statutowe obejmują np. ochronę środowiska lub ład przestrzenny, może złożyć wniosek o dopuszczenie do postępowania. Na odmowę służy zażalenie (art. 31 § 2 k.p.a.)."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli decyzja lokalizacyjna jest już ostateczna:**"
+  ],
+  [
+   "ol",
+   [
+    "**Policz 12 miesięcy.** Po roku od doręczenia lub ogłoszenia decyzji nie stwierdza się jej nieważności i nie uchyla jej po wznowieniu (art. 53 ust. 7 i 8 u.p.z.p.). Przy ciężkiej wadzie zostaje wniosek o stwierdzenie, że decyzję wydano z naruszeniem prawa (art. 158 § 2 k.p.a.). Decyzja nadal obowiązuje, ale takie stwierdzenie bywa podstawą roszczeń odszkodowawczych.",
+    "**Pilnuj etapu pozwolenia na budowę.** Tam krąg stron wyznacza obszar oddziaływania obiektu. Wyrok z 4.02.2026 pokazuje, że sama granica z działką inwestycji nie wystarczy. Więcej o tym etapie piszę w tekście Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś właścicielem działki, na której ma stanąć maszt**, jesteś stroną z mocy art. 53 ust. 1 u.p.z.p. i dostajesz zawiadomienia indywidualnie. Ogólnie o tym, kiedy sąsiedzi mogą realnie wpłynąć na inwestycję, piszę w tekście Czy sąsiad może zablokować Twoją budowę? Prawo inwestora a interesy osób trzecich."
+  ],
+  [
+   "h2",
+   "6. Plan ogólny, plan miejscowy i małe instalacje"
+  ],
+  [
+   "p",
+   "**Gmina bez planu ogólnego.** Blokada z 1.09.2026 dotyczy tylko warunków zabudowy. Decyzję o lokalizacji inwestycji celu publicznego można wydać także bez planu ogólnego, według art. 54 u.p.z.p. w brzmieniu sprzed reformy (art. 59 ust. 2a ustawy z 7.07.2023)."
+  ],
+  [
+   "p",
+   "**Gmina z planem ogólnym.** Gdy plan ogólny obowiązuje, decyzja określa warunki zagospodarowania „zgodne z planem ogólnym” (art. 54 ust. 1 pkt 2 u.p.z.p.). Piszę o tym w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "p",
+   "**Plan miejscowy nie zakaże masztu.** Art. 46 ust. 1 megaustawy stanowi, że plan miejscowy „nie może ustanawiać zakazów” ani uniemożliwiać lokalizowania inwestycji z zakresu łączności publicznej zgodnej z przepisami odrębnymi. Uchwała przeciw masztom inwestycji nie zatrzyma."
+  ],
+  [
+   "p",
+   "**Małe instalacje bez decyzji.** Infrastruktura o nieznacznym oddziaływaniu, np. przenośny wolnostojący maszt antenowy czy instalacja radiokomunikacyjna z konstrukcją wsporczą do 5 m, nie wymaga decyzji lokalizacyjnej (art. 2 ust. 1 pkt 4 i art. 47 megaustawy). Wolno stojący maszt bezodciągowy do 7 m nie wymaga pozwolenia ani zgłoszenia, poza terenem planu generalnego lotniska użytku publicznego (art. 29 ust. 2 pkt 37 Prawa budowlanego)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy na maszt telekomunikacyjny wydaje się warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Zwykle nie. Stacja bazowa to inwestycja celu publicznego, więc bez planu miejscowego wydaje się decyzję o ustaleniu lokalizacji inwestycji celu publicznego (art. 50 ust. 1 u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Czy protest mieszkańców może zablokować maszt?"
+  ],
+  [
+   "p",
+   "Sam protest nie. Nie można odmówić lokalizacji, jeżeli inwestycja jest zgodna z przepisami odrębnymi (art. 56 u.p.z.p.). Liczą się zarzuty prawne osoby, która jest stroną, albo stowarzyszenia dopuszczonego do postępowania na prawach strony."
+  ],
+  [
+   "h3",
+   "Czy rodzice uczniów są stroną postępowania?"
+  ],
+  [
+   "p",
+   "Stroną jest osoba, której interesu prawnego dotyczy postępowanie (art. 28 k.p.a.). Troska o zdrowie dzieci nie wystarcza, jeżeli decyzja nie dotyka prawa do konkretnej nieruchomości."
+  ],
+  [
+   "h3",
+   "Czy jest minimalna odległość masztu od szkoły?"
+  ],
+  [
+   "p",
+   "W przepisach, które przejrzałem, nie ma ustawowej minimalnej odległości stacji bazowej od szkoły. Granice wyznaczają normy pól elektromagnetycznych w miejscach dostępnych dla ludzi."
+  ],
+  [
+   "h3",
+   "Dowiedziałem się o maszcie po roku. Czy coś mogę zrobić?"
+  ],
+  [
+   "p",
+   "Decyzji lokalizacyjnej po 12 miesiącach już się nie uchyli ani nie unieważni. Można żądać stwierdzenia, że wydano ją z naruszeniem prawa. Zostaje też etap pozwolenia na budowę, ale tam stroną jest tylko osoba z działką w obszarze oddziaływania obiektu."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-droga-wewnetrzna-bez-udzialu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję, mapę z zaznaczonym dojazdem oraz wypis z rejestru gruntów działki drogowej, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy i droga wewnętrzna. Czy inwestor musi być jej współwłaścicielem?",
+ "metaTitle": "Warunki zabudowy, droga wewnętrzna i brak udziału",
+ "metaDesc": "Urząd odmówił WZ, bo nie masz udziału w drodze wewnętrznej? Pokazuję, co mówią sądy, kiedy odmowa się obroni i co zmieniło się od 1.01.2027.",
+ "excerpt": "Burmistrz odmówił warunków zabudowy, bo inwestor nie ma udziału ani służebności w drodze wewnętrznej, którą dojeżdża. Pokazuję, dlaczego sąd uchylił odmowę i kiedy tytuł do drogi będzie potrzebny.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "droga wewnętrzna",
+  "dostęp do drogi publicznej",
+  "tytuł do drogi",
+  "odwołanie do SKO"
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-droga-wewnetrzna-bez-udzialu.jpg",
+ "coverAlt": "Okładka wpisu: „Droga wewnętrzna – bez udziału?”, obok wąska szutrowa droga dojazdowa między domami prowadząca w stronę pól",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy do wniosku o warunki zabudowy muszę mieć udział w drodze wewnętrznej?",
+   "a": "Co do zasady nie. Sądy administracyjne przyjmują, że na tym etapie wystarcza realny dojazd istniejącą drogą wewnętrzną. Przy pozwoleniu na budowę organ może już żądać wykazania, że z dojazdu korzystasz legalnie."
+  },
+  {
+   "q": "Czy przy drodze wewnętrznej potrzebna jest dodatkowo służebność?",
+   "a": "Nie. Art. 2 pkt 14 u.p.z.p. wymienia dostęp przez drogę wewnętrzną i dostęp przez służebność drogową jako odrębne sposoby. Część orzeczeń wymaga jednak, żeby droga wewnętrzna była powszechnie dostępna."
+  },
+  {
+   "q": "Kiedy odmowa z powodu dojazdu się obroni?",
+   "a": "Gdy przejazdu fizycznie nie ma albo gdy droga to prywatny pas, zamknięty lub udostępniony tylko na podstawie umowy. Wtedy organ może uznać, że dostęp jest tylko hipotetyczny."
+  },
+  {
+   "q": "Czy właściciele drogi wewnętrznej mogą zablokować moje warunki zabudowy?",
+   "a": "Ich zgoda nie jest potrzebna. Gdy dojazd prowadzi przez ich działkę, są jednak stronami postępowania, mogą się odwołać, a gdy urząd ich pominie, mogą żądać wznowienia."
+  },
+  {
+   "q": "Czy od 1.01.2027 r. muszę mieć tytuł do drogi dojazdowej?",
+   "a": "Nowy art. 63 ust. 1a wymaga prawa do dysponowania terenem objętym wnioskiem. Jeżeli droga nie jest objęta wnioskiem, przepis jej wprost nie dotyczy. Orzecznictwa jeszcze nie ma."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Twoja działka nie dotyka drogi publicznej. Dojeżdżasz do niej wąską drogą wewnętrzną, którą od lat jeżdżą wszyscy sąsiedzi. Nie masz w niej udziału ani służebności. Składasz wniosek o warunki zabudowy i dostajesz odmowę: „brak prawnie uregulowanego dostępu do drogi publicznej”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Taką odmowę często da się podważyć. Na etapie warunków zabudowy sądy administracyjne co do zasady nie wymagają tytułu do drogi dojazdowej. Są jednak wyjątki, a przy pozwoleniu na budowę organ może już żądać wykazania, że z dojazdu korzystasz legalnie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor kupił kilka hektarów gruntu za istniejącym osiedlem. Chce postawić cztery domy jednorodzinne z wewnętrznym dojazdem na własnym terenie. Jego działki nie przylegają do drogi publicznej."
+  ],
+  [
+   "p",
+   "Jedyny dojazd prowadzi przez wąską działkę gminy, w ewidencji opisaną jako droga. Od lat jeżdżą nią mieszkańcy kilkunastu domów. Droga łączy się z drogą wojewódzką. Inwestor nie ma w tej działce udziału ani służebności."
+  ],
+  [
+   "p",
+   "Burmistrz wysłał projekt decyzji do uzgodnienia zarządcy drogi wojewódzkiej. Zarządca umorzył postępowanie uzgodnieniowe, ale wskazał, że z drogi wojewódzkiej na działkę gminy nie prowadzi legalnie urządzony zjazd. Burmistrz odmówił warunków zabudowy. Uznał, że teren nie ma „prawnie uregulowanego” dostępu do drogi publicznej, a inwestor nie wykazał tytułu do drogi dojazdowej. Samorządowe kolegium odwoławcze (SKO) utrzymało odmowę."
+  ],
+  [
+   "p",
+   "Wojewódzki sąd administracyjny (WSA) uchylił obie decyzje. Dostęp przez drogę wewnętrzną to samodzielny sposób dostępu do drogi publicznej. Na etapie warunków zabudowy liczy się faktyczna możliwość dojazdu. Tytuł inwestora do drogi i legalność zjazdu z drogi wojewódzkiej sprawdza się później. Sprawa wróciła do burmistrza, który musi zbadać pozostałe warunki."
+  ],
+  [
+   "p",
+   "Wniosek w tej sprawie złożono w 2025 r., gdy obowiązywało jeszcze studium gminy (dawny dokument planistyczny gminy, który zastępuje teraz plan ogólny). Dziś dochodzą nowe wymogi. Piszę o nich w punkcie 6."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Organy pomyliły dwa etapy. Przy warunkach zabudowy bada się, czy teren da się skomunikować z drogą publiczną. Przy pozwoleniu na budowę organ może badać także to, czy inwestor ma prawo z tej drogi korzystać. Burmistrz przeniósł wymóg z drugiego etapu na pierwszy."
+  ],
+  [
+   "p",
+   "Drugi błąd dotyczy zjazdu. Brak legalnego zjazdu z drogi wojewódzkiej na drogę gminną to sprawa zarządcy drogi publicznej. Gdy działka inwestora nie przylega do drogi publicznej, nie przesądza ona, że teren nie ma dostępu w rozumieniu ustawy o planowaniu. Inaczej jest, gdy działka przylega do pasa drogowego. Wtedy projekt decyzji uzgadnia się z zarządcą tej drogi, a jego odmowa uzgodnienia wiąże organ."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam wypis z rejestru gruntów działki drogowej: oznaczenie „dr”, właściciela i władającego. Potem sprawdzam, czy droga jest faktycznie przejezdna na całej długości. Dopiero wtedy w odwołaniu pokazuję, że organ pomylił etap warunków zabudowy z etapem pozwolenia na budowę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 61 ust. 1 pkt 2 ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) wymaga, aby:"
+  ],
+  [
+   "quote",
+   "teren ma dostęp do drogi publicznej;"
+  ],
+  [
+   "p",
+   "Co to znaczy, wyjaśnia art. 2 pkt 14 u.p.z.p. Przez „dostęp do drogi publicznej” należy rozumieć:"
+  ],
+  [
+   "quote",
+   "bezpośredni dostęp do tej drogi albo dostęp do niej przez drogę wewnętrzną lub przez ustanowienie odpowiedniej służebności drogowej;"
+  ],
+  [
+   "p",
+   "To trzy odrębne sposoby dostępu. Droga wewnętrzna jest jednym z nich. Przepis nie wymaga, żeby przy drodze wewnętrznej była dodatkowo służebność."
+  ],
+  [
+   "p",
+   "Czym jest droga wewnętrzna, mówi art. 8 ust. 1 ustawy o drogach publicznych:"
+  ],
+  [
+   "quote",
+   "Drogi, parkingi oraz place przeznaczone do ruchu pojazdów, niezaliczone do żadnej z kategorii dróg publicznych i niezlokalizowane w pasie drogowym takiej drogi, są drogami wewnętrznymi."
+  ],
+  [
+   "p",
+   "Zarządza nią zarządca terenu, a w przypadku jego braku właściciel tego terenu (art. 8 ust. 2 u.d.p.)."
+  ],
+  [
+   "p",
+   "Ustawa o planowaniu liczy też front działki od drogi wewnętrznej. Art. 61 ust. 5a u.p.z.p. stanowi, że przez front terenu należy rozumieć:"
+  ],
+  [
+   "quote",
+   "tę część granicy działki budowlanej, która przylega do drogi publicznej, drogi wewnętrznej lub granicy działki obciążonej służebnością drogową, z której odbywa się główny wjazd na działkę."
+  ],
+  [
+   "p",
+   "Ważny jest też art. 63 ust. 2 u.p.z.p.:"
+  ],
+  [
+   "quote",
+   "Decyzja o warunkach zabudowy nie rodzi praw do terenu oraz nie narusza prawa własności i uprawnień osób trzecich."
+  ],
+  [
+   "p",
+   "Skoro decyzja nie daje praw do cudzego gruntu, sądy przyjmowały, że nie musi też wymagać tytułu do drogi dojazdowej. Od 1.01.2027 r. tytuł jest jednak potrzebny do terenu objętego wnioskiem (więcej w punkcie 6)."
+  ],
+  [
+   "h2",
+   "4. Warunki zabudowy a droga wewnętrzna: jak rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Odmowa uchylona: wystarczy, że droga istnieje.** WSA w Białymstoku w wyroku z 30.09.2025 r., II SA/Bk 1042/25, rozpatrywał sprawę podobną do opisanej w punkcie 1. Inwestor chciał warunków zabudowy dla zespołu domów jednorodzinnych. Jedyny dojazd prowadził przez działkę gminy oznaczoną w ewidencji jako droga, przylegającą do drogi publicznej. Zarządca tej drogi umorzył postępowanie uzgodnieniowe, ale wskazał, że nie ma legalnego włączenia. Burmistrz i SKO odmówiły. Sąd uchylił obie decyzje. Uznał, że na tym etapie formalny tytuł do drogi wewnętrznej nie jest wymagany:"
+  ],
+  [
+   "quote",
+   "Wystarczy, że taka droga istnieje i zapewnia dostęp."
+  ],
+  [
+   "p",
+   "**Mały udział nie przeszkadza, ale dostęp musi być realny.** NSA w wyroku z 1.09.2025 r., II OSK 1915/24, oddalił skargę kasacyjną (odwołanie od wyroku WSA do NSA) sąsiada. Dojazd prowadził z drogi gminnej przez drogę wewnętrzną i kolejną działkę drogową. Jej właścicielami byli m.in. ten sąsiad i jeszcze jedna osoba (po 1/12). Gmina miała 9/12 w samoistnym posiadaniu (władała drogą jak właściciel), a inwestorowi przysługiwał w niej tylko udział 1/36. Sąsiad twierdził, że bez zgody współwłaścicieli inwestor nie ma dostępu. NSA odpowiedział:"
+  ],
+  [
+   "quote",
+   "Skoro zatem adresat decyzji nie musi dysponować tytułem prawnym do terenu samej inwestycji, to tym bardziej nie musi legitymować się tytułem prawnym do nieruchomości zapewniających dojazd do tej inwestycji."
+  ],
+  [
+   "p",
+   "W tym samym wyroku NSA zastrzegł, że dostęp „nie może być bowiem dostępem wyłącznie hipotetycznym, lecz musi być realny”. To nie był więc czysty przypadek drogi, w której inwestor nie ma nic."
+  ],
+  [
+   "p",
+   "**Linia surowsza: droga musi być powszechnie dostępna.** NSA w wyroku z 16.12.2025 r., [II OSK 1703/23](https://orzeczenia.nsa.gov.pl/doc/EEE0EECCCB), oddalił skargę kasacyjną inwestora. Dojazd szedł przez grunt kolejowy na podstawie umowy najmu. WSA uchylił warunki zabudowy m.in. dlatego, że uznał, że dostęp przez cudzy grunt musi być trwały i prawnie zagwarantowany, a najem, który można w każdym czasie rozwiązać, tego nie zapewnia. NSA to podtrzymał:"
+  ],
+  [
+   "quote",
+   "W sytuacji braku bezpośredniego dostępu, konieczne jest wykazanie ustanowienia służebności drogowej lub faktu, że działka pośrednia stanowi drogę wewnętrzną powszechnie dostępną."
+  ],
+  [
+   "p",
+   "NSA był tu związany oceną prawną z wcześniejszego wyroku w tej samej sprawie. Nawet ta surowsza linia uznaje jednak drogę wewnętrzną powszechnie dostępną za wystarczającą, bez udziału i bez służebności. Ryzyko pojawia się wtedy, gdy „droga wewnętrzna” to w istocie prywatna działka osób trzecich, zamknięta albo udostępniona tylko na podstawie umowy. Wtedy organ i sąd mogą wymagać dostępu zapewnionego prawnie, czyli służebności."
+  ],
+  [
+   "p",
+   "**Właściciele drogi, przez którą prowadzi dojazd, są stronami.** WSA w Szczecinie w wyroku z 17.12.2025 r., II SA/Sz 685/25, oddalił skargę współwłaścicieli drogi wewnętrznej. Wójt wydał warunki zabudowy bez ich udziału, choć dojazd prowadził przez ich drogę. Inwestorzy mieli na tej drodze służebność drogową. Na wniosek właścicieli drogi wznowiono postępowanie (ponownie otwarto zakończoną sprawę). SKO uznało, że współwłaściciele drogi mają interes prawny i są stronami, mimo obciążenia drogi służebnością. Sąd przyznał organom rację, że „doszło do naruszenia procedury - skarżący nie brali udziału w postępowaniu, zatem niewątpliwie naruszono ich prawa procesowe”. Decyzji jednak nie uchylono, bo to uchybienie nie zmieniłoby jej treści. Właściciele drogi nie muszą więc wyrażać zgody (tak wynika też z wyroków II SA/Bk 1042/25 i II OSK 1915/24), ale mogą się odwołać albo żądać wznowienia."
+  ],
+  [
+   "p",
+   "Bilans: dojazd istniejącą drogą wewnętrzną, z której korzystają wszyscy, zwykle nie wymaga tytułu na etapie warunków zabudowy. Odmowa obroni się, gdy przejazdu fizycznie nie ma albo gdy droga nie jest ogólnodostępna."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Wypis z rejestru gruntów działki drogowej.** Sprawdź oznaczenie użytku („dr”), właściciela i władającego. Jeżeli właścicielem lub władającym jest gmina, a drogą jeżdżą wszyscy, to argument na Twoją korzyść.",
+    "**Sprawdź drogę w terenie.** Zrób zdjęcia z datą i zmierz szerokość. Sprawdź, czy nic nie blokuje przejazdu: szlaban, ogrodzenie, budynek. Dostęp musi być realny, nie tylko na mapie.",
+    "**Wskaż dojazd i właścicieli drogi we wniosku.** Opisz, którą działką dojeżdżasz do drogi publicznej. Właściciele drogi, przez którą prowadzi dojazd, są z reguły stronami postępowania, a pominięci mogą żądać wznowienia. Jakie dokumenty dołączyć przy dojeździe przez cudzy grunt, piszę w tekście Droga konieczna a warunki zabudowy – jaki dokument dołączyć do wniosku?",
+    "**Po odmowie: odwołanie do SKO w 14 dni.** Liczysz je od doręczenia decyzji i składasz za pośrednictwem organu, który ją wydał (art. 129 § 1–2 Kodeksu postępowania administracyjnego). Główny zarzut: błędna wykładnia art. 61 ust. 1 pkt 2 w związku z art. 2 pkt 14 u.p.z.p. Organ zażądał dostępu „prawnie uregulowanego”, choć ustawa uznaje dostęp przez drogę wewnętrzną za samodzielny sposób dostępu. Drugi zarzut: naruszenie art. 63 ust. 2 u.p.z.p., bo decyzja nie rodzi praw do terenu.",
+    "**Skarga do WSA w 30 dni.** Jeżeli SKO utrzyma odmowę, skargę wnosisz w 30 dni od doręczenia jego decyzji (art. 53 § 1 ustawy – Prawo o postępowaniu przed sądami administracyjnymi). Skargę składasz za pośrednictwem SKO (art. 54 § 1 tej ustawy). Wpis od skargi wynosi 500 zł. Sąd nie wyda Ci warunków zabudowy. Uchyli decyzje, a sprawa wróci do organu.",
+    "**Opłata.** Opłata skarbowa za decyzję o warunkach zabudowy wynosi 598 zł. Nie płaci jej właściciel ani użytkownik wieczysty terenu, którego dotyczy wniosek.",
+    "**Przed pozwoleniem na budowę: tytuł do dojazdu.** Na tym etapie organ budowlany może żądać wykazania, że z dojazdu możesz korzystać prawnie. Najbezpieczniej mieć udział w drodze, służebność albo pisemną zgodę właściciela lub zarządcy drogi. Jak to wykazać, opisuję w tekście Służebność a pozwolenie na budowę: czy służebność drogowa wystarczy i jak wykazać dostęp do drogi publicznej.",
+    "**Zjazd z drogi publicznej.** Jeżeli zarządca drogi publicznej kwestionuje zjazd na drogę wewnętrzną, to osobna sprawa u tego zarządcy. Nie przesądza ona o dostępie na etapie warunków zabudowy, gdy Twoja działka nie przylega do drogi publicznej. Jeżeli przylega, projekt decyzji uzgadnia się z zarządcą drogi, a jego odmowa uzgodnienia wiąże organ."
+   ]
+  ],
+  [
+   "h2",
+   "6. Co zmieniło się od 1.09.2026 r. i od 1.01.2027 r."
+  ],
+  [
+   "p",
+   "**Plan ogólny.** Decyzję o warunkach zabudowy na wniosek złożony od 1.09.2026 r. można wydać tylko wtedy, gdy w gminie wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023 r. o zmianie u.p.z.p.). Nowa zabudowa musi też leżeć na obszarze uzupełnienia zabudowy, czyli obszarze wyznaczonym w planie ogólnym (art. 61 ust. 1 pkt 1a u.p.z.p.). Ustawa przewiduje wyjątki, np. dla odbudowy, rozbudowy i nadbudowy (art. 61 ust. 1a; inne wyjątki w ust. 2 i 3). Wniosek w opisanej sprawie złożono, gdy obowiązywało jeszcze studium, więc wymogu obszaru uzupełnienia zabudowy nie stosowano (art. 59 ust. 2 ustawy z 7.07.2023 r.)."
+  ],
+  [
+   "p",
+   "**Prawo do dysponowania nieruchomością od 1.01.2027 r.** Nowy art. 63 ust. 1a u.p.z.p. stanowi:"
+  ],
+  [
+   "quote",
+   "Decyzję o warunkach zabudowy wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane w rozumieniu art. 3 pkt 11 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane na terenie objętym wnioskiem o ustalenie warunków zabudowy."
+  ],
+  [
+   "p",
+   "Do wniosku dołączasz oświadczenie o tym prawie, pod rygorem odpowiedzialności karnej (art. 63 ust. 1b). Do spraw wszczętych i niezakończonych decyzją ostateczną przed 1.01.2027 r. stosuje się art. 63 w brzmieniu dotychczasowym (art. 12 ustawy z 30.04.2026 r.)."
+  ],
+  [
+   "p",
+   "Co to oznacza dla drogi wewnętrznej:"
+  ],
+  [
+   "ol",
+   [
+    "**Przepis mówi o terenie objętym wnioskiem.** Droga dojazdowa zwykle nie jest objęta wnioskiem. W mojej ocenie nowy wymóg jej wtedy nie dotyczy. Orzecznictwa do nowego przepisu jeszcze nie ma.",
+    "**Uważaj, co obejmujesz wnioskiem.** Jeżeli wniosek obejmie także drogę, np. jej poszerzenie, zjazd albo sieci w drodze, prawo do dysponowania będzie potrzebne również do niej.",
+    "**Słabnie jeden argument.** NSA w sprawie II OSK 1915/24 rozumował, że skoro tytuł nie jest potrzebny do terenu inwestycji, to tym bardziej do dojazdu. Od 2027 r. tytuł do terenu inwestycji jest wymagany. Organy mogą więc częściej pytać o tytuł do drogi."
+   ]
+  ],
+  [
+   "p",
+   "Więcej o nowych zasadach piszę w tekście Warunki zabudowy 2027: od 1 stycznia tylko z tytułem prawnym do działki. Co zrobić do 31.12.2026?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy do wniosku o warunki zabudowy muszę mieć udział w drodze wewnętrznej?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Sądy administracyjne przyjmują, że na tym etapie wystarcza realny dojazd istniejącą drogą wewnętrzną. Przy pozwoleniu na budowę organ może już żądać wykazania, że z dojazdu korzystasz legalnie."
+  ],
+  [
+   "h3",
+   "Czy przy drodze wewnętrznej potrzebna jest dodatkowo służebność?"
+  ],
+  [
+   "p",
+   "Nie. Art. 2 pkt 14 u.p.z.p. wymienia dostęp przez drogę wewnętrzną i dostęp przez służebność drogową jako odrębne sposoby. Część orzeczeń wymaga jednak, żeby droga wewnętrzna była powszechnie dostępna."
+  ],
+  [
+   "h3",
+   "Kiedy odmowa z powodu dojazdu się obroni?"
+  ],
+  [
+   "p",
+   "Gdy przejazdu fizycznie nie ma albo gdy droga to prywatny pas, zamknięty lub udostępniony tylko na podstawie umowy. Wtedy organ może uznać, że dostęp jest tylko hipotetyczny."
+  ],
+  [
+   "h3",
+   "Czy właściciele drogi wewnętrznej mogą zablokować moje warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Ich zgoda nie jest potrzebna. Gdy dojazd prowadzi przez ich działkę, są jednak stronami postępowania, mogą się odwołać, a gdy urząd ich pominie, mogą żądać wznowienia."
+  ],
+  [
+   "h3",
+   "Czy od 1.01.2027 r. muszę mieć tytuł do drogi dojazdowej?"
+  ],
+  [
+   "p",
+   "Nowy art. 63 ust. 1a wymaga prawa do dysponowania terenem objętym wnioskiem. Jeżeli droga nie jest objęta wnioskiem, przepis jej wprost nie dotyczy. Orzecznictwa jeszcze nie ma."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-linia-energetyczna-uzgodnienie-operatora",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wezwanie albo decyzję z mapą oraz zdjęcie linii i słupów, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy a linia energetyczna nad działką. Czy urząd może żądać zgody operatora?",
+ "metaTitle": "Warunki zabudowy a linia energetyczna nad działką",
+ "metaDesc": "Urząd żąda uzgodnienia z operatorem linii 15 kV i zawęża miejsce na dom? Pokazuję, co mówi ustawa, jak orzekają sądy i jak odpowiedzieć.",
+ "excerpt": "Nad działką biegnie linia 15 kV, a urząd chce uzgodnienia z operatorem i pasa bez zabudowy w decyzji o warunkach zabudowy. Pokazuję, gdzie ustawa i sądy stawiają granice.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "linia energetyczna",
+  "linia średniego napięcia",
+  "uzgodnienie",
+  "odwołanie do SKO"
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-linia-energetyczna-uzgodnienie-operatora.jpg",
+ "coverAlt": "Okładka wpisu: „Linia nad działką – a WZ?”, obok napowietrzna linia energetyczna na betonowych słupach nad pustą działką przy wiejskiej drodze",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy linia energetyczna nad działką wyklucza warunki zabudowy?",
+   "a": "Nie z mocy ustawy. Art. 61 ust. 1 pkt 6 u.p.z.p. nie wymienia linii średniego napięcia. Sądy dopuszczają odmowę tylko wyjątkowo, gdy zachowanie odległości jest z góry wykluczone."
+  },
+  {
+   "q": "Czy urząd może żądać uzgodnienia z operatorem linii 15 kV?",
+   "a": "Operatora sieci nie ma na zamkniętej liście organów uzgadniających z art. 53 ust. 4 u.p.z.p. Urząd może zebrać od niego informacje jako dowód. Nie może uzależnić decyzji od jego zgody (art. 52 ust. 3 u.p.z.p.)."
+  },
+  {
+   "q": "Czy decyzja może zakazać zabudowy w pasie pod linią?",
+   "a": "Zakaz musi mieć podstawę w przepisie odrębnym (art. 54 ust. 1 pkt 2 u.p.z.p.), a ustawa nie wyznacza pasa wokół linii średniego napięcia. Sądy przyjmują, że odległości i pole elektromagnetyczne bada się przy projekcie budowlanym. Organ może jednak uwzględnić linię przy wyznaczaniu linii zabudowy, jeśli to uzasadni."
+  },
+  {
+   "q": "Czy po wygranym sporze mogę postawić dom pod linią?",
+   "a": "Nie zawsze. Miejsce domu względem przewodów ustala projekt budowlany z uwzględnieniem warunków operatora. Spór o decyzję dotyczy tego, czy urząd mógł ten wybór zablokować z góry."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Składasz wniosek o warunki zabudowy dla domu, a przez środek działki biegnie linia energetyczna na betonowych słupach. Po kilku tygodniach przychodzi pismo z urzędu: „proszę przedstawić uzgodnienie z operatorem sieci”. A w decyzji widzisz pas po obu stronach linii, w którym nie wolno nic postawić. Na dom zostaje wąski skrawek przy granicy."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Linia średniego napięcia nad działką to realny problem przy projektowaniu domu. Ale ustawa o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) nie daje urzędowi podstawy, żeby uzależnić warunki zabudowy od zgody operatora. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka działki o powierzchni ok. 1500 m² we wsi przy drodze gminnej chce postawić dom jednorodzinny. Przez środek działki biegnie napowietrzna linia 15 kV. To linia średniego napięcia, należy do operatora systemu dystrybucyjnego. Jeden słup stoi przy granicy. Po drugiej stronie drogi stoją domy jednorodzinne."
+  ],
+  [
+   "p",
+   "Wniosek o warunki zabudowy złożyła latem 2026 r., przed 1.09.2026. Gmina nie miała wtedy planu ogólnego. Obowiązywało jeszcze studium (studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy)."
+  ],
+  [
+   "p",
+   "Urząd zrobił dwie rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "Wezwał ją do przedstawienia „uzgodnienia z operatorem sieci elektroenergetycznej”.",
+    "W decyzji wyznaczył pas wzdłuż linii, w którym zakazał zabudowy. Nie wskazał przepisu, z którego wynika szerokość tego pasa."
+   ]
+  ],
+  [
+   "p",
+   "Na wezwanie odpowiedziała, że przepisy takiego uzgodnienia nie wymagają. Od decyzji się odwołała. Samorządowe kolegium odwoławcze (SKO) uchyliło decyzję i przekazało sprawę do ponownego rozpatrzenia, bo organ nie wyjaśnił, skąd wziął pas i jego szerokość. W nowej decyzji pasa już nie było. Odległość domu od przewodów i pole elektromagnetyczne sprawdzono przy zgłoszeniu budowy, na podstawie projektu z warunkami operatora."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Tu są dwa osobne pytania."
+  ],
+  [
+   "p",
+   "Pierwsze: czy urząd może żądać uzgodnienia z operatorem linii 15 kV. To pytanie o procedurę."
+  ],
+  [
+   "p",
+   "Drugie: czy urząd może wpisać do decyzji pas bez zabudowy. To pytanie o treść decyzji."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, zaczynam od wezwania i od decyzji. Szukam w nich przepisu, na który powołuje się organ. Jeżeli przy „uzgodnieniu z operatorem” albo przy pasie bez zabudowy nie ma konkretnego przepisu, zwykle już wiadomo, gdzie jest błąd."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kto uzgadnia warunki zabudowy.** Art. 64 ust. 1 u.p.z.p. każe stosować do warunków zabudowy odpowiednio przepisy o decyzji o ustaleniu lokalizacji inwestycji celu publicznego, w tym art. 53 ust. 4. Ten przepis zaczyna się tak:"
+  ],
+  [
+   "quote",
+   "„Decyzje, o których mowa w art. 51 ust. 1, wydaje się po uzgodnieniu z: (…)”"
+  ],
+  [
+   "p",
+   "Dalej jest zamknięta lista organów. Są na niej m.in. konserwator zabytków, inspekcja sanitarna, zarządca drogi, regionalny dyrektor ochrony środowiska, Wody Polskie, organy wojskowe. Operatora sieci elektroenergetycznej na tej liście nie ma. Ani operatora dystrybucyjnego, ani przesyłowego."
+  ],
+  [
+   "p",
+   "**Opinia operatora tylko przy najwyższych napięciach.** Operator sieci elektroenergetycznej pojawia się w tych przepisach w jednym miejscu: w art. 53 ust. 5e pkt 1 (stosowanym przez art. 64 ust. 1). Chodzi o operatora systemu przesyłowego, czyli sieci najwyższych napięć. Organ występuje o jego opinię co do gruntów leżących nie dalej niż 25–70 m od osi napowietrznej linii 220 kV i wyższych."
+  ],
+  [
+   "p",
+   "To jest opinia, nie uzgodnienie. Operator ma na nią 2 tygodnie. Art. 53 ust. 5f mówi, co się dzieje, gdy milczy:"
+  ],
+  [
+   "quote",
+   "„Nieprzedstawienie opinii w tym terminie uważa się za przedstawienie opinii pozytywnej.”"
+  ],
+  [
+   "p",
+   "Linia 15 kV nie jest linią najwyższych napięć, więc ten przepis jej nie obejmuje."
+  ],
+  [
+   "p",
+   "**Zakaz warunków spoza przepisów.** Art. 52 ust. 3 u.p.z.p. (także stosowany przez art. 64 ust. 1):"
+  ],
+  [
+   "quote",
+   "„Nie można uzależnić wydania decyzji o ustaleniu lokalizacji inwestycji celu publicznego od zobowiązania się wnioskodawcy do spełnienia nieprzewidzianych odrębnymi przepisami świadczeń lub warunków.”"
+  ],
+  [
+   "p",
+   "Żądanie zgody operatora, której żaden przepis nie wymaga, jest właśnie takim warunkiem. Ten wniosek wynika wprost z ustawy."
+  ],
+  [
+   "p",
+   "**Kiedy sieć wyklucza warunki zabudowy z mocy ustawy.** Art. 61 ust. 1 pkt 6 u.p.z.p. wymienia trzy takie obszary: zakaz z decyzji o strategicznej inwestycji w zakresie sieci przesyłowej, strefę kontrolowaną gazociągu i strefę bezpieczeństwa rurociągu. Linii średniego napięcia w tym katalogu nie ma."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Sądy administracyjne przesuwają spór o odległość od linii na etap projektu budowlanego. W decyzji o warunkach zabudowy nie ustala się, gdzie dokładnie stanie dom."
+  ],
+  [
+   "p",
+   "**WSA w Łodzi, wyrok z 20.01.2026, II SA/Łd 592/25.** Warunki zabudowy dla zespołu domów jednorodzinnych na terenie, przez który biegnie linia 220 kV. Skarżyli sąsiedzi: organ nie zbadał pola elektromagnetycznego ani strefy ochronnej. Sąd oddalił skargę. Pole i odległości od linii"
+  ],
+  [
+   "quote",
+   "„będą przedmiotem ewentualnej analizy organu architektoniczno-budowlanego na kolejnym etapie procesu inwestycyjnego”."
+  ],
+  [
+   "p",
+   "W postępowaniu o warunki zabudowy „nie przesądza się wiążąco o konkretnym usytuowaniu” obiektu. Sąd stosował przepisy sprzed 24.09.2023, bo wniosek złożono przed utratą mocy studium. Tak jak w kazusie."
+  ],
+  [
+   "p",
+   "**WSA w Gliwicach, wyrok z 23.02.2023, II SA/Gl 1356/22.** Organ odmówił warunków zabudowy dla domów w zabudowie bliźniaczej. Wśród powodów wskazał ograniczenia z opinii operatora linii 220 kV. Sąd uchylił obie decyzje. Zauważył, że w decyzji i analizie nie pokazano nawet przebiegu linii. O opinii operatora napisał:"
+  ],
+  [
+   "quote",
+   "„wspomniane pismo PSE jest opinią, która nie wiąże organu, co oczywiście nie zwalnia go z obowiązku ustosunkowania się do niej.”"
+  ],
+  [
+   "p",
+   "Dodał, że gdyby chodziło o linię średniego napięcia przy zachodnich działkach, nie miałaby znaczenia dla linii zabudowy. Sąd stosował przepisy sprzed 3.01.2022."
+  ],
+  [
+   "p",
+   "**WSA w Warszawie, wyrok z 12.05.2022, VII SA/Wa 221/22.** To etap pozwolenia na budowę. Dom zaprojektowano ok. 22–24 m od osi linii 400 kV i ok. 5 m od drugiej linii, którą operator określał jako 15 kV. Operator żądał stwierdzenia nieważności pozwolenia. Sąd uchylił decyzję organu, który tego odmówił:"
+  ],
+  [
+   "quote",
+   "„Akta sprawy winny jednoznacznie wskazywać na usytuowanie linii elektroenergetycznych w stosunku do projektowanej inwestycji w dacie wydania badanego pozwolenia na budowę, a także (dla oceny naruszenia prawa), na rozkład pól elektromagnetycznych na terenie działki inwestycyjnej”."
+  ],
+  [
+   "p",
+   "Chodziło o § 314 dawnych warunków technicznych. Dziś tę regułę zawiera § 342 ust. 1."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Sądy akceptują uwzględnienie pasa technologicznego przy wyznaczaniu linii zabudowy. W sprawie II SA/Łd 592/25 nieprzekraczalną linię zabudowy wyznaczono m.in. z uwzględnieniem pasa linii 220 kV i sąd tego nie zakwestionował. Skarżyli jednak sąsiedzi, a nie inwestor. Ten sam sąd dopuścił też odmowę:"
+  ],
+  [
+   "quote",
+   "„Wyjątkowo w okolicznościach faktycznych danej sprawy, jeżeli w świetle właściwych przepisów określających odległości oczywiste byłoby, że zachowanie wymaganych odległości byłoby z góry wykluczone dla planowanej inwestycji, organy mogły orzec o sprzeczności planowanej inwestycji z przepisami odrębnymi.”"
+  ],
+  [
+   "p",
+   "Przy działce 1500 m² z jedną linią 15 kV to rzadkie, przy wąskiej działce pod linią wysokiego napięcia realne."
+  ],
+  [
+   "h2",
+   "5. Warunki zabudowy a linia energetyczna: co urząd może wpisać do decyzji"
+  ],
+  [
+   "p",
+   "Urząd nie musi udawać, że linii nie ma. Art. 54 ust. 1 pkt 2 u.p.z.p. każe określić w decyzji warunki zagospodarowania terenu i zabudowy „wynikające z przepisów odrębnych”, w szczególności w zakresie:"
+  ],
+  [
+   "quote",
+   "„b) ochrony środowiska i zdrowia ludzi oraz dziedzictwa kulturowego i zabytków oraz dóbr kultury współczesnej, c) obsługi w zakresie infrastruktury technicznej i komunikacji, d) wymagań dotyczących ochrony interesów osób trzecich,”"
+  ],
+  [
+   "p",
+   "Zakaz zabudowy w pasie musi więc mieć podstawę w konkretnym przepisie. Organ może zebrać od operatora informacje o przebiegu linii jako dowód (art. 7 i 77 Kodeksu postępowania administracyjnego, dalej: k.p.a.). Nie może zamienić tej informacji w warunek wydania decyzji."
+  ],
+  [
+   "p",
+   "Co z pasem bez zabudowy? Sprawdzam trzy rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "**Ustawa o planowaniu nie wyznacza pasa wokół linii 15 kV.** Nie robi tego ani art. 61, ani art. 53.",
+    "**Warunki techniczne dla budynków nie podają odległości domu od linii.** Nowe rozporządzenie (Dz.U. 2026 poz. 1579, obowiązuje od 1.12.2026) podaje odległość od linii tylko dla zbiorników gazu płynnego (§ 182 ust. 9). Urząd może jednak powołać § 342 ust. 1:"
+   ]
+  ],
+  [
+   "p",
+   "> „Budynku z pomieszczeniem przeznaczonym na pobyt ludzi nie sytuuje się na obszarach stref, w których występuje przekroczenie dopuszczalnego poziomu oddziaływania pola elektromagnetycznego, określonego w przepisach odrębnych dotyczących ochrony przed oddziaływaniem pól elektromagnetycznych.”"
+  ],
+  [
+   "p",
+   "Zbliżoną regułę ma § 10 ust. 1 i ust. 2 pkt 1, ale dopuszcza on wyjątek przy zastosowaniu środków technicznych. Dopuszczalne poziomy ustala rozporządzenie Ministra Zdrowia z 17.12.2019 r. Dla terenów pod zabudowę mieszkaniową przy 50 Hz to 1 kV/m i 60 A/m. Zakaz obejmuje więc tylko miejsce, w którym pole przekracza te wartości. Ustala się to pomiarem albo obliczeniem, zwykle w projekcie budowlanym."
+  ],
+  [
+   "ol",
+   [
+    "**Szerokość „pasa technologicznego” wynika z norm technicznych i wytycznych operatora.** Czasem także z umowy albo ze służebności przesyłu. To nie są przepisy, z których urząd wyprowadzi bezwzględny zakaz zabudowy."
+   ]
+  ],
+  [
+   "p",
+   "Do tego dochodzi art. 63 ust. 2 u.p.z.p.:"
+  ],
+  [
+   "quote",
+   "„Decyzja o warunkach zabudowy nie rodzi praw do terenu oraz nie narusza prawa własności i uprawnień osób trzecich.”"
+  ],
+  [
+   "p",
+   "Decyzja nie odbiera więc operatorowi uprawnień do linii. Nie musi ich zabezpieczać pasem bez podstawy prawnej."
+  ],
+  [
+   "p",
+   "Linia nie zniknie dlatego, że urząd nie wpisze pasa. Warunki operatora mogą przesunąć dom tam, gdzie urząd chciał go zmieścić. Różnica: zakaz wpisany do decyzji wiąże projektanta i organ, który wydaje pozwolenie na budowę albo przyjmuje zgłoszenie. Bez takiego zakazu miejsce domu ustala projekt."
+  ],
+  [
+   "h2",
+   "6. Co zrobić"
+  ],
+  [
+   "p",
+   "**Na etapie wezwania:**"
+  ],
+  [
+   "ol",
+   [
+    "Odpowiedz na piśmie w terminie z wezwania.",
+    "Napisz, że operator sieci elektroenergetycznej nie jest organem uzgadniającym (art. 53 ust. 4 w zw. z art. 64 ust. 1 u.p.z.p.). Art. 53 ust. 5e pkt 1 dotyczy tylko opinii operatora przesyłowego przy liniach najwyższych napięć.",
+    "Powołaj art. 52 ust. 3 u.p.z.p.: wydania decyzji nie można uzależnić od warunków, których nie przewidują przepisy odrębne.",
+    "Poproś, żeby organ wskazał przepis, na którym opiera żądanie.",
+    "Dołącz mapę z przebiegiem linii, zdjęcia słupów i ewentualną umowę z operatorem."
+   ]
+  ],
+  [
+   "p",
+   "Organ powinien wydać decyzję w 90 dni od złożenia wniosku (21 dni dla domu do 70 m² z art. 29 ust. 1 pkt 1a Prawa budowlanego; art. 51 ust. 2 w zw. z art. 64 ust. 1 pkt 1 u.p.z.p.). Po upływie terminu możesz w 14 dni od doręczenia decyzji zażądać wymierzenia organowi kary (art. 51 ust. 2e). Na przewlekłość służy też ponaglenie (art. 37 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Gdy pas bez zabudowy jest już w decyzji:**"
+  ],
+  [
+   "p",
+   "W odwołaniu do SKO w takiej sprawie stawiam trzy zarzuty:"
+  ],
+  [
+   "ol",
+   [
+    "**Naruszenie art. 54 ust. 1 pkt 2 u.p.z.p.** Ograniczenie nie wynika z żadnego przepisu odrębnego. Jeżeli organ powołał § 342 warunków technicznych, sprawdzam, czy w aktach jest pomiar albo obliczenie pola w miejscu domu.",
+    "**Naruszenie art. 52 ust. 3 w zw. z art. 64 ust. 1 u.p.z.p.** Jeżeli decyzję uzależniono od uzgodnienia z operatorem, którego przepisy nie wymagają.",
+    "**Naruszenie art. 7, 77 i 107 § 3 k.p.a.** Organ nie ustalił, skąd wziął szerokość pasa, i nie wyjaśnił tego w uzasadnieniu. Opinia operatora go nie wiąże (II SA/Gl 1356/22), a odległości bada się przy projekcie (II SA/Łd 592/25)."
+   ]
+  ],
+  [
+   "p",
+   "Do odwołania dołącz mapę z linią, pasem z decyzji i swoim szkicem, gdzie dom mógłby stanąć. Na odwołanie masz 14 dni od doręczenia decyzji (art. 129 § 2 k.p.a.). Piszę o tym szerzej w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "p",
+   "**Równolegle, niezależnie od decyzji:**"
+  ],
+  [
+   "p",
+   "Zapytaj operatora o warunki budowy w pobliżu linii. Będą potrzebne projektantowi. Jeżeli linia przebiega przez środek działki, rozważ jej przebudowę albo wynagrodzenie za służebność przesyłu. To sprawy cywilne, osobne od postępowania o warunki zabudowy. O odległościach od linii i pieniądzach za słupy piszę w tekście Linia energetyczna na działce i gazociąg a budowa domu: odległości, strefy, odszkodowanie."
+  ],
+  [
+   "h2",
+   "7. Od 1.09.2026 i 1.01.2027 linia to nie jedyny filtr"
+  ],
+  [
+   "p",
+   "Kazus dotyczył wniosku sprzed 1.09.2026. Dziś trzeba sprawdzić jeszcze trzy rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "**Plan ogólny gminy.** Warunki zabudowy na wniosek złożony od 1.09.2026 można wydać tylko wtedy, gdy w gminie wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023). Studia obowiązywały najdłużej do 31.08.2026.",
+    "**Obszar uzupełnienia zabudowy.** Dla nowych wniosków teren musi leżeć na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.). Jak to sprawdzić, opisuję w tekście Obszar uzupełnienia zabudowy – mapa: jak sprawdzić, czy działka w nim leży.",
+    "**Tytuł prawny do działki.** Od 1.01.2027 decyzję wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane (art. 63 ust. 1a u.p.z.p.). Składa się oświadczenie pod rygorem odpowiedzialności karnej (art. 233 § 6 Kodeksu karnego). Do spraw wszczętych i niezakończonych decyzją ostateczną przed 1.01.2027 stosuje się art. 63 w dawnym brzmieniu."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy linia energetyczna nad działką wyklucza warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Nie z mocy ustawy. Art. 61 ust. 1 pkt 6 u.p.z.p. nie wymienia linii średniego napięcia. Sądy dopuszczają odmowę tylko wyjątkowo, gdy zachowanie odległości jest z góry wykluczone."
+  ],
+  [
+   "h3",
+   "Czy urząd może żądać uzgodnienia z operatorem linii 15 kV?"
+  ],
+  [
+   "p",
+   "Operatora sieci nie ma na zamkniętej liście organów uzgadniających z art. 53 ust. 4 u.p.z.p. Urząd może zebrać od niego informacje jako dowód. Nie może uzależnić decyzji od jego zgody (art. 52 ust. 3 u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Czy decyzja może zakazać zabudowy w pasie pod linią?"
+  ],
+  [
+   "p",
+   "Zakaz musi mieć podstawę w przepisie odrębnym (art. 54 ust. 1 pkt 2 u.p.z.p.), a ustawa nie wyznacza pasa wokół linii średniego napięcia. Sądy przyjmują, że odległości i pole elektromagnetyczne bada się przy projekcie budowlanym. Organ może jednak uwzględnić linię przy wyznaczaniu linii zabudowy, jeśli to uzasadni."
+  ],
+  [
+   "h3",
+   "Czy po wygranym sporze mogę postawić dom pod linią?"
+  ],
+  [
+   "p",
+   "Nie zawsze. Miejsce domu względem przewodów ustala projekt budowlany z uwzględnieniem warunków operatora. Spór o decyzję dotyczy tego, czy urząd mógł ten wybór zablokować z góry."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-rozbudowa-domu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wezwanie starosty, rzut albo szkic dobudowy i mapę działki, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy dla rozbudowy domu. Kiedy urząd ma rację, a kiedy WZ nie jest potrzebne",
+ "metaTitle": "Warunki zabudowy dla rozbudowy domu: kiedy są potrzebne",
+ "metaDesc": "Dobudowa 25 m² do domu, a starosta żąda decyzji o warunkach zabudowy? Pokazuję, kiedy urząd ma rację i w jakich sytuacjach WZ nie jest potrzebne.",
+ "excerpt": "Chcesz dobudować pokój do domu, a starosta żąda decyzji o warunkach zabudowy. Pokazuję, kiedy ustawa rzeczywiście jej wymaga, a kiedy da się bez niej obejść.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "12 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "rozbudowa domu",
+  "zgłoszenie",
+  "przebudowa",
+  "plan ogólny"
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-rozbudowa-domu.jpg",
+ "coverAlt": "Okładka wpisu: „Rozbudowa domu – a WZ?”, obok parterowy dom na wsi z rozpoczętą dobudówką od strony ogrodu",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy rozbudowa domu do 35 m² wymaga warunków zabudowy?",
+   "a": "Tak, jeżeli na działce nie ma planu miejscowego. Próg 35 m² dotyczy m.in. ganków, ogrodów zimowych, garaży i budynków gospodarczych i rozstrzyga tylko o zgłoszeniu zamiast pozwolenia na budowę. Tych obiektów nie ma w katalogu z art. 59 ust. 2a u.p.z.p."
+  },
+  {
+   "q": "Czy taras przy domu wymaga warunków zabudowy?",
+   "a": "Co do zasady nie. Przydomowe tarasy naziemne, także zadaszone, są w katalogu z art. 59 ust. 2a u.p.z.p. Wyjątki dotyczą m.in. obiektów w rejestrze zabytków, parków narodowych, rezerwatów i parków krajobrazowych (art. 59 ust. 2b)."
+  },
+  {
+   "q": "Czy adaptacja poddasza wymaga warunków zabudowy?",
+   "a": "Jeżeli to przebudowa bez zmiany wysokości, bryły, formy architektonicznej i sposobu użytkowania, nie. Jeżeli podnosisz ściankę kolankową (niską ścianę między stropem a dachem) albo dach, zmieniasz wysokość, a to już nadbudowa, czyli budowa. Urząd może też uznać zamianę nieużytkowego strychu na pokoje za zmianę sposobu użytkowania części budynku, a nowe lukarny za zmianę formy architektonicznej."
+  },
+  {
+   "q": "Co, jeśli gmina nie ma jeszcze planu ogólnego?",
+   "a": "Na wniosek złożony od 1.09.2026 warunków zabudowy nie wyda się, dopóki plan ogólny nie wejdzie w życie. Zostaje przebudowa w obrysie, obiekt zwolniony z warunków zabudowy albo czekanie na plan."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Chcesz rozbudować dom o jeden pokój. Projektant przygotował zgłoszenie, bo to tylko 25 m². Po dwóch tygodniach przychodzi pismo ze starostwa: proszę dołączyć decyzję o warunkach zabudowy, inaczej będzie sprzeciw. Sąsiad mówił przecież, że „do 35 m² nie trzeba żadnych papierów”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "W tym piśmie starosta co do zasady ma rację. Rozbudowa domu w miejscu, gdzie nie ma planu miejscowego, wymaga decyzji o warunkach zabudowy, nawet jeżeli same roboty idą na zgłoszenie. Są jednak sytuacje, w których WZ naprawdę nie jest potrzebne. Pokażę je na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel parterowego domu z lat 90. we wsi chce dobudować od strony ogrodu pokój z łazienką. Dobudówka ma ok. 25 m² powierzchni zabudowy i dach jednospadowy. Dom jest wolno stojący, a obszar oddziaływania (teren, na który budynek wpływa, np. przez wymagane odległości) mieści się na działce. Projektant wybrał zgłoszenie zamiast pozwolenia na budowę."
+  ],
+  [
+   "p",
+   "Dla tej wsi nie uchwalono planu miejscowego. Plan ogólny gminy wszedł w życie jesienią 2026 r."
+  ],
+  [
+   "p",
+   "Starosta postanowieniem wezwał do uzupełnienia zgłoszenia o decyzję o warunkach zabudowy i uprzedził, że bez niej wniesie sprzeciw. Właściciel uważał, że mała dobudowa nie wymaga żadnej decyzji z gminy."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takich sprawach mieszają się dwa pytania, które ustawy rozdzielają:"
+  ],
+  [
+   "ol",
+   [
+    "**Jaki tryb budowlany?** Pozwolenie na budowę czy zgłoszenie. To rozstrzyga Prawo budowlane.",
+    "**Czy potrzebne są warunki zabudowy?** To rozstrzyga ustawa o planowaniu i zagospodarowaniu przestrzennym."
+   ]
+  ],
+  [
+   "p",
+   "Zgłoszenie zamiast pozwolenia nie oznacza, że odpada decyzja o warunkach zabudowy. A próg 35 m², o którym mówił sąsiad, dotyczy tylko niektórych obiektów i tylko trybu budowlanego."
+  ],
+  [
+   "p",
+   "Zanim odpowiem na takie wezwanie, sprawdzam trzy rzeczy. Czy na działce obowiązuje plan miejscowy. Czy planowane roboty to na pewno rozbudowa, a nie przebudowa. Czy gmina ma już plan ogólny, który wszedł w życie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "h3",
+   "Kiedy potrzebne są warunki zabudowy"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 59 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (u.p.z.p.):"
+  ],
+  [
+   "quote",
+   "„Zmiana zagospodarowania terenu w przypadku braku planu miejscowego, a także zmiana sposobu użytkowania obiektu budowlanego lub jego części, z uwzględnieniem art. 50 ust. 1 i art. 86, wymaga ustalenia, w drodze decyzji, warunków zabudowy. Przepis art. 50 ust. 2 pkt 1 stosuje się odpowiednio.”"
+  ],
+  [
+   "p",
+   "Drugie zdanie odsyła do wyjątku z art. 50 ust. 2 pkt 1. Bez decyzji można prowadzić roboty budowlane:"
+  ],
+  [
+   "quote",
+   "„polegające na remoncie, montażu lub przebudowie, jeżeli nie powodują zmiany sposobu zagospodarowania terenu i użytkowania obiektu budowlanego oraz nie zmieniają jego formy architektonicznej, a także nie są zaliczone do przedsięwzięć wymagających przeprowadzenia postępowania w sprawie oceny oddziaływania na środowisko (…)”"
+  ],
+  [
+   "p",
+   "W tym wyjątku jest remont, montaż i przebudowa. Rozbudowy nie ma. Nie ma też odesłania do art. 50 ust. 2 pkt 2, czyli do robót „niewymagających pozwolenia na budowę”. Dlatego sam fakt, że dobudowę można zgłosić, nie zwalnia z warunków zabudowy."
+  ],
+  [
+   "h3",
+   "Rozbudowa to budowa"
+  ],
+  [
+   "p",
+   "Prawo budowlane definiuje budowę w art. 3 pkt 6:"
+  ],
+  [
+   "quote",
+   "„wykonywanie obiektu budowlanego w określonym miejscu, a także odbudowę, rozbudowę, nadbudowę obiektu budowlanego”"
+  ],
+  [
+   "p",
+   "Przebudowa to coś innego. Według art. 3 pkt 7a Prawa budowlanego przebudowa zmienia parametry użytkowe lub techniczne budynku, „z wyjątkiem charakterystycznych parametrów, jak: kubatura, powierzchnia zabudowy, wysokość, długość, szerokość bądź liczba kondygnacji”."
+  ],
+  [
+   "p",
+   "Dobudowa 25 m² zwiększa powierzchnię zabudowy i kubaturę (objętość budynku). To zawsze rozbudowa. „Rozbudowa bez zmiany parametrów” nie istnieje."
+  ],
+  [
+   "h3",
+   "Co zwalnia z warunków zabudowy"
+  ],
+  [
+   "p",
+   "Są trzy wyjątki, które mają znaczenie przy domu:"
+  ],
+  [
+   "ol",
+   [
+    "**Plan miejscowy.** Art. 59 ust. 1 dotyczy zmiany zagospodarowania terenu „w przypadku braku planu miejscowego”. Jeżeli plan obowiązuje, warunków zabudowy się nie wydaje. Rozbudowa musi być wtedy zgodna z planem.",
+    "**Zmiana jednorazowa, do roku.** Art. 59 ust. 2 wyłącza obowiązek przy „jednorazowej, trwającej do roku, zmianie zagospodarowania terenu”. Trwała dobudowa pokoju się tu nie mieści.",
+    "**Katalog obiektów z art. 59 ust. 2a u.p.z.p.** Przepis stanowi:"
+   ]
+  ],
+  [
+   "quote",
+   "„Zmiana zagospodarowania terenu dotycząca obiektów budowlanych, o których mowa w art. 29 ust. 1 pkt 4–6, 8–12, 17, 21–28 i 30 oraz ust. 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, nie wymaga uzyskania decyzji o warunkach zabudowy.”"
+  ],
+  [
+   "p",
+   "W tym katalogu są m.in. przydomowe tarasy naziemne, także zadaszone (art. 29 ust. 1 pkt 22 i ust. 2 pkt 31 Prawa budowlanego), oraz wiaty do 50 m² na działce z budynkiem mieszkalnym (art. 29 ust. 2 pkt 2)."
+  ],
+  [
+   "p",
+   "W katalogu nie ma natomiast art. 29 ust. 1 pkt 1 (budynki mieszkalne jednorodzinne, a więc i ich rozbudowa), pkt 14 (parterowe budynki gospodarcze, garaże i wiaty do 35 m²) ani pkt 15 (przydomowe ganki i ogrody zimowe do 35 m²). Próg 35 m² z pkt 15 pozwala zbudować ganek albo oranżerię na zgłoszenie. Warunków zabudowy nie znosi."
+  ],
+  [
+   "p",
+   "Zwolnienie z art. 59 ust. 2a ma wyjątki (art. 59 ust. 2b). Nie działa przy obiektach wpisanych do rejestru zabytków albo na obszarze wpisanym do tego rejestru oraz w parkach narodowych, rezerwatach i ich otulinach. Tarasy i wiaty tracą je także m.in. w parkach krajobrazowych i na obszarach chronionego krajobrazu, a wiaty dodatkowo na obszarach Natura 2000."
+  ],
+  [
+   "h3",
+   "Zgłoszenie bez WZ"
+  ],
+  [
+   "p",
+   "Od 7.01.2026 art. 30 ust. 2a pkt 1a Prawa budowlanego wprost każe dołączyć do zgłoszenia:"
+  ],
+  [
+   "quote",
+   "„decyzję o warunkach zabudowy i zagospodarowania terenu, jeżeli jest ona wymagana zgodnie z przepisami o planowaniu i zagospodarowaniu przestrzennym”"
+  ],
+  [
+   "p",
+   "Starosta ma 21 dni od doręczenia zgłoszenia na sprzeciw (art. 30 ust. 5). Gdy brakuje dokumentów, postanowieniem nakłada obowiązek ich uzupełnienia w określonym terminie. Jeżeli zgłaszający ich nie uzupełni, starosta wnosi sprzeciw (art. 30 ust. 5c). Samo postanowienie przerywa bieg 21 dni, który liczy się potem od nowa (art. 30 ust. 5d). Do zgłoszenia rozbudowy domu dołącza się też projekt zagospodarowania działki i projekt architektoniczno-budowlany, które starosta sprawdza tak jak przy pozwoleniu na budowę (art. 30 ust. 4b)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Sądy administracyjne traktują dobudowę pomieszczenia jako rozbudowę, czyli budowę. Wojewódzki Sąd Administracyjny w Poznaniu w wyroku z 19 sierpnia 2021 r. (IV SA/Po 546/21) oddalił skargę właścicieli domu, którzy przekonywali, że konstrukcja z tarasem i pomieszczeniem przy ścianie domu to osobna wiata. Sąd przypomniał, czym jest rozbudowa: „Chodzi w tym przypadku o \"zmianę\" charakterystycznych parametrów w kierunku ich \"powiększenia\", w szczególności skutkującą powiększeniem istniejącego obiektu budowlanego o dodatkowe pomieszczenie.”"
+  ],
+  [
+   "p",
+   "Rozbudowa domu przechodzi pełne postępowanie o warunki zabudowy, z analizą sąsiedztwa. WSA w Łodzi w wyroku z 4 czerwca 2025 r. (II SA/Łd 130/25) oddalił skargę sąsiadki na decyzję o warunkach zabudowy dla rozbudowy domu jednorodzinnego o taras nad budynkiem technicznym i schody do ogrodu. Urząd wyznaczył obszar analizowany 50 m, bo front działki miał 9 m. Sąd wyjaśnił: „Frontem terenu, zgodnie z art. 61 ust. 5a zdanie 2 u.p.z.p., jest ta część granicy działki budowlanej, która przylega do drogi publicznej lub wewnętrznej, z której odbywa się główny wjazd na działkę.” Ta sprawa toczyła się jeszcze według przepisów przejściowych, a taras nie był naziemny. Obowiązek analizy sąsiedztwa przy rozbudowie jest jednak ten sam."
+  ],
+  [
+   "p",
+   "Wezwanie starosty do uzupełnienia zgłoszenia ma realny skutek. WSA w Poznaniu w wyroku z 20 maja 2026 r. (II SA/Po 43/26) potwierdził, że „nie uzupełnienie przez inwestora braków zgłoszenia zobowiązuje właściwy organ do wniesienia sprzeciwu w drodze decyzji wydawanej na podstawie art. 30 ust. 5c”. W tej sprawie starosta na wniosek inwestora przedłużył termin na uzupełnienie, ale dosłane dokumenty braku nie usunęły i sprzeciw się utrzymał."
+  ],
+  [
+   "p",
+   "Nie spotkałem orzeczeń, które w obecnym stanie prawnym zwalniałyby rozbudowę domu z warunków zabudowy tylko dlatego, że roboty idą na zgłoszenie."
+  ],
+  [
+   "p",
+   "W opisanej sprawie wezwanie starosty było zasadne. Dobudowa pokoju to rozbudowa, czyli budowa. Nie mieści się ani w wyjątku dla remontu, montażu i przebudowy, ani w katalogu z art. 59 ust. 2a. Planu miejscowego nie ma. Warunki zabudowy są więc potrzebne."
+  ],
+  [
+   "p",
+   "Nie oznacza to, że sprawa jest przegrana. Po reformie planistycznej rozbudowa ma przy warunkach zabudowy wyraźną przewagę nad nowym domem. Art. 61 ust. 1a pkt 2 u.p.z.p. stanowi, że wymogu położenia w obszarze uzupełnienia zabudowy nie stosuje się do inwestycji:"
+  ],
+  [
+   "quote",
+   "„w zakresie budowy obiektu budowlanego polegającej na odbudowie, rozbudowie lub nadbudowie”"
+  ],
+  [
+   "p",
+   "Przy nowym domu działka musi leżeć w obszarze uzupełnienia zabudowy wyznaczonym w planie ogólnym. Przy rozbudowie istniejącego domu tego warunku nie ma. Piszę o nim więcej w tekście Obszar uzupełnienia zabudowy – mapa: jak sprawdzić, czy działka w nim leży."
+  ],
+  [
+   "p",
+   "Pozostałe warunki z art. 61 ust. 1 obowiązują. Wójt sprawdza przede wszystkim „dobre sąsiedztwo”: czy co najmniej jedna działka sąsiednia, dostępna z tej samej drogi publicznej, jest zabudowana w sposób pozwalający określić wymagania dla nowej zabudowy. Obszar analizowany to trzykrotność szerokości frontu terenu, nie mniej niż 50 m i nie więcej niż 200 m (art. 61 ust. 5a). Istniejący dom nie zwalnia z tej analizy. Do tego dostęp do drogi publicznej, wystarczające uzbrojenie terenu i zgodność z przepisami odrębnymi. Na wsi trzeba też sprawdzić, czy teren nie wymaga zgody na zmianę przeznaczenia gruntów rolnych lub leśnych na cele nierolnicze (art. 61 ust. 1 pkt 4)."
+  ],
+  [
+   "p",
+   "Decyzja musi też być zgodna z planem ogólnym gminy (art. 64 ust. 1 w zw. z art. 54 ust. 1 pkt 2 i ust. 2 u.p.z.p.). W praktyce dobudówka ma się zmieścić w parametrach strefy planistycznej, w której leży działka, np. w maksymalnej wysokości i udziale powierzchni zabudowy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "Jeżeli starosta żąda warunków zabudowy dla rozbudowy domu, kolejność jest taka:"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy na działce jest plan miejscowy.** Jeżeli jest, odpowiedz staroście, że warunków zabudowy się nie wydaje, i wskaż uchwałę w sprawie planu miejscowego.",
+    "**Sprawdź, czy to na pewno rozbudowa.** Jeżeli projekt da się zmienić na przebudowę w obrysie (np. adaptacja poddasza bez zmiany wysokości i bryły), roboty mogą zmieścić się w wyjątku z art. 50 ust. 2 pkt 1. Warunek: bez zmiany formy architektonicznej (bryły i wyglądu budynku) i bez zmiany sposobu użytkowania. Zmiana sposobu użytkowania obiektu lub jego części (np. garaż zamieniony na pokój) jest w art. 59 ust. 1 osobną podstawą do żądania warunków zabudowy.",
+    "**Sprawdź, czy wystarczy obiekt z katalogu art. 59 ust. 2a.** Jeżeli chodzi o miejsce do siedzenia w ogrodzie, zadaszony taras albo wiata do 50 m² nie wymagają warunków zabudowy. Pokój z łazienką to jednak rozbudowa i tej drogi nie ma.",
+    "**Złóż wniosek o warunki zabudowy.** Wniosek składasz do wójta, burmistrza albo prezydenta miasta na urzędowym formularzu (art. 64b u.p.z.p.). Od 1.01.2027 dołączasz oświadczenie o prawie do dysponowania nieruchomością na cele budowlane, składane pod rygorem odpowiedzialności karnej za fałszywe oświadczenie (art. 63 ust. 1b u.p.z.p.). Właściciel domu ten tytuł ma. Potrzebna jest też mapa zasadnicza, a gdy jej brak – ewidencyjna, w skali 1:500 lub 1:1000, z zaznaczonymi granicami terenu inwestycji.",
+    "**Opłata skarbowa.** Za decyzję o warunkach zabudowy płaci się 598 zł. Jest zwolnienie: wydanie decyzji na wniosek właściciela lub użytkownika wieczystego terenu, którego wniosek dotyczy. Właściciel rozbudowujący własny dom tej opłaty nie płaci. Szczegóły opisuję w tekście Warunki zabudowy – koszt: kto płaci 598 zł, a za co nie płacisz.",
+    "**Licz terminy i zaplanuj nowe zgłoszenie.** Ustawa przewiduje 90 dni na wydanie decyzji o warunkach zabudowy (art. 64 ust. 1 pkt 1 w zw. z art. 51 ust. 2 u.p.z.p.). Do tego terminu nie wlicza się m.in. czasu uzgodnień i zawieszenia postępowania. Termin na uzupełnienie zgłoszenia jest zwykle dużo krótszy, więc trzeba liczyć się ze sprzeciwem. Można wnosić o przedłużenie terminu, ale starosta nie musi się zgodzić. Często prościej jest wycofać zgłoszenie, uzyskać ostateczną decyzję o warunkach zabudowy i złożyć nowe zgłoszenie. Starosta ma wtedy nowe 21 dni na sprzeciw. Jak to przebiega krok po kroku, piszę w tekście Zgłoszenie robót budowlanych: jak je złożyć, 21 dni i co zrobić, gdy urząd wniesie sprzeciw."
+   ]
+  ],
+  [
+   "p",
+   "Decyzja o warunkach zabudowy wygasa po 5 latach od dnia, w którym stała się prawomocna (art. 64c). Przy wniosku dla rozbudowy w opisie zamierzenia podaję wprost, że chodzi o rozbudowę istniejącego domu. To od tej kwalifikacji zależy, czy wójt w ogóle powinien badać obszar uzupełnienia zabudowy."
+  ],
+  [
+   "h2",
+   "6. Ryzyko od 1.09.2026: gmina bez planu ogólnego"
+  ],
+  [
+   "p",
+   "To najważniejsza zmiana dla każdego, kto planuje rozbudowę. Art. 59 ust. 3 ustawy z 7.07.2023 r. o zmianie u.p.z.p. stanowi:"
+  ],
+  [
+   "quote",
+   "„Wydanie decyzji o warunkach zabudowy na wniosek złożony od dnia 1 września 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy (…)”"
+  ],
+  [
+   "p",
+   "Studia uwarunkowań straciły moc najpóźniej 31.08.2026 (art. 65 ust. 1 tej ustawy). Jeżeli w gminie nie wszedł jeszcze w życie plan ogólny, a dla działki nie ma planu miejscowego, wniosek o warunki zabudowy dla rozbudowy skończy się odmową. Rozbudowa wymagająca warunków zabudowy jest wtedy zablokowana do czasu wejścia w życie planu ogólnego albo planu miejscowego."
+  ],
+  [
+   "p",
+   "Sprawdź w gminie, na jakim etapie jest plan ogólny. Uchwalony plan to jeszcze nie plan, który wszedł w życie."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy rozbudowa domu do 35 m² wymaga warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli na działce nie ma planu miejscowego. Próg 35 m² dotyczy m.in. ganków, ogrodów zimowych, garaży i budynków gospodarczych i rozstrzyga tylko o zgłoszeniu zamiast pozwolenia na budowę. Tych obiektów nie ma w katalogu z art. 59 ust. 2a u.p.z.p."
+  ],
+  [
+   "h3",
+   "Czy taras przy domu wymaga warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Przydomowe tarasy naziemne, także zadaszone, są w katalogu z art. 59 ust. 2a u.p.z.p. Wyjątki dotyczą m.in. obiektów w rejestrze zabytków, parków narodowych, rezerwatów i parków krajobrazowych (art. 59 ust. 2b)."
+  ],
+  [
+   "h3",
+   "Czy adaptacja poddasza wymaga warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Jeżeli to przebudowa bez zmiany wysokości, bryły, formy architektonicznej i sposobu użytkowania, nie. Jeżeli podnosisz ściankę kolankową (niską ścianę między stropem a dachem) albo dach, zmieniasz wysokość, a to już nadbudowa, czyli budowa. Urząd może też uznać zamianę nieużytkowego strychu na pokoje za zmianę sposobu użytkowania części budynku, a nowe lukarny za zmianę formy architektonicznej."
+  ],
+  [
+   "h3",
+   "Co, jeśli gmina nie ma jeszcze planu ogólnego?"
+  ],
+  [
+   "p",
+   "Na wniosek złożony od 1.09.2026 warunków zabudowy nie wyda się, dopóki plan ogólny nie wejdzie w życie. Zostaje przebudowa w obrysie, obiekt zwolniony z warunków zabudowy albo czekanie na plan."
+  ]
+ ]
+},
+{
+ "slug": "zmiana-sposobu-uzytkowania-budynku-warunki-zabudowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie starosty oraz opis planowanej działalności, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Zmiana sposobu użytkowania budynku gospodarczego a warunki zabudowy",
+ "metaTitle": "Zmiana sposobu użytkowania a warunki zabudowy",
+ "metaDesc": "Starosta żąda warunków zabudowy, bo w budynku gospodarczym ma być usługa? Pokazuję, kiedy ma rację, jak sądy oceniają taką zmianę i co zrobić.",
+ "excerpt": "Chcesz otworzyć usługę w budynku gospodarczym, a starosta żąda decyzji o warunkach zabudowy. Pokazuję, kiedy WZ jest potrzebne i od czego zależy wynik.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "zmiana sposobu użytkowania",
+  "budynek gospodarczy",
+  "zgłoszenie",
+  "Prawo budowlane"
+ ],
+ "cover": "/assets/blog-zmiana-sposobu-uzytkowania-budynku-warunki-zabudowy.jpg",
+ "coverAlt": "Okładka wpisu: „Usługa w budynku gospodarczym – bez WZ?”, obok murowany budynek gospodarczy na wiejskim podwórku z ciągnikiem",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy potrzebuję warunków zabudowy, jeżeli nie robię żadnych robót?",
+   "a": "Tak, jeżeli nie ma planu miejscowego. Potwierdził to NSA w wyroku II OSK 16/21."
+  },
+  {
+   "q": "Czy przy planie miejscowym też potrzebuję warunków zabudowy?",
+   "a": "Nie. Do zgłoszenia dołączasz zaświadczenie o zgodności zamierzonego sposobu użytkowania z planem."
+  },
+  {
+   "q": "Czy mogę na kilka miesięcy wynająć budynek gospodarczy na usługę bez warunków zabudowy?",
+   "a": "Art. 59 ust. 2 u.p.z.p. zwalnia z wymogu warunków zabudowy jednorazową zmianę sposobu użytkowania trwającą do roku. Przepis Prawa budowlanego o zgłoszeniu takiego wyjątku nie przewiduje. Przed otwarciem zapytaj w starostwie, jakie dokumenty dołączyć do zgłoszenia."
+  },
+  {
+   "q": "Co, jeżeli otworzę usługę i zgłoszę ją później?",
+   "a": "Zgłoszenie po zmianie nie wywołuje skutków prawnych. Nadzór budowlany wstrzymuje użytkowanie. Legalizacja wymaga przedstawienia dokumentów do zgłoszenia (w tym warunków zabudowy) i zapłaty opłaty legalizacyjnej o dziesięciokrotnie podwyższonej stawce. W przeciwnym razie nadzór nakaże przywrócenie poprzedniego sposobu użytkowania (art. 71a)."
+  },
+  {
+   "q": "Czy sąsiedztwo samych domów i gospodarstw przekreśla usługę?",
+   "a": "Nie zawsze. W Olsztynie sąd uznał warsztat maszyn rolniczych za uzupełnienie zabudowy zagrodowej. W Lublinie produkcja bez związku z okolicą przegrała. To wyroki wydane według dawnych przepisów. Dziś w gminie z planem ogólnym najpierw liczy się profil strefy."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz na działce murowany budynek gospodarczy. Stoi w nim sprzęt, a ty chcesz otworzyć warsztat albo małą usługę dla klientów. Bez przebudowy, bez nowych ścian. Zgłaszasz staroście zmianę sposobu użytkowania, a w odpowiedzi dostajesz postanowienie: uzupełnić zgłoszenie o decyzję o warunkach zabudowy i ekspertyzę."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: po co warunki zabudowy, skoro niczego nie buduję. Jeżeli gmina nie ma planu miejscowego (uchwały, która przesądza, co wolno na danym terenie), starosta co do zasady ma rację. Od 1.09.2026 r. pierwsze pytanie brzmi: czy gmina ma plan ogólny i co dopuszcza jego strefa. Dopiero potem liczy się, czy usługa pasuje do okolicy."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Sprawa toczyła się przed reformą, gdy w gminie obowiązywało studium (dawny dokument o kierunkach zagospodarowania gminy). Planu miejscowego ani ogólnego nie było."
+  ],
+  [
+   "p",
+   "Właściciel domu na wsi ma obok murowany budynek gospodarczy, ok. 90 m². Chce w nim prowadzić zakład naprawy ciągników i maszyn rolniczych, bez przebudowy i bez lakierni. Bez warunków zabudowy zgłoszenie u starosty byłoby niekompletne, więc najpierw składa do wójta wniosek o ich ustalenie."
+  ],
+  [
+   "p",
+   "Wójt odmawia. W obszarze analizowanym (terenie wokół działki, który urząd bada przy warunkach zabudowy) stoją tylko domy i zabudowa zagrodowa (gospodarstwa rolne z budynkami). Żadnego warsztatu. Kolegium odwoławcze kilka razy zwraca sprawę wójtowi. W końcu utrzymuje odmowę, bo naprawa maszyn może być uciążliwa dla mieszkańców."
+  ],
+  [
+   "p",
+   "Wojewódzki sąd administracyjny uchyla obie decyzje. Naprawa maszyn rolniczych to usługa dla rolnictwa i uzupełnia dominującą w okolicy zabudowę zagrodową. Sprawa wraca do wójta. Warunków zabudowy jeszcze nie ma, ale odmowa upada."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwa pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy starosta mógł żądać warunków zabudowy?** Przy braku planu miejscowego tak, także gdy nie ma żadnych robót.",
+    "**Czy wójt mógł odmówić?** W opisanej sprawie wójt porównywał usługę z tym, co stoi w okolicy. Dziś najpierw sprawdza, czy usługa mieści się w strefie planu ogólnego."
+   ]
+  ],
+  [
+   "p",
+   "W takiej sprawie najpierw ustalam, jak budynek jest dziś legalnie użytkowany: pozwolenie na budowę, dawne decyzje o warunkach zabudowy, ewidencja. Potem ustalam, jaką dokładnie działalność właściciel chce prowadzić. To przesądza, czy w ogóle jest zmiana sposobu użytkowania. W sprawie, na której opiera się kazus, kolegium przy jednym z wcześniejszych uchyleń kazało wójtowi ustalić właśnie to. Czy budynek zmienia funkcję z gospodarczej na usługową, czy tylko zakres usług, które już w nim prowadzono."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Czym jest zmiana sposobu użytkowania.** Art. 71 ust. 1 pkt 2 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„podjęcie bądź zaniechanie w obiekcie budowlanym lub jego części działalności zmieniającej warunki: bezpieczeństwa pożarowego, powodziowego, pracy, zdrowotne, higieniczno-sanitarne, ochrony środowiska bądź wielkość lub układ obciążeń”"
+  ],
+  [
+   "p",
+   "Od 20.09.2026 ustawa definiuje też budynek gospodarczy. Art. 3 pkt 2d Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„budynku gospodarczym – należy przez to rozumieć budynek przeznaczony do niezawodowego wykonywania prac warsztatowych oraz do przechowywania materiałów, narzędzi, sprzętu i płodów rolnych”"
+  ],
+  [
+   "p",
+   "Słowo „niezawodowego” jest ważne: zarobkowa usługa z klientami to zwykle inna działalność. O zmianie sposobu użytkowania przesądzają jednak kryteria z art. 71 ust. 1 pkt 2."
+  ],
+  [
+   "p",
+   "**Zgłoszenie i warunki zabudowy.** Art. 71 ust. 2 Prawa budowlanego wymaga zgłoszenia zmiany sposobu użytkowania do organu administracji architektoniczno-budowlanej (czyli co do zasady do starosty). Do zgłoszenia dołącza się m.in. zaświadczenie wójta o zgodności z planem miejscowym albo (pkt 4):"
+  ],
+  [
+   "quote",
+   "„decyzję o warunkach zabudowy i zagospodarowania terenu lub kopię tej decyzji, w przypadku braku obowiązującego miejscowego planu zagospodarowania przestrzennego”"
+  ],
+  [
+   "p",
+   "Art. 59 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym:"
+  ],
+  [
+   "quote",
+   "„Zmiana zagospodarowania terenu w przypadku braku planu miejscowego, a także zmiana sposobu użytkowania obiektu budowlanego lub jego części, z uwzględnieniem art. 50 ust. 1 i art. 86, wymaga ustalenia, w drodze decyzji, warunków zabudowy.”"
+  ],
+  [
+   "p",
+   "Wyjątek z art. 59 ust. 2: przepisu ust. 1 nie stosuje się do „jednorazowej, trwającej do roku” zmiany sposobu użytkowania obiektu budowlanego lub jego części."
+  ],
+  [
+   "p",
+   "**Terminy i skutki.** Zmiana może nastąpić, jeżeli w 30 dni od doręczenia zgłoszenia starosta nie wniesie sprzeciwu. Masz na nią 2 lata od doręczenia zgłoszenia (art. 71 ust. 4). Zgłoszenie po zmianie „nie wywołuje skutków prawnych” (art. 71 ust. 7)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Warunki zabudowy są potrzebne także bez robót.** Naczelny Sąd Administracyjny, wyrok z 25.08.2021 r., II OSK 16/21. Kolegium twierdziło, że warunki zabudowy wydaje się tylko przy zmianie połączonej z robotami. NSA oddalił jego skargę kasacyjną. Chodziło o domek letniskowy, który miał stać się budynkiem mieszkalnym bez żadnych prac:"
+  ],
+  [
+   "quote",
+   "„Jako że zmiana sposobu użytkowania obiektu lub jego części została wskazana jako odrębny, samodzielny przypadek, uprawnione jest tym samym stwierdzenie, że wymóg uzyskania decyzji o warunkach zabudowy dotyczy zmiany sposobu użytkowania obiektu bądź jego części, niezależnie od tego, czy zmiana ta wiąże się z wykonaniem robót budowlanych (...)”"
+  ],
+  [
+   "p",
+   "Tę samą zasadę NSA powtórzył w wyroku z 16.12.2025 r., II OSK 1680/23: brak robót budowlanych nie zwalnia z obowiązku uzyskania warunków zabudowy."
+  ],
+  [
+   "p",
+   "**Usługa dla rolnictwa wśród gospodarstw – tak.** Wojewódzki Sąd Administracyjny w Olsztynie, wyrok z 29.06.2023 r., II SA/Ol 391/23. Na tym wyroku opiera się kazus. Sąd uchylił odmowę warunków zabudowy dla warsztatu naprawy maszyn rolniczych w budynku gospodarczym:"
+  ],
+  [
+   "quote",
+   "„Wydanie decyzji ustalającej warunki zabudowy poprzedzać musi postępowanie wykazujące, że wnioskowane zamierzenie (sposób użytkowania) spełnia warunek tzw. dobrego sąsiedztwa, to znaczy, że będzie nawiązywało do funkcji, jaka na danym obszarze występuje.”"
+  ],
+  [
+   "p",
+   "Warsztat uzupełnia dominującą w okolicy zabudowę zagrodową. Kontynuacja funkcji nie wymaga, by w sąsiedztwie stał identyczny warsztat."
+  ],
+  [
+   "p",
+   "**Produkcja niezwiązana z okolicą – nie.** Wojewódzki Sąd Administracyjny w Lublinie, wyrok z 30.03.2023 r., II SA/Lu 769/22. Sąd oddalił skargę na odmowę warunków zabudowy dla produkcji siatki ogrodzeniowej i sztucznych choinek. W okolicy była tylko zabudowa zagrodowa i pola, bez żadnych usług ani produkcji:"
+  ],
+  [
+   "quote",
+   "„Okoliczność, że budynek już istnieje wpływa jedynie na zawężoną kontrolę przesłanek z art. 61 ust. 1 pkt 1 u.p.z.p., jednakże nie wyłącza jej w całości.”"
+  ],
+  [
+   "p",
+   "Naczelny Sąd Administracyjny oddalił skargę kasacyjną inwestorki (wyrok z 16.12.2025 r., II OSK 1680/23):"
+  ],
+  [
+   "quote",
+   "„Jednakże owo \"uzupełnienie\" nie może prowadzić do wprowadzenia funkcji całkowicie odmiennej, generującej uciążliwości obce dla danego terenu.”"
+  ],
+  [
+   "p",
+   "Ten sam typ sprawy, odwrotny wynik. Decydował związek nowej działalności z tym, co dominuje w okolicy."
+  ],
+  [
+   "p",
+   "Zastrzeżenie: oba wyroki WSA dotyczą dawnego brzmienia art. 61 ust. 1 pkt 1, w którym była mowa o „kontynuacji funkcji”. W obecnym brzmieniu tego słowa nie ma. Dawne brzmienie stosuje się jeszcze do spraw wszczętych, zanim w gminie przestało obowiązywać studium, czyli najpóźniej do 31.08.2026 (art. 59 ust. 2 ustawy z 7.07.2023)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy gmina ma plan miejscowy.** Jeżeli ma, zamiast warunków zabudowy dołączasz zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności z planem (art. 71 ust. 2 pkt 4).",
+    "**Ustal, czy to w ogóle zmiana sposobu użytkowania.** Jeżeli tylko przechowujesz towar i nie przyjmujesz klientów, warunki pożarowe, pracy i higieniczno-sanitarne mogą się nie zmienić. Przy lokalu z klientami i pracownikami ta obrona jest słaba.",
+    "**Przygotuj wniosek o warunki zabudowy.** W gminie z planem ogólnym pokaż najpierw, że usługa mieści się w profilu strefy. Jeżeli wójt nie wyda decyzji w 90 dni (nie licząc m.in. okresów zawieszenia), możesz w 14 dni od doręczenia decyzji żądać wymierzenia mu kary za zwłokę (art. 51 ust. 2–2e w zw. z art. 64 ust. 1 pkt 1 u.p.z.p.).",
+    "**Skompletuj zgłoszenie.** Podajesz dotychczasowy i zamierzony sposób użytkowania. Dołączasz oświadczenie o prawie do dysponowania nieruchomością na cele budowlane (art. 71 ust. 2 pkt 3). Przy zmianie z art. 71 ust. 1 pkt 2 dochodzi ekspertyza techniczna osoby z uprawnieniami budowlanymi bez ograniczeń (art. 71 ust. 2 pkt 5). Gdy zmieniają się warunki pożarowe, także ekspertyza rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (art. 71 ust. 2a).",
+    "**Pilnuj terminu z postanowienia starosty.** Po jego bezskutecznym upływie starosta wnosi sprzeciw (art. 71 ust. 3). Gdy wniosek o warunki zabudowy jest w toku, przed upływem terminu wnieś o przedłużenie i dołącz potwierdzenie złożenia wniosku. Starosta nie musi się zgodzić. Sprzeciw nie zamyka sprawy: po uzyskaniu warunków zabudowy możesz zgłosić zmianę ponownie.",
+    "**Nie otwieraj usługi za wcześnie.** Po wezwaniu do uzupełnienia poczekaj na uzupełnienie i upływ terminu bez sprzeciwu. Starosta może też wydać zaświadczenie o braku podstaw do sprzeciwu (art. 71 ust. 4c)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli wójt odmówi, zostaje odwołanie do kolegium. Piszę o tym w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "h2",
+   "6. Zmiana sposobu użytkowania a warunki zabudowy w 2026 i 2027 r."
+  ],
+  [
+   "p",
+   "**Bez planu ogólnego nie ma warunków zabudowy.** Plan ogólny to nowa uchwała dla całej gminy, która dzieli ją na strefy. Decyzję o warunkach zabudowy na wniosek złożony od 1.09.2026 r. można wydać, jeżeli w gminie wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023). Bez planu miejscowego i ogólnego nie zgłosisz więc skutecznie zmiany, chyba że wykażesz, że w ogóle jej nie ma. Szczegóły opisuję w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "p",
+   "**Funkcja musi mieścić się w strefie.** Funkcja zabudowy musi się mieścić „w profilu funkcjonalnym strefy planistycznej obejmującej teren” (art. 54 ust. 2 pkt 1 lit. a w zw. z art. 64 ust. 1 u.p.z.p.), czyli wśród funkcji dopuszczonych w strefie. Przesądza strefa, nie warsztat u sąsiada."
+  ],
+  [
+   "p",
+   "**Obszar uzupełnienia zabudowy.** To część gminy wyznaczona w planie ogólnym pod warunki zabudowy (art. 61 ust. 1 pkt 1a). Zwolnione są z tego wymogu inwestycje „zmieniające zagospodarowanie terenu w sposób inny niż budowa obiektu budowlanego” (art. 61 ust. 1a pkt 1). Nie jest jasne, czy obejmuje to zmianę sposobu użytkowania, bo art. 59 ust. 1 wymienia ją jako osobny przypadek. Nie znalazłem orzeczeń na ten temat. Poza tym obszarem licz się z odmową."
+  ],
+  [
+   "p",
+   "**Od 1.01.2027 tytuł prawny.** Warunki zabudowy dostaje tylko wnioskodawca z prawem do dysponowania nieruchomością na cele budowlane, potwierdzonym oświadczeniem pod rygorem odpowiedzialności karnej (art. 63 ust. 1a–1b u.p.z.p.). Najemca potrzebuje umowy, która przyznaje mu uprawnienie do wykonywania robót budowlanych (art. 3 pkt 11 Prawa budowlanego). Sprawy wszczęte przed 1.01.2027 i niezakończone decyzją ostateczną toczą się według dawnego art. 63. Więcej w tekście Warunki zabudowy 2027: od 1 stycznia tylko z tytułem prawnym do działki. Co zrobić do 31.12.2026?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy potrzebuję warunków zabudowy, jeżeli nie robię żadnych robót?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli nie ma planu miejscowego. Potwierdził to NSA w wyroku II OSK 16/21."
+  ],
+  [
+   "h3",
+   "Czy przy planie miejscowym też potrzebuję warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Nie. Do zgłoszenia dołączasz zaświadczenie o zgodności zamierzonego sposobu użytkowania z planem."
+  ],
+  [
+   "h3",
+   "Czy mogę na kilka miesięcy wynająć budynek gospodarczy na usługę bez warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Art. 59 ust. 2 u.p.z.p. zwalnia z wymogu warunków zabudowy jednorazową zmianę sposobu użytkowania trwającą do roku. Przepis Prawa budowlanego o zgłoszeniu takiego wyjątku nie przewiduje. Przed otwarciem zapytaj w starostwie, jakie dokumenty dołączyć do zgłoszenia."
+  ],
+  [
+   "h3",
+   "Co, jeżeli otworzę usługę i zgłoszę ją później?"
+  ],
+  [
+   "p",
+   "Zgłoszenie po zmianie nie wywołuje skutków prawnych. Nadzór budowlany wstrzymuje użytkowanie. Legalizacja wymaga przedstawienia dokumentów do zgłoszenia (w tym warunków zabudowy) i zapłaty opłaty legalizacyjnej o dziesięciokrotnie podwyższonej stawce. W przeciwnym razie nadzór nakaże przywrócenie poprzedniego sposobu użytkowania (art. 71a)."
+  ],
+  [
+   "h3",
+   "Czy sąsiedztwo samych domów i gospodarstw przekreśla usługę?"
+  ],
+  [
+   "p",
+   "Nie zawsze. W Olsztynie sąd uznał warsztat maszyn rolniczych za uzupełnienie zabudowy zagrodowej. W Lublinie produkcja bez związku z okolicą przegrała. To wyroki wydane według dawnych przepisów. Dziś w gminie z planem ogólnym najpierw liczy się profil strefy."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-blok-przy-domach-jednorodzinnych",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o warunkach zabudowy z analizą urbanistyczną, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy dla bloku przy domach jednorodzinnych. Kiedy sąd uchyli decyzję",
+ "metaTitle": "Blok przy domach jednorodzinnych: warunki zabudowy",
+ "metaDesc": "Za płotem ma stanąć blok, a urząd wydał warunki zabudowy? Pokazuję, kiedy sąd uchyla taką decyzję, które zarzuty działają i co zmienia plan ogólny.",
+ "excerpt": "Deweloper dostał warunki zabudowy dla czterokondygnacyjnego bloku wśród domów. Pokazuję, dlaczego sąd uchylił decyzję i które zarzuty sąsiadów nie zadziałały.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "budynek wielorodzinny",
+  "dobre sąsiedztwo",
+  "analiza urbanistyczna",
+  "plan ogólny"
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-blok-przy-domach-jednorodzinnych.jpg",
+ "coverAlt": "Okładka wpisu: „Blok przy domach – z WZ?”, obok ulica z domami jednorodzinnymi i pusta działka, w tle pojedynczy blok",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy blok może dostać warunki zabudowy, jeśli wokół są same domy?",
+   "a": "Według dawnych przepisów sądy często uznawały blok i domy za tę samą funkcję mieszkaniową, zwłaszcza gdy w okolicy stał już budynek wielorodzinny. Wtedy decydowały parametry. Według nowych przepisów w strefie SJ planu ogólnego blok nie mieści się w profilu strefy."
+  },
+  {
+   "q": "Czy „cztery piętra” to wystarczający zarzut?",
+   "a": "Nie. Wysokość ustala się w metrach, z działek przylegających przy tej samej drodze. Liczba kondygnacji ma znaczenie pośrednio, bo podnosi intensywność zabudowy."
+  },
+  {
+   "q": "Ile mam czasu na odwołanie od warunków zabudowy dla bloku?",
+   "a": "14 dni od doręczenia decyzji. Na skargę do WSA od decyzji SKO masz 30 dni od jej doręczenia."
+  },
+  {
+   "q": "Czy skarga do sądu zatrzyma budowę?",
+   "a": "Sama nie. Buduje się na podstawie pozwolenia na budowę, więc trzeba pilnować także tego postępowania."
+  },
+  {
+   "q": "Czy po wygranej w WSA bloku nie będzie?",
+   "a": "Niekoniecznie. Sąd uchyla decyzję, a urząd robi nową analizę. Deweloper może dostać warunki zabudowy dla mniejszego budynku."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkasz przy cichej ulicy. Na jej końcu stał stary warsztat. Działkę kupił deweloper, a po kilku miesiącach dostajesz zawiadomienie: wydano warunki zabudowy dla bloku przy domach jednorodzinnych, cztery kondygnacje i garaż. Pierwsza myśl: przecież tu są same domy."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Ten argument w sądzie zwykle nie wystarcza. Sprawy o blok przy domach jednorodzinnych wygrywa się na liczbach z analizy urbanistycznej (opracowania urzędu, które porównuje planowany budynek z okolicą), a nie na tym, że okolica jest „domkowa”. Na końcu piszę, co zmienia plan ogólny."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Deweloper kupuje dużą działkę po warsztacie na obrzeżu miasta, z frontem ok. 50 m. W 2025 r., zanim gmina uchwaliła plan ogólny, składa wniosek o warunki zabudowy dla budynku wielorodzinnego z garażem: cztery kondygnacje nadziemne, ok. 12–13 m."
+  ],
+  [
+   "p",
+   "W obszarze analizowanym (okolicy, którą urząd porównuje z działką; tu ok. 150 m wokół niej) stoją głównie domy jednorodzinne o wysokości 8–12 m, kilka budynków usługowych i jeden blok. Blok jest ok. 150 m dalej, przy innej ulicy."
+  ],
+  [
+   "p",
+   "Prezydent miasta wydaje warunki zabudowy. Kluczowy jest wskaźnik intensywności zabudowy (ile metrów kwadratowych powierzchni wszystkich kondygnacji przypada na metr kwadratowy terenu). Średnia dla obszaru wynosi 0,48. Dla inwestycji urbanista ustala jednak 0,9: bierze wskaźnik jedynego bloku w obszarze (0,75) i dodaje 20% tolerancji. Udział powierzchni zabudowy (jaką część terenu zajmuje rzut budynków) przyjmuje z kwartału małych działek z domami."
+  ],
+  [
+   "p",
+   "Właścicielka domu graniczącego z działką odwołuje się do samorządowego kolegium odwoławczego (SKO). Zarzuca, że w okolicy są tylko domy, że będą korki i że obszar analizowany jest za duży. SKO utrzymuje decyzję. Sąsiadka skarży ją do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "p",
+   "Sąd uchyla obie decyzje. Zarzuty co do funkcji i obszaru przegrywają. Wygrywają liczby: jeden blok nie jest wzorcem, a wskaźnik z małych działek nie przenosi się na dużą działkę pod blok."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwa pytania. Pierwsze: czy blok w ogóle pasuje do okolicy z domami (funkcja). Drugie: jak duży może być (parametry). Sąsiedzi zwykle atakują pierwsze. Sądy rozstrzygają o drugim."
+  ],
+  [
+   "p",
+   "Kiedy analizuję warunki zabudowy wydane sąsiadowi, najpierw ustalam datę złożenia wniosku. Od niej zależy, które przepisy stosuje urząd. Potem kładę obok siebie tabelę wskaźników z analizy i listę działek, z których je policzono. Błąd najczęściej jest w tym, skąd wzięto liczbę, a nie w samej liczbie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 61 ust. 1 pkt 1 ustawy o planowaniu i zagospodarowaniu przestrzennym w obecnym brzmieniu wymaga, aby:"
+  ],
+  [
+   "quote",
+   "„co najmniej jedna działka sąsiednia, dostępna z tej samej drogi publicznej, jest zabudowana w sposób pozwalający na określenie wymagań dotyczących nowej zabudowy w zakresie kontynuacji parametrów, cech i wskaźników kształtowania zabudowy oraz zagospodarowania terenu, w tym gabarytów i formy architektonicznej obiektów budowlanych, linii zabudowy oraz intensywności wykorzystania terenu”"
+  ],
+  [
+   "p",
+   "W dawnym brzmieniu przepis mówił też o „kontynuacji funkcji”. To dawne brzmienie stosuje się do spraw wszczętych przed utratą mocy studium w danej gminie (art. 59 ust. 1–2 ustawy z 7.07.2023). Tak było w opisanym kazusie."
+  ],
+  [
+   "p",
+   "Parametry liczy się według rozporządzenia z 15.07.2024 r. (Dz.U. 2024 poz. 1116), stosowanego do spraw wszczętych od 26.07.2024 r. Kluczowe są te przepisy:"
+  ],
+  [
+   "quote",
+   "„§ 2. (…) 2. Ustalenia, o których mowa w § 1, określa się na podstawie istniejących na obszarze analizowanym zabudowie i zagospodarowaniu terenu o takiej samej funkcji, jak funkcja zabudowy i zagospodarowania terenu określona we wniosku.”"
+  ],
+  [
+   "quote",
+   "„§ 4. 1. Maksymalną intensywność zabudowy oraz maksymalną nadziemną intensywność zabudowy ustala się na podstawie średniego wskaźnika tych intensywności dla obszaru analizowanego z tolerancją do 20 %.”"
+  ],
+  [
+   "p",
+   "Paragrafy 4–7 dopuszczają inną wartość, „jeżeli wynika to z analizy, o której mowa w art. 61 ust. 5a ustawy”. Odstępstwo jest więc możliwe, ale musi mieć uzasadnienie w analizie."
+  ],
+  [
+   "p",
+   "Co to oznacza dla bloku wśród domów:"
+  ],
+  [
+   "ol",
+   [
+    "Tolerancja 20% dotyczy średniej z obszaru, a nie wskaźnika jednego wybranego budynku.",
+    "Jeżeli blok i domy to ta sama funkcja mieszkaniowa, wskaźniki liczy się z całej zabudowy mieszkaniowej, czyli w praktyce głównie z domów (§ 2 ust. 2). Jeżeli to różne funkcje, a bloków w obszarze nie ma, liczy się je ze wszystkich działek zabudowanych (§ 2 ust. 3).",
+    "Wysokość liczy się z przylegających działek sąsiednich, dostępnych z tej samej drogi (§ 7 ust. 1), i to w metrach (art. 2 pkt 30 ustawy). Liczba kondygnacji nie jest parametrem wysokości, ale liczy się w intensywności zabudowy, bo ta sumuje powierzchnię wszystkich kondygnacji (art. 2 pkt 31)."
+   ]
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Jeden blok to za mało, żeby podbić wskaźniki.** Wojewódzki Sąd Administracyjny w Kielcach w wyroku z 10.06.2026 r., II SA/Ke 150/26, uchylił decyzje obu instancji o warunkach zabudowy dla budynku wielorodzinnego. Organ dodał tolerancję do wskaźnika jedynego bloku w obszarze. Sąd:"
+  ],
+  [
+   "quote",
+   "„Zdaniem Sądu, z perspektywy wyrażonej w art. 61 ust. 1 u.p.z.p. zasady sąsiedztwa oraz z uwagi na wymogi zachowania ładu przestrzennego, dla ustalenia parametrów nowej zabudowy odnalezienie tylko jednego budynku wielorodzinnego w obszarze analizowanym nie jest wystarczające by uznać, że stanowi on wzorzec dla planowanej zabudowy, mimo, że mają taki sam charakter.”"
+  ],
+  [
+   "p",
+   "Za wadliwy uznał też udział powierzchni zabudowy przyjęty z zabudowy jednorodzinnej na małych działkach i przeniesiony na wielokrotnie większą działkę pod blok. Zarzutów dotyczących funkcji i granic obszaru analizowanego sąd nie uwzględnił."
+  ],
+  [
+   "p",
+   "**Parametry mają nawiązywać do zabudowy obok, nie do dominanty po drugiej stronie drogi.** Wojewódzki Sąd Administracyjny w Rzeszowie w wyroku z 25.03.2026 r., II SA/Rz 559/25, oddalił skargę spółki na odmowę warunków zabudowy dla pięciokondygnacyjnego bloku długości 93 m. Wysoki blok stał po drugiej stronie drogi, a przy działce były domy i niższe bloki. Sąd:"
+  ],
+  [
+   "quote",
+   "„Nie ulega wątpliwości, że występowanie na danym obszarze zarówno funkcji mieszkaniowej w formie zabudowy jednorodzinnej oraz wielorodzinnej, a nawet w formie przeważającej zabudowy jednorodzinnej, nie wyklucza realizacji zabudowy wielorodzinnej pod warunkiem jednak, że parametry przyszłej inwestycji wpisywać się będą w istniejący ład przestrzenny, nie zakłócając zasady dobrego sąsiedztwa.”"
+  ],
+  [
+   "p",
+   "**Linia przeciwna: blok na działce przylegającej uzasadnia odstępstwo.** Naczelny Sąd Administracyjny w wyroku z 17.04.2024 r., II OSK 1866/21, uchylił wyrok WSA we Wrocławiu i oddalił skargę sąsiadek. W obszarze dominowały domy, ale na działce przylegającej stał blok o wysokości ok. 14 m. NSA:"
+  ],
+  [
+   "quote",
+   "„Występowanie w obszarze analizowanym znacznie zróżnicowanych wskaźników, jak również nawiązanie w tym zakresie do działki przylegającej do terenu będącego przedmiotem ustalenia warunków zabudowy o tożsamej z planowanym zamierzeniem zabudowie (budynek mieszkalny wielorodzinny), daje podstawy do uznania wyznaczenia innego wskaźnika wielkości powierzchni zabudowy w rozumieniu § 5 ust. 2 rozporządzenia MI za uzasadniony.”"
+  ],
+  [
+   "p",
+   "Różnica wobec sprawy z Kielc: tam jeden blok w obszarze nie wystarczył jako wzorzec, tu blok stał na działce przylegającej."
+  ],
+  [
+   "p",
+   "**Tłok, auta i nowi mieszkańcy nie są zarzutem.** Naczelny Sąd Administracyjny w wyroku z 13.12.2022 r., II OSK 1367/20, oddalił skargę kasacyjną sąsiada w sprawie przekształcenia domów tak, by w każdym powstały trzy lokale. NSA:"
+  ],
+  [
+   "quote",
+   "„Podniesione zaś w skardze kasacyjnej wywody odnośnie spodziewanych przez skarżącego następstw zrealizowania zamierzenia inwestycyjnego w postaci powstania wspólnoty mieszkaniowej, zwiększenia aktywności przyszłych mieszkańców, zwiększenia ich liczby, zwiększenia ilości samochodów, produkowanych odpadów, nie mogły mieć znaczenia dla wykładni art. 61 ust. 1 pkt 1 Upzp.”"
+  ],
+  [
+   "p",
+   "NSA zaakceptował też, że przekształcenie domów w budynki z kilkoma lokalami mieści się w funkcji mieszkaniowej, bo w obszarze był już budynek wielorodzinny. Wyroki z Rzeszowa i obu NSA dotyczą rozporządzenia z 2003 r. albo dawnego brzmienia art. 61. Obecne rozporządzenie zachowało zasadę, że odstępstwo musi wynikać z analizy."
+  ],
+  [
+   "p",
+   "Wniosek: sąsiedzi rzadko wygrywają zarzutem funkcji. Wygrywają, gdy pokażą, że parametry podbito od pojedynczego budynku albo od zabudowy, która nie jest wzorcem dla tej działki."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "Jeżeli jesteś sąsiadem:"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź datę wniosku.** Od niej zależą stosowane przepisy i to, czy potrzebny jest plan ogólny.",
+    "**Przejrzyj analizę urbanistyczną w aktach.** Część tekstową i mapę z obszarem analizowanym.",
+    "**Porównaj średnie z parametrami w decyzji.** Intensywność: średnia z obszaru plus najwyżej 20%. Jeżeli w decyzji jest więcej, szukaj w analizie uzasadnienia odstępstwa.",
+    "**Sprawdź, od których działek liczono.** Czy tolerancję dodano do średniej, czy do jednego budynku. Czy wysokość wzięto z działek przylegających przy tej samej drodze. Czy udział powierzchni zabudowy pochodzi z działek podobnej wielkości.",
+    "**Odwołanie do SKO w 14 dni od doręczenia decyzji** (art. 129 § 2 k.p.a.). Składasz je za pośrednictwem urzędu, który wydał decyzję (art. 129 § 1). Każdy zarzut w osobnym punkcie: przepis rozporządzenia, liczba z analizy, liczba w decyzji.",
+    "**Skarga do WSA w 30 dni od doręczenia decyzji SKO** (art. 53 § 1 p.p.s.a.). Wnosi się ją za pośrednictwem SKO (art. 54 § 1). Skarga wniesiona wprost do sądu też zachowuje termin (art. 53 § 4). Wpis od skargi wynosi 500 zł.",
+    "**Pilnuj pozwolenia na budowę.** Same warunki zabudowy nie pozwalają budować. Roboty rozpoczyna się na podstawie pozwolenia na budowę (art. 28 ust. 1 Prawa budowlanego). Właściciel działki w obszarze oddziaływania obiektu jest stroną tego postępowania (art. 28 ust. 2). Skarga nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). SKO może je wstrzymać z urzędu albo na wniosek (§ 2 pkt 1), sąd tylko na wniosek i przy groźbie znacznej szkody lub trudnych do odwrócenia skutków (§ 3). Jeżeli sąd uchyli warunki zabudowy, na których oparto pozwolenie, można żądać wznowienia postępowania w sprawie pozwolenia (art. 145 § 1 pkt 8 k.p.a.)."
+   ]
+  ],
+  [
+   "p",
+   "Nie opieraj odwołania na ruchu, hałasie i liczbie nowych mieszkańców. Te zarzuty nie są przesłanką warunków zabudowy. Piszę o tym szerzej w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "p",
+   "Jeżeli jesteś deweloperem, przed zakupem działki sprawdź, czy blok stoi na działce przylegającej. Bez takiego wzorca licz parametry od średniej z domów."
+  ],
+  [
+   "h2",
+   "6. Po reformie: warunki zabudowy dla bloku przy domach jednorodzinnych a plan ogólny"
+  ],
+  [
+   "p",
+   "Według nowych przepisów spór o analizę może w ogóle nie zapaść. Warunki zabudowy muszą być zgodne z planem ogólnym (art. 64 ust. 1 w zw. z art. 54 ust. 2 pkt 1 u.p.z.p.). Przepis wymaga ustalenia:"
+  ],
+  [
+   "quote",
+   "„funkcji zabudowy i zagospodarowania terenu mieszczącej się w profilu funkcjonalnym strefy planistycznej obejmującej teren”"
+  ],
+  [
+   "p",
+   "Profil funkcjonalny to lista przeznaczeń dozwolonych w danej strefie planu ogólnego. Plan może wyznaczyć m.in. strefę wielofunkcyjną z zabudową mieszkaniową wielorodzinną (SW) i jednorodzinną (SJ). Według załącznika nr 1 do rozporządzenia w sprawie projektu planu ogólnego gminy w profilu strefy SJ nie ma zabudowy wielorodzinnej. W strefie SW jest ona w profilu podstawowym."
+  ],
+  [
+   "p",
+   "Wniosek z przepisu: w strefie SJ warunków zabudowy dla bloku nie da się wydać, niezależnie od tego, co stoi w okolicy. Orzecznictwa do tej tezy jeszcze nie ma, bo przepisy są nowe. Piszę o strefach w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "p",
+   "Do tego dochodzą:"
+  ],
+  [
+   "ol",
+   [
+    "**Limity strefy.** Maksymalna nadziemna intensywność zabudowy, wysokość i udział powierzchni zabudowy nie mogą przekroczyć wartości dla strefy, a udział powierzchni biologicznie czynnej nie może być mniejszy od minimum strefy (art. 54 ust. 2 pkt 1 lit. b).",
+    "**Obszar uzupełnienia zabudowy.** Teren musi leżeć w takim obszarze, a wyznacza go gmina w planie ogólnym (art. 61 ust. 1 pkt 1a, art. 13a ust. 4 pkt 2 lit. a).",
+    "**Gmina bez planu ogólnego.** Na wniosek złożony od 1.09.2026 warunki zabudowy można wydać tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023).",
+    "**Tytuł prawny.** W sprawach wszczętych od 1.01.2027 warunki zabudowy dostanie tylko wnioskodawca z prawem do dysponowania nieruchomością na cele budowlane (art. 63 ust. 1a u.p.z.p.). Do spraw wszczętych wcześniej stosuje się dawny art. 63 (art. 12 ustawy z 30.04.2026). Więcej o tym w tekście Warunki zabudowy 2027: od 1 stycznia tylko z tytułem prawnym do działki. Co zrobić do 31.12.2026?"
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy blok może dostać warunki zabudowy, jeśli wokół są same domy?"
+  ],
+  [
+   "p",
+   "Według dawnych przepisów sądy często uznawały blok i domy za tę samą funkcję mieszkaniową, zwłaszcza gdy w okolicy stał już budynek wielorodzinny. Wtedy decydowały parametry. Według nowych przepisów w strefie SJ planu ogólnego blok nie mieści się w profilu strefy."
+  ],
+  [
+   "h3",
+   "Czy „cztery piętra” to wystarczający zarzut?"
+  ],
+  [
+   "p",
+   "Nie. Wysokość ustala się w metrach, z działek przylegających przy tej samej drodze. Liczba kondygnacji ma znaczenie pośrednio, bo podnosi intensywność zabudowy."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na odwołanie od warunków zabudowy dla bloku?"
+  ],
+  [
+   "p",
+   "14 dni od doręczenia decyzji. Na skargę do WSA od decyzji SKO masz 30 dni od jej doręczenia."
+  ],
+  [
+   "h3",
+   "Czy skarga do sądu zatrzyma budowę?"
+  ],
+  [
+   "p",
+   "Sama nie. Buduje się na podstawie pozwolenia na budowę, więc trzeba pilnować także tego postępowania."
+  ],
+  [
+   "h3",
+   "Czy po wygranej w WSA bloku nie będzie?"
+  ],
+  [
+   "p",
+   "Niekoniecznie. Sąd uchyla decyzję, a urząd robi nową analizę. Deweloper może dostać warunki zabudowy dla mniejszego budynku."
+  ]
+ ]
+},
+{
+ "slug": "lex-deweloper-uchwala-lokalizacyjna-po-1-wrzesnia-2026",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz uchwałę lokalizacyjną albo wniosek inwestora z BIP, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Lex deweloper wygasł. Czy uchwała lokalizacyjna jest jeszcze możliwa i co ją zastąpiło",
+ "metaTitle": "Lex deweloper: uchwała lokalizacyjna po 1.09.2026",
+ "metaDesc": "Specustawa mieszkaniowa straciła moc 1.09.2026, a rada podjęła uchwałę lokalizacyjną w październiku? Pokazuję, kiedy to możliwe i kto może ją zaskarżyć.",
+ "excerpt": "Specustawa mieszkaniowa wygasła 1.09.2026, ale uchwały lokalizacyjne nadal zapadają. Pokazuję, skąd to się bierze, kto może je zaskarżyć i co zastąpiło lex deweloper.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "lex deweloper",
+  "specustawa mieszkaniowa",
+  "uchwała lokalizacyjna",
+  "zintegrowany plan inwestycyjny",
+  "skarga do WSA"
+ ],
+ "cover": "/assets/blog-lex-deweloper-uchwala-lokalizacyjna-po-1-wrzesnia-2026.jpg",
+ "coverAlt": "Okładka wpisu: „Uchwała lokalizacyjna – po 1 września?”, obok domy jednorodzinne i pusty teren pod planowane osiedle",
+ "related": [
+  "warunki-zabudowy",
+  "plan-ogolny"
+ ],
+ "faq": [
+  {
+   "q": "Czy po 1 września 2026 r. rada może jeszcze podjąć uchwałę lokalizacyjną?",
+   "a": "Tak, jeżeli wniosek złożono przed 1 września 2026 r. Do takiego wniosku stosuje się specustawę."
+  },
+  {
+   "q": "Czy uchwała podjęta przed wygaśnięciem specustawy przestała obowiązywać?",
+   "a": "Nie. Zachowuje moc i może być zmieniana. Wygasa, jeżeli w 6 lat od publikacji w dzienniku wojewódzkim decyzja o pozwoleniu na budowę nie stanie się ostateczna."
+  },
+  {
+   "q": "Ile mam czasu na skargę na uchwałę lokalizacyjną?",
+   "a": "30 dni od opublikowania uchwały w wojewódzkim dzienniku urzędowym albo od przekazania jej inwestorowi (art. 15 specustawy)."
+  },
+  {
+   "q": "Czy każdy mieszkaniec gminy może zaskarżyć uchwałę?",
+   "a": "Nie. Skargę wnosi ten, czyj interes prawny uchwała narusza, a samo sąsiedztwo nie wystarcza. Stowarzyszenie może wejść do sprawy ze skargi sąsiada jako uczestnik (NSA, II OPS 1/25), a każdy może zawiadomić wojewodę."
+  },
+  {
+   "q": "Czy zintegrowany plan inwestycyjny to nowy lex deweloper?",
+   "a": "Nie. ZPI jest szczególną formą planu miejscowego. Wymaga zgody rady, umowy urbanistycznej i konsultacji, a rada może go odrzucić."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Za Twoim osiedlem domów jest pusty teren bez planu miejscowego. We wrześniu dowiadujesz się, że deweloper chce tam postawić trzy bloki. Czytasz, że specustawa mieszkaniowa, czyli „lex deweloper”, wygasła 1 września 2026 r. Oddychasz z ulgą. W październiku rada gminy podejmuje uchwałę lokalizacyjną (uchwałę o ustaleniu lokalizacji inwestycji mieszkaniowej)."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy rada mogła to zrobić? Mogła, jeżeli wniosek wpłynął przed 1 września. Pokażę, co wtedy można zrobić."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Na obrzeżu miasta liczącego poniżej 100 tys. mieszkańców leży nieużytek. Nie ma dla niego planu miejscowego. Spółka deweloperska planuje tam trzy budynki po cztery kondygnacje, razem ok. 120 mieszkań."
+  ],
+  [
+   "p",
+   "W drugiej połowie sierpnia 2026 r., kilka dni przed wygaśnięciem specustawy, spółka składa wniosek o ustalenie lokalizacji inwestycji mieszkaniowej. Mieszkańcy pobliskich domów dowiadują się o nim we wrześniu."
+  ],
+  [
+   "p",
+   "Rada podejmuje uchwałę w październiku. Uchwała zostaje opublikowana w wojewódzkim dzienniku urzędowym. W ciągu 30 dni skargę do wojewódzkiego sądu administracyjnego składa właściciel działki, która graniczy z terenem inwestycji. Zarzuca, że najbliższy blok stanie kilkanaście metrów od okien jego domu i odbierze im światło. Stowarzyszenie mieszkańców osiedla nie ma własnego interesu prawnego, ale zgłasza udział w sprawie jako uczestnik. Spółka się sprzeciwia. Sąd dopuszcza stowarzyszenie do udziału w sprawie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są trzy pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Czy uchwała mogła zapaść po 1 września 2026 r.?**",
+    "**Kto może ją zaskarżyć?** Mieszkańcy, którzy nie graniczą z inwestycją, też chcą protestować.",
+    "**Co dalej z nowymi osiedlami bez planu?**"
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam dwie daty: kiedy wniosek wpłynął do gminy i kiedy uchwałę opublikowano w dzienniku wojewódzkim. Pierwsza mówi, czy stosuje się specustawę. Druga uruchamia termin na skargę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "h3",
+   "Specustawa straciła moc 1 września 2026 r."
+  ],
+  [
+   "p",
+   "Art. 59 ustawy o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (to właśnie specustawa mieszkaniowa) brzmi dziś tak:"
+  ],
+  [
+   "quote",
+   "„Ustawa traci moc z dniem 1 września 2026 r.”"
+  ],
+  [
+   "p",
+   "Datę przesuwano dwa razy, dlatego starsze artykuły podają 1 stycznia 2026 r."
+  ],
+  [
+   "h3",
+   "Stare wnioski i stare uchwały"
+  ],
+  [
+   "p",
+   "Przepisy przejściowe reformy z 2023 r. (art. 75 i 76, z datami przesuniętymi w 2025 i 2026 r.) przewidują dwie reguły:"
+  ],
+  [
+   "ol",
+   [
+    "Uchwały lokalizacyjne podjęte przed 1 września 2026 r. zachowują moc i stosuje się do nich przepisy dotychczasowe.",
+    "Wniosek złożony przed 1 września 2026 r. rozpatruje się dalej według specustawy. W gminie bez planu ogólnego (nowego dokumentu planistycznego dla całej gminy) zgodność ocenia się ze studium uwarunkowań i kierunków zagospodarowania przestrzennego (dotychczasowym dokumentem o kierunkach zabudowy gminy)."
+   ]
+  ],
+  [
+   "p",
+   "Ustawa z 30 kwietnia 2026 r. dodaje w art. 13 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Dotychczasowe uchwały w sprawie ustalenia lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej, o których mowa w przepisach ustawy zmienianej w art. 2, zachowują moc i mogą być zmieniane.”"
+  ],
+  [
+   "p",
+   "Art. 8 ust. 3 specustawy:"
+  ],
+  [
+   "quote",
+   "„Uchwała o ustaleniu lokalizacji inwestycji mieszkaniowej wygasa, jeżeli przed upływem 6 lat od dnia opublikowania uchwały w wojewódzkim dzienniku urzędowym decyzja o pozwoleniu na budowę inwestycji mieszkaniowej nie stała się ostateczna.”"
+  ],
+  [
+   "h3",
+   "Kiedy w ogóle chodziło o specustawę"
+  ],
+  [
+   "p",
+   "Specustawa dotyczy tylko inwestycji od pewnej skali. Art. 2 pkt 2 mówi o budynkach wielorodzinnych „o łącznej liczbie lokali mieszkalnych nie mniejszej niż 25 lub budynki mieszkalne jednorodzinne o łącznej liczbie nie mniejszej niż 10”. Rada ma 60 dni od złożenia wniosku na uchwałę (art. 7 ust. 4), a termin można przesunąć najwyżej o 30 dni (art. 7 ust. 5). Uwagi do wniosku składa się w 21 dni od zamieszczenia go w Biuletynie Informacji Publicznej gminy (art. 7 ust. 11)."
+  ],
+  [
+   "p",
+   "Art. 17 specustawy wyznacza standardy. Poza miastami i w miastach do 100 tys. mieszkańców są to m.in.:"
+  ],
+  [
+   "ul",
+   [
+    "przystanek w odległości do 1000 m,",
+    "szkoła podstawowa do 3000 m, zdolna przyjąć dzieci w liczbie co najmniej 7% planowanej liczby mieszkańców,",
+    "co najmniej 25% powierzchni biologicznie czynnej (w obszarze zabudowy śródmiejskiej 12,5%),",
+    "co do zasady do 4 kondygnacji nadziemnych."
+   ]
+  ],
+  [
+   "h3",
+   "Skarga do sądu"
+  ],
+  [
+   "p",
+   "Art. 15 specustawy:"
+  ],
+  [
+   "quote",
+   "„Skarga, o której mowa w art. 101 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (…), może być wniesiona w terminie 30 dni od dnia opublikowania uchwały, o której mowa w art. 7 ust. 4, w wojewódzkim dzienniku urzędowym lub przekazania tej uchwały inwestorowi.”"
+  ],
+  [
+   "p",
+   "A art. 101 ust. 1 ustawy o samorządzie gminnym mówi, kto może ją wnieść:"
+  ],
+  [
+   "quote",
+   "„Każdy, czyj interes prawny lub uprawnienie zostały naruszone uchwałą lub zarządzeniem, podjętymi przez organ gminy w sprawie z zakresu administracji publicznej, może zaskarżyć uchwałę lub zarządzenie do sądu administracyjnego.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**NSA w składzie 7 sędziów, uchwała z 15.12.2025, II OPS 1/25.** Sprawa dotyczyła uchwały rady dużego miasta z grudnia 2023 r. o ustaleniu lokalizacji inwestycji mieszkaniowej. Skargę złożył sąsiad, użytkownik wieczysty sąsiednich nieruchomości. Dwa miejskie stowarzyszenia chciały wejść do sprawy jako uczestnicy. Wojewódzki sąd administracyjny odmówił."
+  ],
+  [
+   "p",
+   "NSA przesądził, że art. 33 § 2 Prawa o postępowaniu przed sądami administracyjnymi (p.p.s.a., ustawy, według której toczą się sprawy w WSA i NSA) może być podstawą dopuszczenia do takiej sprawy osoby, której interesu prawnego dotyczy wynik, a także:"
+  ],
+  [
+   "quote",
+   "„organizacji społecznej nie powołującej się na własny interes prawny, lecz zgłaszającej udział w sprawie innej osoby, jeżeli sprawa ta dotyczy przedmiotu jej statutowej działalności”."
+  ],
+  [
+   "p",
+   "Organizacja społeczna to np. stowarzyszenie. NSA zaznaczył przy tym, że uchwała lokalizacyjna nie jest aktem prawa miejscowego (przepisem obowiązującym wszystkich na terenie gminy, jak plan miejscowy). Wcześniej sądy zwykle odmawiały stowarzyszeniom udziału w takich sprawach. Ta wykładnia dotyczy uchwał podjętych przed 1 września 2026 r. i uchwał z wniosków złożonych przed tą datą."
+  ],
+  [
+   "p",
+   "**Linia ostrożna: sąsiedztwo nie wystarcza.** NSA w postanowieniu z 21.05.2024, II OSK 681/24, uchylił wyrok, który unieważnił uchwałę lokalizacyjną, i odrzucił skargę sąsiada. Jego dom stał po drugiej stronie ulicy, ok. 20 m od planowanego bloku do 6 kondygnacji. NSA przyznał, że:"
+  ],
+  [
+   "quote",
+   "„interes prawny określonych podmiotów może zaktualizować się już na etapie jej podjęcia, albowiem uchwała ta określa dopuszczalne ramy inwestycji mieszkaniowej w sposób wiążący organ wydający pozwolenie na budowę”."
+  ],
+  [
+   "p",
+   "Skarżący nie wskazał jednak przepisu, który uchwała naruszała. Blok miał stanąć dalej, niż wymagają przepisy o przesłanianiu, a większy ruch na ulicy sąd uznał za niedogodność bez znaczenia prawnego."
+  ],
+  [
+   "p",
+   "Tak samo skończyła się sprawa, w której zapadła uchwała II OPS 1/25. WSA we Wrocławiu postanowieniem z 3.11.2026, II SA/Wr 144/24, odrzucił skargę. Zakład skarżącego leżał ok. 130 m od planowanej zabudowy, a jego obawy o przyszłe ograniczenia hałasu sąd uznał za hipotetyczne. Sąd podzielił pogląd, że „samo położenie nieruchomości na terenie sąsiadującym z terenem inwestycji lub nawet objęcie uchwałą danej działki nie będzie przesądzać o istnieniu legitymacji czynnej danego podmiotu do wniesienia skargi”. Legitymacja czynna to prawo do złożenia skargi. Do oceny uchwały sąd w ogóle nie doszedł."
+  ],
+  [
+   "p",
+   "**Linia korzystna: gdy skarga przejdzie próg, liczy się studium.** NSA w wyroku z 11.01.2022, II OSK 2376/21, oddalił skargę kasacyjną gminy. Utrzymał stwierdzenie nieważności uchwały o 12 blokach na terenie, który studium przeznaczało pod domy jednorodzinne. Uchwałę zaskarżyli mieszkańcy i wojewoda. NSA podzielił pogląd, że specustawa „miała odblokować bariery i pozyskiwania terenów celem przyspieszenia budownictwa mieszkaniowego, ale nie kosztem zakłócenia ładu przestrzennego”. Chodziło o dawne brzmienie art. 5 ust. 3–4 specustawy, ale do wniosków sprzed 1 września 2026 r. w gminie bez planu ogólnego studium nadal się stosuje."
+  ],
+  [
+   "p",
+   "**W opisanym kazusie** sąd dopuszcza stowarzyszenie mieszkańców jako uczestnika, bo jego statut obejmuje ochronę ładu przestrzennego osiedla. Udział stowarzyszenia nie zastąpi jednak interesu prawnego skarżącego. Najpierw sąd sprawdzi, czy uchwała narusza prawa sąsiada, np. czy blok rzeczywiście zacieni okna jego domu ponad to, na co pozwalają przepisy. Jeżeli nie, odrzuci skargę, a wraz z nią kończy się udział stowarzyszenia. Dopiero gdy skarga przejdzie ten próg, liczą się zarzuty: zgodność ze studium lub planem ogólnym, standardy z art. 17 i przebieg procedury w radzie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "h3",
+   "Jeżeli jesteś mieszkańcem lub sąsiadem"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź datę wniosku.** Wniosek jest publikowany w BIP gminy. Jeżeli wpłynął przed 1 września 2026 r., rada rozpatruje go według specustawy. Jeżeli wpłynął później, uchwały lokalizacyjnej na jego podstawie nie będzie.",
+    "**Złóż uwagi w 21 dni.** Termin biegnie od zamieszczenia wniosku w BIP. Wskaż konkretne braki: odległość do szkoły i przystanku w metrach, liczbę kondygnacji, powierzchnię biologicznie czynną, dojazd.",
+    "**Pilnuj publikacji uchwały.** Art. 15 daje 30 dni na skargę do WSA od opublikowania uchwały w wojewódzkim dzienniku urzędowym albo od przekazania jej inwestorowi. Termin nie zależy od tego, kiedy dowiedziałeś się o uchwale. Skargę składasz za pośrednictwem rady gminy, a nie bezpośrednio w sądzie (art. 54 § 1 p.p.s.a.).",
+    "**Ustal, czy masz własny interes prawny.** Skargę z art. 101 ustawy o samorządzie gminnym wnosi ten, czyj interes prawny lub uprawnienie naruszono. Interes prawny to Twoje prawo wynikające z przepisów, np. własność działki, na które uchwała wpływa. Kiedy oceniam to w takiej sprawie, szukam przepisu, który uchwała realnie narusza: przesłanianie i zacienienie okien budynku, ograniczenie zabudowy własnej działki, dostęp do drogi. Sama wspólna granica, większy ruch na ulicy czy spadek wartości działki sądom zwykle nie wystarczają.",
+    "**Jeżeli nie masz własnego interesu, działaj przez stowarzyszenie.** Po uchwale II OPS 1/25 organizacja społeczna może zgłosić udział w sprawie ze skargi sąsiada, jeżeli sprawa dotyczy jej celów statutowych. Przed zgłoszeniem sprawdzam statut stowarzyszenia, bo od niego zależy dopuszczenie. Udział stowarzyszenia nie zastąpi interesu prawnego skarżącego. Jeżeli sąd uzna, że uchwała nie narusza praw sąsiada, odrzuci skargę, a wraz z nią kończy się udział stowarzyszenia.",
+    "**Napisz też do wojewody.** Wojewoda nie musi wykazywać interesu prawnego. Ma 30 dni od doręczenia mu uchwały, żeby stwierdzić jej nieważność (art. 91 ust. 1 ustawy o samorządzie gminnym). Później może zaskarżyć uchwałę do sądu (art. 93 ust. 1). Wskaż mu konkretne naruszenia, np. sprzeczność ze studium."
+   ]
+  ],
+  [
+   "h3",
+   "Jeżeli jesteś inwestorem"
+  ],
+  [
+   "ol",
+   [
+    "**Wniosek złożony przed 1 września 2026 r.** Stosuje się specustawę. Od publikacji uchwały w dzienniku wojewódzkim masz 6 lat na ostateczne pozwolenie na budowę.",
+    "**Uchwała już podjęta.** Zachowuje moc i może być zmieniana (art. 13 ust. 1 ustawy z 30.04.2026).",
+    "**Wniosek złożony 1 września 2026 r. lub później.** Zostaje plan miejscowy, zintegrowany plan inwestycyjny albo warunki zabudowy."
+   ]
+  ],
+  [
+   "h2",
+   "6. Co zastąpiło lex deweloper i uchwałę lokalizacyjną"
+  ],
+  [
+   "h3",
+   "Zintegrowany plan inwestycyjny"
+  ],
+  [
+   "p",
+   "Art. 37ea ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (u.p.z.p.):"
+  ],
+  [
+   "quote",
+   "„Na wniosek inwestora złożony za pośrednictwem wójta, burmistrza albo prezydenta miasta rada gminy może uchwalić zintegrowany plan inwestycyjny.”"
+  ],
+  [
+   "p",
+   "Zintegrowany plan inwestycyjny (ZPI) to nie nowa specustawa. Art. 37ea ust. 3: „Zintegrowany plan inwestycyjny jest szczególną formą planu miejscowego.” Różnice wobec uchwały lokalizacyjnej:"
+  ],
+  [
+   "ol",
+   [
+    "Rada najpierw decyduje, czy w ogóle zgadza się na przystąpienie do sporządzenia ZPI (art. 37ec ust. 1).",
+    "Inwestor zawiera z gminą umowę urbanistyczną w formie aktu notarialnego i zobowiązuje się w niej do realizacji inwestycji uzupełniającej, np. drogi, sieci, przedszkola albo zieleni publicznej (art. 37ed ust. 1 i 9, art. 2 pkt 5a u.p.z.p.).",
+    "Konsultacje społeczne trwają co najmniej 21 dni (art. 37ec ust. 5).",
+    "Rada nie może wnieść poprawek do projektu ZPI (art. 37ef ust. 1). Przyjmuje go albo odrzuca w 2 miesiące (art. 37eea).",
+    "Skargę na ZPI sąd rozpoznaje w 2 miesiące od otrzymania akt wraz z odpowiedzią na skargę, a NSA skargę kasacyjną (odwołanie od wyroku WSA) w 2 miesiące od jej wniesienia (art. 37efa)."
+   ]
+  ],
+  [
+   "p",
+   "Mechanikę ZPI opisuję szerzej w tekście Zintegrowany plan inwestycyjny (ZPI) i umowa urbanistyczna: jak inwestor może zmienić plan pod swoją inwestycję."
+  ],
+  [
+   "h3",
+   "Warunki zabudowy"
+  ],
+  [
+   "p",
+   "Na wniosek złożony od 1 września 2026 r. warunki zabudowy można dostać tylko w gminie z planem ogólnym (art. 59 ust. 3 ustawy z 7.07.2023). Teren musi też spełniać warunek z art. 61 ust. 1 pkt 1a u.p.z.p.: „teren jest położony na obszarze uzupełnienia zabudowy”. Taki obszar gmina wyznacza w planie ogólnym (art. 13a ust. 4 pkt 2 u.p.z.p.). Poza nim warunków zabudowy dla bloków nie będzie. Jak to sprawdzić, piszę w tekście Obszar uzupełnienia zabudowy – mapa: jak sprawdzić, czy działka w nim leży. O tym, które wnioski o warunki zabudowy rozpatruje się po staremu, piszę w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po 1 września 2026 r. rada może jeszcze podjąć uchwałę lokalizacyjną?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli wniosek złożono przed 1 września 2026 r. Do takiego wniosku stosuje się specustawę."
+  ],
+  [
+   "h3",
+   "Czy uchwała podjęta przed wygaśnięciem specustawy przestała obowiązywać?"
+  ],
+  [
+   "p",
+   "Nie. Zachowuje moc i może być zmieniana. Wygasa, jeżeli w 6 lat od publikacji w dzienniku wojewódzkim decyzja o pozwoleniu na budowę nie stanie się ostateczna."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę na uchwałę lokalizacyjną?"
+  ],
+  [
+   "p",
+   "30 dni od opublikowania uchwały w wojewódzkim dzienniku urzędowym albo od przekazania jej inwestorowi (art. 15 specustawy)."
+  ],
+  [
+   "h3",
+   "Czy każdy mieszkaniec gminy może zaskarżyć uchwałę?"
+  ],
+  [
+   "p",
+   "Nie. Skargę wnosi ten, czyj interes prawny uchwała narusza, a samo sąsiedztwo nie wystarcza. Stowarzyszenie może wejść do sprawy ze skargi sąsiada jako uczestnik (NSA, II OPS 1/25), a każdy może zawiadomić wojewodę."
+  ],
+  [
+   "h3",
+   "Czy zintegrowany plan inwestycyjny to nowy lex deweloper?"
+  ],
+  [
+   "p",
+   "Nie. ZPI jest szczególną formą planu miejscowego. Wymaga zgody rady, umowy urbanistycznej i konsultacji, a rada może go odrzucić."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-park-krajobrazowy-zakaz-100-m-od-jeziora",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję albo postanowienie RDOŚ z mapą, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy w parku krajobrazowym: zakaz 100 m od jeziora i wyjątki",
+ "metaTitle": "Warunki zabudowy w parku krajobrazowym: 100 m od jeziora",
+ "metaDesc": "Działka nad jeziorem w parku krajobrazowym i odmowa warunków zabudowy? Pokazuję, skąd bierze się zakaz 100 m, od czego się go liczy i jakie ma wyjątki.",
+ "excerpt": "Dom letniskowy nad jeziorem w parku krajobrazowym, a RDOŚ odmawia uzgodnienia. Pokazuję, kiedy zakaz 100 m od brzegu obowiązuje, od czego się go mierzy i gdzie są wyjątki.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "12 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "park krajobrazowy",
+  "ochrona przyrody",
+  "linia brzegu",
+  "RDOŚ"
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-park-krajobrazowy-zakaz-100-m-od-jeziora.jpg",
+ "coverAlt": "Okładka wpisu: „Dom nad jeziorem – w parku?”, obok pusta łąka schodząca do brzegu jeziora otoczonego lasem",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy w parku krajobrazowym w ogóle nie można budować?",
+   "a": "Można. Park sam nie zakazuje budowy, a nieruchomości pozostawia się w gospodarczym wykorzystaniu (art. 16 ust. 6 u.o.p.). Zakazy obowiązują tylko w zakresie, w jakim wprowadził je sejmik w uchwale o danym parku."
+  },
+  {
+   "q": "Od czego liczy się 100 m od jeziora?",
+   "a": "Od linii brzegu: krawędzi brzegu, linii stałego porostu traw albo linii średniego stanu wody z co najmniej 10 lat (art. 220 Prawa wodnego). Nie od granicy działki jeziora w ewidencji."
+  },
+  {
+   "q": "Czy wiata na kajaki to obiekt służący turystyce wodnej?",
+   "a": "Co do zasady nie. NSA uznaje, że obiekt, który służy tylko przechowywaniu sprzętu pływającego, jest z turystyką wodną związany tylko pośrednio i może stanąć poza pasem 100 m (II OSK 2442/17). W wyjątku mieszczą się raczej pomosty, przystanie i pochylnie."
+  },
+  {
+   "q": "Czy zakaz dotyczy stawu na mojej działce?",
+   "a": "Zakaz dotyczący jezior obejmuje naturalne zbiorniki. Sztuczny zbiornik jest objęty zakazem tylko wtedy, gdy leży na wodach płynących i ma normalny poziom piętrzenia z pozwolenia wodnoprawnego. Sprawdź też, czy uchwała o parku nie wyłącza małych sztucznych zbiorników."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Kupujesz działkę nad jeziorem. Sprzedający mówi, że „wszyscy tu budują”. Składasz wniosek o warunki zabudowy w parku krajobrazowym dla małego domu letniskowego. Po kilku tygodniach przychodzi odmowa, a w uzasadnieniu: uchwała sejmiku o parku, zakaz budowy w pasie 100 m od brzegu."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "W takiej sprawie odwołanie, które kwestionuje sam zakaz, co do zasady nic nie zmieni. Zmienić może dopiero sprawdzenie trzech rzeczy: co dokładnie mówi uchwała o tym parku, od której linii liczy się 100 m i czy planowany obiekt mieści się w wyjątku. Te zarzuty trzeba zgłosić we właściwym piśmie i terminie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo kupuje działkę rekreacyjną o powierzchni ok. 1500 m² nad jeziorem. Działka ma ok. 55 m głębokości i schodzi do samej wody. Leży w granicach parku krajobrazowego. Po drugiej stronie drogi stoją starsze domy letniskowe."
+  ],
+  [
+   "p",
+   "Właściciele składają wniosek o warunki zabudowy dla domu letniskowego z tarasem i drewnianej wiaty na dwa kajaki. We wniosku piszą, że oba obiekty „służą turystyce wodnej”, bo działka ma bezpośredni dostęp do jeziora."
+  ],
+  [
+   "p",
+   "Wójt przesyła projekt decyzji do regionalnego dyrektora ochrony środowiska (RDOŚ). RDOŚ postanowieniem odmawia uzgodnienia. Powołuje się na uchwałę sejmiku województwa o parku, która zakazuje budowania nowych obiektów budowlanych w pasie szerokości 100 m od linii brzegu jezior. Cała działka leży w tym pasie. Właściciele nie składają zażalenia na to postanowienie. Wójt odmawia ustalenia warunków zabudowy. Właściciele odwołują się dopiero od tej decyzji. Samorządowe kolegium odwoławcze (SKO) utrzymuje odmowę."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciele mają dwa argumenty: „po drugiej stronie drogi są domy” i „wiata na kajaki to turystyka wodna”. Pierwszy co do zasady nie ma tu znaczenia. Zakaz z ustawy nie zależy od tego, czy w okolicy stoją budynki. Sąsiednia zabudowa może mieć znaczenie tylko wtedy, gdy uchwała sejmiku przewiduje węższy pas, np. dla terenów już zabudowanych. Ustawa na to pozwala (art. 17 ust. 5 ustawy o ochronie przyrody). Drugi nie pomoże ani domowi, ani wiacie. Dom letniskowy służy wypoczynkowi i nocowaniu. Wiata, która służy tylko przechowywaniu kajaków, według NSA jest z turystyką wodną związana tylko pośrednio (pkt 4)."
+  ],
+  [
+   "p",
+   "Kiedy analizuję odmowę warunków zabudowy w parku krajobrazowym, nie zaczynam od decyzji wójta. Zaczynam od uchwały sejmiku o tym konkretnym parku. To ona decyduje, czy zakaz w ogóle obowiązuje, jak szeroki jest pas i czy przewidziano w nim dodatkowe wyłączenia. Dopiero potem sprawdzam mapę i pomiar od brzegu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Park krajobrazowy sam nie zakazuje budowy.** Art. 16 ust. 6 ustawy z 16 kwietnia 2004 r. o ochronie przyrody (dalej: u.o.p.) stanowi:"
+  ],
+  [
+   "quote",
+   "„Grunty rolne i leśne oraz inne nieruchomości znajdujące się w granicach parku krajobrazowego pozostawia się w gospodarczym wykorzystaniu.”"
+  ],
+  [
+   "p",
+   "Zakazy wprowadza sejmik województwa w uchwale o parku. Art. 16 ust. 3 mówi, że uchwała określa „zakazy właściwe dla danego parku krajobrazowego lub jego części, wybrane spośród zakazów, o których mowa w art. 17 ust. 1”. Każdy park może więc mieć inny zestaw zakazów."
+  ],
+  [
+   "p",
+   "**Zakaz 100 m od jeziora.** Jeden z zakazów, które sejmik może wybrać, to art. 17 ust. 1 pkt 7:"
+  ],
+  [
+   "quote",
+   "„budowania nowych obiektów budowlanych w pasie szerokości 100 m od: a) linii brzegów rzek, jezior i innych naturalnych zbiorników wodnych, b) zasięgu lustra wody w sztucznych zbiornikach wodnych usytuowanych na wodach płynących przy normalnym poziomie piętrzenia określonym w pozwoleniu wodnoprawnym (...) – z wyjątkiem obiektów służących turystyce wodnej, gospodarce wodnej lub rybackiej;”"
+  ],
+  [
+   "p",
+   "**Pas może być węższy.** Art. 17 ust. 5 pozwala, aby uchwała określiła „odległości mniejsze niż określone w ust. 1 pkt 7 i 8, w sposób prowadzący do zwiększenia swobody w zakresie zagospodarowania i użytkowania terenu”. Dlatego zawsze sprawdzam, czy w danym parku pas ma 100 m, czy mniej."
+  ],
+  [
+   "p",
+   "**Wyjątki z ustawy.** Art. 17 ust. 2 stanowi, że zakazy nie dotyczą m.in. „realizacji inwestycji celu publicznego” oraz wykonywania zadań z planu ochrony, zadań na rzecz obronności i akcji ratowniczych. Prywatny dom letniskowy nie jest inwestycją celu publicznego."
+  ],
+  [
+   "p",
+   "**Od czego liczy się 100 m.** Pas liczy się od linii brzegu, a nie od granicy działki ewidencyjnej jeziora. Art. 220 ust. 1 Prawa wodnego:"
+  ],
+  [
+   "quote",
+   "„Linię brzegu dla cieków naturalnych, jezior oraz innych naturalnych zbiorników wodnych stanowi krawędź brzegu lub linia stałego porostu traw albo linia, którą ustala się według średniego stanu wody z okresu co najmniej ostatnich 10 lat.”"
+  ],
+  [
+   "p",
+   "Jeżeli krawędź brzegu jest wyraźna, linia brzegu biegnie tą krawędzią (art. 220 ust. 2). Dla jezior i innych naturalnych zbiorników wodnych „o ciągłym albo okresowym naturalnym odpływie wód powierzchniowych” linię brzegu ustala w drodze decyzji minister właściwy do spraw gospodarki wodnej, na wniosek podmiotu mającego interes prawny lub faktyczny (art. 220 ust. 5 pkt 2). Przy jeziorze bezodpływowym trzeba osobno sprawdzić, kto ustala linię brzegu."
+  ],
+  [
+   "p",
+   "**Warunki zabudowy.** Decyzja o warunkach zabudowy musi być „zgodna z przepisami odrębnymi” (art. 61 ust. 1 pkt 5 ustawy o planowaniu i zagospodarowaniu przestrzennym, dalej: u.p.z.p.). W parku krajobrazowym projekt decyzji uzgadnia regionalny dyrektor ochrony środowiska (art. 60 ust. 1 w zw. z art. 53 ust. 4 pkt 8 u.p.z.p.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy: warunki zabudowy w parku krajobrazowym"
+  ],
+  [
+   "p",
+   "**Przechowalnia kajaków to nie obiekt turystyki wodnej.** W wyroku z 21 marca 2018 r., II OSK 2442/17, NSA ocenił sprawę budynku rekreacji indywidualnej i obiektu do przechowywania sprzętu pływającego nad jeziorem w parku krajobrazowym. RDOŚ odmówił uzgodnienia, a GDOŚ to utrzymał. WSA w Warszawie uchylił oba postanowienia, bo uznał, że przechowalnia sprzętu służy turystyce wodnej. NSA uchylił ten wyrok i oddalił skargę. Wyjątek od zakazu trzeba wykładać ściśle. Obejmuje on przede wszystkim obiekty do cumowania, wodowania i wyciągania łodzi, np. pomosty, przystanie i pochylnie. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„obiekty budowlane służące tylko do przechowywania sprzętu pływającego nie są użyteczne podczas przemieszczania się po jeziorach, ale służą tylko okresowemu i wygodnemu przechowywaniu sprzętu pływającego.”"
+  ],
+  [
+   "p",
+   "**Liczy się linia brzegu, a nie lustro wody.** W wyroku z 6 grudnia 2017 r., II OSK 502/17, NSA ocenił odmowę uzgodnienia dla domu jednorodzinnego na działce między dwoma jeziorami. Projekt decyzji wyznaczał pas 100 m od lustra wody, a nie od linii brzegu. NSA uznał odmowę za prawidłową:"
+  ],
+  [
+   "quote",
+   "„Linia brzegu, linia zwierciadła wody, czy granica między nieruchomościami nie są pojęciami prawnie tożsamymi.”"
+  ],
+  [
+   "p",
+   "NSA dodał, że RDOŚ w postępowaniu uzgodnieniowym nie może sam ustalać przebiegu linii brzegu. Inaczej uważał WSA w Warszawie w wyroku z 11 października 2016 r., IV SA/Wa 2023/16, wydanym w tej samej sprawie: „Organ musiałby ustalić przebieg linii jeziora a nie odsyłać stronę do odrębnego postępowania.” NSA ten wyrok uchylił. Sprawa toczyła się na gruncie dawnego Prawa wodnego, gdy linię brzegu ustalał starosta. Dziś dla jezior z naturalnym odpływem robi to minister (pkt 3)."
+  ],
+  [
+   "p",
+   "**Rodzaj zbiornika trzeba ustalić, a nie założyć.** WSA w Białymstoku w [wyroku z 6 czerwca 2024 r., II SA/Bk 178/24](https://orzeczenia.nsa.gov.pl/doc/D4628C7469) uchylił warunki zabudowy wydane dla zabudowy zagrodowej w parku krajobrazowym. Według sąsiadów budynek miał stanąć ok. 55 m od oczka wodnego na ich działce. Organy uznały zbiornik za sztuczny, sąsiedzi twierdzili, że jest naturalny. Sąd uznał, że tego nie wyjaśniono, a milczące uzgodnienie RDOŚ niczego nie przesądza, bo RDOŚ nie znał wszystkich dowodów. Sąd wskazał też wyłączenie w uchwale o tym parku dla małych sztucznych zbiorników. Napisał:"
+  ],
+  [
+   "quote",
+   "„Przesądzenie bowiem naturalnego charakteru zbiornika wodnego wyklucza możliwość powstania inwestycji, jeśli faktycznie miałaby się znaleźć w odległości mniejszej niż 100 m od zbiornika”"
+  ],
+  [
+   "p",
+   "**Kto i w jakiej kolejności decyduje.** Decyzja zapada w trzech miejscach."
+  ],
+  [
+   "ol",
+   [
+    "**RDOŚ.** Ma 21 dni na zajęcie stanowiska. Jeżeli w tym czasie milczy, uznaje się, że uzgodnił projekt (art. 53 ust. 5c w zw. z art. 64 ust. 1 u.p.z.p.). Termin 7 dni dotyczy tylko domu do 70 m² budowanego na własne potrzeby mieszkaniowe (art. 29 ust. 1 pkt 1a Prawa budowlanego), i to gdy RDOŚ nie zawiadomi o oględzinach (art. 64 ust. 1 pkt 3 u.p.z.p.). Domu letniskowego to nie dotyczy. Odmowa uzgodnienia to postanowienie. Zażalenie przysługuje wyłącznie inwestorowi, w 7 dni, do Generalnego Dyrektora Ochrony Środowiska (art. 53 ust. 5 u.p.z.p., art. 106 § 5 i art. 141 § 2 Kodeksu postępowania administracyjnego, dalej: k.p.a.).",
+    "**Wójt, burmistrz, prezydent miasta.** Bez uzgodnienia RDOŚ nie wyda warunków zabudowy. Urząd sam też ocenia, czy decyzja byłaby zgodna z przepisami odrębnymi.",
+    "**SKO i sąd administracyjny.** Kolegium rozpoznaje odwołanie, a sąd bada legalność decyzji. Nie ocenia, czy zakaz jest sprawiedliwy."
+   ]
+  ],
+  [
+   "p",
+   "Do tego dochodzi kwestia proceduralna. Postanowienie RDOŚ, na które przysługuje zażalenie, trzeba zaskarżyć zażaleniem. Art. 142 k.p.a. stanowi: „Postanowienie, na które nie służy zażalenie, strona może zaskarżyć tylko w odwołaniu od decyzji.” Skoro na odmowę uzgodnienia zażalenie służy, odwołanie od decyzji wójta nie zastąpi zażalenia. W kazusie właściciele pominęli zażalenie, więc ich zarzuty wobec stanowiska RDOŚ przyszły za późno."
+  ],
+  [
+   "p",
+   "W sprawie z pkt 1 kluczowe jest to, że działka w całości leży w pasie zakazu, a ani dom letniskowy, ani wiata na kajaki nie są obiektami służącymi turystyce wodnej. Jeżeli uchwała nie przewiduje węższego pasa ani dodatkowego wyłączenia, a pomiar od linii brzegu jest prawidłowy, to odmowa co do zasady się utrzyma."
+  ],
+  [
+   "p",
+   "Inaczej jest, gdy ktoś popełnił błąd na etapie faktów. Najczęściej widzę trzy takie błędy:"
+  ],
+  [
+   "ol",
+   [
+    "**Zły zbiornik.** Zakaz dotyczący jezior obejmuje jeziora i inne naturalne zbiorniki wodne. Sztuczny zbiornik jest objęty zakazem tylko wtedy, gdy leży na wodach płynących i ma normalny poziom piętrzenia określony w pozwoleniu wodnoprawnym. Staw wykopany na łące, zasilany wodą gruntową, to inny przypadek. Jeżeli charakter zbiornika jest sporny, organ musi go wyjaśnić (II SA/Bk 178/24).",
+    "**Zły pomiar.** Pas liczy się od linii brzegu. Pomiar od lustra wody, od granicy działki jeziora albo „na oko” z mapy jest wadliwy, i to w obie strony (II OSK 502/17).",
+    "**Zła uchwała.** Organ powołuje zakaz w brzmieniu ogólnym z ustawy, a uchwała dla tego parku przewiduje węższy pas albo nie obejmuje danej części parku."
+   ]
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Przed zakupem działki nad wodą:**"
+  ],
+  [
+   "ol",
+   [
+    "Sprawdź, czy działka leży w parku krajobrazowym. Obszar i granice parku określa uchwała sejmiku województwa (art. 16 ust. 3 u.o.p.).",
+    "Przeczytaj w uchwale listę zakazów. Szukaj zakazu budowania nowych obiektów budowlanych przy brzegu i szerokości pasa.",
+    "Zleć geodecie pomiar odległości od linii brzegu (krawędzi brzegu albo linii stałego porostu traw), a nie od granicy działki jeziora. Jeżeli część działki leży poza pasem, tam planuj budynek. Piszę o tym w tekście Ustalenie warunków zabudowy dla części działki – czy to w ogóle możliwe?",
+    "Sprawdź, czy gmina ma plan ogólny i czy działka leży w obszarze uzupełnienia zabudowy. Więcej w tekście Obszar uzupełnienia zabudowy – mapa: jak sprawdzić, czy działka w nim leży."
+   ]
+  ],
+  [
+   "p",
+   "**Po odmowie uzgodnienia albo odmowie warunków zabudowy:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zażalenie na postanowienie RDOŚ:** 7 dni od doręczenia, do Generalnego Dyrektora Ochrony Środowiska. Przysługuje tylko inwestorowi. To w nim trzeba podnieść zarzuty wobec uzgodnienia. Odwołanie od decyzji go nie zastąpi (art. 142 k.p.a.).",
+    "**Odwołanie od decyzji odmownej:** 14 dni od doręczenia, do SKO za pośrednictwem wójta (art. 129 § 1 i 2 k.p.a.). Szczegóły w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad.",
+    "**Skarga do WSA:** 30 dni od doręczenia decyzji SKO, za pośrednictwem SKO (art. 53 § 1 i art. 54 § 1 Prawa o postępowaniu przed sądami administracyjnymi, dalej: p.p.s.a.)."
+   ]
+  ],
+  [
+   "p",
+   "W zażaleniu na postanowienie RDOŚ zarzuty powinny dotyczyć faktów, a nie samego zakazu:"
+  ],
+  [
+   "ol",
+   [
+    "**Treść uchwały.** Czy zakaz obejmuje tę część parku i jaką szerokość pasa przyjęto.",
+    "**Linia brzegu.** Od jakiej linii organ mierzył 100 m. Dołączasz mapę z naniesioną krawędzią brzegu albo linią stałego porostu traw i pomiarem w metrach.",
+    "**Rodzaj zbiornika.** Czy to jezioro lub naturalny zbiornik, czy sztuczny zbiornik, który nie leży na wodach płynących albo nie ma poziomu piętrzenia z pozwolenia wodnoprawnego.",
+    "**Funkcja obiektu.** Czy obiekt rzeczywiście służy turystyce wodnej, gospodarce wodnej lub rybackiej. Pomost, przystań albo pochylnia mogą się zmieścić w wyjątku. Budynek albo wiata tylko do przechowywania sprzętu według NSA – nie (II OSK 2442/17)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli spór dotyczy przebiegu linii brzegu, RDOŚ go sam nie rozstrzygnie (II OSK 502/17). Wtedy potrzebny jest wniosek o ustalenie linii brzegu w drodze decyzji (art. 220 ust. 5 Prawa wodnego), a po niej nowy wniosek o warunki zabudowy z prawidłowo wyznaczonym pasem."
+  ],
+  [
+   "h2",
+   "6. Od 2026 r.: plan ogólny, obszar uzupełnienia zabudowy i plan ochrony"
+  ],
+  [
+   "ol",
+   [
+    "**Plan ogólny.** Na wniosek złożony od 1.09.2026 warunki zabudowy można wydać tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023).",
+    "**Obszar uzupełnienia zabudowy.** Dla nowego budynku teren musi leżeć na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.). Ten wymóg nie dotyczy odbudowy, rozbudowy i nadbudowy (art. 61 ust. 1a pkt 2). Położenie w obszarze uzupełnienia zabudowy nie zwalnia jednak z zakazu z uchwały sejmiku. To dwa osobne warunki.",
+    "**Plan ochrony parku.** W strefach ochrony krajobrazu z planu ochrony, na terenach bez miejscowego planu, obowiązują dodatkowe zakazy, np. lokalizowania nowych obiektów budowlanych o wysokości przekraczającej 2 kondygnacje lub 7 m (art. 17 ust. 1a, art. 20 ust. 4a u.o.p.).",
+    "**Istniejący budynek.** Zakaz dotyczy nowych obiektów. Jak uchwała traktuje rozbudowę lub odbudowę, trzeba sprawdzić w jej tekście."
+   ]
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy w parku krajobrazowym w ogóle nie można budować?"
+  ],
+  [
+   "p",
+   "Można. Park sam nie zakazuje budowy, a nieruchomości pozostawia się w gospodarczym wykorzystaniu (art. 16 ust. 6 u.o.p.). Zakazy obowiązują tylko w zakresie, w jakim wprowadził je sejmik w uchwale o danym parku."
+  ],
+  [
+   "h3",
+   "Od czego liczy się 100 m od jeziora?"
+  ],
+  [
+   "p",
+   "Od linii brzegu: krawędzi brzegu, linii stałego porostu traw albo linii średniego stanu wody z co najmniej 10 lat (art. 220 Prawa wodnego). Nie od granicy działki jeziora w ewidencji."
+  ],
+  [
+   "h3",
+   "Czy wiata na kajaki to obiekt służący turystyce wodnej?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. NSA uznaje, że obiekt, który służy tylko przechowywaniu sprzętu pływającego, jest z turystyką wodną związany tylko pośrednio i może stanąć poza pasem 100 m (II OSK 2442/17). W wyjątku mieszczą się raczej pomosty, przystanie i pochylnie."
+  ],
+  [
+   "h3",
+   "Czy zakaz dotyczy stawu na mojej działce?"
+  ],
+  [
+   "p",
+   "Zakaz dotyczący jezior obejmuje naturalne zbiorniki. Sztuczny zbiornik jest objęty zakazem tylko wtedy, gdy leży na wodach płynących i ma normalny poziom piętrzenia z pozwolenia wodnoprawnego. Sprawdź też, czy uchwała o parku nie wyłącza małych sztucznych zbiorników."
+  ]
+ ]
+},
+{
  "slug": "ile-trwa-wydanie-warunkow-zabudowy-uzgodnienia",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wniosek z potwierdzeniem daty złożenia oraz wszystkie zawiadomienia o przedłużeniu terminu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
  "title": "Ile trwa wydanie warunków zabudowy, gdy urząd „czeka na uzgodnienia”",
@@ -9219,6 +11973,323 @@ window.BLOG.push(
   [
    "p",
    "Kara 500 zł za dzień idzie do budżetu państwa. Dla Ciebie pieniądze może przyznać tylko sąd jako sumę pieniężną od organu (art. 149 § 2 p.p.s.a.). Sądy przyznawały 1000–2000 zł, a w sprawie szczecińskiej odmówiły."
+  ]
+ ]
+},
+{
+ "slug": "warunki-zabudowy-dla-czesci-dzialki-kiedy-sie-oplaca",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz mapę z zaznaczonym fragmentem, który chcesz zabudować, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Warunki zabudowy dla części działki. Kiedy to rozwiązanie się opłaca",
+ "metaTitle": "Warunki zabudowy dla części działki: kiedy się opłaca",
+ "metaDesc": "Duża działka, a zabudowa tylko przy drodze? Na przykładzie sprawy z sądu pokazuję, kiedy wniosek o WZ dla części działki ma sens i jak go przygotować.",
+ "excerpt": "Domy mają stanąć tylko z przodu dużej działki, a tył to łąka. Pokazuję, kiedy wniosek o warunki zabudowy dla części działki się opłaca, a kiedy wciąga w spór.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "część działki",
+  "teren inwestycji",
+  "obszar analizowany",
+  "obszar uzupełnienia zabudowy",
+  "art. 61 u.p.z.p."
+ ],
+ "cover": "/assets/blog-warunki-zabudowy-dla-czesci-dzialki-kiedy-sie-oplaca.jpg",
+ "coverAlt": "Okładka wpisu: „WZ dla części działki?”, obok długa działka z palikami geodezyjnymi przy drodze i łąką w głębi",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę złożyć wniosek o warunki zabudowy tylko dla części działki?",
+   "a": "Tak. Ustawa mówi o „terenie”, a NSA w wyroku z 4.11.2025 r. (II OSK 1051/23) uznał, że część działki może być terenem inwestycji. Część sądów traktuje to jednak jako wyjątek i wymaga szczególnych uwarunkowań."
+  },
+  {
+   "q": "Czy muszę najpierw podzielić działkę?",
+   "a": "Nie. Według NSA (II OSK 515/24) podział geodezyjny nie jest konieczny, ale fragment musi mieć cechy działki budowlanej: kształt, wielkość i dostęp do drogi."
+  },
+  {
+   "q": "Jak urząd wyznaczy obszar analizowany przy części działki?",
+   "a": "Wokół terenu objętego wnioskiem, w odległości trzykrotnej szerokości frontu tego terenu, nie mniej niż 50 m i nie więcej niż 200 m (art. 61 ust. 5a u.p.z.p.)."
+  },
+  {
+   "q": "Czy później dostanę warunki zabudowy dla tylnej części?",
+   "a": "Nie ma takiej pewności. Kolejny wniosek jest dopuszczalny, ale tylna część musi sama spełnić warunki z art. 61, w tym obszar uzupełnienia zabudowy i brak potrzeby zgody na odrolnienie."
+  },
+  {
+   "q": "Ile kosztuje decyzja o warunkach zabudowy?",
+   "a": "Opłata skarbowa to 598 zł. Właściciel i użytkownik wieczysty terenu, którego wniosek dotyczy, są z niej zwolnieni."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz dużą, długą działkę. Z przodu, przy drodze, stoją domy sąsiadów. Z tyłu jest łąka albo pole, którego nie zamierzasz zabudowywać. Chcesz postawić kilka domów tylko z przodu i zastanawiasz się, czy można uzyskać warunki zabudowy dla części działki, czy wniosek musi obejmować całą działkę."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Nie musi. Wniosek dla części działki bywa jedyną drogą do decyzji, ale bywa też początkiem wieloletniego sporu. Pokażę na przykładzie, od czego to zależy."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciele dwóch sąsiednich, długich działek o łącznej powierzchni ok. 1,4 ha chcą postawić cztery domy jednorodzinne. Działki leżą na skraju miejscowości pod dużym miastem. Domy mają stanąć tylko w przedniej części, od strony drogi, gdzie po sąsiedzku stoją domy. Tylna część to łąka."
+  ],
+  [
+   "p",
+   "We wniosku właściciele wyrysowują na mapie teren inwestycji obejmujący tylko przednie fragmenty działek. Burmistrz ustala warunki zabudowy. Sąsiedzi składają odwołanie. Samorządowe kolegium odwoławcze uchyla decyzję i przekazuje sprawę do ponownego rozpatrzenia. Właściciele wnoszą sprzeciw do WSA i wygrywają. Kolegium rozpatruje odwołanie jeszcze raz, wzywa do objęcia wnioskiem całych działek, a gdy właściciele odmawiają, uchyla decyzję burmistrza i odmawia ustalenia warunków zabudowy. Uznaje, że terenem inwestycji może być tylko cała działka ewidencyjna."
+  ],
+  [
+   "p",
+   "Właściciele idą do wojewódzkiego sądu administracyjnego. WSA uchyla decyzję kolegium i stwierdza, że przy większych działkach wolno we wniosku wyodrębnić ich część. Kolegium przy ponownym rozpatrzeniu sprawy ma się trzymać tej oceny. Na tym spór się nie kończy, bo wyrok zostaje zaskarżony do NSA."
+  ],
+  [
+   "p",
+   "Wniosek złożono w starym stanie prawnym. Od wniosku do wyroku WSA minęło ponad 4,5 roku."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór nie dotyczył tego, czy z przodu działek jest dobre sąsiedztwo. Dotyczył tego, czym jest „teren”, dla którego ustala się warunki zabudowy. Czy to zawsze cała działka ewidencyjna, czy może to być jej wyodrębniony fragment."
+  ],
+  [
+   "p",
+   "To pytanie ma praktyczne skutki. Wniosek dla całej dużej działki wciąga do sprawy jej tylną część. A ta część może mieć inny status: grunt rolny klasy I–III, las, teren poza obszarem uzupełnienia zabudowy. Do tego wskaźniki zabudowy liczy się w relacji do powierzchni terenu."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję wniosek dla części działki, zaczynam od trzech rzeczy: wypisu z ewidencji z klasami gruntów dla całej działki, planu ogólnego gminy z granicą obszaru uzupełnienia zabudowy i mapy, na której da się narysować prosty, regularny fragment z dostępem do drogi."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Ustawa nie mówi „działka”. Mówi „teren”. Art. 59 ust. 1 u.p.z.p.:"
+  ],
+  [
+   "quote",
+   "„Zmiana zagospodarowania terenu w przypadku braku planu miejscowego, a także zmiana sposobu użytkowania obiektu budowlanego lub jego części, z uwzględnieniem art. 50 ust. 1 i art. 86, wymaga ustalenia, w drodze decyzji, warunków zabudowy.”"
+  ],
+  [
+   "p",
+   "Do wniosku o warunki zabudowy stosuje się odpowiednio art. 52 (art. 64 ust. 1 u.p.z.p.). Wniosek ma zawierać mapę i, zgodnie z art. 52 ust. 2 pkt 1a:"
+  ],
+  [
+   "quote",
+   "„określenie granic terenu objętego wnioskiem;”"
+  ],
+  [
+   "p",
+   "Decyzja zawiera linie rozgraniczające teren inwestycji, wyznaczone na mapie (art. 54 ust. 1 pkt 3, stosowany odpowiednio)."
+  ],
+  [
+   "p",
+   "Obszar analizowany, w którym urząd szuka zabudowy sąsiedniej, wyznacza się wokół tego terenu (art. 61 ust. 5a):"
+  ],
+  [
+   "quote",
+   "„(…) obszar analizowany w odległości równej trzykrotnej szerokości frontu terenu, o którym mowa w art. 52 ust. 2 pkt 1a, jednak niemniejszej niż 50 m oraz niewiększej niż 200 m (…)”"
+  ],
+  [
+   "p",
+   "Także wskaźniki w decyzji o warunkach zabudowy, np. udział powierzchni zabudowy i udział powierzchni biologicznie czynnej, liczy się do powierzchni „terenu” (art. 2 pkt 29, 31, 32 i 35 lit. b u.p.z.p.). Udział powierzchni zabudowy ustala się na podstawie średniego wskaźnika dla obszaru analizowanego (§ 5 ust. 1 rozporządzenia z 15.07.2024, Dz.U. 2024 poz. 1116)."
+  ],
+  [
+   "p",
+   "Dwa warunki z art. 61 ust. 1 są tu szczególnie ważne:"
+  ],
+  [
+   "quote",
+   "„1a) teren jest położony na obszarze uzupełnienia zabudowy;”"
+  ],
+  [
+   "quote",
+   "„4) teren nie wymaga uzyskania zgody na zmianę przeznaczenia gruntów rolnych i leśnych na cele nierolnicze i nieleśne (…)”"
+  ],
+  [
+   "p",
+   "Przeznaczenie na cele nierolnicze gruntów rolnych klas I–III wymaga zgody ministra właściwego do spraw rozwoju wsi (art. 7 ust. 2 pkt 1 u.o.g.r.l.). Zgody nie wymaga przeznaczenie takich gruntów położonych na obszarze uzupełnienia zabudowy (art. 7 ust. 2a u.o.g.r.l.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Orzecznictwo nie jest jednolite. Część wyroków dopuszcza warunki zabudowy dla części działki dość szeroko, zwłaszcza przy dużych działkach. Inne traktują to jako wyjątek i wymagają szczególnych uwarunkowań sprawy."
+  ],
+  [
+   "p",
+   "**WSA w Warszawie, wyrok z 13.06.2023 r., VII SA/Wa 142/23** (zaskarżony do NSA). Na faktach z tej sprawy oparłem opis powyżej, ze zmienionymi szczegółami. Sąd uchylił decyzję kolegium i nie zgodził się, że „teren” to zawsze działka ewidencyjna. Uznał, że „dopuszczalne jest w przypadku większych działek (…) wyodrębnienie we wniosku części działki inwestycyjnej”, a potem wskazanie tego terenu w decyzji i w załączniku graficznym."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 4.11.2025 r., II OSK 1051/23** (prawomocny). Inwestor dostał warunki zabudowy dla budynku usługowo-mieszkalnego z częścią hotelową na częściach kilku działek w mieście. Spółdzielnia mieszkaniowa z sąsiedztwa twierdziła, że decyzję można wydać tylko dla całych działek. NSA oddalił jej skargę kasacyjną:"
+  ],
+  [
+   "quote",
+   "„Skład orzekający stoi na stanowisku, że część działki ewidencyjnej może stanowić teren inwestycji, wokół którego wyznacza się obszar analizy.”"
+  ],
+  [
+   "p",
+   "NSA dodał, że zależy to od uwarunkowań sprawy: części działki objętej planem miejscowym, ochrony gruntów rolnych i leśnych albo zagospodarowania reszty działki. Front terenu to według sądu tylko ten odcinek granicy, którym wnioskowana część przylega do drogi. Sprawę oceniano według przepisów sprzed 2022 r."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 14.06.2022 r., II OSK 1082/21** (prawomocny). Inwestor dostał warunki zabudowy dla zespołu budynków wielorodzinnych na części bardzo dużej działki. Sąd pierwszej instancji uchylił decyzje, NSA uchylił ten wyrok i oddalił skargi, w tym skargę wspólnoty mieszkaniowej. NSA przyjął, że wydanie decyzji dla części działki „nie jest co do zasady niemożliwe, ale musi wynikać ze szczególnych uwarunkowań danej sprawy”. NSA zauważył też:"
+  ],
+  [
+   "quote",
+   "„przyjęcie restrykcyjnej zasady teren=działka ewidencyjna prowadziłoby do jej obejścia poprzez wydzielanie mniejszych działek (…) przed uzyskaniem decyzji o warunkach zabudowy.”"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 14.05.2026 r., II OSK 515/24** (prawomocny). Tu granica metody. Duża część działki to las. W toku postępowania właściciele zawęzili wniosek do części nieleśnej, a urząd i tak odmówił. NSA utrzymał odmowę. Uznał, że zawężenie jest możliwe, ale jako wyjątek od zasady, że terenem inwestycji jest cała działka ewidencyjna. Ten fragment był nieregularny i wbity w las, więc nie mógłby być samodzielną działką budowlaną:"
+  ],
+  [
+   "quote",
+   "„Nie występuje konieczność przeprowadzenia podziału geodezyjnego takiej działki, ale wymagane cechy działki budowlanej dany fragment działki ewidencyjnej, musi spełnić.”"
+  ],
+  [
+   "p",
+   "Skoro fragment nie spełniał tych cech, terenem była cała działka, a na las potrzebna była zgoda na zmianę przeznaczenia. Sprawę oceniano według przepisów sprzed 2022 r."
+  ],
+  [
+   "p",
+   "**WSA w Poznaniu, wyrok z 18.06.2026 r., II SA/Po 192/26** (prawomocność nieustalona). Inwestor wystąpił o warunki zabudowy dla bloku na częściach trzech działek. Na pozostałych częściach tych działek stała już zabudowa. W analizie potraktowano ją jak zabudowę „sąsiednią” i wyznaczono z niej linię zabudowy. Sąd uchylił decyzje obu instancji:"
+  ],
+  [
+   "quote",
+   "„dopuszczenie możliwości ustalenia warunków zabudowy dla części działki ewidencyjnej nie może być wykorzystane do obejścia prawa”"
+  ],
+  [
+   "p",
+   "Pominięcie reszty działek, na której stoją budynki, pozwoliło nie uwzględniać ich przy udziale powierzchni zabudowy. Według sądu organ powinien brać pod uwagę całość zamierzenia inwestora na działkach, a nie dowolnie wybrany fragment. Sprawę oceniano według przepisów sprzed reformy z 2023 r., ale zakaz obchodzenia prawa jest aktualny także dziś."
+  ],
+  [
+   "p",
+   "Szerzej o samej dopuszczalności takiego wniosku piszę w tekście Ustalenie warunków zabudowy dla części działki – czy to w ogóle możliwe?"
+  ],
+  [
+   "h2",
+   "5. Co zrobić: kiedy warunki zabudowy dla części działki się opłacają"
+  ],
+  [
+   "p",
+   "**Kiedy to ma sens:**"
+  ],
+  [
+   "ol",
+   [
+    "**Działka jest duża, a zabudowa ma stanąć tylko z przodu.** To sytuacja z wyroku WSA w Warszawie VII SA/Wa 142/23, który dopuścił taki wniosek.",
+    "**Tylna część ma inny status.** Grunt rolny klasy I–III poza obszarem uzupełnienia zabudowy albo las. Jeżeli wniosek obejmie całą działkę, ta część może wymagać zgody na zmianę przeznaczenia, a wtedy art. 61 ust. 1 pkt 4 blokuje decyzję.",
+    "**Granica obszaru uzupełnienia zabudowy przecina działkę.** Obszar ten wyznacza się wokół zgrupowań co najmniej 5 budynków, z których każdy leży nie dalej niż 100 m od innego budynku w zgrupowaniu (§ 1 ust. 1 rozporządzenia z 2.05.2024, Dz.U. 2024 poz. 729). Gmina może ten obszar ograniczyć albo w pewnym zakresie rozszerzyć (§ 1 ust. 4 i 5). Przy głębokiej działce przód często jest w obszarze, tył poza nim. Wiąże granica w planie ogólnym gminy i to ją trzeba sprawdzić.",
+    "**Chcesz budować etapami.** W sprawie II OSK 1082/21 sąd pierwszej instancji uznał, że etapowe zagospodarowanie kolejnych części działki na podstawie różnych decyzji jest niedopuszczalne. NSA tego poglądu nie podzielił. Niezależnie od tego od 1.01.2027 ustawa mówi wprost, że dla tego samego terenu można wydać więcej niż jedną decyzję o warunkach zabudowy (art. 63 ust. 1d u.p.z.p.)."
+   ]
+  ],
+  [
+   "p",
+   "**Kiedy to się nie opłaca albo niesie ryzyko:**"
+  ],
+  [
+   "ol",
+   [
+    "**Reszta działki jest już zabudowana, a zawężenie poprawia wskaźniki.** Sąd może uznać to za obejście prawa, tak jak WSA w Poznaniu.",
+    "**Fragment ma dziwny kształt i nie ma własnego dostępu do drogi.** Taki fragment może nie przejść testu działki budowlanej z wyroku II OSK 515/24.",
+    "**Urząd albo kolegium stoi na stanowisku „cała działka”.** Trzeba się wtedy przygotować na odwołanie i skargę. W sprawie z opisu od wniosku do wyroku WSA minęło ponad 4,5 roku, a potem była jeszcze skarga kasacyjna."
+   ]
+  ],
+  [
+   "p",
+   "**Jak przygotować wniosek:**"
+  ],
+  [
+   "ol",
+   [
+    "Sprawdź w ewidencji gruntów klasy i użytki na całej działce, nie tylko na fragmencie.",
+    "Sprawdź w planie ogólnym strefę planistyczną i granicę obszaru uzupełnienia zabudowy. Jak to zrobić, piszę w tekście Obszar uzupełnienia zabudowy – mapa: jak sprawdzić, czy działka w nim leży.",
+    "Na mapie zasadniczej wyrysuj granice terenu (art. 52 ust. 2 pkt 1a). Fragment najlepiej regularny, z frontem do drogi, bez enklaw. Taki, który mógłby być samodzielną działką budowlaną.",
+    "Pamiętaj, że obszar analizowany liczy się od frontu terenu. Przy węższym froncie jest mniejszy, minimum 50 m.",
+    "W uzasadnieniu wniosku wyjaśnij, dlaczego teren jest zawężony: duża działka, odmienny status tylnej części, brak zabudowy na reszcie działki. Powołaj wyroki NSA.",
+    "Rozważ alternatywę: podział działki przed wnioskiem. Bez planu miejscowego, na gruncie wykorzystywanym rolniczo albo leśnie, działkę mniejszą niż 0,3 ha można wydzielić tylko na powiększenie sąsiedniej nieruchomości albo przy regulacji granic (art. 93 ust. 2a u.g.n.). Każda nowa działka musi też mieć dostęp do drogi publicznej (art. 93 ust. 3 u.g.n.)."
+   ]
+  ],
+  [
+   "p",
+   "Od odmowy wójta, burmistrza albo prezydenta miasta przysługuje odwołanie do kolegium w terminie 14 dni od doręczenia (art. 129 § 2 k.p.a.). Na decyzję kolegium rozstrzygającą sprawę co do istoty przysługuje skarga do WSA w terminie 30 dni (art. 53 § 1 p.p.s.a.). Jeżeli kolegium uchyli decyzję i przekaże sprawę do ponownego rozpatrzenia (art. 138 § 2 k.p.a.), skarga nie przysługuje. Wtedy wnosi się sprzeciw do WSA w terminie 14 dni (art. 64a i art. 64c § 1 p.p.s.a.)."
+  ],
+  [
+   "h2",
+   "6. Co zmieniło się w 2026 i 2027 r."
+  ],
+  [
+   "p",
+   "**Od 1.09.2026** decyzję o warunkach zabudowy na wniosek złożony od tego dnia można wydać tylko wtedy, gdy w gminie wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023, w brzmieniu z Dz.U. 2026 poz. 781). Teren musi też leżeć w obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a). Nie stosuje się tego warunku w sprawach wszczętych przed utratą mocy studium w danej gminie (art. 59 ust. 2 pkt 2 ustawy z 2023 r.). Warunek ten nie dotyczy m.in. odbudowy, rozbudowy i nadbudowy (art. 61 ust. 1a)."
+  ],
+  [
+   "p",
+   "Przy głębokiej działce to najmocniejszy argument za wnioskiem dla części. Jeżeli tył działki leży poza obszarem uzupełnienia zabudowy, wniosek dla całości może nie spełnić warunku z art. 61 ust. 1 pkt 1a."
+  ],
+  [
+   "p",
+   "**Od 1.01.2027** decyzję wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane na terenie objętym wnioskiem (art. 63 ust. 1a u.p.z.p.). Wnioskodawca składa oświadczenie o tym prawie pod rygorem odpowiedzialności karnej (art. 63 ust. 1b), a wniosek i to oświadczenie składa się na urzędowych formularzach (art. 64b). Do spraw wszczętych i niezakończonych decyzją ostateczną przed 1.01.2027 stosuje się art. 63 w brzmieniu dotychczasowym. Piszę o tym w tekście Warunki zabudowy 2027: od 1 stycznia tylko z tytułem prawnym do działki. Co zrobić do 31.12.2026?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć wniosek o warunki zabudowy tylko dla części działki?"
+  ],
+  [
+   "p",
+   "Tak. Ustawa mówi o „terenie”, a NSA w wyroku z 4.11.2025 r. (II OSK 1051/23) uznał, że część działki może być terenem inwestycji. Część sądów traktuje to jednak jako wyjątek i wymaga szczególnych uwarunkowań."
+  ],
+  [
+   "h3",
+   "Czy muszę najpierw podzielić działkę?"
+  ],
+  [
+   "p",
+   "Nie. Według NSA (II OSK 515/24) podział geodezyjny nie jest konieczny, ale fragment musi mieć cechy działki budowlanej: kształt, wielkość i dostęp do drogi."
+  ],
+  [
+   "h3",
+   "Jak urząd wyznaczy obszar analizowany przy części działki?"
+  ],
+  [
+   "p",
+   "Wokół terenu objętego wnioskiem, w odległości trzykrotnej szerokości frontu tego terenu, nie mniej niż 50 m i nie więcej niż 200 m (art. 61 ust. 5a u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Czy później dostanę warunki zabudowy dla tylnej części?"
+  ],
+  [
+   "p",
+   "Nie ma takiej pewności. Kolejny wniosek jest dopuszczalny, ale tylna część musi sama spełnić warunki z art. 61, w tym obszar uzupełnienia zabudowy i brak potrzeby zgody na odrolnienie."
+  ],
+  [
+   "h3",
+   "Ile kosztuje decyzja o warunkach zabudowy?"
+  ],
+  [
+   "p",
+   "Opłata skarbowa to 598 zł. Właściciel i użytkownik wieczysty terenu, którego wniosek dotyczy, są z niej zwolnieni."
   ]
  ]
 },
@@ -9508,6 +12579,589 @@ window.BLOG.push(
   [
    "p",
    "W sprawie poznańskiej sąd zasądził zwrot ceny i kosztów aktu notarialnego. Umowa była nieważna od początku."
+  ]
+ ]
+},
+{
+ "slug": "wznowienie-postepowania-warunki-zabudowy-pominiety-sasiad",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o warunkach zabudowy oraz informację, kiedy i skąd się o niej dowiedziałeś, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wznowienie postępowania w sprawie warunków zabudowy. Co zyska sąsiad po 3 latach",
+ "metaTitle": "Wznowienie postępowania o warunki zabudowy po latach",
+ "metaDesc": "Sąsiad dowiedział się o warunkach zabudowy po 3 latach, a inwestor ma pozwolenie na budowę. Pokazuję, kiedy wznowienie uchyli WZ, a kiedy nie.",
+ "excerpt": "Pominięty sąsiad może żądać wznowienia postępowania w sprawie warunków zabudowy. Pokazuję, dlaczego samo pominięcie zwykle nie wystarcza do uchylenia decyzji i co trzeba wykazać.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "wznowienie postępowania",
+  "warunki zabudowy",
+  "strona postępowania",
+  "sąsiad",
+  "pozwolenie na budowę",
+  "SKO"
+ ],
+ "cover": "/assets/blog-wznowienie-postepowania-warunki-zabudowy-pominiety-sasiad.jpg",
+ "coverAlt": "Okładka wpisu: „Wznowienie WZ – po 3 latach?”, obok prywatna droga gruntowa prowadząca do budowy nowego domu",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na wniosek o wznowienie postępowania w sprawie warunków zabudowy?",
+   "a": "Miesiąc od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 2 k.p.a.). Nie od dnia, w którym zobaczyłeś budowę."
+  },
+  {
+   "q": "Czy urząd może sam wznowić postępowanie, bo pominął sąsiada?",
+   "a": "Nie. Z przyczyny pominięcia strony wznowienie następuje tylko na żądanie strony (art. 147 k.p.a.)."
+  },
+  {
+   "q": "Czy każdy sąsiad jest stroną postępowania o warunki zabudowy?",
+   "a": "Nie. Stroną jest ten, czyjego interesu prawnego dotyczy postępowanie, np. właściciel działki sąsiedniej albo drogi dojazdowej. Dalszy sąsiad, oddzielony drogą i parkingiem, w sprawie II OSK 1774/23 stroną nie był."
+  },
+  {
+   "q": "Co, jeżeli od doręczenia warunków zabudowy minęło ponad 5 lat?",
+   "a": "Decyzji nie uchyli się z powodu pominięcia strony. Organ może tylko stwierdzić, że wydano ją z naruszeniem prawa (art. 146 § 1, art. 151 § 2 k.p.a.)."
+  },
+  {
+   "q": "Czy wniosek o wznowienie wstrzymuje budowę?",
+   "a": "Nie. Możesz żądać wstrzymania wykonania warunków zabudowy (art. 152 § 1 k.p.a.), ale pozwolenie na budowę zostaje w obrocie, dopóki nie zostanie wzruszone we własnym postępowaniu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na końcu Twojej prywatnej drogi rusza budowa. Idziesz do starostwa, przeglądasz akta pozwolenia na budowę i znajdujesz decyzję o warunkach zabudowy sprzed trzech lat. Inwestor ma wjeżdżać przez Twoją drogę, a nikt Cię o tej decyzji nie zawiadomił. Czy wznowienie postępowania w sprawie warunków zabudowy ma jeszcze sens?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl: skoro mnie pominięto, decyzja upadnie. Nie musi. Wznowienie postępowania jest możliwe, ale o wyniku decyduje coś innego niż samo pominięcie. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie są właścicielami prywatnej drogi wewnętrznej. Przy tej drodze stoi ich dom ze studnią. Na końcu drogi leży niezabudowana działka inwestora, który ma na drodze służebność przejazdu."
+  ],
+  [
+   "p",
+   "Wójt wydał inwestorowi warunki zabudowy dla domu jednorodzinnego ze studnią i szczelnym zbiornikiem na ścieki. Wjazd zaplanowano przez drogę małżonków. Urząd ich nie zawiadomił. Przyjął, że właściciele drogi dojazdowej nie są stronami. Decyzja stała się ostateczna, bo nikt się nie odwołał."
+  ],
+  [
+   "p",
+   "Po trzech latach inwestor ma już pozwolenie na budowę. Małżonkowie dowiadują się o warunkach zabudowy dopiero z akt u starosty. W ciągu trzech tygodni składają do wójta wniosek o wznowienie postępowania. Zarzucają, że urząd źle wyznaczył front działki (bok od strony drogi, z której jest wjazd) i obszar analizowany (teren wokół działki, z którego urząd bierze wzór zabudowy), przyjął za wysoki wskaźnik zabudowy (jaką część działki może zająć budynek), a nowa studnia osłabi ich ujęcie wody."
+  ],
+  [
+   "p",
+   "Wójt wznawia postępowanie i bada istotę sprawy. Analiza urbanistyczna okazuje się rzetelna, a odstępstwa są w niej uzasadnione. Opinii hydrogeologicznej inwestora małżonkowie nie podważyli żadną inną opinią."
+  ],
+  [
+   "p",
+   "Wynik: wójt stwierdza, że warunki zabudowy wydano z naruszeniem prawa, ale odmawia ich uchylenia. Samorządowe kolegium odwoławcze utrzymuje tę decyzję, a wojewódzki sąd administracyjny oddala skargę. Pozwolenie na budowę zostaje. Budowa trwa."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie są dwie różne wady. Pierwsza to wada procesowa: strona nie brała udziału w postępowaniu. Druga to wada merytoryczna: decyzja ma złą treść, np. linię zabudowy albo wskaźnik niezgodny z analizą. Wznowienie zaczyna się od pierwszej. Uchylenie decyzji wymaga drugiej."
+  ],
+  [
+   "p",
+   "Jeżeli po ponownym zbadaniu sprawy wyszłaby taka sama decyzja, urząd jej nie uchyla. Stwierdza tylko, że wydano ją z naruszeniem prawa. Sąsiad wygrywa procesowo, ale warunki zabudowy zostają."
+  ],
+  [
+   "p",
+   "W takich sprawach zaczynam od trzech pytań, zawsze w tej kolejności:"
+  ],
+  [
+   "ol",
+   [
+    "**Daty.** Kiedy po raz pierwszy doręczono decyzję, zwykle inwestorowi (od tego zależy granica 5 lat), i kiedy sąsiad dowiedział się o decyzji (od tego liczy się miesiąc na wniosek).",
+    "**Status strony.** Czy sąsiad ma interes prawny, czyli czy decyzja dotyka jego prawa, a nie tylko wygody: jest właścicielem drogi dojazdowej, działki sąsiedniej albo współwłaścicielem terenu inwestycji.",
+    "**Wada materialna.** Co konkretnie jest źle w analizie urbanistycznej i w decyzji. Bez odpowiedzi na to pytanie wznowienie zwykle kończy się tak jak w kazusie."
+   ]
+  ],
+  [
+   "p",
+   "Czasem pojawia się twierdzenie, że po 12 miesiącach decyzji nie można już uchylić. Ten termin z art. 53 ust. 8 ustawy o planowaniu i zagospodarowaniu przestrzennym dotyczy tylko decyzji o lokalizacji inwestycji celu publicznego, a art. 64 ust. 1 nie przenosi go na warunki zabudowy, więc tu granicą jest 5 lat z Kodeksu postępowania administracyjnego."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Stroną jest każdy, „czyjego interesu prawnego lub obowiązku dotyczy postępowanie” (art. 28 k.p.a.). Organ musi zapewnić stronom „czynny udział w każdym stadium postępowania” (art. 10 § 1 k.p.a.). W sprawie warunków zabudowy strony zawiadamia się na zasadach ogólnych, czyli przez doręczenie. Obwieszczenie wystarcza dopiero wtedy, gdy stron jest więcej niż dwadzieścia i zostały na piśmie uprzedzone o takim sposobie zawiadamiania (art. 49a k.p.a.). Przy nieruchomości o nieuregulowanym stanie prawnym albo nieznanym adresie właściciela stosuje się obwieszczenie (art. 49 k.p.a. w zw. z art. 53 ust. 1c i art. 64 ust. 1 u.p.z.p.)."
+  ],
+  [
+   "p",
+   "Podstawa wznowienia, art. 145 § 1 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„W sprawie zakończonej decyzją ostateczną wznawia się postępowanie, jeżeli: (…) 4) strona bez własnej winy nie brała udziału w postępowaniu”"
+  ],
+  [
+   "p",
+   "Z tej przyczyny wznowienie następuje „tylko na żądanie strony” (art. 147 k.p.a.). Urząd nie zrobi tego sam."
+  ],
+  [
+   "p",
+   "Podanie wnosi się do organu, który wydał decyzję w pierwszej instancji, w terminie jednego miesiąca (art. 148 § 1 k.p.a.). Przy pominięciu strony termin biegnie „od dnia, w którym strona dowiedziała się o decyzji” (art. 148 § 2 k.p.a.), a nie od zobaczenia koparki."
+  ],
+  [
+   "p",
+   "Granice uchylenia wyznacza art. 146 k.p.a. Z przyczyny pominięcia strony decyzji nie uchyla się, jeżeli od jej doręczenia lub ogłoszenia upłynęło pięć lat (§ 1). Drugi przepis ma w praktyce większe znaczenie:"
+  ],
+  [
+   "quote",
+   "„§ 2. Nie uchyla się decyzji także w przypadku, jeżeli w wyniku wznowienia postępowania mogłaby zapaść wyłącznie decyzja odpowiadająca w swej istocie decyzji dotychczasowej.”"
+  ],
+  [
+   "p",
+   "Wtedy organ ogranicza się do stwierdzenia, że decyzję wydano z naruszeniem prawa, i wskazuje, dlaczego jej nie uchylił (art. 151 § 2 k.p.a.)."
+  ],
+  [
+   "p",
+   "Jeżeli podstawy są, organ uchyla decyzję dotychczasową i wydaje nową decyzję rozstrzygającą o istocie sprawy (art. 151 § 1 pkt 2 k.p.a.). Sprawę rozpoznaje organ, który wydał decyzję w ostatniej instancji, a jeżeli nikt się nie odwołał, jest to wójt, burmistrz albo prezydent miasta (art. 150 § 1 k.p.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**WSA w Szczecinie, wyrok z 17.12.2025, II SA/Sz 685/25.** Na tej sprawie oparłem kazus. Gmina w ramach przyjętej praktyki nie zawiadamiała właścicieli dróg dojazdowych. Organy wznowiły postępowanie, stwierdziły naruszenie prawa i odmówiły uchylenia. Sąd oddalił skargę:"
+  ],
+  [
+   "quote",
+   "„Należy przyznać organom obu instancji rację, iż doszło do naruszenia procedury - skarżący nie brali udziału w postępowaniu, zatem niewątpliwie naruszono ich prawa procesowe. Rolą organu w takim wypadku jest zatem ustalenie, czy okoliczność ta mogła wpłynąć na wynik postępowania.”"
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 25.02.2025, II OSK 1604/22.** Warunki zabudowy z 2018 r. dla budynku wielorodzinnego. Współwłaściciele sąsiednich działek i wspólnota mieszkaniowa nie brali udziału w postępowaniu. Po kilku rundach kolegium stwierdziło naruszenie prawa i odmówiło uchylenia na podstawie art. 146 § 2 k.p.a. WSA w Olsztynie i NSA utrzymali to rozstrzygnięcie:"
+  ],
+  [
+   "quote",
+   "„W orzecznictwie sądów administracyjnych podkreśla się jednak bardzo wyraźnie, że samo uczestnictwo strony we wznowionym postępowaniu nie gwarantuje wydania decyzji o treści odmiennej niż ta, która zapadłaby bez jej udziału.”"
+  ],
+  [
+   "p",
+   "Organ stosujący art. 146 § 2 k.p.a. „ma obowiązek wykazać, że decyzja dotychczasowa posiada jedynie wadliwości formalne, natomiast w całości była pozbawiona wadliwości materialnej”. Nie może więc odmówić uchylenia jednym zdaniem."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 5.12.2024, II OSK 620/22.** Tu sąsiedzi wygrali etap. Warunki zabudowy z 2019 r. dla dwóch domów w zabudowie bliźniaczej, dojazd przez prywatną działkę drogową. Organy odmówiły uchylenia, bo uznały, że współwłaściciele drogi nie są stronami. WSA w Łodzi uchylił obie decyzje, a NSA oddalił skargi kasacyjne:"
+  ],
+  [
+   "quote",
+   "„Skoro przymiot taki posiadają właściciele nieruchomości sąsiadujących z terenem zainwestowania, to tym bardziej mają go współwłaściciele terenu inwestycyjnego, jak również współwłaściciele działek, przez które planuje się komunikację z drogi publicznej na działkę inwestora.”"
+  ],
+  [
+   "p",
+   "Wynik to nie uchylenie warunków zabudowy. Sprawa wraca do organu, który musi zbadać ją merytorycznie z udziałem sąsiadów."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 20.01.2026, [II OSK 1774/23](https://orzeczenia.nsa.gov.pl/doc/BE66F33799).** Granica statusu strony. Użytkownik wieczysty działki oddzielonej od inwestycji około 25-metrowym pasem z drogą wewnętrzną i parkingiem żądał wznowienia. Powoływał się na hałas, zacienienie i ruch. Miał też służebność przejazdu drogą wewnętrzną inwestora, którą miał się odbywać dojazd do inwestycji. Organy, WSA w Warszawie i NSA uznały, że nie był stroną, a samo zwiększenie ruchu na cudzej drodze nie daje takiego statusu uprawnionemu ze służebności:"
+  ],
+  [
+   "quote",
+   "„Same warunki zabudowy, które w ogóle nie przesądzają o tym, że konkretna inwestycja zostanie zrealizowana, nie mogą być ocenienie [sic] w kategorii faktycznych immisji i oddziaływania na nieruchomości sąsiednie. Te okoliczności są oceniane w ramach postępowania o udzielenie pozwolenia na budowę (…)”"
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków: wszystkie stosują te same przepisy. O wyniku nie decyduje sam fakt pominięcia. Decyduje to, czy sąsiad jest stroną i czy pokaże materialną wadę warunków zabudowy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś pominiętym sąsiadem:**"
+  ],
+  [
+   "ol",
+   [
+    "**Zapisz dzień, w którym dowiedziałeś się o decyzji.** Masz miesiąc od tego dnia (art. 148 § 2 k.p.a.). Organ może wykazywać, że wiedziałeś o decyzji wcześniej, np. z tablicy budowy albo pism inwestora. Zachowaj więc dowód, skąd i kiedy się dowiedziałeś, np. datę przeglądania akt u starosty.",
+    "**Sprawdź, kiedy po raz pierwszy doręczono warunki zabudowy (zwykle inwestorowi).** Jeżeli od tego dnia minęło 5 lat, decyzji nie uchylisz. Możesz uzyskać tylko stwierdzenie, że wydano ją z naruszeniem prawa (art. 146 § 1, art. 151 § 2 k.p.a.).",
+    "**Wykaż, że jesteś stroną.** Opisz, czego dotyczy Twój interes prawny: własność drogi dojazdowej, granica z terenem inwestycji. Samo położenie działki w obszarze analizowanym zwykle nie wystarcza. Pokaż, jak ustalenia decyzji dotykają Twojej nieruchomości.",
+    "**Wskaż wadę materialną decyzji.** Każdy zarzut osobno, z konkretem: obszar analizowany, front działki, linia zabudowy, wskaźnik zabudowy, dostęp do drogi, parametry sprzeczne z analizą. Podaj odległości w metrach i wartości z decyzji.",
+    "**Przedstaw dowody, nie tylko zastrzeżenia.** W sprawie II SA/Sz 685/25 sąd napisał o opinii inwestora: „Skoro skarżący kwestionują jego wartość dowodową to winni przedłożyć co najmniej inną opinię na potwierdzenie stawianych tez.”",
+    "**Złóż wniosek do organu, który wydał decyzję w pierwszej instancji.** W tym samym piśmie możesz żądać wstrzymania wykonania decyzji. Organ wstrzyma je, jeżeli okoliczności sprawy wskazują na prawdopodobieństwo jej uchylenia (art. 152 § 1 k.p.a.). Wstrzymanie dotyczy jednak tylko warunków zabudowy. Pozwolenie na budowę to osobna, ostateczna decyzja, więc roboty mogą trwać.",
+    "**Równolegle zajmij się pozwoleniem na budowę.** Zacienienie i hałas ocenia się w postępowaniu o pozwolenie na budowę, nie w sprawie warunków zabudowy. Piszę o tym w tekście Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej."
+   ]
+  ],
+  [
+   "p",
+   "Od decyzji wydanej po wznowieniu przysługuje odwołanie do SKO, a potem skarga do WSA (terminy są w pouczeniu). Jak budować zarzuty wobec warunków zabudowy, opisuję w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "p",
+   "**Co może zmienić wynik.** Jeżeli sąsiad wykaże wadę materialną, organ uchyla warunki zabudowy i wydaje nową decyzję (art. 151 § 1 pkt 2 k.p.a.). Wtedy otwiera się droga do wznowienia postępowania o pozwolenie na budowę. Podstawą jest art. 145 § 1 pkt 8 k.p.a.: decyzję wydano w oparciu o inną decyzję, którą następnie uchylono. Żądać go może jednak tylko strona postępowania o pozwolenie na budowę, czyli właściciel, użytkownik wieczysty albo zarządca nieruchomości w obszarze oddziaływania obiektu (art. 28 ust. 2 Prawa budowlanego). Status strony w sprawie warunków zabudowy nie przenosi się automatycznie na pozwolenie na budowę. Jeżeli jesteś taką stroną, masz na wniosek miesiąc od dnia, w którym dowiedziałeś się o uchyleniu warunków zabudowy (art. 148 § 1 k.p.a.). Z tej przyczyny organ może też wznowić postępowanie z urzędu (art. 147 k.p.a.)."
+  ],
+  [
+   "h2",
+   "6. Inwestor z pozwoleniem na budowę: co to dla niego znaczy"
+  ],
+  [
+   "ol",
+   [
+    "**Pozwolenie na budowę nie zamyka sprawy warunków zabudowy.** Przez 5 lat od doręczenia decyzji grozi jej uchylenie po wznowieniu.",
+    "**Uchylenie warunków zabudowy nie uchyla samo pozwolenia na budowę.** Potrzebne jest osobne wznowienie tamtego postępowania z art. 145 § 1 pkt 8 k.p.a. Tu też obowiązuje granica 5 lat z art. 146 § 1 k.p.a., liczona od doręczenia pozwolenia.",
+    "**Warunki zabudowy nie dają prawa do drogi sąsiada.** Każda decyzja zawiera zdanie z art. 63 ust. 2 u.p.z.p.: „Decyzja o warunkach zabudowy nie rodzi praw do terenu oraz nie narusza prawa własności i uprawnień osób trzecich.” Przejazd przez cudzą drogę wymaga osobnego tytułu, np. służebności."
+   ]
+  ],
+  [
+   "p",
+   "Szerzej o tym, gdzie kończą się uprawnienia sąsiada, piszę w tekście Czy sąsiad może zablokować Twoją budowę? Prawo inwestora a interesy osób trzecich."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na wniosek o wznowienie postępowania w sprawie warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Miesiąc od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 2 k.p.a.). Nie od dnia, w którym zobaczyłeś budowę."
+  ],
+  [
+   "h3",
+   "Czy urząd może sam wznowić postępowanie, bo pominął sąsiada?"
+  ],
+  [
+   "p",
+   "Nie. Z przyczyny pominięcia strony wznowienie następuje tylko na żądanie strony (art. 147 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy każdy sąsiad jest stroną postępowania o warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Nie. Stroną jest ten, czyjego interesu prawnego dotyczy postępowanie, np. właściciel działki sąsiedniej albo drogi dojazdowej. Dalszy sąsiad, oddzielony drogą i parkingiem, w sprawie II OSK 1774/23 stroną nie był."
+  ],
+  [
+   "h3",
+   "Co, jeżeli od doręczenia warunków zabudowy minęło ponad 5 lat?"
+  ],
+  [
+   "p",
+   "Decyzji nie uchyli się z powodu pominięcia strony. Organ może tylko stwierdzić, że wydano ją z naruszeniem prawa (art. 146 § 1, art. 151 § 2 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy wniosek o wznowienie wstrzymuje budowę?"
+  ],
+  [
+   "p",
+   "Nie. Możesz żądać wstrzymania wykonania warunków zabudowy (art. 152 § 1 k.p.a.), ale pozwolenie na budowę zostaje w obrocie, dopóki nie zostanie wzruszone we własnym postępowaniu."
+  ]
+ ]
+},
+{
+ "slug": "stwierdzenie-niewaznosci-warunkow-zabudowy-wniosek-sasiada",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o warunkach zabudowy z analizą urbanistyczną, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Stwierdzenie nieważności decyzji o warunkach zabudowy po 5 latach. Kiedy sąsiad ma szansę",
+ "metaTitle": "Stwierdzenie nieważności decyzji o warunkach zabudowy",
+ "metaDesc": "Blok wśród domów, WZ sprzed 5 lat. Pokazuję, kiedy SKO stwierdza nieważność warunków zabudowy, a kiedy błąd w analizie to za mało.",
+ "excerpt": "Sąsiedzi po 5 latach żądają nieważności WZ dla bloku wśród domów. Pokazuję, dlaczego błąd w analizie zwykle nie wystarcza i po czym poznać sprawę z realną szansą.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "stwierdzenie nieważności",
+  "warunki zabudowy",
+  "rażące naruszenie prawa",
+  "SKO",
+  "sąsiad"
+ ],
+ "cover": "/assets/blog-stwierdzenie-niewaznosci-warunkow-zabudowy-wniosek-sasiada.jpg",
+ "coverAlt": "Okładka wpisu: „Nieważność WZ – po 5 latach?”, obok nowy czterokondygnacyjny blok wśród domów jednorodzinnych na przedmieściu",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy po 5 latach można jeszcze unieważnić warunki zabudowy?",
+   "a": "Tak. Nieważności nie stwierdza się dopiero po 10 latach od doręczenia lub ogłoszenia decyzji albo gdy decyzja wywołała nieodwracalne skutki prawne (art. 156 § 2 k.p.a.)."
+  },
+  {
+   "q": "Czy błąd w analizie urbanistycznej wystarczy do stwierdzenia nieważności?",
+   "a": "Zwykle nie. Sądy wymagają naruszenia oczywistego, przepisu stosowanego wprost i skutków nie do zaakceptowania. Brak analizy albo parametry wyraźnie sprzeczne z analizą to inna sytuacja."
+  },
+  {
+   "q": "Do kogo złożyć wniosek o stwierdzenie nieważności warunków zabudowy?",
+   "a": "Do organu wyższego stopnia, czyli przy decyzji wójta, burmistrza albo prezydenta miasta do samorządowego kolegium odwoławczego (art. 157 § 1 k.p.a.)."
+  },
+  {
+   "q": "Jeżeli budynek już stoi, czy sprawa jest przegrana?",
+   "a": "Nie da się tego powiedzieć ogólnie. Skuteczna nieważność warunków zabudowy nie usuwa automatycznie pozwolenia na budowę. Gdy od doręczenia pozwolenia minęło 5 lat, co do zasady nie uchyla się go ani nie stwierdza jego nieważności (art. 146 § 1 k.p.a., art. 37b ust. 1 Prawa budowlanego), więc budynek zwykle zostaje."
+  },
+  {
+   "q": "Ile kosztuje skarga do WSA w sprawie nieważności?",
+   "a": "Wpis stały wynosi 200 zł (§ 2 ust. 5 rozporządzenia Rady Ministrów z 16.12.2003, Dz.U. 2021 poz. 535)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Pięć lat temu gmina wydała warunki zabudowy dla bloku. Wokół stoją tylko domy jednorodzinne. Nikt z sąsiadów się nie odwołał, bo nikt nie wiedział, co oznacza ta decyzja. Dziś blok stoi, zasłania słońce, a sąsiedzi pytają: czy da się uzyskać stwierdzenie nieważności decyzji o warunkach zabudowy?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Da się złożyć wniosek. Ale stwierdzenie nieważności to nie jest spóźnione odwołanie. Urząd i sąd nie pytają, czy decyzja była dobra. Pytają, czy jej błąd rzuca się w oczy. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Na przedmieściach średniego miasta stoją wyłącznie domy jednorodzinne, najwyżej dwukondygnacyjne. Kilka lat przed reformą planistyczną z 2023 r. prezydent miasta ustalił warunki zabudowy dla czterokondygnacyjnego budynku wielorodzinnego na jednej z działek."
+  ],
+  [
+   "p",
+   "Analiza urbanistyczna opisała tylko domy jednorodzinne. Mimo to przyjęła dla bloku wskaźnik zabudowy i szerokość elewacji powyżej średniej z okolicy. Odstępstwa uzasadniła jednym zdaniem."
+  ],
+  [
+   "p",
+   "Sąsiedzi nie odwołali się w terminie. Decyzja stała się ostateczna, inwestor dostał pozwolenie na budowę i postawił budynek. Ponad 5 lat po doręczeniu decyzji jedenaście osób z sąsiednich domów złożyło do samorządowego kolegium odwoławczego (SKO) wniosek o stwierdzenie nieważności warunków zabudowy. Zarzuty: brak kontynuacji funkcji, parametry bez oparcia w analizie, rażące naruszenie art. 61 ust. 1 pkt 1 ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.)."
+  ],
+  [
+   "p",
+   "SKO odmówiło stwierdzenia nieważności. Po wniosku o ponowne rozpatrzenie sprawy utrzymało odmowę. Wojewódzki sąd administracyjny oddalił skargę. Dostrzegł błąd w wyliczeniu wskaźnika i lakoniczne uzasadnienie odstępstw, ale uznał, że to nie jest naruszenie rażące. Blok i domy to ta sama kategoria zabudowy mieszkaniowej. Skargę kasacyjną wniósł jeden z sąsiadów. Naczelny Sąd Administracyjny ją oddalił: przepisy o odstępstwach od średnich dają organowi luz decyzyjny, więc ich naruszenie nie jest rażące. Warunki zabudowy nadal obowiązują."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sąsiedzi mieli rację w tym, że decyzja miała wady. Przegrali, bo w trybie nieważności wada musi być rażąca, a nie tylko realna."
+  ],
+  [
+   "p",
+   "To najczęstsze nieporozumienie w takich sprawach. Zarzuty, które sprawdziłyby się w odwołaniu w 14 dni, po latach zwykle nie wystarczają. Błędy analizy, odstępstwa od średnich, spór o to, czy blok „pasuje” do domów, to naruszenia prawa. Rzadko są to naruszenia rażące."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taki wniosek, nie zaczynam od listy wszystkich błędów decyzji. Szukam jednej wady, którą widać bez nowego dowodu i bez polemiki z urbanistą."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 156 § 1 Kodeksu postępowania administracyjnego (dalej: k.p.a.) wymienia przyczyny nieważności. Dla warunków zabudowy najważniejszy jest pkt 2:"
+  ],
+  [
+   "quote",
+   "„Organ administracji publicznej stwierdza nieważność decyzji, która: (…) 2) wydana została bez podstawy prawnej lub z rażącym naruszeniem prawa;”"
+  ],
+  [
+   "p",
+   "Termin określa art. 156 § 2 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„Nie stwierdza się nieważności decyzji z przyczyn wymienionych w § 1, jeżeli od dnia jej doręczenia lub ogłoszenia upłynęło dziesięć lat, a także gdy decyzja wywołała nieodwracalne skutki prawne.”"
+  ],
+  [
+   "p",
+   "Na sam wniosek nie ma więc terminu. Granicą jest 10 lat od doręczenia decyzji. Drugą przeszkodą są nieodwracalne skutki prawne decyzji. Po 10 latach organ może już tylko stwierdzić wydanie decyzji z naruszeniem prawa (art. 158 § 2 k.p.a.), a decyzja zostaje w obrocie (nadal obowiązuje). Po 30 latach postępowania w ogóle się nie wszczyna (art. 158 § 3 k.p.a.)."
+  ],
+  [
+   "p",
+   "Kto rozpoznaje wniosek? Art. 157 § 1 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„Właściwy do stwierdzenia nieważności decyzji w przypadkach wymienionych w art. 156 jest organ wyższego stopnia (…)”"
+  ],
+  [
+   "p",
+   "Dla warunków zabudowy wydanych przez wójta, burmistrza albo prezydenta miasta jest to SKO. Postępowanie wszczyna się na żądanie strony lub z urzędu (art. 157 § 2 k.p.a.). Stroną jest ten, czyjego interesu prawnego dotyczy postępowanie (art. 28 k.p.a.), czyli ten, na czyją nieruchomość decyzja realnie wpływa, a nie tylko ten, komu inwestycja się nie podoba."
+  ],
+  [
+   "p",
+   "Dlaczego nie wznowienie postępowania? Sąsiad pominięty w postępowaniu może żądać wznowienia, bo „strona bez własnej winy nie brała udziału w postępowaniu” (art. 145 § 1 pkt 4 k.p.a.). Ale z tej przyczyny decyzji nie uchyla się, jeżeli od jej doręczenia upłynęło pięć lat (art. 146 § 1 k.p.a.). Wtedy organ ogranicza się do stwierdzenia wydania decyzji z naruszeniem prawa (art. 151 § 2 k.p.a.). Przy warunkach zabudowy sprzed 5 lat realnie zostaje więc tylko nieważność."
+  ],
+  [
+   "p",
+   "Miarą jest prawo, które organ musiał zastosować przy wydaniu decyzji. Dla warunków zabudowy w sprawach wszczętych przed utratą mocy studium w danej gminie (najpóźniej do 31.08.2026) liczy się dawne brzmienie art. 61 ust. 1 pkt 1 u.p.z.p., które wymagało kontynuacji „funkcji, parametrów, cech i wskaźników” zabudowy (art. 59 ust. 2 ustawy z 7.07.2023). W sprawach wszczętych przed 26.07.2024 stosuje się też rozporządzenie z 26.08.2003 (Dz.U. 2003 nr 164 poz. 1588)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Linia jest jedna i restrykcyjna. Ma jednak wyraźne wyjątki."
+  ],
+  [
+   "p",
+   "**Rażące naruszenie musi być widoczne gołym okiem.** W sprawie, na której oparłem opis, chodziło o blok wśród domów jednorodzinnych i wniosek około dziesięciu sąsiadów. NSA w wyroku z 25.06.2025, II OSK 1103/24, oddalił skargę kasacyjną jednego z sąsiadów. O rażącym naruszeniu decydują łącznie oczywistość naruszenia, charakter przepisu i skutki decyzji:"
+  ],
+  [
+   "quote",
+   "„Oczywistość naruszenia prawa polega na rzucającej się w oczy sprzeczności pomiędzy treścią rozstrzygnięcia, a przepisem prawa stanowiącym jego podstawę prawną.”"
+  ],
+  [
+   "p",
+   "NSA uznał też, że przepisy rozporządzenia pozwalające odstąpić od średnich parametrów dają organowi luz decyzyjny oparty na analizie. Nie są stosowane wprost, więc ich naruszenie nie jest rażące. Dodał:"
+  ],
+  [
+   "quote",
+   "„Zatem wyeliminowanie ostatecznej decyzji administracyjnej z obrotu prawnego, jako wydanej z rażącym naruszeniem prawa powinno następować tylko w okolicznościach bezspornych”"
+  ],
+  [
+   "p",
+   "**Kiedy naruszenie jest rażące.** WSA w Bydgoszczy w wyroku z 26.10.2021, II SA/Bd 321/21, oddalił skargę pięciu sąsiadów na odmowę nieważności warunków zabudowy dla budynku wielorodzinnego w okolicy zdominowanej przez domy. Wyrok utrzymał NSA 26.03.2025, II OSK 1973/22. WSA wskazał jednak, kiedy nieważność wchodzi w grę:"
+  ],
+  [
+   "quote",
+   "„W postępowaniu w sprawie wydania warunków zabudowy o rażącym naruszenia prawa można byłoby zaś mówić wówczas, gdyby Prezydent wydał decyzję ustalającą warunki zabudowy w ogóle bez sporządzenia analizy urbanistycznej, a więc gdyby nie dokonał ustalenia, czy funkcja planowanej inwestycji nie występuje już na obszarze analizowanym, gdyby nie było wiadomym, jakie są granice obszaru analizowanego, bądź też gdyby parametry nowej zabudowy zostały ustalone w sposób wyraźnie sprzeczny z wynikami analizy.”"
+  ],
+  [
+   "p",
+   "**Przykład, w którym nieważność się udała.** Burmistrz ustalił warunki zabudowy dla kompostowni, która już stała i miała pozwolenia na użytkowanie od kilku lat. Po sygnale stowarzyszenia SKO wszczęło postępowanie z urzędu i stwierdziło nieważność. NSA w wyroku z 23.09.2025, II OSK 2354/24, oddalił skargę kasacyjną inwestora:"
+  ],
+  [
+   "quote",
+   "„Wydanie zaś decyzji o warunkach zabudowy po przystąpieniu do realizacji robót budowlanych, a co za tym idzie również po ich wykonaniu, bez wykazania, że wnioskodawca działa w celu wykonania obowiązku nałożonego na niego przez organ nadzoru budowlanego, stanowi rażące naruszenie prawa”"
+  ],
+  [
+   "p",
+   "Tu wada była prosta, widoczna bez nowej analizy."
+  ],
+  [
+   "p",
+   "**Niuans: SKO nie może zbyć wniosku jednym zdaniem.** Właściciel działek po drugiej stronie ulicy zarzucił wadliwe wyznaczenie obszaru analizowanego. SKO odmówiło, twierdząc, że wadliwa analiza nie może być podstawą nieważności. Sąd wojewódzki uchylił tę odmowę, a NSA w wyroku z 15.09.2022, II OSK 2388/19, oddalił skargę kasacyjną inwestora. Wskazał, że obowiązkiem organu będzie:"
+  ],
+  [
+   "quote",
+   "„(…) zbadanie czy i ewentualnie w jakim zakresie analiza urbanistyczno-architektoniczna została przeprowadzona błędnie, a w dalszej kolejności dokonanie oceny wagi stwierdzonych naruszeń.”"
+  ],
+  [
+   "p",
+   "Przy ponownym rozpoznaniu SKO analizy nie zbadało. Umorzyło postępowanie, bo uznało, że sąsiad zza drogi nie ma interesu prawnego. Sądy znowu to uchyliły. NSA w wyroku z 16.12.2025, II OSK 1342/24, oddalił skargę kasacyjną inwestora i za sądem wojewódzkim podkreślił:"
+  ],
+  [
+   "quote",
+   "„(…) prawidłowe wyznaczenie granic obszaru analizowanego jest warunkiem koniecznym dalszych rozważań i rozstrzygnięć co do możliwości ustalenia warunków zabudowy oraz wymagań urbanistyczno-architektonicznych dla projektowanej inwestycji, w tym dla ustalenia kręgu stron tego postępowania.”"
+  ],
+  [
+   "p",
+   "To nie jest obietnica wyniku. Postępowanie nieważnościowe trwa tu co najmniej od 2018 r., a o samej nieważności nadal nie rozstrzygnięto. Organ może też ostatecznie uznać, że błędy analizy nie są rażące. To jednak argument przeciw odmowie bez zbadania analizy."
+  ],
+  [
+   "h2",
+   "5. Jak złożyć wniosek o stwierdzenie nieważności decyzji o warunkach zabudowy"
+  ],
+  [
+   "ol",
+   [
+    "**Policz daty.** Ustal dzień doręczenia lub ogłoszenia decyzji. Do 10 lat nieważność jest możliwa (art. 156 § 2 k.p.a.). Jeżeli jesteś stroną, ale urząd pominął Cię w postępowaniu, a od doręczenia decyzji nie minęło 5 lat, rozważ wznowienie. Podanie składasz do wójta, burmistrza albo prezydenta miasta, który wydał warunki zabudowy, w terminie 1 miesiąca od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 1 i 2 k.p.a.).",
+    "**Zdobądź akta.** Potrzebujesz decyzji, analizy urbanistycznej z częścią tekstową i graficzną oraz wniosku inwestora. W takich sprawach najpierw sprawdzam, czy analiza w ogóle istnieje, czy ma wyznaczony obszar analizowany i czy parametry decyzji z niej wynikają.",
+    "**Szukaj wady prostej.** Czy brakuje któregoś parametru? Czy organ powołał wyjątek z art. 61 ust. 2 u.p.z.p. (w dawnym i obecnym brzmieniu: inwestycje produkcyjne na terenach przeznaczonych na ten cel w dawnych planach), który do inwestycji oczywiście nie pasował? Czy warunki wydano dla obiektu, który już stał?",
+    "**Zbuduj wniosek na jednej wadzie.** Lista dziesięciu polemik z urbanistą zwykle przegrywa. Wniosek kierujesz do SKO.",
+    "**Wykaż interes prawny.** Opisz, jak decyzja dotyczy Twojej działki: odległość w metrach, położenie w obszarze analizowanym, wpływ zabudowy.",
+    "**Pilnuj terminów po decyzji SKO.** Od decyzji SKO służy wniosek o ponowne rozpatrzenie sprawy w 14 dni (art. 127 § 3 i art. 129 § 2 k.p.a.). Nie jest obowiązkowy: możesz od razu wnieść skargę do WSA (art. 52 § 3 p.p.s.a.). Skargę wnosisz za pośrednictwem SKO (art. 54 § 1 p.p.s.a.) w 30 dni od doręczenia decyzji (art. 53 § 1 p.p.s.a.). Wpis od skargi w sprawie stwierdzenia nieważności wynosi 200 zł (przy skardze na warunki zabudowy w trybie zwykłym: 500 zł)."
+   ]
+  ],
+  [
+   "p",
+   "Pamiętaj też, że pozwolenie na budowę to osobna decyzja. Nawet skuteczna nieważność warunków zabudowy nie usuwa go automatycznie. Otwiera co najwyżej drogę do wznowienia postępowania w sprawie pozwolenia (art. 145 § 1 pkt 8 k.p.a.), ale pozwolenia nie uchyla się, jeżeli od jego doręczenia minęło 5 lat (art. 146 § 1 k.p.a.). Nieważności pozwolenia na budowę też nie stwierdza się po 5 latach (art. 37b ust. 1 Prawa budowlanego). Wtedy organ może już tylko stwierdzić, że pozwolenie wydano z naruszeniem prawa, a budynek zostaje. Jeżeli blok stoi na pozwoleniu sprzed ponad 5 lat, policz to, zanim złożysz wniosek."
+  ],
+  [
+   "p",
+   "Jeżeli warunki zabudowy są świeże, nie czekaj na nieważność. Odwołanie w 14 dni pozwala podnieść każdy błąd analizy, nie tylko rażący. Piszę o tym szerzej w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "h2",
+   "6. Nieważność a reforma planistyczna"
+  ],
+  [
+   "p",
+   "Reforma z 7.07.2023 (w życie 24.09.2023) zmieniła art. 61 u.p.z.p. Nowe brzmienie ust. 1 pkt 1 nie mówi już o kontynuacji funkcji. Funkcję przesądza plan ogólny, a teren musi leżeć na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.). Realnie nowe brzmienie stosuje się do wniosków złożonych od 1.09.2026, a w gminach, w których plan ogólny wszedł w życie wcześniej, od tej daty (wtedy studium traci moc, art. 65 ust. 1 ustawy z 7.07.2023). Od 1.09.2026 warunki zabudowy można wydać tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023)."
+  ],
+  [
+   "p",
+   "Dla nieważności ma to dwa skutki:"
+  ],
+  [
+   "ol",
+   [
+    "**Stare warunki zabudowy ocenia się według starego prawa.** Decyzję wydaną w sprawie wszczętej przed utratą mocy studium mierzy się dawnym art. 61 ust. 1 pkt 1, także gdy zapadła w latach 2024–2026. Rozporządzenie z 2003 r. stosuje się w sprawach wszczętych przed 26.07.2024, a w późniejszych rozporządzenie z 15.07.2024.",
+    "**Nowe warunki zabudowy i plan ogólny.** Czy wydanie warunków zabudowy wbrew strefie planu ogólnego albo poza obszarem uzupełnienia zabudowy będzie rażącym naruszeniem prawa, sądy jeszcze nie przesądziły. Taki zarzut może być bliższy wadzie widocznej gołym okiem niż spór o średnią szerokość elewacji. To jednak moja ocena, nie linia orzecznicza."
+   ]
+  ],
+  [
+   "p",
+   "Nowe warunki zabudowy wygasają też po 5 latach (art. 64c u.p.z.p.). Piszę o tym w tekście Warunki zabudowy – ile są ważne? Policz ostatni dzień swojej WZ."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po 5 latach można jeszcze unieważnić warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Tak. Nieważności nie stwierdza się dopiero po 10 latach od doręczenia lub ogłoszenia decyzji albo gdy decyzja wywołała nieodwracalne skutki prawne (art. 156 § 2 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy błąd w analizie urbanistycznej wystarczy do stwierdzenia nieważności?"
+  ],
+  [
+   "p",
+   "Zwykle nie. Sądy wymagają naruszenia oczywistego, przepisu stosowanego wprost i skutków nie do zaakceptowania. Brak analizy albo parametry wyraźnie sprzeczne z analizą to inna sytuacja."
+  ],
+  [
+   "h3",
+   "Do kogo złożyć wniosek o stwierdzenie nieważności warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Do organu wyższego stopnia, czyli przy decyzji wójta, burmistrza albo prezydenta miasta do samorządowego kolegium odwoławczego (art. 157 § 1 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Jeżeli budynek już stoi, czy sprawa jest przegrana?"
+  ],
+  [
+   "p",
+   "Nie da się tego powiedzieć ogólnie. Skuteczna nieważność warunków zabudowy nie usuwa automatycznie pozwolenia na budowę. Gdy od doręczenia pozwolenia minęło 5 lat, co do zasady nie uchyla się go ani nie stwierdza jego nieważności (art. 146 § 1 k.p.a., art. 37b ust. 1 Prawa budowlanego), więc budynek zwykle zostaje."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga do WSA w sprawie nieważności?"
+  ],
+  [
+   "p",
+   "Wpis stały wynosi 200 zł (§ 2 ust. 5 rozporządzenia Rady Ministrów z 16.12.2003, Dz.U. 2021 poz. 535)."
   ]
  ]
 },
@@ -14718,6 +18372,267 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "strefa-zieleni-i-rekreacji-prywatna-dzialka-wladztwo-planistyczne",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrys z planu ogólnego oraz odpowiedź gminy na uwagę, jeśli ją składałeś, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Strefa zieleni i rekreacji na prywatnej działce: czy gmina może tak zrobić",
+ "metaTitle": "Strefa zieleni i rekreacji w planie ogólnym a Twoja działka",
+ "metaDesc": "Plan ogólny wpisał Twoją działkę do strefy zieleni i rekreacji? Pokazuję, gdzie kończy się władztwo planistyczne gminy i kiedy skarga do WSA ma sens.",
+ "excerpt": "Gmina może przeznaczyć prywatny grunt na zieleń, ale nie dowolnie. Sądy badają skalę ograniczenia, traktowanie sąsiadów i uzasadnienie w dokumentach planu.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "plan ogólny gminy",
+  "strefa zieleni i rekreacji",
+  "władztwo planistyczne",
+  "skarga na plan ogólny",
+  "prawo własności"
+ ],
+ "cover": "/assets/blog-strefa-zieleni-i-rekreacji-prywatna-dzialka-wladztwo-planistyczne.jpg",
+ "coverAlt": "Okładka wpisu: „Zieleń na prywatnej działce?”, obok niezabudowana łąka między domami jednorodzinnymi",
+ "related": [
+  "plan-ogolny",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Jak rozpoznać strefę zieleni i rekreacji na rysunku planu ogólnego?",
+   "a": "Ma symbol SN. Nie myl jej z SZ, czyli strefą wielofunkcyjną z zabudową zagrodową. Szerzej o symbolach piszę w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  },
+  {
+   "q": "Czy w strefie zieleni i rekreacji postawię dom?",
+   "a": "Nie. Zabudowy mieszkaniowej w tej strefie nie ma, także letniskowej. Obiekt usług sportu, rekreacji czy turystyki jest możliwy tylko wtedy, gdy gmina przyjęła dla strefy profil dodatkowy."
+  },
+  {
+   "q": "Nie złożyłem uwagi w konsultacjach. Czy mogę złożyć skargę?",
+   "a": "Tak. Art. 101 ust. 1 u.s.g. wymaga naruszenia Twojego interesu prawnego, a nie wcześniejszej uwagi. WSA w Krakowie podkreślił, że składanie uwag to uprawnienie, nie obowiązek właściciela (II SA/Kr 35/26)."
+  },
+  {
+   "q": "Ile mam czasu na skargę do WSA na plan ogólny?",
+   "a": "Skargę właściciela z art. 101 ust. 1 u.s.g. można złożyć w każdym czasie (art. 53 § 2a p.p.s.a.). Termin 30 dni dotyczy nadzoru wojewody, nie skargi."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz niezabudowaną działkę, którą dawne studium przeznaczało pod domy. Sąsiedzi z obu stron już się pobudowali. Gmina uchwala plan ogólny i na rysunku widzisz, że Twoja działka, i tylko ona, trafiła do strefy zieleni i rekreacji. Wniosek o warunki zabudowy kończy się odmową."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Gmina może przeznaczyć prywatny grunt na zieleń, ale nie dowolnie. Sądy administracyjne nie pytają, czy zieleń jest dobrym pomysłem, tylko o skalę ograniczenia, o traktowanie sąsiadów i o to, czy gmina wyjaśniła swój wybór. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Rodzeństwo ma niezabudowaną działkę o powierzchni ok. 5000 m² na skraju miasteczka. W dawnym studium był to teren zabudowy mieszkaniowej jednorodzinnej. Planu miejscowego nie ma. Z dwóch stron stoją domy jednorodzinne, z trzeciej jest gminny skwer. Na działce rośnie trawa i kilka drzew przy granicy. Nie ma cieku ani formy ochrony przyrody."
+  ],
+  [
+   "p",
+   "Gmina uchwala plan ogólny. Cała działka trafia do strefy zieleni i rekreacji. Działki sąsiadów w tym samym pasie trafiają do strefy wielofunkcyjnej z zabudową mieszkaniową jednorodzinną. W uzasadnieniu planu jest jedno zdanie o potrzebie zapewnienia mieszkańcom terenów rekreacyjnych. Uwagę właścicieli z konsultacji gmina odrzuciła formułą, że „nie znajduje uzasadnienia planistycznego”."
+  ],
+  [
+   "p",
+   "Po 1.09.2026 właściciele składają wniosek o warunki zabudowy dla domu jednorodzinnego. Burmistrz odmawia, bo funkcja mieszkaniowa nie mieści się w profilu funkcjonalnym (czyli na liście funkcji dopuszczonych w strefie) strefy zieleni i rekreacji."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciele mają zamkniętą drogę na dwóch poziomach."
+  ],
+  [
+   "ol",
+   [
+    "**Warunki zabudowy.** Plan ogólny stanowi podstawę prawną decyzji o warunkach zabudowy (art. 13a ust. 5 u.p.z.p.). Dopóki działka leży w strefie zieleni i rekreacji, wniosek o dom przegra.",
+    "**Odszkodowanie.** Sam plan ogólny nie daje roszczenia o odszkodowanie ani wykup z art. 36 u.p.z.p."
+   ]
+  ],
+  [
+   "p",
+   "Zostaje więc pytanie o sam plan ogólny: czy gmina przekroczyła władztwo planistyczne (czyli swoje ustawowe prawo do samodzielnego decydowania o przeznaczeniu terenów) i czy plan można podważyć w części dotyczącej tej jednej działki."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką sprawę, najpierw ustalam, czy wcześniejszy plan albo stan faktyczny już przesądzał zieleń, czy gmina wprowadza ją od nowa. Od tej różnicy zależy dużo."
+  ],
+  [
+   "p",
+   "Trzeba też wiedzieć, czego strefa zieleni i rekreacji naprawdę zakazuje. Na rysunku planu ma symbol SN. Profil podstawowy to m.in. teren zieleni urządzonej, plaży, wód, ogrodów działkowych, komunikacji i, w ograniczonym zakresie, infrastruktury technicznej. Gmina może dodać profil dodatkowy, np. usługi sportu i rekreacji, turystyki czy gastronomii. Udział powierzchni biologicznie czynnej (czyli gruntu z roślinnością, niezabudowanego i nieutwardzonego) to co najmniej 50%. Zabudowy mieszkaniowej w tej strefie nie ma w żadnym wariancie, także letniskowej."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Punkt wyjścia to Konstytucja. Art. 64 ust. 3:"
+  ],
+  [
+   "quote",
+   "„Własność może być ograniczona tylko w drodze ustawy i tylko w zakresie, w jakim nie narusza ona istoty prawa własności.”"
+  ],
+  [
+   "p",
+   "Art. 31 ust. 3 dodaje warunek konieczności. Ograniczenia praw mogą być ustanawiane tylko wtedy, gdy są konieczne m.in. dla ochrony środowiska albo praw innych osób, i „nie mogą naruszać istoty wolności i praw”."
+  ],
+  [
+   "p",
+   "Ustawa o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) przekłada to na obowiązek gminy. Art. 1 ust. 3:"
+  ],
+  [
+   "quote",
+   "„Ustalając przeznaczenie terenu lub określając potencjalny sposób zagospodarowania i korzystania z terenu, organ waży interes publiczny i interesy prywatne, w tym zgłaszane w postaci wniosków i uwag, zmierzające do ochrony istniejącego stanu zagospodarowania terenu, jak i zmian w zakresie jego zagospodarowania, a także analizy ekonomiczne, środowiskowe i społeczne.”"
+  ],
+  [
+   "p",
+   "Strefę zieleni i rekreacji gmina może wyznaczyć na podstawie art. 13c ust. 2 pkt 9. Sankcję daje art. 28 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Istotne naruszenie zasad sporządzania planu ogólnego lub planu miejscowego, istotne naruszenie trybu ich sporządzania, a także naruszenie właściwości organów w tym zakresie, powodują nieważność uchwały rady gminy w całości lub części.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Opublikowanego orzeczenia o strefie zieleni i rekreacji w planie ogólnym jeszcze nie znalazłem. Linia o granicach władztwa planistycznego powstała na planach miejscowych. Część argumentów, czyli zgodność planu ze studium, przy planie ogólnym odpada, bo studium traci moc z dniem wejścia w życie planu ogólnego (art. 65 ust. 1 ustawy z 7.07.2023 o zmianie u.p.z.p.). Zostają argumenty z Konstytucji i z art. 1 ust. 3 u.p.z.p.: proporcja, równe traktowanie sąsiadów i uzasadnienie wyboru."
+  ],
+  [
+   "p",
+   "**NSA: problemem jest proporcja, nie sama zieleń.** Naczelny Sąd Administracyjny (dalej: NSA) w wyroku z 26.03.2024 r., [II OSK 1655/21](https://orzeczenia.nsa.gov.pl/doc/F1D4A4A890), oddalił skargę kasacyjną gminy. Plan miejscowy przeznaczył prywatne działki dwóch właścicieli w całości na zieleń urządzoną z zakazem zabudowy. Sąsiednie działki takich ograniczeń nie dostały, a uzasadnienie planu było lakoniczne. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Podstawowym problemem w sprawie nie jest bowiem to czy można było ustalić przeznaczenie zieleń urządzoną, ale proporcje w jakiej takie przeznaczenie zostało ustalone w odniesieniu do nieruchomości skarżących.”"
+  ],
+  [
+   "p",
+   "I dalej: „W niniejszej sprawie zabrakło dostatecznego wyjaśnienia dlaczego taki zakaz zostaje wprowadzony.” Nieważność planu w części dotyczącej tych działek się utrzymała."
+  ],
+  [
+   "p",
+   "**WSA w Krakowie: gmina nie ma absolutnej władzy.** Wojewódzki Sąd Administracyjny w Krakowie wyrokiem z 27.03.2026 r., II SA/Kr 35/26 (w bazie brak informacji o prawomocności), stwierdził nieważność planu miejscowego w części. Plan przeznaczył prawie całe grunty współwłaścicieli na zieleń naturalną z zakazem nowej zabudowy, choć studium przewidywało tam częściowo zabudowę wiejską. Sąd oparł się przede wszystkim na sprzeczności planu ze studium, ale osobno uznał, że gmina nie wyważyła interesu właścicieli i przekroczyła władztwo planistyczne. Wybór zieleni nazwał arbitralnym i napisał:"
+  ],
+  [
+   "quote",
+   "„Gmina nie ma absolutnej władzy w określaniu przeznaczenia terenów i warunków zagospodarowania.”"
+  ],
+  [
+   "p",
+   "Ten sam wyrok pokazuje granicę. Co do trzeciej działki, którą już studium w całości przeznaczało na zieleń, skargę oddalono. Sąd dodał też, że składanie wniosków i uwag do projektu planu to uprawnienie, a nie obowiązek właściciela."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: brak nowej zabudowy to nie ograniczenie.** NSA w wyroku z 18.12.2024 r., II OSK 848/22, uchylił wyrok korzystny dla właściciela i oddalił jego skargę. Działkę w mieście porastał starodrzew, a poprzedni plan miejscowy też przeznaczał ją na zieleń parkową. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Z treści prawa własności nie wynika bowiem prawnie chroniona ekspektatywa możliwości przeznaczenia pod zabudowę każdej prywatnej nieruchomości stanowiącej dotychczas teren zielony.”"
+  ],
+  [
+   "p",
+   "**Co z tego wynika.** Z tych wyroków wynika pięć pytań, od których zależy wynik:"
+  ],
+  [
+   "ol",
+   [
+    "Czy wcześniejszy plan albo stan faktyczny już przesądzał zieleń, czy gmina wprowadza ją od nowa?",
+    "Jaka część działki trafiła pod zieleń: cała czy fragment?",
+    "Czy działka faktycznie ma walory przyrodnicze: drzewostan, ciek, zagrożenie powodzią, korytarz ekologiczny?",
+    "Czy sąsiedzi w tej samej sytuacji są traktowani tak samo?",
+    "Czy gmina wyjaśniła powód w uzasadnieniu planu i w odpowiedzi na uwagę?"
+   ]
+  ],
+  [
+   "p",
+   "W kazusie odpowiedzi układają się po stronie właścicieli. Dawne studium pod domy nie jest tu samodzielnym zarzutem, bo przestało obowiązywać. Ma znaczenie faktyczne: pokazuje, że zabudowa była realną perspektywą, a gmina zmieniła kierunek bez wyjaśnienia. To wzorzec z wyroku II OSK 1655/21, ale przy planie ogólnym nadal prognoza, nie utrwalona linia."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zbierz dokumenty planu.** Uchwała z rysunkiem, uzasadnienie i raport z konsultacji (art. 8k ust. 2 u.p.z.p.). W takich sprawach najpierw czytam raport z konsultacji: widać w nim, czy gmina w ogóle zmierzyła się z argumentami właściciela.",
+    "**Porównaj sąsiadów.** Na rysunku stref zaznacz działki w tym samym pasie i ich strefy. Zrób zdjęcia działki z datą: widać na nich, czy to łąka, czy las.",
+    "**Sprawdź datę uchwały.** Wojewoda może stwierdzić nieważność uchwały w ciągu 30 dni od jej doręczenia wojewodzie (art. 91 ust. 1 ustawy o samorządzie gminnym, dalej: u.s.g.). Przy świeżym planie pismo do wojewody jest najszybszą drogą. Po tym terminie wojewoda może jeszcze sam zaskarżyć uchwałę do WSA (art. 93 ust. 1 u.s.g.).",
+    "**Skarga do WSA.** Przysługuje każdemu, czyj interes prawny lub uprawnienie zostały naruszone uchwałą (art. 101 ust. 1 u.s.g.). Według ustawy Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.) składasz ją w każdym czasie (art. 53 § 2a), za pośrednictwem rady gminy (art. 54 § 1). Wpis wynosi 300 zł. Żądasz stwierdzenia nieważności planu ogólnego w części dotyczącej Twojej działki (art. 147 § 1 p.p.s.a.).",
+    "**Zarzuty konkretne, nie ogólne.** Skarga musi pokazać, że gmina nie wyważyła Twojego interesu, a nie tylko, że plan Ci się nie podoba. Prawnie to naruszenie art. 1 ust. 3 i art. 28 ust. 1 u.p.z.p. w związku z art. 31 ust. 3 i art. 64 ust. 3 Konstytucji. Pod każdym zarzutem podaj fakty: powierzchnię, strefy sąsiadów, brak walorów przyrodniczych, treść odpowiedzi na uwagę.",
+    "**Wniosek o zmianę planu ogólnego.** Możesz go złożyć na formularzu, papierowo lub elektronicznie (art. 8g ust. 1 u.p.z.p.). To droga równoległa, bez gwarancji, że gmina ją podejmie."
+   ]
+  ],
+  [
+   "p",
+   "Kto może złożyć skargę i kiedy lepiej zacząć od wojewody, opisuję w tekście Skarga na plan ogólny gminy: kto może ją złożyć, w jakim terminie i kiedy lepiej pisać do wojewody."
+  ],
+  [
+   "h2",
+   "6. Prywatna działka w strefie zieleni i rekreacji planu ogólnego: ryzyka"
+  ],
+  [
+   "p",
+   "**Kiedy skarga przegra.** Jeżeli działka jest zadrzewiona, leży przy cieku albo już wcześniej była zielenią, a gmina to opisała, sąd najpewniej skargę oddali. Tak było w sprawie II OSK 848/22. Skarga z art. 101 ust. 1 u.s.g. nie przysługuje też, jeżeli sąd administracyjny już orzekał w tej sprawie i skargę oddalił (art. 101 ust. 2 u.s.g.)."
+  ],
+  [
+   "p",
+   "**Wygrana nie daje strefy mieszkaniowej.** Po wyroku działka zostaje bez strefy, dopóki gmina nie zmieni planu ogólnego. Do tego czasu warunków zabudowy nadal nie uzyskasz: funkcja zabudowy musi mieścić się „w profilu funkcjonalnym strefy planistycznej obejmującej teren” (art. 64 ust. 1 w związku z art. 54 ust. 2 pkt 1 lit. a u.p.z.p.), a teren musi leżeć na obszarze uzupełnienia zabudowy (czyli na obszarze, który gmina wyznaczyła w planie ogólnym dla uzupełniania istniejącej zabudowy, art. 61 ust. 1 pkt 1a). Wyrok otwiera drogę do zmiany planu, a nie do domu."
+  ],
+  [
+   "p",
+   "**Odszkodowania z planu ogólnego nie ma.** Roszczenie z art. 36 u.p.z.p. może pojawić się dopiero przy planie miejscowym i tylko wtedy, gdy ten plan ograniczy dotychczasowy sposób korzystania albo dotychczasowe przeznaczenie działki. Sama utrata szansy na warunki zabudowy zwykle go nie daje. Piszę o tym szerzej w tekście Odszkodowanie za plan ogólny – czy gmina zapłaci za spadek wartości działki?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Jak rozpoznać strefę zieleni i rekreacji na rysunku planu ogólnego?"
+  ],
+  [
+   "p",
+   "Ma symbol SN. Nie myl jej z SZ, czyli strefą wielofunkcyjną z zabudową zagrodową. Szerzej o symbolach piszę w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "h3",
+   "Czy w strefie zieleni i rekreacji postawię dom?"
+  ],
+  [
+   "p",
+   "Nie. Zabudowy mieszkaniowej w tej strefie nie ma, także letniskowej. Obiekt usług sportu, rekreacji czy turystyki jest możliwy tylko wtedy, gdy gmina przyjęła dla strefy profil dodatkowy."
+  ],
+  [
+   "h3",
+   "Nie złożyłem uwagi w konsultacjach. Czy mogę złożyć skargę?"
+  ],
+  [
+   "p",
+   "Tak. Art. 101 ust. 1 u.s.g. wymaga naruszenia Twojego interesu prawnego, a nie wcześniejszej uwagi. WSA w Krakowie podkreślił, że składanie uwag to uprawnienie, nie obowiązek właściciela (II SA/Kr 35/26)."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę do WSA na plan ogólny?"
+  ],
+  [
+   "p",
+   "Skargę właściciela z art. 101 ust. 1 u.s.g. można złożyć w każdym czasie (art. 53 § 2a p.p.s.a.). Termin 30 dni dotyczy nadzoru wojewody, nie skargi."
+  ]
+ ]
+},
+{
  "slug": "plan-ogolny-inwestycja-celu-publicznego-droga-przez-dzialke",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zawiadomienie albo decyzję z mapą, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
  "title": "Plan ogólny a inwestycja celu publicznego: gmina planuje drogę przez Twoją działkę",
@@ -15026,6 +18941,307 @@ window.BLOG.push(
   [
    "p",
    "Jeżeli reszta nie nadaje się do prawidłowego wykorzystywania na dotychczasowe cele, możesz żądać jej nabycia: przy wywłaszczeniu na podstawie art. 113 ust. 3 u.g.n., przy ZRID wnioskiem do zarządcy drogi z art. 13 ust. 3 specustawy."
+  ]
+ ]
+},
+{
+ "slug": "plan-ogolny-gmina-wiejska-tereny-budowlane",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrys z planu ogólnego oraz stronę uzasadnienia z obliczeniami chłonności, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Plan ogólny w gminie wiejskiej: dlaczego wieś straciła tereny budowlane",
+ "metaTitle": "Plan ogólny w gminie wiejskiej a tereny budowlane",
+ "metaDesc": "Plan ogólny zostawił strefy mieszkaniowe tylko przy istniejących domach? Wyjaśniam bilans chłonności i zapotrzebowania oraz co da się podważyć w uwagach.",
+ "excerpt": "Wieś traci tereny budowlane ze studium, bo plan ogólny musi zmieścić się w limicie chłonności. Pokazuję, skąd biorą się liczby i które błędy da się wykazać.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "plan ogólny gminy",
+  "gmina wiejska",
+  "chłonność terenów",
+  "zapotrzebowanie na nową zabudowę mieszkaniową",
+  "uwaga do planu ogólnego"
+ ],
+ "cover": "/assets/blog-plan-ogolny-gmina-wiejska-tereny-budowlane.jpg",
+ "coverAlt": "Okładka wpisu: „Wieś bez terenów budowlanych?”, obok wieś przy drodze otoczona polami uprawnymi",
+ "related": [
+  "plan-ogolny"
+ ],
+ "faq": [
+  {
+   "q": "Czy gmina zabrała mi działkę budowlaną?",
+   "a": "Nie w sensie prawnym. Studium nie dawało prawa do zabudowy. Plan ogólny odebrał perspektywę zabudowy, a od 1.09.2026 warunki zabudowy zależą od strefy w planie ogólnym."
+  },
+  {
+   "q": "Czy mój plan miejscowy z zabudową mieszkaniową przepada?",
+   "a": "Tereny mieszkaniowe z planów miejscowych mają pierwszeństwo przy wyznaczaniu stref (art. 13d ust. 1). Według WSA w Gliwicach nie oznacza to jednak, że wszystkie muszą trafić do stref mieszkaniowych. Szerzej o strefach piszę w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  },
+  {
+   "q": "Czy mogę zaskarżyć odrzucenie mojej uwagi?",
+   "a": "Nie. Propozycja rozpatrzenia uwag nie podlega zaskarżeniu do sądu administracyjnego (art. 8l u.p.z.p.). Zostaje skarga na sam plan ogólny albo pismo do wojewody."
+  },
+  {
+   "q": "Czy gmina zapłaci za spadek wartości pola?",
+   "a": "Odszkodowanie z art. 36 ust. 1 u.p.z.p. przysługuje w związku z uchwaleniem albo zmianą planu miejscowego. Przepis nie wymienia planu ogólnego. Odpowiadam na to szerzej w tekście Odszkodowanie za plan ogólny – czy gmina zapłaci za spadek wartości działki?"
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Przez lata słyszałeś, że pole za stodołą to „teren budowlany”, bo tak pokazywało studium Twojej gminy wiejskiej. Teraz otwierasz projekt planu ogólnego i widzisz strefę produkcji rolniczej. Na spotkaniu w świetlicy urzędnik mówi jedno zdanie: „tak wyszło z bilansu”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "To nie jest kaprys gminy. W gminie wiejskiej, która traci mieszkańców, przepisy wymuszają ostre cięcie terenów mieszkaniowych. Da się jednak sprawdzić, czy gmina policzyła je dobrze."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Gmina wiejska ma niecałe 6 tys. mieszkańców i od lat traci ludność. Stare studium wyznaczało wokół wsi szerokie pasy „terenów rozwoju zabudowy” dla kilku tysięcy nowych mieszkańców. Planów miejscowych jest niewiele."
+  ],
+  [
+   "p",
+   "Jesienią 2025 r. gmina udostępnia projekt planu ogólnego i rozpoczyna konsultacje. Strefy zagrodowe i jednorodzinne obejmują już tylko zabudowane siedliska, działki z planem miejscowym i wąskie obszary uzupełnienia zabudowy. Dawne tereny rozwojowe w jednej ze wsi trafiają do strefy produkcji rolniczej i strefy otwartej. Ubywa około dwóch trzecich terenów, które studium pokazywało jako budowlane."
+  ],
+  [
+   "p",
+   "W uzasadnieniu projektu jest tabela. Zapotrzebowanie przyjęto na poziomie minimum dla gminy tej wielkości: 1000 osób. Sama chłonność luk w zabudowie i niezabudowanych części planów miejscowych przekracza 130% tej liczby."
+  ],
+  [
+   "p",
+   "Kilku właścicieli składa jedną uwagę zbiorczą. Nie piszą „prosimy o tereny budowlane”. Wskazują trzy błędy:"
+  ],
+  [
+   "ol",
+   [
+    "dane o powierzchni mieszkań są starsze niż dzień, w którym wójt wystąpił o opinie o projekcie, a nawet niż przystąpienie do planu;",
+    "w chłonności policzono jako „wolne” działki z domami oddanymi w ostatnich latach, których nie ma w danych; policzono też pas pod linią wysokiego napięcia, na którym nie da się postawić domu;",
+    "gmina nie wyjaśniła, dlaczego w sąsiedniej wsi o podobnej zabudowie zostawiła strefę zagrodową na polach, a tu nie."
+   ]
+  ],
+  [
+   "p",
+   "Raport z konsultacji: uwaga uwzględniona częściowo. Gmina aktualizuje dane i usuwa z chłonności zabudowane działki oraz pas pod linią. Po korekcie chłonność spada poniżej 130% zapotrzebowania. Zostaje mały zapas, więc do strefy zagrodowej wraca kilka działek, które domykają zabudowę przy drodze. Reszta zostaje w strefie rolnej, bo kolejne działki przekroczyłyby limit. Rada uchwala plan wiosną 2026 r."
+  ],
+  [
+   "p",
+   "Jeden z właścicieli składa skargę do wojewódzkiego sądu administracyjnego. Sąd przyjmuje, że ma interes prawny co do własnej działki, ale skargę oddala. Gmina ma obliczenia w uzasadnieniu, a skarżący nie przedstawił własnych, tylko sprzeciw."
+  ],
+  [
+   "p",
+   "Wynik: częściowy sukces na etapie uwag, przegrana w sądzie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Najpierw jedno sprostowanie. Studium nie było prawem miejscowym i nie dawało prawa do zabudowy. Właściciele nie stracili więc „działek budowlanych”. Stracili perspektywę zabudowy, na którą liczyli. Studium utraciło moc z wejściem w życie planu ogólnego, najpóźniej 31.08.2026 (art. 65 ust. 1 ustawy z 7.07.2023)."
+  ],
+  [
+   "p",
+   "Plan ogólny jest już aktem prawa miejscowego. Od 1.09.2026 decyzję o warunkach zabudowy na nowy wniosek można wydać tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023)."
+  ],
+  [
+   "p",
+   "Właściwe pytanie brzmi więc: czy gmina dobrze policzyła zapotrzebowanie i chłonność. Kiedy przygotowuję uwagę do planu ogólnego w takiej gminie, zaczynam właśnie od tabeli z obliczeniami w uzasadnieniu. Dopiero potem patrzę na rysunek."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Strefy, w których można budować domy, to strefa wielofunkcyjna z zabudową mieszkaniową wielorodzinną, jednorodzinną i zagrodową (art. 13c ust. 2 pkt 1–3 u.p.z.p.). Ustawa mówi, gdzie gmina wyznacza je najpierw. Art. 13d ust. 1:"
+  ],
+  [
+   "quote",
+   "„Strefy planistyczne, o których mowa w art. 13c ust. 2 pkt 1–3, wyznacza się w pierwszej kolejności na obszarach, dla których w obowiązujących miejscowych planach zagospodarowania przestrzennego określono przeznaczenie umożliwiające realizację funkcji mieszkaniowej, obszarach uzupełnienia zabudowy oraz obszarach z istniejącą zabudową o funkcji mieszkaniowej, z wyłączeniem luk w tej zabudowie (...)”"
+  ],
+  [
+   "p",
+   "Art. 13d ust. 2 ustala limit:"
+  ],
+  [
+   "quote",
+   "„W strefach planistycznych, o których mowa w art. 13c ust. 2 pkt 1–3, suma chłonności terenów niezabudowanych w tych strefach w całej gminie, w tym luk w istniejącej zabudowie, nie może być mniejsza niż 70 % oraz większa niż 130 % wartości zapotrzebowania na nową zabudowę mieszkaniową w gminie.”"
+  ],
+  [
+   "p",
+   "Chłonność (czyli ilu nowych mieszkańców zmieszczą niezabudowane tereny w strefach mieszkaniowych) ma się zmieścić w przedziale od 70% do 130% zapotrzebowania. Te 70% to dolna granica limitu, a nie skala cięcia terenów ze studium."
+  ],
+  [
+   "p",
+   "Art. 13d ust. 3 mówi, co się dzieje przy nadwyżce. Jeżeli już na obszarach z ust. 1 chłonność przekracza 130% zapotrzebowania, strefy wyznacza się tylko tam, a „nie wyznacza się tych stref planistycznych na pozostałych obszarach gminy”. Pola ze starego studium w takiej gminie muszą wypaść."
+  ],
+  [
+   "p",
+   "Zapotrzebowanie liczy się wzorem z § 3 rozporządzenia w sprawie projektu planu ogólnego gminy. Wynik wyraża się w liczbie mieszkańców (§ 3 ust. 1). Wzór to ZAP = M20 − PUM0/P20, czyli prognoza liczby mieszkańców za 20 lat powiększona o 5% minus liczba osób, które zmieszczą się w istniejących mieszkaniach. Na jednego mieszkańca przyjmuje się nie mniej niż 40 m² (§ 3 ust. 2, 5 i 8). Pełne obliczenie pokazuję w sekcji 6."
+  ],
+  [
+   "p",
+   "Dwie furtki dla małych gmin:"
+  ],
+  [
+   "ol",
+   [
+    "Jeżeli wzór daje mało, „dopuszcza się” przyjęcie minimum (§ 3 ust. 9): - 1000 osób w gminie od 5000 mieszkańców, - 500 osób w gminie od 2000 do 4999 mieszkańców, - 300 osób w mniejszej gminie.",
+    "Wyższe zapotrzebowanie jest dopuszczalne, jeżeli uzasadniają je szczególne potrzeby określone w strategii rozwoju gminy albo strategii rozwoju ponadlokalnego (§ 3 ust. 10)."
+   ]
+  ],
+  [
+   "p",
+   "Dane do obliczeń muszą być aktualne. Rozporządzenie wymaga danych nie starszych niż dzień przystąpienia do sporządzania planu ogólnego (§ 3 ust. 12). Ustawa idzie dalej. Uwarunkowania rozwoju gminy, w tym zapotrzebowanie na nową zabudowę, mają być aktualne na dzień nie wcześniejszy niż dzień wystąpienia o opinie i uzgodnienia projektu (art. 13ba w zw. z art. 13b pkt 7 u.p.z.p.). Uzasadnienie planu musi zawierać obliczenia potwierdzające spełnienie warunku z art. 13d ust. 1 albo 3 (art. 13h ust. 2 pkt 1 u.p.z.p.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Orzecznictwo o bilansie powstało głównie na studiach (dawny art. 10 u.p.z.p.). Mechanizm jest ten sam: gmina z nadwyżką terenów nie musi dawać nowych. Dziś metodę obliczeń narzuca jednak rozporządzenie."
+  ],
+  [
+   "p",
+   "**NSA: to właściciel musi wykazać błąd w liczbach.** Naczelny Sąd Administracyjny (NSA) wyrokiem z 26.03.2026 r., II OSK 1890/25, oddalił skargę kasacyjną właścicielki. Gmina podmiejska ograniczyła nowe tereny mieszkaniowe do obszarów zwartej zabudowy i obowiązujących planów. Działkę skarżącej, którą poprzednie studium przeznaczało pod zabudowę jednorodzinną, przeznaczono do zalesienia. Bilans wykazał nadwyżkę terenów. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Zakwestionowanie tego uprawnienia gminy wymagało wykazania, że dokonane przez gminę szacunki są niewłaściwie sporządzone (...)”"
+  ],
+  [
+   "p",
+   "Dodał też: „NSA wskazuje, że nie jest uprawniony do weryfikacji analiz zawartych w Studium pod kątem ich wiarygodności.”"
+  ],
+  [
+   "p",
+   "**WSA w Poznaniu: sprzeciw to za mało.** Wojewódzki Sąd Administracyjny w Poznaniu wyrokiem z 25.09.2024 r., IV SA/Po 516/24, oddalił skargę właścicielki, której działki studium przeniosło z terenów zabudowy do terenów rolniczych. Gmina częściowo uwzględniła jej uwagę o przestarzałych danych, ale skarżąca nie przedstawiła własnych obliczeń. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Zarzuty skargi sprowadzają się do prostej negacji wniosków bilansu.”"
+  ],
+  [
+   "p",
+   "Jako dodatkowy powód sąd wskazał ochronę parku krajobrazowego. Zabudowa siedliskowa pozostała tam dopuszczalna."
+  ],
+  [
+   "p",
+   "**WSA w Gliwicach: interes prawny jest, wygranej nie ma.** Jedno z pierwszych orzeczeń o art. 13d w planie ogólnym to wyrok WSA w Gliwicach z 12.02.2026 r., [II SA/Gl 1501/25](https://orzeczenia.nsa.gov.pl/doc/8E2938BB3F). Sąd przyjął interes prawny skarżącego właściciela (czyli to, że plan dotyka jego własnego prawa do działki, a nie tylko jego oczekiwań):"
+  ],
+  [
+   "quote",
+   "„W ocenie Sądu zaskarżona uchwała narusza interes prawny skarżącego w odniesieniu do wyżej wymienionych trzech działek stanowiących jego własność, gdyż ingeruje w treść uprawnień, jakie przysługują mu w ramach ich własności.”"
+  ],
+  [
+   "p",
+   "Skargę jednak oddalił. Art. 13d ust. 1 („w pierwszej kolejności”) nie nakazuje przenosić do stref mieszkaniowych wszystkich terenów mieszkaniowych z planów miejscowych. Bilans policzono zgodnie z rozporządzeniem, a chłonność mieściła się tam w limicie 130%. Uwagę skarżącego ujęto w raporcie z konsultacji z uzasadnieniem."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: WSA chronił dotychczasowe przeznaczenie, NSA to skorygował.** WSA w Gdańsku wyrokiem z 12.06.2024 r., II SA/Gd 715/23, stwierdził nieważność studium co do kilkunastu działek rodziny, które wcześniej były przeznaczone pod domy. W uzasadnieniu napisał: „Dokonanie jednak przedmiotowych zmian musi być poprzedzone dokładną analizą i oceną stanu faktycznego, jaki istnieje na terenie objętym projektem studium”. NSA wyrokiem z 2.12.2025 r., II OSK 2374/24, uchylił ten wyrok i przekazał sprawę do ponownego rozpoznania. Wskazał, że WSA musi najpierw ocenić twierdzenie gminy o nadwyżce terenów pod budownictwo."
+  ],
+  [
+   "p",
+   "**Bilans działa w obie strony.** Gmina nie może też „dopisać” terenów z życzliwości. Wojewoda Lubelski rozstrzygnięciem nadzorczym (czyli aktem, którym wojewoda stwierdza nieważność uchwały gminy) z 5.01.2026 r., IF-II.4131.64.2025, unieważnił plan ogólny gminy wiejskiej. Chłonność przekraczała 130% zapotrzebowania, a gmina wyznaczyła kilkanaście stref zagrodowych na terenach rolnych, łąkach i lasach. Wojewoda napisał, że gmina „nie mogła wyznaczyć stref wielofunkcyjnych z zabudową mieszkaniową oraz zagrodową wykraczających poza obszary, o których mowa w przywołanym powyżej art. 13d ust. 1 u.p.z.p.” W tej sprawie wojewoda unieważnił cały plan, choć od grudnia 2025 r. może stwierdzić nieważność także w części."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "Kolejność zależy od etapu planu w Twojej gminie."
+  ],
+  [
+   "p",
+   "**Plan w konsultacjach: uwaga.** Zbieranie uwag trwa co najmniej 28 dni (art. 8j pkt 1 u.p.z.p.). Projekt z uzasadnieniem wójt udostępnia w Rejestrze (czyli w Rejestrze Urbanistycznym, publicznym serwisie z dokumentami planistycznymi, art. 13i ust. 3 pkt 7). W uwadze nie proś o „tereny budowlane”. Wskaż konkretny błąd w liczbach:"
+  ],
+  [
+   "ol",
+   [
+    "**Nieaktualne dane.** Czy dane są aktualne na dzień wystąpienia o opinie i uzgodnienia projektu (art. 13ba u.p.z.p.), a co najmniej na dzień przystąpienia do planu (§ 3 ust. 12 rozporządzenia)?",
+    "**Zawyżona chłonność.** Czy jako „niezabudowane” policzono działki z nowymi domami albo tereny, na których nie da się budować? Czy przyjęto intensywność zabudowy niepodobną do zabudowy wiejskiej (§ 3 ust. 11 pkt 2)?",
+    "**Minimum i strategia.** Czy gmina skorzystała z minimum 300, 500 albo 1000 osób (§ 3 ust. 9)? Czy strategia rozwoju gminy określa szczególne potrzeby mieszkaniowe (§ 3 ust. 10)? To „dopuszcza się”, nie obowiązek gminy, ale brak wyjaśnienia jest argumentem.",
+    "**Nierówne traktowanie.** Jeżeli w limicie 130% gmina wybrała jedne pola, a pominęła porównywalne, musi to uzasadnić (art. 1 ust. 3 i art. 13h ust. 2 pkt 1 i 4 u.p.z.p.).",
+    "**Brak obliczeń.** Uzasadnienie bez obliczeń narusza art. 13h ust. 2 pkt 1."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw liczę chłonność i zapotrzebowanie od nowa, na danych, które gmina powinna była przyjąć. Dołącz wyliczenie, zdjęcia nowych domów z datą i mapę. Rozpatrzenia uwagi nie zaskarżysz do sądu (art. 8l u.p.z.p.), dlatego najlepiej opisać wszystko już w uwadze."
+  ],
+  [
+   "p",
+   "**Plan uchwalony: pismo do wojewody.** Wojewoda może stwierdzić nieważność planu także w części, również pierwszego planu ogólnego (art. 51a ustawy z 7.07.2023). Ma na to 30 dni od doręczenia mu uchwały (art. 91 ust. 1 ustawy o samorządzie gminnym). Później może już tylko zaskarżyć plan do sądu (art. 93 ust. 1). Pismo ma sens w tym oknie i powinno wskazać konkretne naruszenie."
+  ],
+  [
+   "p",
+   "**Plan obowiązuje: skarga do WSA.** Skargę z art. 101 ust. 1 ustawy o samorządzie gminnym składasz bez terminu, za pośrednictwem rady gminy (art. 53 § 2a i art. 54 § 1 p.p.s.a.). Wpis wynosi 300 zł. Musisz wykazać, że plan narusza Twój interes prawny, i przedstawić kontrobliczenia. Piszę o tym szerzej w tekście Skarga na plan ogólny gminy: kto może ją złożyć, w jakim terminie i kiedy lepiej pisać do wojewody."
+  ],
+  [
+   "p",
+   "**Dłuższa droga: zmiana planu ogólnego**, np. po przyjęciu strategii rozwoju z uzasadnionymi potrzebami mieszkaniowymi (§ 3 ust. 10)."
+  ],
+  [
+   "h2",
+   "6. Przykład obliczenia"
+  ],
+  [
+   "p",
+   "Liczby są ilustracyjne i zaokrąglone. Gmina ma 6000 mieszkańców. Prognoza na 20 lat to 5400 osób, więc M20 = 5400 + 5% = 5670. Łączna powierzchnia mieszkań (PUM0) to 250 000 m². Dziś na osobę przypada 41 m², 10 lat temu 35 m². P20 = 3 × 41 − 2 × 35 = 53 m²."
+  ],
+  [
+   "p",
+   "Zapotrzebowanie: 5670 − 250 000 / 53 ≈ 5670 − 4717 ≈ 950 osób. To mniej niż 1000, więc gmina może przyjąć 1000 (§ 3 ust. 9 pkt 1). Górny limit chłonności stref mieszkaniowych to 130% × 1000 = 1300 osób."
+  ],
+  [
+   "p",
+   "Jeżeli stare studium dawało tereny dla ok. 5000 nowych mieszkańców, a same luki i niezabudowane części planów miejscowych dają już ok. 1500, gmina musi zostawić strefy tylko na obszarach z art. 13d ust. 1. Wieś traci resztę, czyli rząd dwóch trzecich dawnych terenów."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy gmina zabrała mi działkę budowlaną?"
+  ],
+  [
+   "p",
+   "Nie w sensie prawnym. Studium nie dawało prawa do zabudowy. Plan ogólny odebrał perspektywę zabudowy, a od 1.09.2026 warunki zabudowy zależą od strefy w planie ogólnym."
+  ],
+  [
+   "h3",
+   "Czy mój plan miejscowy z zabudową mieszkaniową przepada?"
+  ],
+  [
+   "p",
+   "Tereny mieszkaniowe z planów miejscowych mają pierwszeństwo przy wyznaczaniu stref (art. 13d ust. 1). Według WSA w Gliwicach nie oznacza to jednak, że wszystkie muszą trafić do stref mieszkaniowych. Szerzej o strefach piszę w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "h3",
+   "Czy mogę zaskarżyć odrzucenie mojej uwagi?"
+  ],
+  [
+   "p",
+   "Nie. Propozycja rozpatrzenia uwag nie podlega zaskarżeniu do sądu administracyjnego (art. 8l u.p.z.p.). Zostaje skarga na sam plan ogólny albo pismo do wojewody."
+  ],
+  [
+   "h3",
+   "Czy gmina zapłaci za spadek wartości pola?"
+  ],
+  [
+   "p",
+   "Odszkodowanie z art. 36 ust. 1 u.p.z.p. przysługuje w związku z uchwaleniem albo zmianą planu miejscowego. Przepis nie wymienia planu ogólnego. Odpowiadam na to szerzej w tekście Odszkodowanie za plan ogólny – czy gmina zapłaci za spadek wartości działki?"
   ]
  ]
 },
@@ -15573,6 +19789,931 @@ window.BLOG.push(
   [
    "p",
    "Tak. Rada może wycofać zgodę, a wójt odstąpić od negocjacji, do czasu zawarcia umowy urbanistycznej."
+  ]
+ ]
+},
+{
+ "slug": "plan-ogolny-teren-zalewowy-zakaz-zabudowy-wody-polskie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrys z projektu planu ogólnego albo decyzję Wód Polskich, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Teren zalewowy w planie ogólnym: czy jest zakaz zabudowy i co z uzgodnieniem Wód Polskich",
+ "metaTitle": "Teren zalewowy a plan ogólny: zakaz zabudowy i Wody Polskie",
+ "metaDesc": "Działka na obszarze szczególnego zagrożenia powodzią? Pokazuję, kiedy Wody Polskie mogą odmówić uzgodnienia planu lub WZ i jak zwiększyć szansę na dom.",
+ "excerpt": "Ustawa od 2018 r. nie zakazuje wprost budowy na terenach zalewowych. O zabudowie decyduje uzgodnienie z Wodami Polskimi, a plan uchwalony bez niego może zostać unieważniony przez sąd.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "plan ogólny gminy",
+  "tereny zalewowe",
+  "obszar szczególnego zagrożenia powodzią",
+  "Wody Polskie",
+  "uzgodnienie",
+  "warunki zabudowy"
+ ],
+ "cover": "/assets/blog-plan-ogolny-teren-zalewowy-zakaz-zabudowy-wody-polskie.jpg",
+ "coverAlt": "Okładka wpisu: „Działka nad rzeką bez domu?”, obok płaska łąka, rzeka z wierzbami i wał przeciwpowodziowy",
+ "related": [
+  "plan-ogolny",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy na terenie zalewowym obowiązuje zakaz budowy domu?",
+   "a": "Ogólnego zakazu w ustawie nie ma od 1.01.2018. Wyjątek to pas 50 m od stopy wału przeciwpowodziowego, gdzie obiekt budowlany wymaga zwolnienia decyzją Wód Polskich (art. 176 ust. 1 pkt 5 i ust. 4 Prawa wodnego). Plan i decyzja o warunkach zabudowy wymagają jednak uzgodnienia z Wodami Polskimi, nowy budynek – pozwolenia wodnoprawnego, a zakaz zabudowy może wynikać z ustaleń planu."
+  },
+  {
+   "q": "Skąd mam wiedzieć, czy moja działka jest na obszarze szczególnego zagrożenia powodzią?",
+   "a": "Z map zagrożenia powodziowego (art. 169 ust. 2 Prawa wodnego). Tam, gdzie map nie opracowano, liczą się studia ochrony przeciwpowodziowej."
+  },
+  {
+   "q": "Czy Wody Polskie mogą odmówić uzgodnienia bez podania przyczyny?",
+   "a": "Nie. Odmowa jest decyzją, a ustawa wymienia pięć przyczyn odmowy (art. 166 ust. 10). Decyzja powinna wskazać, która z nich zachodzi w tej sprawie."
+  },
+  {
+   "q": "Czy gmina może uchwalić plan z domami mimo odmowy Wód Polskich?",
+   "a": "Może uchwalić, ale taki plan jest zagrożony. W sprawie II SA/Wr 198/23 sąd stwierdził nieważność całego planu uchwalonego mimo odmów uzgodnienia, m.in. z powodu braku uzgodnienia."
+  },
+  {
+   "q": "Czy Wody Polskie mogą odkupić moją działkę?",
+   "a": "W szczególnie uzasadnionych przypadkach mogą ją nabyć za zgodą właściciela, ale tylko na obszarze, gdzie prawdopodobieństwo powodzi wynosi co najmniej 10% (art. 258a ust. 1 Prawa wodnego). Nie jest to roszczenie właściciela."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz łąkę kilkaset metrów od rzeki. Gmina przygotowuje plan ogólny, a Ty chcesz, żeby Twoja działka była pod dom. Na mapie widzisz jednak, że to teren zalewowy, który zalewa woda stuletnia. Sąsiad mówi, że „tam jest zakaz zabudowy”, urzędnik mówi, że „decydują Wody Polskie”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Obaj mają trochę racji i obaj się mylą. Ogólnego ustawowego zakazu budowy na terenach zalewowych od 2018 r. nie ma (osobna reguła dotyczy pasa 50 m od wału). Jest za to obowiązek uzgodnienia z Wodami Polskimi, a plan, który go obchodzi, jest zagrożony przy kontroli wojewody i sądu. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Rodzina ma łąkę o powierzchni ok. 3000 m² na skraju miasteczka, ok. 200 m od rzeki. Cała działka leży na obszarze, który według map zagrożenia powodziowego zalewa woda o prawdopodobieństwie 1% (potocznie: woda stuletnia)."
+  ],
+  [
+   "p",
+   "Gmina sporządza plan miejscowy. W pierwszym projekcie działka i dwie sąsiednie mają przeznaczenie pod usługi i obsługę rolnictwa. Wody Polskie uzgadniają ten projekt z warunkami: bez kondygnacji podziemnych, parter ponad poziomem wód powodziowych, bez przydomowych oczyszczalni ścieków, materiały wodoodporne."
+  ],
+  [
+   "p",
+   "Właściciele składają wniosek, żeby na łące mogły stanąć domy. Gmina go uwzględnia i zmienia przeznaczenie na zabudowę jednorodzinną z usługami. Zmienionego projektu nie wysyła już do Wód Polskich. Uznaje, że wystarczy uzgodnienie wydane dla wersji usługowej. Rada uchwala plan."
+  ],
+  [
+   "p",
+   "Wojewoda kwestionuje uchwałę. Gmina dopiero wtedy prosi Wody Polskie o uzgodnienie. Te odmawiają: zabudowa mieszkaniowa zwiększy potencjalne straty powodziowe i może zmienić warunki przepływu wód. Wojewoda składa skargę do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "p",
+   "Sąd stwierdza nieważność planu w części dotyczącej tego terenu. Dla właścicieli wynik jest niekorzystny: działka wraca do stanu bez planu miejscowego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Właściciele byli przekonani, że skoro rada uchwaliła plan z domami, sprawa jest zamknięta. Tymczasem uzgodnienie z Wodami Polskimi dotyczyło innej wersji projektu. Zmiana przeznaczenia z usług na domy to zmiana, którą organ uzgadniający musi ocenić na nowo."
+  ],
+  [
+   "p",
+   "Kiedy analizuję działkę nad rzeką, zaczynam od mapy zagrożenia powodziowego, nie od planu. Potem sprawdzam w dokumentacji planistycznej, czy decyzja Wód Polskich dotyczy tej wersji projektu, która została uchwalona. Jeżeli nie, „korzystny” plan jest zagrożony."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Czym jest teren zalewowy w rozumieniu ustawy.** Prawo wodne posługuje się pojęciem obszarów szczególnego zagrożenia powodzią. Według art. 16 pkt 34 ustawy Prawo wodne to m.in.:"
+  ],
+  [
+   "quote",
+   "„a) obszary, na których prawdopodobieństwo wystąpienia powodzi jest średnie i wynosi 1 %, b) obszary, na których prawdopodobieństwo wystąpienia powodzi jest wysokie i wynosi 10 %”"
+  ],
+  [
+   "p",
+   "Do tych obszarów należą też tereny między linią brzegu a wałem przeciwpowodziowym oraz pas techniczny. Granice wynikają z map zagrożenia powodziowego (art. 169 ust. 2). Tam, gdzie map nie opracowano, obowiązek uzgodnienia obejmuje obszary ze studiów ochrony przeciwpowodziowej (art. 550 ust. 1)."
+  ],
+  [
+   "p",
+   "**Ogólnego zakazu zabudowy w ustawie już nie ma.** Dawne Prawo wodne z 2001 r. w art. 88l zabraniało na tych obszarach m.in. budowy obiektów budowlanych, a dyrektor regionalnego zarządu gospodarki wodnej (RZGW) mógł decyzją zwolnić od zakazu. Ta ustawa przestała obowiązywać z dniem 1.01.2018. Na samych terenach zalewowych obecne Prawo wodne zakazuje tylko wybranych działań, np. gromadzenia ścieków, przetwarzania odpadów i lokalizowania nowych cmentarzy (art. 77 ust. 1 pkt 3). Zwolnienie z art. 77 ust. 3 dotyczy tych zakazów, nie budowy domu. Szambo przy domu bez kanalizacji to jednak gromadzenie ścieków, więc może wymagać takiego zwolnienia oraz pozwolenia wodnoprawnego (art. 390 ust. 1 pkt 2)."
+  ],
+  [
+   "p",
+   "**Wyjątek: pas przy wale.** Art. 176 ust. 1 pkt 5 Prawa wodnego zakazuje wykonywania obiektów budowlanych w odległości mniejszej niż 50 m od stopy wału przeciwpowodziowego. Wody Polskie mogą w drodze decyzji zwolnić z tego zakazu, jeżeli nie wpłynie to na szczelność lub stabilność wału (art. 176 ust. 4). Przy działce blisko wału mierzę tę odległość na samym początku."
+  ],
+  [
+   "p",
+   "**Zamiast zakazu jest uzgodnienie.** Art. 166 ust. 2 Prawa wodnego stanowi, że projekty m.in. planu ogólnego gminy, miejscowego planu zagospodarowania przestrzennego i decyzji o warunkach zabudowy (WZ):"
+  ],
+  [
+   "quote",
+   "„wymagają uzgodnienia z Wodami Polskimi w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią.”"
+  ],
+  [
+   "p",
+   "Uzgodnienia Wody Polskie dokonują w drodze decyzji (art. 166 ust. 5). W decyzji określa się wymagania lub warunki dla planowanej zabudowy i zagospodarowania (ust. 8)."
+  ],
+  [
+   "p",
+   "**Kiedy Wody Polskie odmówią.** Art. 166 ust. 10 zawiera zamknięty katalog przyczyn:"
+  ],
+  [
+   "quote",
+   "„Uzgodnienia, o którym mowa w ust. 2, odmawia się, jeżeli planowana zabudowa lub planowane zagospodarowanie terenu położonego na obszarze szczególnego zagrożenia powodzią: 1) naruszają ustalenia planu gospodarowania wodami na obszarze dorzecza; 2) naruszają ustalenia planu zarządzania ryzykiem powodziowym; 3) stanowią zagrożenie dla ochrony zdrowia ludzi, środowiska i dóbr kultury wpisanych do rejestru zabytków; 4) naruszają funkcjonowanie infrastruktury krytycznej (...); 5) utrudniają zarządzanie ryzykiem powodziowym.”"
+  ],
+  [
+   "p",
+   "**Plan ogólny.** Ustawa o planowaniu i zagospodarowaniu przestrzennym (u.p.z.p.) każe uwzględnić obszary szczególnego zagrożenia powodzią jako uwarunkowanie planu ogólnego (art. 13b pkt 3 lit. b). Wójt, burmistrz albo prezydent miasta występuje o uzgodnienie projektu planu ogólnego z dyrektorem regionalnego zarządu gospodarki wodnej Wód Polskich (art. 13i ust. 3 pkt 5 lit. b), a potem wprowadza zmiany wynikające z dokonanych uzgodnień (pkt 6). To uzgodnienie także następuje w drodze decyzji z art. 166 ust. 5 Prawa wodnego (art. 24 ust. 1 u.p.z.p.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Opublikowane wyroki dotyczą planów miejscowych. Dla planu ogólnego ustawa przewiduje ten sam mechanizm uzgodnienia decyzją Wód Polskich, więc wnioski z tych wyroków przenoszę na plan ogólny przez analogię, a nie jako gotową tezę sądu o planie ogólnym."
+  ],
+  [
+   "p",
+   "**WSA we Wrocławiu, wyrok z 18.05.2021, II SA/Wr 27/21.** Na tym wyroku oparłem opisany kazus. Gmina zmieniła przeznaczenie terenu na obszarze zalewowym na zabudowę jednorodzinną z usługami po uzyskaniu uzgodnienia dla wersji, która przewidywała tam głównie usługi i obsługę rolnictwa, a zabudowę jednorodzinną z usługami tylko na części terenu. Sąd uznał brak ponownego uzgodnienia za istotne naruszenie trybu i stwierdził nieważność planu w części dotyczącej tego terenu. Wyjaśnił, że taka zmiana projektu:"
+  ],
+  [
+   "quote",
+   "„pozostaje bowiem w takim wypadku wbrew wiążącemu dla organu stanowiącego gminy uzgodnieniu w tym przypadku z dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie.”"
+  ],
+  [
+   "p",
+   "Gmina broniła się, że zachowała wszystkie warunki z uzgodnienia, a nowe przeznaczenie odpowiada wcześniejszemu planowi dla tego terenu. Sąd tego nie przyjął. Rozstrzygające było to, że rada uchwaliła plan w innym kształcie niż uzgodniony, a Wody Polskie nawet po uchwaleniu nie zgodziły się na taką zabudowę. Orzeczenia, które przy podobnej zmianie przeznaczenia uznałoby brak ponownego uzgodnienia za nieistotny, nie znalazłem."
+  ],
+  [
+   "p",
+   "**WSA we Wrocławiu, wyrok z 10.10.2023, II SA/Wr 198/23.** Plan wsi nad dużą rzeką obejmował tereny zalewane przez wodę dziesięcioletnią i stuletnią. Organ uzgadniający kilka razy odmówił uzgodnienia, a rada mimo to uchwaliła plan. Po uchwaleniu planu Wody Polskie znów odmówiły, powołując art. 166 ust. 10 pkt 3 i 5. Sąd stwierdził nieważność całej uchwały, m.in. z powodu braku uzgodnienia (wskazał też inne wady, np. nierozpatrzenie części uwag). W uzasadnieniu czytamy:"
+  ],
+  [
+   "quote",
+   "„Organ uzgadniający może bowiem skutecznie zablokować uchwalenie planu w kształcie przyjętym przez organ sporządzający ponieważ sama odmowa uzgodnienia oznacza niemożność uchwalenia planu miejscowego w planowanym kształcie.”"
+  ],
+  [
+   "p",
+   "Sąd podkreślił też, że tylko organ uzgadniający może ocenić, jak powinny przebiegać granice obszarów szczególnego zagrożenia powodzią i jakie ustalenia planu z nich wynikają."
+  ],
+  [
+   "p",
+   "Wniosek z obu wyroków jest prosty. Plan, który dopuszcza domy na terenie zalewowym bez ważnego uzgodnienia, nie jest dla właściciela prezentem. To ryzyko, które może się zrealizować przy kontroli wojewody."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**1. Sprawdź, czy działka w ogóle leży na obszarze szczególnego zagrożenia powodzią.** Porównaj granice działki z mapą zagrożenia powodziowego. Liczy się to, czy to obszar wody 1%, 10%, międzywale albo pas techniczny. Sam fakt, że „kiedyś zalało”, nie przesądza sprawy."
+  ],
+  [
+   "p",
+   "**2. Na etapie planu ogólnego złóż uwagę z konkretem.** Plan ogólny nie określa szczegółowych wymagań dla budynku (posadowienie, piwnica, poziom posadzki). Wyznacza strefę planistyczną z ogólnymi wskaźnikami zabudowy i obszar uzupełnienia zabudowy, więc uwaga powinna dotyczyć tego, czy działka ma do nich trafić. Nie pisz tylko „proszę o strefę mieszkaniową”. Pokaż, że dom da się tam postawić z zachowaniem wymagań dla terenów zalewowych: parter ponad poziomem wody 1%, bez kondygnacji podziemnej, budynek ustawiony względem kierunku przepływu, bez przydomowej oczyszczalni. Taki zakres wymagań przewidują § 2 i § 3 rozporządzenia z 24.01.2019 (Dz.U. 2019 poz. 244). Szczegóły budynku wrócą na etapie planu miejscowego albo warunków zabudowy. Piszę o tym szerzej w tekście Uwagi do planu ogólnego: do kiedy, jak je napisać i co dalej."
+  ],
+  [
+   "p",
+   "**3. Sprawdź, czy uzgodnienie dotyczy uchwalonej wersji.** W dokumentacji planistycznej szukaj decyzji dyrektora RZGW Wód Polskich. Porównaj jej datę i zakres z wersją projektu, którą uchwaliła rada. Jeżeli po uzgodnieniu zmieniono przeznaczenie terenu zalewowego, a ponownego uzgodnienia nie ma, plan może mieć wadę trybu. Możliwą drogę opisuję w tekście Skarga na plan ogólny gminy: kto może ją złożyć, w jakim terminie i kiedy lepiej pisać do wojewody."
+  ],
+  [
+   "p",
+   "**4. Przy odmowie uzgodnienia czytaj uzasadnienie pod kątem art. 166 ust. 10.** Odmowa następuje w drodze decyzji (art. 166 ust. 11). Sprawdzam w niej trzy rzeczy: którą z pięciu przesłanek wskazano, czy organ odniósł ją do tej konkretnej działki i czy rozważył uzgodnienie z warunkami z ust. 8. Stroną tej decyzji jest tylko wnioskodawca (art. 166 ust. 6). Przy planie ogólnym i miejscowym to wójt, burmistrz albo prezydent miasta, przy warunkach zabudowy – organ, który prowadzi postępowanie. Właściciel działki zwykle nie jest więc stroną i sam się od tej decyzji nie odwoła. Może poprosić wójta, żeby wniósł odwołanie do Prezesa Wód Polskich (organ wyższego stopnia, art. 14 ust. 3) w terminie 14 dni od doręczenia (art. 129 § 2 Kodeksu postępowania administracyjnego). Przy planie zostają mu uwaga do projektu, pismo do wojewody albo skarga na uchwalony plan, a przy WZ – odwołanie od decyzji odmawiającej warunków zabudowy. Pamiętaj jednak, że odmowa Wód Polskich jest przy WZ osobną decyzją. Odwołanie od niej wnosi organ prowadzący sprawę WZ jako wnioskodawca, a w odwołaniu od odmowy warunków zabudowy zarzuty wobec stanowiska Wód Polskich mają ograniczone znaczenie."
+  ],
+  [
+   "p",
+   "**5. Zmień projekt, zanim zaczniesz spór.** Mniejsza powierzchnia zabudowy, brak piwnicy, podniesiona posadzka i inne usytuowanie budynku mogą odpowiadać wprost na zarzut z decyzji. Wody Polskie przy uzgodnieniu uwzględniają m.in. proponowaną zabudowę (art. 166 ust. 3). Nie mogę obiecać, że zmieniony projekt zaakceptują."
+  ],
+  [
+   "h2",
+   "6. Plan ogólny a tereny zalewowe od 1.09.2026: dwa sita dla działki bez planu miejscowego"
+  ],
+  [
+   "p",
+   "Studia obowiązywały najdłużej do 31.08.2026 (art. 65 ust. 1 ustawy z 7.07.2023). Na wniosek złożony od 1.09.2026 decyzję o warunkach zabudowy wydaje się tylko w gminie, w której wszedł w życie plan ogólny (art. 59 ust. 3 tej ustawy). Nowa zabudowa wymaga położenia terenu w obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.). Dotychczasowe plany miejscowe zachowują moc (art. 67 ust. 1)."
+  ],
+  [
+   "p",
+   "Działka na terenie zalewowym bez planu miejscowego przechodzi więc dwa etapy:"
+  ],
+  [
+   "ol",
+   [
+    "**Plan ogólny.** Strefa i obszar uzupełnienia zabudowy. Projekt planu ogólnego w części na obszarze zalewowym wymaga uzgodnienia decyzją Wód Polskich.",
+    "**Warunki zabudowy.** Projekt decyzji o warunkach zabudowy znów wymaga uzgodnienia z dyrektorem RZGW Wód Polskich (art. 53 ust. 4 pkt 11 w zw. z art. 64 ust. 1 u.p.z.p.). Decyzja musi też być zgodna z przepisami odrębnymi (art. 61 ust. 1 pkt 5)."
+   ]
+  ],
+  [
+   "p",
+   "Na „milczące uzgodnienie” z art. 53 ust. 5 u.p.z.p. nie licz: w zakresie obszarów szczególnego zagrożenia powodzią uzgodnienia dokonuje się w drodze decyzji (art. 53 ust. 5d)."
+  ],
+  [
+   "p",
+   "Na końcu jest jeszcze pozwolenie wodnoprawne. Art. 390 ust. 1 pkt 1 lit. b Prawa wodnego wymaga go na lokalizowanie nowych obiektów budowlanych na obszarach szczególnego zagrożenia powodzią. Przed wnioskiem o WZ przejdź kroki z tekstu Jak sprawdzić, czy dostanę warunki zabudowy – 4 kroki przed wnioskiem."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy na terenie zalewowym obowiązuje zakaz budowy domu?"
+  ],
+  [
+   "p",
+   "Ogólnego zakazu w ustawie nie ma od 1.01.2018. Wyjątek to pas 50 m od stopy wału przeciwpowodziowego, gdzie obiekt budowlany wymaga zwolnienia decyzją Wód Polskich (art. 176 ust. 1 pkt 5 i ust. 4 Prawa wodnego). Plan i decyzja o warunkach zabudowy wymagają jednak uzgodnienia z Wodami Polskimi, nowy budynek – pozwolenia wodnoprawnego, a zakaz zabudowy może wynikać z ustaleń planu."
+  ],
+  [
+   "h3",
+   "Skąd mam wiedzieć, czy moja działka jest na obszarze szczególnego zagrożenia powodzią?"
+  ],
+  [
+   "p",
+   "Z map zagrożenia powodziowego (art. 169 ust. 2 Prawa wodnego). Tam, gdzie map nie opracowano, liczą się studia ochrony przeciwpowodziowej."
+  ],
+  [
+   "h3",
+   "Czy Wody Polskie mogą odmówić uzgodnienia bez podania przyczyny?"
+  ],
+  [
+   "p",
+   "Nie. Odmowa jest decyzją, a ustawa wymienia pięć przyczyn odmowy (art. 166 ust. 10). Decyzja powinna wskazać, która z nich zachodzi w tej sprawie."
+  ],
+  [
+   "h3",
+   "Czy gmina może uchwalić plan z domami mimo odmowy Wód Polskich?"
+  ],
+  [
+   "p",
+   "Może uchwalić, ale taki plan jest zagrożony. W sprawie II SA/Wr 198/23 sąd stwierdził nieważność całego planu uchwalonego mimo odmów uzgodnienia, m.in. z powodu braku uzgodnienia."
+  ],
+  [
+   "h3",
+   "Czy Wody Polskie mogą odkupić moją działkę?"
+  ],
+  [
+   "p",
+   "W szczególnie uzasadnionych przypadkach mogą ją nabyć za zgodą właściciela, ale tylko na obszarze, gdzie prawdopodobieństwo powodzi wynosi co najmniej 10% (art. 258a ust. 1 Prawa wodnego). Nie jest to roszczenie właściciela."
+  ]
+ ]
+},
+{
+ "slug": "granica-strefy-planu-ogolnego-przez-dzialke",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wyrys z planu ogólnego oraz mapę działki, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Granica strefy planu ogólnego przez działkę. Gdzie postawisz dom i co z resztą",
+ "metaTitle": "Granica strefy planu ogólnego przez działkę – co zrobić",
+ "metaDesc": "Przód działki w strefie mieszkaniowej, tył w strefie otwartej? Pokazuję, jak złożyć wniosek o WZ na część działki i kiedy walczyć o przesunięcie granicy.",
+ "excerpt": "Granica strefy planu ogólnego przecina działkę: z przodu dom, z tyłu strefa otwarta. Pokazuję, co decyduje o budowie, jak wyrysować teren we wniosku o WZ i co zrobić z resztą.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "plan ogólny",
+  "strefa planistyczna",
+  "strefa otwarta",
+  "warunki zabudowy dla części działki",
+  "obszar uzupełnienia zabudowy"
+ ],
+ "cover": "/assets/blog-granica-strefy-planu-ogolnego-przez-dzialke.jpg",
+ "coverAlt": "Okładka wpisu: „Dwie strefy na jednej działce”, obok długa wąska działka przy drodze z palikami z przodu i łąką w głębi",
+ "related": [
+  "plan-ogolny",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy granica strefy planu ogólnego może przecinać działkę?",
+   "a": "Tak. Plan ogólny dzieli obszar gminy na strefy w sposób rozłączny, a ustawa nie wymaga, żeby granica strefy biegła po granicy działek (art. 13c ust. 1 u.p.z.p.)."
+  },
+  {
+   "q": "Czy dostanę warunki zabudowy na część działki w strefie mieszkaniowej?",
+   "a": "Możesz, ale sądy traktują to jako wyjątek od zasady, że terenem inwestycji jest cała działka. Wyodrębniony fragment musi mieć cechy samodzielnej działki budowlanej (NSA, II OSK 515/24). Do tego teren musi leżeć w strefie z zabudową mieszkaniową i w obszarze uzupełnienia zabudowy, a spełnione muszą być pozostałe warunki z art. 61 ust. 1 u.p.z.p., m.in. dobre sąsiedztwo i dostęp do drogi publicznej."
+  },
+  {
+   "q": "Czy gmina może zawiesić mój wniosek o WZ, bo w projekcie planu ogólnego działka jest w strefie otwartej?",
+   "a": "WSA w Gliwicach uchylił takie zawieszenie, bo projekt planu ogólnego nie wiąże (II SA/Gl 380/26). To jeden wyrok sądu pierwszej instancji, a gmina może spróbować zawiesić postępowanie ponownie z lepszym uzasadnieniem. Na postanowienie o zawieszeniu masz 7 dni na zażalenie."
+  },
+  {
+   "q": "Czy plan miejscowy może przesunąć granicę strefy?",
+   "a": "Nie. Plan miejscowy musi mieścić się w profilu strefy obejmującej teren (art. 20 ust. 3 pkt 1 u.p.z.p.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Otwierasz projekt planu ogólnego gminy i widzisz, że granica strefy planu ogólnego biegnie przez działkę w poprzek. Pierwsze 30 m od drogi to strefa mieszkaniowa. Reszta, prawie 100 m, to strefa otwarta."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Czy postawisz tu dom? Zależy to od trzech rzeczy: daty wniosku o warunki zabudowy, przebiegu obszaru uzupełnienia zabudowy (czyli wyznaczonego w planie ogólnym obszaru, na którym w ogóle można dostać warunki zabudowy) i tego, jak wyrysujesz teren inwestycji."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel ma działkę o powierzchni ok. 3200 m², długą i wąską (ok. 25 × 130 m), prostopadłą do drogi gminnej, na skraju miasteczka. W 2025 r. gmina przedstawia projekt planu ogólnego. Pierwsze ok. 30 m od drogi to strefa wielofunkcyjna z zabudową mieszkaniową jednorodzinną. Cała reszta to strefa otwarta."
+  ],
+  [
+   "p",
+   "Tydzień później właściciel składa wniosek o warunki zabudowy dla domu jednorodzinnego. Burmistrz zawiesza postępowanie na 18 miesięcy, bo dom jest sprzeczny ze strefą otwartą z projektu i z przyszłym planem miejscowym. Samorządowe kolegium odwoławcze utrzymuje postanowienie."
+  ],
+  [
+   "p",
+   "Wojewódzki sąd administracyjny uchyla postanowienia obu instancji: projekt planu ogólnego nie wiąże, a prace nad planem miejscowym nie są zaawansowane. Burmistrz musi ponownie zająć się sprawą i nie może oprzeć zawieszenia na projekcie planu ogólnego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Pierwszy problem: gmina stosuje do wniosku strefę z projektu, choć projekt nikogo nie wiąże. Drugi pojawia się, gdy plan wejdzie w życie z tą samą granicą: na jakim kawałku działki dostaniesz warunki zabudowy, jak duży będzie dom i co z resztą."
+  ],
+  [
+   "p",
+   "Kiedy analizuję działkę przeciętą granicą strefy, zaczynam od wyrysu z planu ogólnego z granicami działek. Sprawdzam na nim dwie linie: granicę strefy i granicę obszaru uzupełnienia zabudowy. To nie jest ta sama linia."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Strefy dzielą obszar, nie działki.** Ustawa o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) stanowi:"
+  ],
+  [
+   "quote",
+   "„Obszar objęty planem ogólnym dzieli się w sposób rozłączny na strefy planistyczne.” (art. 13c ust. 1 u.p.z.p.)"
+  ],
+  [
+   "p",
+   "Ustawa nie wymaga, żeby granica strefy biegła po granicy działek. Jeżeli jednak granica strefy pokrywa się z granicą działki z ewidencji gruntów, wyznacza się ją z wykorzystaniem geometrii tej działki (art. 13g u.p.z.p.). O strefach piszę szerzej w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "p",
+   "**Co plan ogólny wiąże.** Strefy planistyczne, gminne standardy urbanistyczne i obszar uzupełnienia zabudowy stanowią podstawę prawną decyzji o warunkach zabudowy (art. 13a ust. 5 u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Co wolno w każdej strefie.** Profil funkcjonalny stref określa załącznik nr 1 do rozporządzenia w sprawie projektu planu ogólnego gminy (w brzmieniu od 30.06.2026). Dla naszej działki:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Strefa",
+     "Profil podstawowy",
+     "Min. powierzchnia biologicznie czynna"
+    ],
+    [
+     "SJ – wielofunkcyjna z zabudową mieszkaniową jednorodzinną",
+     "zabudowa mieszkaniowa jednorodzinna, usługi, komunikacja, zieleń urządzona, ogrody działkowe, infrastruktura techniczna",
+     "co najmniej 30% (gmina może ustalić więcej)"
+    ],
+    [
+     "SO – otwarta",
+     "m.in. teren rolnictwa z zakazem zabudowy, las, zieleń naturalna, wody, komunikacja, ogrody działkowe, infrastruktura techniczna",
+     "–"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Powierzchnia biologicznie czynna to, w uproszczeniu, grunt z roślinnością, niezabudowany i nieutwardzony. Strefa otwarta ma też profil dodatkowy (m.in. elektrownie słoneczne i wiatrowe, biogazownie), ale żaden jej profil nie obejmuje zabudowy mieszkaniowej ani zagrodowej. W strefie otwartej domu nie będzie ani z warunków zabudowy, ani z planu miejscowego."
+  ],
+  [
+   "p",
+   "**Strefa „obejmująca teren”.** Art. 54 ust. 2 u.p.z.p., stosowany odpowiednio do warunków zabudowy przez art. 64 ust. 1, wymaga ustalenia:"
+  ],
+  [
+   "quote",
+   "„funkcji zabudowy i zagospodarowania terenu mieszczącej się w profilu funkcjonalnym strefy planistycznej obejmującej teren (…)”"
+  ],
+  [
+   "p",
+   "oraz wskaźników w limitach tej strefy. W decyzji o warunkach zabudowy liczy się je od terenu z wniosku, a nie od całej działki (np. art. 2 pkt 35 lit. b u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Obszar uzupełnienia zabudowy.** Nowy dom na warunkach zabudowy wymaga, aby:"
+  ],
+  [
+   "quote",
+   "„teren jest położony na obszarze uzupełnienia zabudowy” (art. 61 ust. 1 pkt 1a u.p.z.p.)"
+  ],
+  [
+   "p",
+   "Tego wymogu nie stosuje się m.in. do odbudowy, rozbudowy i nadbudowy (art. 61 ust. 1a). Pozostałe warunki zostają: dobre sąsiedztwo, dostęp do drogi publicznej, uzbrojenie terenu (art. 61 ust. 1 pkt 1–6)."
+  ],
+  [
+   "p",
+   "**Data wniosku.** Do spraw wszczętych przed utratą mocy studium (najpóźniej 31.08.2026 r.) stosuje się dawne art. 54 i 61 u.p.z.p., bez wymogu obszaru uzupełnienia zabudowy (art. 59 ust. 2 ustawy z 7.07.2023 o zmianie u.p.z.p.). Wniosek złożony od 1.09.2026 r. można rozpatrzyć tylko w gminie z planem ogólnym (art. 59 ust. 3)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Nie znalazłem jeszcze wyroku o działce przeciętej granicą strefy obowiązującego planu ogólnego. Są za to wyroki o każdym elemencie problemu."
+  ],
+  [
+   "p",
+   "**Projekt planu ogólnego nie wiąże przy zawieszeniu.** WSA w Gliwicach wyrokiem z 17.06.2026 r., II SA/Gl 380/26, uchylił postanowienia o zawieszeniu postępowania w sprawie warunków zabudowy dla działki, która w projekcie planu ogólnego leżała w większości w strefie otwartej, a w mniejszej części w strefie mieszkaniowej jednorodzinnej. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Przyjęte w planie ogólnym przeznaczenie terenu wiąże zatem organ stanowiący gminy przy sporządzeniu planu miejscowego. Związanie to dotyczy jednak sytuacji, gdy plan ogólny został już uchwalony i funkcjonuje w obrocie prawnym.”"
+  ],
+  [
+   "p",
+   "Sąd wytknął też kolegium, że nie odniosło się do zarzutu wybiórczego zawieszania wniosków."
+  ],
+  [
+   "p",
+   "**Teren inwestycji może być częścią działki, ale to wyjątek.** NSA wyrokiem z 14.05.2026 r., II OSK 515/24, oddalił skargę kasacyjną właścicieli, którzy zawęzili teren inwestycji do fragmentu działki bez lasu. NSA przyznał, że orzecznictwo jest tu rozbieżne: część wyroków dopuszcza warunki zabudowy dla części działki, inne co do zasady ich nie dopuszczają, chyba że przemawiają za tym szczególne względy. Sam NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Objęcie zatem decyzją o warunkach zabudowy części działki ewidencyjnej jest dopuszczalne”"
+  ],
+  [
+   "p",
+   "Za sądem pierwszej instancji zastrzegł jednak, że to wyjątek od zasady, według której terenem inwestycji jest cała działka ewidencyjna:"
+  ],
+  [
+   "quote",
+   "„Chodzi o takie wyodrębnienie części działki ewidencyjnej, aby mogła stanowić potencjalnie samodzielną działkę ewidencyjną.”"
+  ],
+  [
+   "p",
+   "W tej sprawie fragment był nieregularny i wcięty w las, więc tego testu nie przeszedł. Sprawa toczyła się jeszcze według przepisów sprzed 3.01.2022 r. Szerzej o tej metodzie piszę w tekście Ustalenie warunków zabudowy dla części działki – czy to w ogóle możliwe?"
+  ],
+  [
+   "p",
+   "**Sama granica przez działkę.** Sądy oceniały podobne granice w studium (poprzedniku planu ogólnego) i w planach miejscowych."
+  ],
+  [
+   "p",
+   "NSA wyrokiem z 26.03.2026 r., II OSK 2413/25, oddalił skargę kasacyjną właścicielki działki, której nowe studium przeniosło teren usług z pasa przy drodze do narożnika, a resztę przeznaczyło na tereny rolne. Przez działkę biegła linia 15 kV. NSA napisał:"
+  ],
+  [
+   "quote",
+   "„Można zgodzić się ze skarżącą kasacyjnie, że korzystniejsze pod względem inwestycyjnym było ukształtowanie terenu części tej działki w poprzednim Studium ale biorąc pod uwagę przeznaczenie na tereny rolne taka zmiana była uzasadniona.”"
+  ],
+  [
+   "p",
+   "Inaczej WSA w Krakowie w wyroku z 27.03.2026 r., II SA/Kr 35/26. Plan miejscowy przeznaczył prawie całe działki skarżących na zieleń naturalną z zakazem zabudowy, a teren zabudowy dostała tylko niewielka część jednej działki. Sąd stwierdził nieważność planu w części i napisał:"
+  ],
+  [
+   "quote",
+   "„Interes skarżących został całkowicie zignorowany, wobec wyłączenia możliwości racjonalnego zagospodarowania (zabudowy) nieruchomości przez jej właścicieli.”"
+  ],
+  [
+   "p",
+   "Głównym powodem tego wyroku była niezgodność planu miejscowego ze studium. Przy planie ogólnym ten argument odpada, bo studium już nie ma. Zostaje zarzut przekroczenia władztwa planistycznego."
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika tyle: gmina nie musi dać właścicielowi najkorzystniejszego kształtu terenu budowlanego, ale pozbawienie go realnej możliwości zabudowy bez uzasadnienia może być przekroczeniem władztwa planistycznego."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Zamów wypis i wyrys z planu ogólnego.** Każdy ma do tego prawo (art. 30 ust. 1 u.p.z.p.). Opłata skarbowa to 30 zł za wypis do 5 stron i 20 zł za każdą stronę A4 wyrysu, nie więcej niż 200 zł. Sprawdź datę wejścia planu w życie i przebieg obu linii.",
+    "**Jeżeli złożyłeś wniosek, gdy w gminie obowiązywało jeszcze studium (najpóźniej do 31.08.2026 r.), pilnuj go.** Rozpatruje się go na dotychczasowych zasadach. Na postanowienie o zawieszeniu postępowania przysługuje zażalenie do samorządowego kolegium odwoławczego w terminie 7 dni od doręczenia (art. 101 § 3 i art. 141 § 2 k.p.a.). Na postanowienie kolegium przysługuje skarga do wojewódzkiego sądu administracyjnego w terminie 30 dni od doręczenia (art. 53 § 1 p.p.s.a.). Wskaż, że projekt planu ogólnego nie wiąże, i sprawdź, czy gmina zawiesza tylko część wniosków.",
+    "**Jeżeli składasz wniosek teraz, wyrysuj teren tylko w strefie mieszkaniowej.** Wniosek musi zawierać określenie granic terenu objętego wnioskiem (art. 52 ust. 2 pkt 1a w zw. z art. 64 ust. 1 u.p.z.p.). W takich sprawach rysuję teren inwestycji w całości w strefie SJ i w całości w obszarze uzupełnienia zabudowy. Resztę działki zostawiam poza wnioskiem. Teren w dwóch strefach to niepotrzebne ryzyko, bo ustawa nie mówi, co z nim.",
+    "**Sprawdź, czy ten kawałek przejdzie test działki budowlanej i pozostałe warunki.** Liczy się wielkość, kształt, dostęp do drogi i uzbrojenie (art. 2 pkt 12 u.p.z.p.). Prostokąt 25 × 30 m przy drodze ma na to szansę. Pas szerokości 10 m albo wąski klin już niekoniecznie. Sprawdź też dobre sąsiedztwo: czy co najmniej jedna działka sąsiednia, dostępna z tej samej drogi publicznej, jest zabudowana (art. 61 ust. 1 pkt 1).",
+    "**Policz dom od terenu, nie od działki.** Przy terenie 750 m² i minimalnej powierzchni biologicznie czynnej 30% co najmniej 225 m² musi pozostać biologicznie czynne. Gmina może ustalić wyższy wskaźnik, a maksymalny udział powierzchni zabudowy ustala w gminnym katalogu stref planistycznych (art. 13e ust. 2 u.p.z.p.). Sprawdź te wartości w planie ogólnym dla swojej strefy. Im mniejszy teren, tym mniejszy dom.",
+    "**Od 1.01.2027 złóż oświadczenie o prawie do dysponowania nieruchomością.** W sprawach wszczętych od tej daty decyzję wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane na terenie objętym wnioskiem (art. 63 ust. 1a u.p.z.p.). Wraz z wnioskiem składasz oświadczenie o tym prawie pod rygorem odpowiedzialności karnej (art. 63 ust. 1b). Wniosek i oświadczenie składa się na urzędowym formularzu, papierowym albo elektronicznym (art. 64b ust. 1)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Granica strefy planu ogólnego przez działkę: co z tyłem działki i czy przesuwać granicę"
+  ],
+  [
+   "p",
+   "**Tył działki nadal da się użytkować.** Ustawa stanowi:"
+  ],
+  [
+   "quote",
+   "„Plan ogólny nie stanowi podstawy prawnej: 1) decyzji innych niż wymienione w ust. 5 (…)” (art. 13a ust. 6 pkt 1 u.p.z.p.)"
+  ],
+  [
+   "p",
+   "Plan ogólny nie zmusza do zmiany dotychczasowego użytkowania: tył może zostać ogrodem, łąką, sadem albo uprawą. Nie licz jednak na budynek gospodarczy. Ustawa zwalnia niewielkie obiekty gospodarcze rolnika z dobrego sąsiedztwa i obszaru uzupełnienia zabudowy (art. 61 ust. 3 pkt 7), ale nie ze zgodności z profilem strefy. Profil podstawowy strefy otwartej to m.in. teren rolnictwa z zakazem zabudowy, a żaden profil tej strefy nie obejmuje zabudowy zagrodowej."
+  ],
+  [
+   "p",
+   "**Podział i sprzedaż tylnej części.** Przy gruncie wykorzystywanym rolniczo działkę mniejszą niż 0,3000 ha wydzielisz co do zasady tylko na powiększenie sąsiedniej nieruchomości albo regulację granic (art. 93 ust. 2a ustawy o gospodarce nieruchomościami). To może ułatwić sprzedaż tyłu sąsiadowi, który uprawia pole obok."
+  ],
+  [
+   "p",
+   "**Przesunięcie granicy strefy.** Wymaga zmiany planu ogólnego. Wniosek właściciela nie wszczyna procedury i nie daje roszczenia. Plan miejscowy granicy nie przesunie, bo musi ustalać przeznaczenie w profilu strefy obejmującej teren (art. 20 ust. 3 pkt 1 u.p.z.p.)."
+  ],
+  [
+   "p",
+   "Sprawdź też geometrię. Granica strefy biegnąca kilka metrów obok granicy działki z ewidencji może być błędem technicznym (art. 13g). To argument do wniosku o zmianę planu albo do skargi."
+  ],
+  [
+   "p",
+   "**Skarga na plan ogólny.** Może ją złożyć każdy, czyj interes prawny lub uprawnienie zostały naruszone uchwałą (art. 101 ust. 1 ustawy o samorządzie gminnym). Nie ma na nią terminu, ale nie złożysz jej, jeżeli sąd już orzekał w tej sprawie i skargę oddalił (art. 101 ust. 2). Wpis wynosi 300 zł. Ma sens, gdy gmina zostawiła skrawek bez realnej możliwości zabudowy i nie uzasadniła granicy. Szczegóły opisuję w tekście Skarga na plan ogólny gminy: kto może ją złożyć, w jakim terminie i kiedy lepiej pisać do wojewody."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy granica strefy planu ogólnego może przecinać działkę?"
+  ],
+  [
+   "p",
+   "Tak. Plan ogólny dzieli obszar gminy na strefy w sposób rozłączny, a ustawa nie wymaga, żeby granica strefy biegła po granicy działek (art. 13c ust. 1 u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Czy dostanę warunki zabudowy na część działki w strefie mieszkaniowej?"
+  ],
+  [
+   "p",
+   "Możesz, ale sądy traktują to jako wyjątek od zasady, że terenem inwestycji jest cała działka. Wyodrębniony fragment musi mieć cechy samodzielnej działki budowlanej (NSA, II OSK 515/24). Do tego teren musi leżeć w strefie z zabudową mieszkaniową i w obszarze uzupełnienia zabudowy, a spełnione muszą być pozostałe warunki z art. 61 ust. 1 u.p.z.p., m.in. dobre sąsiedztwo i dostęp do drogi publicznej."
+  ],
+  [
+   "h3",
+   "Czy gmina może zawiesić mój wniosek o WZ, bo w projekcie planu ogólnego działka jest w strefie otwartej?"
+  ],
+  [
+   "p",
+   "WSA w Gliwicach uchylił takie zawieszenie, bo projekt planu ogólnego nie wiąże (II SA/Gl 380/26). To jeden wyrok sądu pierwszej instancji, a gmina może spróbować zawiesić postępowanie ponownie z lepszym uzasadnieniem. Na postanowienie o zawieszeniu masz 7 dni na zażalenie."
+  ],
+  [
+   "h3",
+   "Czy plan miejscowy może przesunąć granicę strefy?"
+  ],
+  [
+   "p",
+   "Nie. Plan miejscowy musi mieścić się w profilu strefy obejmującej teren (art. 20 ust. 3 pkt 1 u.p.z.p.)."
+  ]
+ ]
+},
+{
+ "slug": "gabinet-w-domu-jednorodzinnym-plan-ogolny",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wypis z planu miejscowego albo decyzję o warunkach zabudowy oraz rzut domu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Plan ogólny a działalność gospodarcza w domu. Gabinet lekarski, gdy sąsiedzi protestują",
+ "metaTitle": "Działalność gospodarcza w domu a plan ogólny: gabinet",
+ "metaDesc": "Chcesz przyjmować pacjentów w domu, a sąsiad protestuje? Pokazuję, co wynika z planu ogólnego, a co rozstrzygają plan miejscowy, WZ i zgłoszenie.",
+ "excerpt": "Lekarka chce przyjmować pacjentów w części domu, sąsiad walczy na trzech frontach. Pokazuję, co tu znaczy plan ogólny, a co zgłoszenie zmiany sposobu użytkowania i limit 30%.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "plan ogólny",
+  "działalność gospodarcza w domu",
+  "zmiana sposobu użytkowania",
+  "gabinet lekarski",
+  "warunki zabudowy"
+ ],
+ "cover": "/assets/blog-gabinet-w-domu-jednorodzinnym-plan-ogolny.jpg",
+ "coverAlt": "Okładka wpisu: „Gabinet w domu – a sąsiedzi?”, obok dom jednorodzinny z osobnym bocznym wejściem i miejscami postojowymi",
+ "related": [
+  "plan-ogolny",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy plan ogólny zakazuje działalności gospodarczej w domu jednorodzinnym?",
+   "a": "Nie wprost. W strefie SJ profil podstawowy obejmuje teren usług, a plan ogólny nie stanowi podstawy prawnej decyzji innych niż decyzje o warunkach zabudowy i o lokalizacji inwestycji celu publicznego (art. 13a ust. 6 pkt 1 u.p.z.p.). Przy warunkach zabudowy sprawdź jednak, czy dom leży na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a)."
+  },
+  {
+   "q": "Czy na gabinet w domu potrzebuję pozwolenia na budowę?",
+   "a": "Co do zasady nie, wystarczy zgłoszenie zmiany sposobu użytkowania. Jeżeli przy okazji wykonujesz roboty wymagające pozwolenia na budowę, o zmianie rozstrzyga się w tym pozwoleniu (art. 71 ust. 5 pkt 1 i ust. 6 pkt 1 Pr.bud.)."
+  },
+  {
+   "q": "Ile domu mogę przeznaczyć na gabinet?",
+   "a": "Lokal użytkowy w domu jednorodzinnym może mieć do 30% powierzchni całkowitej budynku (art. 3 pkt 2a Pr.bud.). Plan miejscowy może mieć własny limit."
+  },
+  {
+   "q": "Czy sąsiad może zablokować gabinet samym protestem?",
+   "a": "Sam protest nie (WSA w Łodzi, II SA/Łd 965/23). Sąsiad musi wykazać konkretne uciążliwości."
+  },
+  {
+   "q": "Czy zgłoszenie bez sprzeciwu chroni mnie na zawsze?",
+   "a": "Nie zawsze. WSA w Opolu przyjął, że brak sprzeciwu nie zalegalizował usług ponad limit z planu miejscowego, a nadzór mógł po latach nakazać przywrócenie poprzedniego sposobu użytkowania (I SA/Op 173/24)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Prowadzisz praktykę lekarską i chcesz przyjmować pacjentów w części domu. Sąsiad mówi, że to osiedle, a nie przychodnia, i zapowiada skargi. Do tego gmina uchwaliła plan ogólny, a Ty nie wiesz, czy strefa mieszkaniowa pozwala na działalność gospodarczą w domu."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Plan ogólny rozstrzyga tu mniej, niż się wydaje. O gabinecie decydują przede wszystkim: plan miejscowy albo warunki zabudowy, zgłoszenie zmiany sposobu użytkowania i limit powierzchni usług w domu jednorodzinnym."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Lekarka internistka ma nowy dom na skraju wsi. W okolicy są domy, ogródki i pola, usług brak. Chce przyjmować pacjentów w części parteru: gabinet, poczekalnia w pomieszczeniu gospodarczym i toaleta wydzielona z garażu. To ok. 20% domu."
+  ],
+  [
+   "p",
+   "Planu miejscowego nie ma. Lekarka składa więc wniosek o warunki zabudowy dla zmiany sposobu użytkowania części domu na część usługową, jeszcze przed 1.09.2026 i przed planem ogólnym. Wójt ocenia go według dawnych zasad (kontynuacja funkcji z sąsiedztwa)."
+  ],
+  [
+   "p",
+   "Sąsiad odwołuje się od warunków zabudowy: w okolicy nie ma gabinetów, a pomieszczenia nie spełniają wymagań medycznych. Równolegle zawiadamia nadzór budowlany, że ścianki już postawiono, więc to samowola."
+  ],
+  [
+   "p",
+   "Wójt wydaje warunki zabudowy, kolegium je utrzymuje. Powiatowy inspektor umarza postępowanie, bo drobna przebudowa wnętrza nie wymagała pozwolenia ani zgłoszenia, a pacjentów jeszcze nie przyjmowano. Sąsiad w odwołaniu dorzuca nowy zarzut odstępstw od projektu domu. Wojewódzki inspektor z tego powodu uchyla umorzenie, a lekarka wnosi sprzeciw do sądu."
+  ],
+  [
+   "p",
+   "Sąd administracyjny oddala skargę sąsiada na warunki zabudowy, a w drugiej sprawie uchyla decyzję wojewódzkiego inspektora, bo ten wyszedł poza przedmiot sprawy. Teraz lekarka zgłasza zmianę sposobu użytkowania staroście i czeka 30 dni na ewentualny sprzeciw."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór dotyczy trzech rzeczy, każda ma inny tryb i organ:"
+  ],
+  [
+   "ul",
+   [
+    "czy gabinet pasuje do okolicy – to sprawa planu miejscowego albo warunków zabudowy;",
+    "czy wolno już przyjmować pacjentów – to zgłoszenie zmiany sposobu użytkowania do starosty;",
+    "czy gabinet przeszkadza sąsiadom – to podstawa sprzeciwu starosty, a poza tym sprawa cywilna."
+   ]
+  ],
+  [
+   "p",
+   "Plan ogólny wchodzi głównie w pierwszą z nich. Kiedy analizuję taką sprawę, zaczynam od pytania, czy dla działki obowiązuje plan miejscowy. Od tego zależy, jaki dokument dołączysz do zgłoszenia i gdzie sąsiad może protestować."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Gabinet to zmiana sposobu użytkowania.** Ustawa – Prawo budowlane (dalej: Pr.bud.) za zmianę sposobu użytkowania uznaje w szczególności:"
+  ],
+  [
+   "quote",
+   "„podjęcie bądź zaniechanie w obiekcie budowlanym lub jego części działalności zmieniającej warunki: bezpieczeństwa pożarowego, powodziowego, pracy, zdrowotne, higieniczno-sanitarne, ochrony środowiska bądź wielkość lub układ obciążeń” (art. 71 ust. 1 pkt 2 Pr.bud.)"
+  ],
+  [
+   "p",
+   "Przyjmowanie pacjentów zmienia warunki zdrowotne, higieniczno-sanitarne i pracy. Dlatego co do zasady wymaga zgłoszenia do starosty, i to przed zmianą (art. 71 ust. 2 i 4 Pr.bud.)."
+  ],
+  [
+   "p",
+   "**Co dołączasz do zgłoszenia.** Do zgłoszenia dołączasz m.in.:"
+  ],
+  [
+   "ul",
+   [
+    "zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności zamierzonego sposobu użytkowania z planem miejscowym albo, gdy planu nie ma, decyzję o warunkach zabudowy (art. 71 ust. 2 pkt 4);",
+    "ekspertyzę techniczną wykonaną przez osobę z uprawnieniami budowlanymi bez ograniczeń w odpowiedniej specjalności (art. 71 ust. 2 pkt 5)."
+   ]
+  ],
+  [
+   "p",
+   "**Kiedy wolno zacząć.** Gdy starosta w 30 dni od doręczenia zgłoszenia nie wniesie sprzeciwu, i nie później niż 2 lata od doręczenia (art. 71 ust. 4 Pr.bud.)."
+  ],
+  [
+   "p",
+   "**Kiedy starosta wnosi sprzeciw.** Gdy zmiana wymaga robót objętych pozwoleniem na budowę (art. 71 ust. 5 pkt 1), gdy może spowodować niedopuszczalne zagrożenia albo pogorszenie warunków zdrowotno-sanitarnych (pkt 3) oraz gdy zmiana:"
+  ],
+  [
+   "quote",
+   "„narusza ustalenia obowiązującego miejscowego planu zagospodarowania przestrzennego i innych aktów prawa miejscowego (…)” (art. 71 ust. 5 pkt 2 Pr.bud.)"
+  ],
+  [
+   "p",
+   "albo, gdy planu miejscowego nie ma, ustalenia decyzji o warunkach zabudowy."
+  ],
+  [
+   "p",
+   "Dla sąsiadów najważniejszy jest pkt 3 lit. d: sprzeciw wnosi się także, gdy zmiana może spowodować niedopuszczalne „wprowadzenie, utrwalenie bądź zwiększenie ograniczeń lub uciążliwości dla terenów sąsiednich”."
+  ],
+  [
+   "p",
+   "**Warunki zabudowy także dla zmiany sposobu użytkowania.** Gdy nie ma planu miejscowego, zmiana sposobu użytkowania budynku lub jego części wymaga decyzji o warunkach zabudowy (art. 59 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym, dalej: u.p.z.p.)."
+  ],
+  [
+   "p",
+   "**Plan ogólny.** Jest aktem prawa miejscowego (art. 13a ust. 7). Stanowi podstawę prawną decyzji o warunkach zabudowy i o lokalizacji inwestycji celu publicznego (art. 13a ust. 5). Dalej ustawa mówi:"
+  ],
+  [
+   "quote",
+   "„Plan ogólny nie stanowi podstawy prawnej: 1) decyzji innych niż wymienione w ust. 5 (…)” (art. 13a ust. 6 u.p.z.p.)"
+  ],
+  [
+   "p",
+   "Czy starosta przy zgłoszeniu bada plan ogólny? Przeciw: sprzeciw jest decyzją, a plan ogólny nie jest podstawą innych decyzji niż te z ust. 5. Za: art. 71 ust. 5 pkt 2 Pr.bud. mówi o „innych aktach prawa miejscowego”, a art. 13a ust. 6 pkt 2 wyłącza plan ogólny wprost tylko przy sprzeciwie od zgłoszenia robót. Moim zdaniem mocniejszy jest pkt 1, bo sprzeciw też jest decyzją. Nie znalazłem orzeczenia, które by to rozstrzygało."
+  ],
+  [
+   "p",
+   "**Ile usług zmieści dom jednorodzinny.** Art. 3 pkt 2a Pr.bud. definiuje budynek mieszkalny jednorodzinny jako budynek"
+  ],
+  [
+   "quote",
+   "„służący zaspokajaniu potrzeb mieszkaniowych, stanowiący konstrukcyjnie samodzielną całość, w którym dopuszcza się wydzielenie nie więcej niż dwóch lokali mieszkalnych albo jednego lokalu mieszkalnego i lokalu użytkowego o powierzchni całkowitej nieprzekraczającej 30 % powierzchni całkowitej budynku”"
+  ],
+  [
+   "p",
+   "**Wymagania medyczne.** Rozporządzenie Ministra Zdrowia o pomieszczeniach podmiotu wykonującego działalność leczniczą stanowi:"
+  ],
+  [
+   "quote",
+   "„Dopuszcza się lokalizowanie pomieszczeń, w których jest wykonywana praktyka zawodowa w lokalu mieszkalnym, pod warunkiem zapewnienia wyodrębnienia tego pomieszczenia od pomieszczeń innych użytkowników lokalu.” (§ 14 ust. 3)"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Nie znalazłem jeszcze wyroku o gabinecie w domu według nowego testu profilu strefy. Wyroki o warunkach zabudowy poniżej stosują dawny test kontynuacji funkcji. Aktualne zostaje to, że sam sprzeciw sąsiadów nie blokuje decyzji, a pomieszczenia medyczne ocenia organ rejestrowy, nie organ od warunków zabudowy."
+  ],
+  [
+   "p",
+   "**Gabinet uzupełnia zabudowę mieszkaniową.** WSA w Poznaniu wyrokiem z 17.03.2021 r., IV SA/Po 1893/20, oddalił skargę sąsiada na warunki zabudowy dla gabinetu lekarskiego w części domu jednorodzinnego. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Odnośnie zaś dopuszczalnego sąsiedztwa zabudowy mieszkalnej przyjmuje się, że budynkom mieszkalnym towarzyszyć mogą nie tylko budynki tego samego rodzaju, lecz także obiekty uzupełniające tę zabudowę (…)”"
+  ],
+  [
+   "p",
+   "Sąd uznał też, że organ wydający warunki zabudowy nie bada wymagań rozporządzenia Ministra Zdrowia. Pomieszczenia gabinetu ocenia organ prowadzący rejestr praktyk."
+  ],
+  [
+   "p",
+   "**Protest sąsiadów sam nie blokuje.** WSA w Łodzi wyrokiem z 23.01.2024 r., II SA/Łd 965/23, oddalił skargę sąsiada na warunki zabudowy dla małego zakładu krawieckiego w budynku gospodarczym na osiedlu domów. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Funkcja uzupełniająca zabudowę mieszkaniową to taka funkcja, która służy pomocniczo mieszkańcom danego terenu w ich codziennym życiu.”"
+  ],
+  [
+   "p",
+   "I dalej: „zasada dobrego sąsiedztwa nie może prowadzić do eliminowania inwestycji, które mogą być nawet kontrowersyjne społecznie.”"
+  ],
+  [
+   "p",
+   "**Nadzór budowlany bada to, o co toczy się sprawa.** WSA w Poznaniu wyrokiem z 10.06.2021 r., II SA/Po 98/21, uchylił decyzję wojewódzkiego inspektora, który uchylił umorzenie w sprawie gabinetu z powodu zarzutów zgłoszonych dopiero w odwołaniu. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Organ odwoławczy wyszedł więc poza granice rozpoznania sprawy przez organ I instancji, uchylając wydaną w sprawie decyzję z powodu niewyjaśnienia okoliczności wykraczających poza ramy postępowania wyznaczone przez jego przedmiot.”"
+  ],
+  [
+   "p",
+   "Sąd dodał, że nowe zarzuty można zbadać w odrębnym postępowaniu."
+  ],
+  [
+   "p",
+   "**Granica: plan miejscowy i zgłoszenie bez sprzeciwu.** WSA w Opolu wyrokiem z 18.07.2024 r., I SA/Op 173/24, oddalił skargę właścicielki domu, której nadzór nakazał przywrócić poprzedni sposób użytkowania części budynku (według Prawa budowlanego sprzed 2020 r.). Plan miejscowy dopuszczał w domu usługi do 30% powierzchni, prowadzone przez właściciela. Po dojściu żłobka dzierżawczyni usługi objęły ponad 2/3 powierzchni. Starosta nie wniósł sprzeciwu, a po latach sąsiedzi poszli do nadzoru. Sąd wskazał też, że inwestorka wyszła poza zakres zgłoszenia, i napisał:"
+  ],
+  [
+   "quote",
+   "„Sam fakt dokonania zgłoszenia właściwemu organowi nie przesądza bowiem jeszcze o legalności dokonanej zmiany sposobu użytkowania, także wówczas gdy organ ten nie wniósł sprzeciwu.”"
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy działkę obejmuje plan miejscowy.** Jeżeli tak, wystąp do wójta o zaświadczenie o zgodności gabinetu z planem. Sprawdź w planie limit usług, ich rodzaj i to, czy musi je prowadzić właściciel.",
+    "**Jeżeli planu miejscowego nie ma, złóż wniosek o warunki zabudowy dla zmiany sposobu użytkowania części domu.** W sprawach wszczętych od 1.01.2027 potrzebne jest prawo do dysponowania nieruchomością na cele budowlane i oświadczenie o nim (art. 63 ust. 1a–1b u.p.z.p.). Właściciel domu ten warunek spełnia.",
+    "**Policz powierzchnię dwa razy.** Ustawowy limit 30% liczy się od powierzchni całkowitej budynku. Plany miejscowe często liczą limit od powierzchni użytkowej.",
+    "**Wyodrębnij gabinet.** Pomieszczenie praktyki ma być oddzielone od pomieszczeń domowników (§ 14 ust. 3 rozporządzenia). Przy wpisie do rejestru w okręgowej radzie lekarskiej oświadczasz, że spełniasz warunki, a rada może to skontrolować (art. 111 ustawy o działalności leczniczej).",
+    "**Zamów ekspertyzę techniczną i złóż zgłoszenie** na papierze albo przez e-Budownictwo (art. 71 ust. 2b Pr.bud.). Jeżeli zmiana dotyczy warunków bezpieczeństwa pożarowego, dołączasz też ekspertyzę rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (art. 71 ust. 2a). Starosta może też przed upływem 30 dni wydać zaświadczenie o braku podstaw do sprzeciwu (art. 71 ust. 4c).",
+    "**Nie przyjmuj pacjentów przed upływem 30 dni.** Zgłoszenie po dokonaniu zmiany nie wywołuje skutków prawnych (art. 71 ust. 7). Przy zmianie bez zgłoszenia nadzór wstrzymuje użytkowanie, a potem pobiera opłatę legalizacyjną albo nakazuje przywrócić poprzedni sposób użytkowania (art. 71a Pr.bud.).",
+    "**Zaplanuj to, co widzi sąsiad:** miejsca postojowe na działce, osobne wejście, godziny przyjęć, urządzenia na zewnątrz."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli dostaniesz odmowę warunków zabudowy albo sprzeciw, masz 14 dni na odwołanie (art. 129 § 2 k.p.a.). Na decyzję kolegium (przy warunkach zabudowy) albo wojewody (przy sprzeciwie) przysługuje skarga do wojewódzkiego sądu administracyjnego w 30 dni. Wnosisz ją za pośrednictwem tego organu (art. 53 § 1 i art. 54 § 1 p.p.s.a.). Wpis od skargi na decyzję o warunkach zabudowy wynosi 500 zł."
+  ],
+  [
+   "h2",
+   "6. Plan ogólny a działalność gospodarcza w domu. Co może sąsiad"
+  ],
+  [
+   "p",
+   "**Warunki zabudowy po reformie.** Gmina nie bada już „kontynuacji funkcji”. Sprawdza, czy funkcja mieści się w profilu funkcjonalnym strefy planu ogólnego, czyli w katalogu przeznaczeń dopuszczonych w strefie (art. 54 ust. 2 pkt 1 lit. a i art. 64 ust. 1 u.p.z.p.). W strefie z zabudową mieszkaniową jednorodzinną (symbol SJ) profil podstawowy obejmuje m.in. „teren usług”. Mieści się w nim także teren usług zdrowia i pomocy społecznej (symbol UZ). Profil strefy SJ gabinetu więc nie wyklucza."
+  ],
+  [
+   "p",
+   "**Obszar uzupełnienia zabudowy.** Warunki zabudowy wymagają też, żeby działka leżała na obszarze uzupełnienia zabudowy, który gmina może wyznaczyć w planie ogólnym (art. 61 ust. 1 pkt 1a u.p.z.p.). Ustawa zwalnia z tego wymogu inwestycje „zmieniające zagospodarowanie terenu w sposób inny niż budowa obiektu budowlanego” (art. 61 ust. 1a pkt 1). Nie mówi jednak wprost, czy to obejmuje zmianę sposobu użytkowania, którą w art. 59 ust. 1 wymienia osobno. Orzeczenia na ten temat nie znalazłem. Dlatego najpierw sprawdzam w wyrysie z planu ogólnego, czy dom leży w tym obszarze. Dobre sąsiedztwo nadal obowiązuje, ale już tylko co do parametrów zabudowy (art. 61 ust. 1 pkt 1). Więcej o strefach piszę w tekście Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki."
+  ],
+  [
+   "p",
+   "**Bez planu ogólnego nie ma warunków zabudowy** na wniosek złożony od 1.09.2026 (art. 59 ust. 3 ustawy z 7.07.2023 o zmianie u.p.z.p.). Wnioski złożone wcześniej, zanim w gminie wszedł w życie plan ogólny, ocenia się według dawnych zasad (art. 59 ust. 2 tej ustawy). Szczegóły opisuję w tekście Warunki zabudowy a plan ogólny: co z wnioskiem złożonym przed planem, przed 1.09.2026 i przed 1.01.2027."
+  ],
+  [
+   "p",
+   "**Co może sąsiad.** Ma trzy drogi:"
+  ],
+  [
+   "ol",
+   [
+    "**Odwołanie od warunków zabudowy**, jeżeli jest stroną postępowania (art. 28 k.p.a.). Jak wygląda taka sprawa, opisuję w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad.",
+    "**Wniosek do nadzoru budowlanego**, gdy zmiana nastąpiła bez zgłoszenia albo wbrew sprzeciwowi (art. 71a Pr.bud.).",
+    "**Pozew o zaniechanie immisji**, czyli o to, żeby właściciel gabinetu przestał zakłócać korzystanie z sąsiedniej działki, np. hałasem. Art. 144 k.c. stanowi:"
+   ]
+  ],
+  [
+   "quote",
+   "„Właściciel nieruchomości powinien przy wykonywaniu swego prawa powstrzymywać się od działań, które by zakłócały korzystanie z nieruchomości sąsiednich ponad przeciętną miarę, wynikającą ze społeczno-gospodarczego przeznaczenia nieruchomości i stosunków miejscowych.”"
+  ],
+  [
+   "p",
+   "Gabinet, który mieści się w limitach i nie generuje uciążliwości ponad przeciętną miarę, ma argumenty w każdej z tych dróg."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy plan ogólny zakazuje działalności gospodarczej w domu jednorodzinnym?"
+  ],
+  [
+   "p",
+   "Nie wprost. W strefie SJ profil podstawowy obejmuje teren usług, a plan ogólny nie stanowi podstawy prawnej decyzji innych niż decyzje o warunkach zabudowy i o lokalizacji inwestycji celu publicznego (art. 13a ust. 6 pkt 1 u.p.z.p.). Przy warunkach zabudowy sprawdź jednak, czy dom leży na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a)."
+  ],
+  [
+   "h3",
+   "Czy na gabinet w domu potrzebuję pozwolenia na budowę?"
+  ],
+  [
+   "p",
+   "Co do zasady nie, wystarczy zgłoszenie zmiany sposobu użytkowania. Jeżeli przy okazji wykonujesz roboty wymagające pozwolenia na budowę, o zmianie rozstrzyga się w tym pozwoleniu (art. 71 ust. 5 pkt 1 i ust. 6 pkt 1 Pr.bud.)."
+  ],
+  [
+   "h3",
+   "Ile domu mogę przeznaczyć na gabinet?"
+  ],
+  [
+   "p",
+   "Lokal użytkowy w domu jednorodzinnym może mieć do 30% powierzchni całkowitej budynku (art. 3 pkt 2a Pr.bud.). Plan miejscowy może mieć własny limit."
+  ],
+  [
+   "h3",
+   "Czy sąsiad może zablokować gabinet samym protestem?"
+  ],
+  [
+   "p",
+   "Sam protest nie (WSA w Łodzi, II SA/Łd 965/23). Sąsiad musi wykazać konkretne uciążliwości."
+  ],
+  [
+   "h3",
+   "Czy zgłoszenie bez sprzeciwu chroni mnie na zawsze?"
+  ],
+  [
+   "p",
+   "Nie zawsze. WSA w Opolu przyjął, że brak sprzeciwu nie zalegalizował usług ponad limit z planu miejscowego, a nadzór mógł po latach nakazać przywrócenie poprzedniego sposobu użytkowania (I SA/Op 173/24)."
   ]
  ]
 },
@@ -16147,6 +21288,535 @@ window.BLOG.push(
   [
    "p",
    "Wpis sądowy wynosi 300 zł. Musisz wykazać, że plan narusza Twój interes prawny (art. 101 ust. 1 u.s.g.)."
+  ]
+ ]
+},
+{
+ "slug": "sprzedaz-dzialki-z-warunkami-zabudowy-po-planie-ogolnym",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o warunkach zabudowy oraz projekt umowy albo akt notarialny, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Sprzedaż działki z warunkami zabudowy po planie ogólnym: czy WZ przejdzie na kupującego?",
+ "metaTitle": "Sprzedaż działki z warunkami zabudowy po planie ogólnym",
+ "metaDesc": "Kupiłeś działkę z WZ sprzedającego, a gmina ma już plan ogólny? Decyzję trzeba przenieść. Wyjaśniam, czego wymaga przeniesienie i co grozi bez niego.",
+ "excerpt": "Warunki zabudowy nie przechodzą na kupującego z aktem notarialnym. Trzeba decyzji o przeniesieniu. Plan ogólny jej nie blokuje, ale zgoda sprzedającego jest konieczna.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "przeniesienie decyzji o warunkach zabudowy",
+  "plan ogólny",
+  "art. 63 ust. 5 u.p.z.p.",
+  "kupno działki"
+ ],
+ "cover": "/assets/blog-sprzedaz-dzialki-z-warunkami-zabudowy-po-planie-ogolnym.jpg",
+ "coverAlt": "Okładka wpisu: „Działka z WZ – po planie ogólnym?”, obok niezabudowana działka przy drodze gminnej na skraju wsi",
+ "related": [
+  "audyt-stanu-prawnego-nieruchomosci",
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy warunki zabudowy przechodzą na kupującego razem z aktem notarialnym?",
+   "a": "Nie. Decyzja jest wydana konkretnej osobie. Na kupującego przechodzi dopiero decyzją o przeniesieniu z art. 63 ust. 5 u.p.z.p."
+  },
+  {
+   "q": "Czy po wejściu w życie planu ogólnego można jeszcze przenieść WZ?",
+   "a": "Tak. Przesłanki przeniesienia to zgoda osoby, której wydano decyzję, i przyjęcie wszystkich jej warunków. Przepis nie uzależnia przeniesienia od planu ogólnego ani od obszaru uzupełnienia zabudowy."
+  },
+  {
+   "q": "Co, jeśli sprzedający nie chce podpisać zgody?",
+   "a": "Organ nie przeniesie decyzji bez zgody osoby, której ją wydano. Dlatego zgodę uzyskaj przed zapłatą całej ceny."
+  },
+  {
+   "q": "Ile kosztuje przeniesienie warunków zabudowy?",
+   "a": "Opłata skarbowa wynosi 56 zł. Przeniesienie pozwolenia na budowę kosztuje 90 zł."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Sprzedaż działki z warunkami zabudowy po planie ogólnym wydaje się prosta. Kupujesz działkę, bo sprzedający ma na nią warunki zabudowy. Pośrednik mówi, że „wuzetka jest przypisana do działki i przejdzie z aktem”. Po akcie czytasz, że gmina ma już plan ogólny, a Twoja działka nie leży w obszarze uzupełnienia zabudowy, czyli w strefie planu ogólnego, w której można dostać nowe warunki zabudowy. Nowej WZ tu nie dostaniesz. Pytanie brzmi: czy możesz budować na decyzji sprzedającego?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Możesz, ale nie na tej podstawie, że kupiłeś działkę. Warunki zabudowy nie przechodzą na kupującego z mocy aktu notarialnego. Trzeba osobnej decyzji o przeniesieniu. Plan ogólny jej nie blokuje. Blokuje ją za to brak zgody sprzedającego."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Sprzedający w 2024 r. uzyskał decyzję o warunkach zabudowy dla domu jednorodzinnego na działce o powierzchni 1400 m². Decyzja stała się prawomocna, czyli nie można jej już zaskarżyć, jeszcze w 2024 r. Pozwolenia na budowę nie uzyskał."
+  ],
+  [
+   "p",
+   "W listopadzie 2026 r. w gminie wszedł w życie plan ogólny. Działka nie znalazła się w obszarze uzupełnienia zabudowy. W grudniu 2026 r. strony podpisały akt notarialny sprzedaży. Notariusz zapytał, czy coś zapisać o warunkach zabudowy. Strony uznały, że nie trzeba, bo decyzja „idzie z działką”."
+  ],
+  [
+   "p",
+   "Po akcie architekt zaproponował wniosek o pozwolenie na budowę z dołączoną decyzją sprzedającego. Kupujący chciał wiedzieć, czy to bezpieczne. I czy po planie ogólnym oraz po 1.01.2027 r. decyzję da się jeszcze przenieść."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W tej sprawie są dwa błędy."
+  ],
+  [
+   "p",
+   "Pierwszy to przekonanie, że WZ jest związana z działką. Decyzja dotyczy terenu, ale jest wydana konkretnej osobie. Kto kupuje działkę, nie staje się automatycznie adresatem decyzji, czyli osobą, której ją wydano."
+  ],
+  [
+   "p",
+   "Drugi to obawa, że plan ogólny zamknął drogę do przeniesienia. Nowe przepisy mówią o wydaniu decyzji o warunkach zabudowy na nowy wniosek. Przeniesienie istniejącej decyzji to inne postępowanie, z innymi przesłankami."
+  ],
+  [
+   "p",
+   "Kiedy analizuję działkę z warunkami zabudowy przed zakupem albo tuż po nim, zaczynam od trzech rzeczy. Komu wydano decyzję. Kiedy stała się prawomocna. Czy sprzedający uzyskał już pozwolenie na budowę. Od odpowiedzi zależy, co i na kogo trzeba przenieść."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 63 ust. 5 ustawy o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.):"
+  ],
+  [
+   "quote",
+   "„Organ, który wydał decyzję, o której mowa w art. 59 ust. 1, jest obowiązany, za zgodą strony, na rzecz której decyzja została wydana, do przeniesienia tej decyzji na rzecz innej osoby, jeżeli przyjmuje ona wszystkie warunki zawarte w tej decyzji. Stronami w postępowaniu o przeniesienie decyzji są jedynie podmioty, między którymi ma być dokonane jej przeniesienie.”"
+  ],
+  [
+   "p",
+   "Z przepisu wynikają dwa warunki: zgoda osoby, której wydano decyzję, i przyjęcie przez nabywcę wszystkich warunków. Przy zabudowie zagrodowej jest trzeci. Zabudowa ma wejść w skład gospodarstwa rolnego nabywcy, a jego gospodarstwo musi być większe niż średnia w gminie. Jeżeli warunki są spełnione, organ „jest obowiązany” przenieść decyzję. Przepis nie wspomina o planie ogólnym ani o obszarze uzupełnienia zabudowy."
+  ],
+  [
+   "p",
+   "Plan ogólny ma ściśle określoną rolę. Art. 13a ust. 5 u.p.z.p. mówi, że stanowi podstawę prawną decyzji o warunkach zabudowy. Ust. 6 dodaje:"
+  ],
+  [
+   "quote",
+   "„Plan ogólny nie stanowi podstawy prawnej: 1) decyzji innych niż wymienione w ust. 5; (…) 3) sprawdzenia, o którym mowa w art. 35 ust. 1 pkt 1 lit. a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane.”"
+  ],
+  [
+   "p",
+   "W mojej ocenie z tych przepisów wynika, że plan ogólny nie jest podstawą decyzji o przeniesieniu WZ. Nie jest też badany przy sprawdzaniu projektu w postępowaniu o pozwolenie na budowę."
+  ],
+  [
+   "p",
+   "Blokady z reformy dotyczą czegoś innego. Art. 59 ust. 3 ustawy z 7.07.2023 r. o zmianie u.p.z.p. pozwala wydać WZ na wniosek złożony od 1.09.2026 r. tylko w gminie, w której wszedł w życie plan ogólny. Od 1.01.2027 r. art. 63 ust. 1a u.p.z.p. stanowi, że decyzję „wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane”. Oba przepisy dotyczą wydania nowej decyzji. Ust. 5 o przeniesieniu nowelizacja nie zmieniła. Kupujący po akcie i tak jest właścicielem."
+  ],
+  [
+   "p",
+   "Dlaczego przeniesienie jest konieczne, pokazuje ustawa – Prawo budowlane (dalej: p.b.). Art. 32 ust. 4 pkt 1 p.b. stanowi, że pozwolenie na budowę może być wydane wyłącznie temu, kto:"
+  ],
+  [
+   "quote",
+   "„złożył wniosek w tej sprawie w okresie ważności decyzji o warunkach zabudowy i zagospodarowania terenu, jeżeli jest ona wymagana zgodnie z przepisami o planowaniu i zagospodarowaniu przestrzennym”."
+  ],
+  [
+   "p",
+   "Wreszcie art. 65 ust. 1 pkt 2 u.p.z.p. Organ stwierdza wygaśnięcie WZ, jeżeli „dla tego terenu uchwalono plan miejscowy, którego ustalenia są inne niż w wydanej decyzji”. Przepis mówi o planie miejscowym, nie o planie ogólnym. Zgodnie z ust. 2 nie stosuje się go, jeżeli wydano już ostateczną decyzję o pozwoleniu na budowę (czyli taką, od której nie przysługuje już odwołanie) albo skutecznie zgłoszono budowę."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pozwolenie na cudzej WZ.** Taką sprawę rozpatrywał NSA w wyroku z 9.03.2016 r., [II OSK 1723/14](https://orzeczenia.nsa.gov.pl/doc/2774A33FDA). Spółka uzyskała pozwolenie na budowę domu jednorodzinnego. Do wniosku dołączyła decyzję o warunkach zabudowy dla całego etapu osiedla, wydaną innej spółce o niemal identycznej nazwie, bez decyzji o przeniesieniu. Organ wyższego stopnia stwierdził nieważność pozwolenia, a sądy obu instancji to utrzymały. NSA napisał: „Podmiot ubiegający się o wydanie pozwolenia na budowę musi dysponować własną decyzją o warunkach zabudowy, wydaną na jego wniosek i skierowaną do tego podmiotu, bądź decyzją wydaną na podstawie art. 63 ust. 5 u.p.z.p.”. Propozycja architekta z przykładu prowadzi dokładnie w to miejsce."
+  ],
+  [
+   "p",
+   "**Przeniesienie w całości.** Tę kwestię NSA ocenił w wyroku z 5.07.2022 r., [II OSK 2006/19](https://orzeczenia.nsa.gov.pl/doc/3D41473638). Chodziło o przeniesienie WZ „w części” na nabywczynię jednej z działek powstałych po podziale. Samorządowe kolegium odwoławcze stwierdziło nieważność takiej decyzji. WSA w Gdańsku uznał, że skoro WZ przewidywała podział działki, przeniesienie w części jest możliwe. NSA ten wyrok uchylił i przyznał rację kolegium. Przywołał pogląd, że „dopuszczalne jest przeniesienie decyzji ustalającej warunki zabudowy na inny podmiot jedynie w całości oraz bez możliwości dokonywania zmian w jej treści poza osobą inwestora”. Przeniesienie nie jest więc okazją, żeby zmienić dach, wysokość czy liczbę budynków."
+  ],
+  [
+   "p",
+   "**Plan ogólny nie kasuje wcześniejszych decyzji.** WSA w Poznaniu w wyroku z 4.11.2026 r., [II SA/Po 674/26](https://orzeczenia.nsa.gov.pl/doc/4BEFD38714), oddalił skargę na plan ogólny. Przy okazji sąd wskazał: „wejście w życie planu ogólnego nie powoduje wygaśnięcia decyzji o warunkach zabudowy czy też decyzji o pozwoleniu na budowę wydanych na długo przed uchwaleniem planu ogólnego”. Według stanu z 25.12.2026 r. wyrok był nieprawomocny, a zdanie padło na marginesie sprawy. Zgadza się jednak z brzmieniem art. 65 ust. 1 pkt 2 u.p.z.p."
+  ],
+  [
+   "p",
+   "**Ryzyko: plan miejscowy przed pozwoleniem.** NSA w wyroku z 22.05.2025 r., [II OSK 1682/24](https://orzeczenia.nsa.gov.pl/doc/8FF153CE46), oddalił skargę kasacyjną (odwołanie od wyroku WSA) właścicielki działki, która zaskarżyła plan miejscowy. Miała WZ na dom jednorodzinny, ale bez pozwolenia na budowę, a plan, uchwalony jeszcze na zasadach sprzed reformy, przeznaczył teren pod zabudowę wielorodzinną. NSA zaznaczył, że „z treści prawa własności chronionego konstytucyjnie nie wynika prawnie chroniona ekspektatywa możliwości przeznaczenia pod zabudowę każdej nieruchomości w sposób pożądany przez inwestora”. Mówiąc prościej: sama WZ nie gwarantuje, że przyszły plan miejscowy pozwoli na dom."
+  ],
+  [
+   "p",
+   "Teza, że plan ogólny nie ma znaczenia dla przeniesienia WZ, opiera się na przepisach. Wyroku w identycznej sprawie nie znalazłem."
+  ],
+  [
+   "h2",
+   "5. Co zrobić przy sprzedaży działki z warunkami zabudowy po planie ogólnym"
+  ],
+  [
+   "p",
+   "Kolejność w sprawie z przykładu:"
+  ],
+  [
+   "ol",
+   [
+    "**Nie składaj wniosku o pozwolenie na budowę z decyzją sprzedającego.** Pozwolenie na cudzej WZ grozi stwierdzeniem nieważności, tak jak w sprawie II OSK 1723/14.",
+    "**Uzyskaj pisemną zgodę sprzedającego na przeniesienie.** Bez niej organ decyzji nie przeniesie. Zgoda powinna wskazywać decyzję: organ, datę, numer.",
+    "**Złóż wniosek do organu, który wydał decyzję** (wójta, burmistrza albo prezydenta miasta). Dołącz zgodę sprzedającego i swoje oświadczenie, że przyjmujesz wszystkie warunki zawarte w decyzji. Opłata skarbowa za przeniesienie wynosi 56 zł.",
+    "**Nie proś o zmiany parametrów.** Przy decyzji dla jednej działki przenosi się ją w całości i bez zmian treści. Jeżeli chcesz innego domu, potrzebujesz nowej WZ. A nowa WZ po planie ogólnym poza obszarem uzupełnienia zabudowy nie przejdzie.",
+    "**Po przeniesieniu nie zwlekaj z pozwoleniem na budowę.** Dopiero ostateczne pozwolenie (albo skuteczne zgłoszenie budowy) chroni przed wygaśnięciem WZ, gdyby gmina uchwaliła plan miejscowy o innych ustaleniach (art. 65 ust. 2 u.p.z.p.)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli sprzedający zdążył uzyskać pozwolenie na budowę, przenosi się pozwolenie, a nie WZ (art. 40 p.b.). Zgoda dotychczasowego inwestora nie jest wymagana, jeżeli własność działki przeszła na nowego inwestora po wydaniu pozwolenia (art. 40 ust. 1a p.b.). Opłata skarbowa wynosi 90 zł. Przy warunkach zabudowy takiego wyjątku nie ma."
+  ],
+  [
+   "p",
+   "W sprawie z przykładu kupujący nie złożył wniosku z decyzją sprzedającego. Najpierw uzyskał zgodę sprzedającego i decyzję o przeniesieniu."
+  ],
+  [
+   "p",
+   "Przed zakupem w takich sprawach proponuję jedno z dwóch rozwiązań. Zgoda na przeniesienie WZ jako załącznik do umowy przedwstępnej albo aktu. Albo decyzja o przeniesieniu uzyskana, zanim kupujący zapłaci całą cenę. Szerzej o samym przeniesieniu piszę w tekście Czy warunki zabudowy przechodzą na nowego właściciela działki?"
+  ],
+  [
+   "h2",
+   "6. Terminy i ryzyka po reformie"
+  ],
+  [
+   "p",
+   "**Ważność decyzji.** Nowa decyzja o warunkach zabudowy wygasa po 5 latach od dnia, w którym stała się prawomocna (art. 64c u.p.z.p.). Tego terminu nie stosuje się do decyzji prawomocnych przed 1.01.2026 r. ani wydanych w sprawach wszczętych przed 16.10.2025 r. (art. 62 ustawy z 7.07.2023 r.). Decyzja z przykładu, prawomocna w 2024 r., nie ma więc 5-letniego terminu. Przeniesienie nie jest nową decyzją o warunkach zabudowy, dlatego w mojej ocenie terminu nie odnawia. Jak policzyć termin dla konkretnej decyzji, wyjaśniam w tekście Warunki zabudowy – ile są ważne? Policz ostatni dzień swojej WZ."
+  ],
+  [
+   "p",
+   "**Brak zgody sprzedającego.** To najpoważniejsze ryzyko. Sprzedający po otrzymaniu ceny może przestać odpowiadać albo odmówić podpisania zgody. Bez zgody osoby, której wydano decyzję, przeniesienia nie ma, a po planie ogólnym nowa WZ poza obszarem uzupełnienia zabudowy nie wchodzi w grę. Działka kupiona jako budowlana zostaje wtedy bez podstawy do pozwolenia."
+  ],
+  [
+   "p",
+   "**Zabudowa zagrodowa.** Jeżeli WZ wydano dla zabudowy zagrodowej, obowiązuje dodatkowy warunek. Zabudowa musi wejść w skład Twojego gospodarstwa rolnego, a jego powierzchnia musi przekraczać średnią w gminie (art. 63 ust. 5 zd. 3 u.p.z.p.)."
+  ],
+  [
+   "p",
+   "Co starosta sprawdza przy pozwoleniu na budowę w gminie z planem ogólnym, opisuję w tekście Warunki zabudowy po uchwaleniu planu ogólnego: co sprawdzi starosta."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy warunki zabudowy przechodzą na kupującego razem z aktem notarialnym?"
+  ],
+  [
+   "p",
+   "Nie. Decyzja jest wydana konkretnej osobie. Na kupującego przechodzi dopiero decyzją o przeniesieniu z art. 63 ust. 5 u.p.z.p."
+  ],
+  [
+   "h3",
+   "Czy po wejściu w życie planu ogólnego można jeszcze przenieść WZ?"
+  ],
+  [
+   "p",
+   "Tak. Przesłanki przeniesienia to zgoda osoby, której wydano decyzję, i przyjęcie wszystkich jej warunków. Przepis nie uzależnia przeniesienia od planu ogólnego ani od obszaru uzupełnienia zabudowy."
+  ],
+  [
+   "h3",
+   "Co, jeśli sprzedający nie chce podpisać zgody?"
+  ],
+  [
+   "p",
+   "Organ nie przeniesie decyzji bez zgody osoby, której ją wydano. Dlatego zgodę uzyskaj przed zapłatą całej ceny."
+  ],
+  [
+   "h3",
+   "Ile kosztuje przeniesienie warunków zabudowy?"
+  ],
+  [
+   "p",
+   "Opłata skarbowa wynosi 56 zł. Przeniesienie pozwolenia na budowę kosztuje 90 zł."
+  ]
+ ]
+},
+{
+ "slug": "rejestr-urbanistyczny-jak-sprawdzic-plan-gminy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz identyfikator działki oraz to, co znalazłeś w Rejestrze albo dostałeś od gminy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Rejestr Urbanistyczny: jak sprawdzić, czy gmina robi plan dla Twojej działki",
+ "metaTitle": "Rejestr Urbanistyczny: jak sprawdzić plan gminy",
+ "metaDesc": "W BIP gminy nic nie ma? Pokazuję, jak sprawdzić w Rejestrze Urbanistycznym uchwałę i projekt planu, czego tam nie ma i jak zapytać gminę na piśmie.",
+ "excerpt": "Od 1.10.2026 uchwał i projektów planów gmina nie musi już publikować w BIP, podstawowym miejscem jest Rejestr Urbanistyczny. Pokazuję, co tam znajdziesz i jak zapytać gminę o resztę.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "Rejestr Urbanistyczny",
+  "plan miejscowy",
+  "plan ogólny",
+  "informacja publiczna",
+  "BIP"
+ ],
+ "cover": "/assets/blog-rejestr-urbanistyczny-jak-sprawdzic-plan-gminy.jpg",
+ "coverAlt": "Okładka wpisu: „Rejestr Urbanistyczny – co robi gmina?”, obok pola na skraju wsi i kilka domów w oddali",
+ "related": [
+  "plan-ogolny"
+ ],
+ "faq": [
+  {
+   "q": "Czy Rejestr Urbanistyczny jest płatny i czy trzeba się logować?",
+   "a": "Dostęp jest nieodpłatny (art. 67f ust. 1 u.p.z.p.). Przeglądanie dokumentów i mapy nie wymaga logowania. Logowanie jest potrzebne do usługi e-Wyrys."
+  },
+  {
+   "q": "Gmina nie ma nic w BIP. Czy to znaczy, że nie robi planu?",
+   "a": "Nie. Od 1.10.2026 gmina nie musi publikować w BIP uchwał i projektów planów, a podstawowym miejscem jest Rejestr. Ogłoszenie o zbieraniu wniosków trafia także do BIP, ale uchwałę i projekt sprawdzaj w Rejestrze."
+  },
+  {
+   "q": "Czy w Rejestrze sprawdzę, czy sąsiad dostał warunki zabudowy?",
+   "a": "Nie teraz. Wnioski i decyzje o warunkach zabudowy trafią do Rejestru dopiero od 1.07.2029. Do tego czasu pytaj w urzędzie gminy."
+  },
+  {
+   "q": "Jak długo działają powiadomienia e-mail z Rejestru?",
+   "a": "Najdłużej rok od dnia następującego po otrzymaniu wniosku albo do rezygnacji. Po roku składasz nowy wniosek."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Sąsiad mówi, że „gmina robi nowy plan i wszystko pójdzie pod zabudowę”. Wchodzisz do BIP gminy i znajdujesz stare studium i kilka planów sprzed lat. Nie wiesz, czy prace w ogóle ruszyły i czy Twoja działka jest w granicach planu. Słyszałeś o Rejestrze Urbanistycznym, ale jak sprawdzić w nim swoją działkę?"
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Rejestr działa od 1.07.2026, a od 1.10.2026 gmina nie musi już publikować w BIP uchwał i projektów planów. Do BIP trafiają nadal ogłoszenia o zbieraniu wniosków i o konsultacjach, ale podstawowym miejscem jest Rejestr. Pokażę, co w nim znajdziesz, czego jeszcze nie ma i jak zapytać gminę o resztę na piśmie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel kilkuhektarowej działki rolnej na skraju wsi słyszy od sąsiada o nowym planie. W BIP, w zakładce z planami, widzi tylko stare studium i plany sprzed lat. Ogłoszenia nie zauważa, bo jest wśród innych obwieszczeń. Wpisuje identyfikator działki w Rejestrze Urbanistycznym. Widzi uchwałę o przystąpieniu do sporządzania planu miejscowego dla części obrębu, podjętą kilka tygodni wcześniej. Widzi też ogłoszenie o zbieraniu wniosków do projektu planu, z terminem, do którego zostało 10 dni. Projektu planu w Rejestrze nie ma."
+  ],
+  [
+   "p",
+   "Właściciel robi trzy rzeczy. Składa w terminie własny wniosek do projektu planu. Wysyła na adres do takich wniosków podany w BIP pismo zatytułowane „Wniosek o udostępnienie informacji publicznej”: na jakim etapie są prace, czy jego działka leży w granicach uchwały i kiedy gmina planuje konsultacje. Zakłada w Rejestrze powiadomienia e-mail dla swojego obszaru."
+  ],
+  [
+   "p",
+   "Po 14 dniach gmina odpowiada: prace są na etapie analiz, projekt nie został sporządzony, konsultacje planowane są w przyszłym roku. Projekt pojawi się w Rejestrze najpóźniej w dniu, w którym gmina przekaże go do opiniowania albo ogłosi konsultacje. Powiadomienie przyjdzie wtedy na e-mail."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Do 30.09.2026 gmina musiała publikować dokumenty planistyczne także w BIP. Od 1.10.2026 ten obowiązek odpadł dla uchwał i projektów planów, a podstawowym miejscem jest Rejestr. W BIP zostają ogłoszenia, ale giną wśród innych obwieszczeń. Kto patrzy tylko w BIP, może przeoczyć uchwałę o przystąpieniu do planu i termin na wnioski."
+  ],
+  [
+   "p",
+   "Drugi problem: Rejestr nie pokazuje wszystkiego. Nie ma w nim wersji roboczych projektu sprzed opiniowania ani, do 1.07.2029, decyzji o warunkach zabudowy. Brak dokumentu w Rejestrze nie zawsze oznacza, że dokumentu nie ma."
+  ],
+  [
+   "p",
+   "Kiedy sprawdzam działkę pod kątem planów gminy, zaczynam od Rejestru, potem porównuję go z BIP i dziennikiem urzędowym województwa. To, czego nie ma w żadnym z tych miejsc, ustalam wnioskiem do gminy."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "h3",
+   "Czym jest Rejestr"
+  ],
+  [
+   "p",
+   "Rejestr Urbanistyczny prowadzi minister właściwy do spraw budownictwa (art. 67g ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym, dalej: u.p.z.p.). Art. 67f u.p.z.p. stanowi:"
+  ],
+  [
+   "quote",
+   "1. Zapewnia się nieodpłatny dostęp do informacji i danych udostępnianych w Rejestrze za pomocą środków komunikacji elektronicznej (...). 2. Informacje i dane udostępniane w Rejestrze są jawne, z wyłączeniem danych osobowych."
+  ],
+  [
+   "h3",
+   "Co gmina musi tam wprowadzić"
+  ],
+  [
+   "p",
+   "Art. 67h ust. 1 u.p.z.p. wymienia dokumenty, które udostępnia się w Rejestrze. Dla właściciela działki najważniejsze są:"
+  ],
+  [
+   "quote",
+   "1) uchwał o przystąpieniu do sporządzania aktów planowania przestrzennego (...), 2) wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych (...), 6) aktów planowania przestrzennego wraz z uzasadnieniem, o ile jego sporządzenie jest wymagane, (...) – niezwłocznie po sporządzeniu lub otrzymaniu tych dokumentów."
+  ],
+  [
+   "p",
+   "W Rejestrze są też rozstrzygnięcia nadzorcze wojewody stwierdzające nieważność planów i wyroki sądów administracyjnych dotyczące planów (pkt 13 i 15)."
+  ],
+  [
+   "p",
+   "Projekty planów reguluje art. 67h ust. 3 u.p.z.p., stosowany od 1.10.2026. Projekt przekazywany do opiniowania, poddawany konsultacjom albo przedstawiany radzie gminy udostępnia się w Rejestrze „najpóźniej w dniu odpowiednio przekazania, ogłoszenia o rozpoczęciu konsultacji społecznych lub przedstawienia”. Wcześniej gmina nie ma obowiązku go tam wprowadzać."
+  ],
+  [
+   "h3",
+   "Ogłoszenie o przystąpieniu i termin na wnioski"
+  ],
+  [
+   "p",
+   "Po podjęciu uchwały o przystąpieniu do planu miejscowego wójt ogłasza o tym i wskazuje termin składania wniosków do projektu, „niekrótszy jednak niż 21 dni od dnia ogłoszenia” (art. 17 pkt 1 u.p.z.p.). Tak samo jest przy planie ogólnym (art. 13i ust. 3 pkt 1 u.p.z.p.). Ogłoszenie idzie m.in. przez prasę, wywieszenie, stronę internetową urzędu, BIP i od 1.10.2026 także przez Rejestr (art. 8h ust. 1 i 5 u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Powiadomienia e-mail"
+  ],
+  [
+   "p",
+   "Art. 8f u.p.z.p. pozwala zamówić powiadomienia. Minister na wniosek interesariusza „w zakresie określonym we wniosku (...) ale niedłużej niż przez rok, przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o udostępnieniu w Rejestrze Urbanistycznym (...) danych lub informacji”. Interesariuszem może być każda osoba fizyczna (art. 8e ust. 2 u.p.z.p.). Wniosek składa się w systemie Rejestru (art. 8g ust. 1a u.p.z.p.)."
+  ],
+  [
+   "h3",
+   "Informacja publiczna"
+  ],
+  [
+   "p",
+   "To, czego nie ma w Rejestrze ani w BIP, możesz uzyskać na wniosek. Ustawa o dostępie do informacji publicznej (dalej: u.d.i.p.) daje to prawo każdemu (art. 2 ust. 1). Art. 2 ust. 2 stanowi:"
+  ],
+  [
+   "quote",
+   "Od osoby wykonującej prawo do informacji publicznej nie wolno żądać wykazania interesu prawnego lub faktycznego."
+  ],
+  [
+   "p",
+   "Informacją publiczną jest m.in. informacja o zamierzeniach działań władzy wykonawczej, o projektowaniu aktów normatywnych i o stanie przyjmowanych spraw (art. 6 ust. 1 pkt 1 lit. a–b i pkt 3 lit. e u.d.i.p.). Termin na odpowiedź wynika z art. 13 u.d.i.p.:"
+  ],
+  [
+   "quote",
+   "1. Udostępnianie informacji publicznej na wniosek następuje bez zbędnej zwłoki, nie później jednak niż w terminie 14 dni od dnia złożenia wniosku (...). 2. Jeżeli informacja publiczna nie może być udostępniona w terminie określonym w ust. 1, podmiot obowiązany do jej udostępnienia powiadamia w tym terminie o powodach opóźnienia oraz o terminie, w jakim udostępni informację, nie dłuższym jednak niż 2 miesiące od dnia złożenia wniosku."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pytanie o etap prac nad planem to wniosek o informację publiczną.** Wojewódzki Sąd Administracyjny w Warszawie w wyroku z 4.01.2022, II SAB/Wa 713/21, rozpatrywał sprawę mieszkańca, który zapytał wójta e-mailem m.in., na jakim etapie są prace nad zmianą planu miejscowego i kiedy mają się zakończyć. Wójt odpisał, że dostęp do takich informacji reguluje ustawa o planowaniu, więc u.d.i.p. się nie stosuje. Sąd uznał to za bezczynność i zobowiązał wójta do rozpatrzenia wniosku w 14 dni. W uzasadnieniu napisał: „Wszelkie informacje związane z procedurą planistyczną stanowią informację publiczną.”"
+  ],
+  [
+   "p",
+   "**Ponaglenie nie jest potrzebne.** Naczelny Sąd Administracyjny w wyroku z 19.09.2019, I OSK 525/18, przyjął, że „przepis art. 53 § 2b p.p.s.a. nie ma zastosowania do spraw z zakresu dostępu do informacji publicznej, a złożenie skargi na bezczynność w sprawach z zakresu dostępu do informacji publicznej nie musi być poprzedzone złożeniem ponaglenia”. Urzędy wciąż żądają odrzucenia skargi bez ponaglenia i powołują się m.in. na postanowienie siedmiu sędziów NSA w sprawie warunków zabudowy. W wyroku z 3.11.2026, III OSK 414/26, NSA odrzucił ten argument: tamta sprawa toczyła się według k.p.a., a wniosek o informację publiczną nie. Sąd napisał: „Nie można natomiast wymagać od wnioskodawcy wniesienia środka prawnego nieprzewidzianego przez ustawę regulującą dane postępowanie.”"
+  ],
+  [
+   "p",
+   "**Ryzyko: wniosek, który nie wygląda na wniosek.** WSA w Gliwicach w wyroku z 12.11.2024, III SAB/Gl 616/24, oddalił skargę. Wnioskodawca wysłał pytanie na ogólny adres e-mail urzędu i ani w tytule, ani w treści nie powołał się na u.d.i.p., choć urząd podawał na swojej stronie osobny adres do takich wniosków. Sąd zaznaczył, że wniosek nie musi iść wyłącznie na ten adres. Skoro jednak pismo niczym nie wskazywało trybu, „organ nie miał podstaw aby przypuszczać, że skarżący złożył wniosek w oparciu o udip”. Dlatego taki wniosek zawsze nazywam wprost i wysyłam na adres podany przez urząd."
+  ],
+  [
+   "p",
+   "**Co może sąd.** Jeżeli gmina nie odpowie w 14 dniach i nie powiadomi o przedłużeniu, jest w bezczynności. Skargę na bezczynność wnosisz do WSA za pośrednictwem wójta, burmistrza albo prezydenta miasta (art. 54 § 1 p.p.s.a.), na piśmie albo na adres do doręczeń elektronicznych urzędu (art. 54 § 1a p.p.s.a.). Zwykły e-mail nie wystarczy. Wpis wynosi 100 zł. Organ przekazuje akta z odpowiedzią na skargę w 15 dni, a sąd rozpatruje skargę w 30 dni od otrzymania akt (art. 21 u.d.i.p.). Jeżeli sąd uwzględni skargę, zobowiązuje gminę „do dokonania czynności” w określonym terminie. Może też wymierzyć jej grzywnę albo przyznać Ci sumę pieniężną (art. 149 § 1 pkt 1 i § 2 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "Inna sytuacja to odmowa. Jeżeli gmina odmawia udostępnienia informacji, robi to w drodze decyzji (art. 16 ust. 1 u.d.i.p.). Od decyzji przysługuje odwołanie, które rozpoznaje się w 14 dni (art. 16 ust. 2 pkt 1 u.d.i.p.)."
+  ],
+  [
+   "p",
+   "Wersji roboczych projektu nie ma w Rejestrze. O etap prac i dokumenty z procedury możesz jednak pytać na podstawie u.d.i.p., a gmina może odmówić tylko decyzją."
+  ],
+  [
+   "h2",
+   "5. Rejestr Urbanistyczny: jak sprawdzić działkę krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Wejdź na rejestr-urbanistyczny.gov.pl.** Przeglądanie jest bez logowania. Obszar wyszukujesz po nazwie gminy albo identyfikatorze działki.",
+    "**Sprawdź repozytorium dokumentów (zakładkę z plikami).** Szukaj uchwały o przystąpieniu do planu, ogłoszenia o zbieraniu wniosków i projektu planu. Wnioski o zmianę planu złożone przez innych są tam w wersji bez danych osobowych (§ 8 ust. 3 rozporządzenia w sprawie Rejestru Urbanistycznego).",
+    "**Porównaj z BIP i dziennikiem urzędowym województwa.** Plany obowiązujące w dniu 24.09.2023 gminy miały wprowadzić do Rejestru do 30.11.2026. Dane planów utworzone do 30.09.2026, które nie przeszły weryfikacji technicznej w Rejestrze, trafiają do repozytorium jako pliki, a nie na mapę (§ 13). Brak planu na mapie nie oznacza, że planu nie ma.",
+    "**Jeżeli widzisz ogłoszenie o zbieraniu wniosków, złóż wniosek w terminie.** Termin to co najmniej 21 dni od ogłoszenia. Gmina wskazuje w ogłoszeniu sposób i miejsce składania wniosków.",
+    "**Zamów powiadomienia e-mail.** Wniosek składasz w systemie Rejestru. Powiadomienia działają najdłużej rok. Zmiana zakresu wymaga nowego wniosku (§ 12 ust. 2). Zapisz w kalendarzu datę odnowienia.",
+    "**Jeżeli czegoś brakuje, złóż wniosek o informację publiczną.** Adresujesz go do wójta, burmistrza albo prezydenta miasta. Zatytułuj pismo „Wniosek o udostępnienie informacji publicznej”, powołaj art. 2 ust. 1 u.d.i.p. i wyślij je na adres do takich wniosków, jeśli urząd podaje go w BIP. Nie musisz podawać, po co Ci ta informacja. Opłatę gmina może pobrać tylko wtedy, gdy udostępnienie w wybranej formie wymaga dodatkowych kosztów (art. 15 u.d.i.p.). Kiedy przygotowuję taki wniosek, pytam o trzy rzeczy: - czy rada gminy podjęła uchwałę o przystąpieniu do sporządzania planu obejmującą działkę o identyfikatorze …; - na jakim etapie są prace nad projektem; - kiedy gmina planuje przekazać projekt do opiniowania i ogłosić konsultacje społeczne.",
+    "**Pilnuj 14 dni.** Bez odpowiedzi i bez zawiadomienia o przedłużeniu wnosisz skargę na bezczynność do WSA za pośrednictwem wójta, burmistrza albo prezydenta miasta. Ponaglenie nie jest potrzebne (punkt 4)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Czego w Rejestrze nie znajdziesz (stan na 1.01.2027)"
+  ],
+  [
+   "table",
+   [
+    [
+     "Czego szukasz",
+     "Kiedy będzie w Rejestrze",
+     "Podstawa"
+    ],
+    [
+     "Wnioski o wydanie decyzji o warunkach zabudowy, decyzje o warunkach zabudowy, wyroki w sprawach WZ",
+     "od 1.07.2029",
+     "art. 67h ust. 1 pkt 9, 10 i 14 u.p.z.p.; art. 78 pkt 6 ustawy z 2023 r."
+    ],
+    [
+     "Wersje robocze projektu planu",
+     "nie trafiają; projekt pojawia się najpóźniej w dniu przekazania do opiniowania albo ogłoszenia konsultacji",
+     "art. 67h ust. 3 u.p.z.p."
+    ],
+    [
+     "Tereny planów miejscowych rysowane na mapie (dane wektorowe)",
+     "do 31.12.2032",
+     "art. 56 ust. 3 ustawy z 2023 r."
+    ],
+    [
+     "Urzędowy wypis i wyrys z planu",
+     "nie; wydaje go gmina",
+     "art. 30 ust. 1 u.p.z.p. (prawo do wypisu i wyrysu)"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Usługa e-Wyrys daje PDF z ustaleniami planu ogólnego dla jednego obszaru i wymaga logowania, np. profilem zaufanym (§ 4 ust. 3–4 i § 9 ust. 2 rozporządzenia). To nie jest wypis i wyrys z art. 30 u.p.z.p., więc dokument do notariusza albo urzędu zamawiasz w gminie."
+  ],
+  [
+   "p",
+   "Co oznaczają strefy i symbole w planie, który już znalazłeś, opisuję w tekstach Plan ogólny gminy: co to jest, strefy planistyczne i co oznacza dla Twojej działki oraz Miejscowy plan zagospodarowania przestrzennego: jak go sprawdzić, co oznaczają symbole i jak go zmienić. Jeżeli projekt planu ogólnego jest już na konsultacjach, przeczytaj Uwagi do planu ogólnego: do kiedy, jak je napisać i co dalej."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy Rejestr Urbanistyczny jest płatny i czy trzeba się logować?"
+  ],
+  [
+   "p",
+   "Dostęp jest nieodpłatny (art. 67f ust. 1 u.p.z.p.). Przeglądanie dokumentów i mapy nie wymaga logowania. Logowanie jest potrzebne do usługi e-Wyrys."
+  ],
+  [
+   "h3",
+   "Gmina nie ma nic w BIP. Czy to znaczy, że nie robi planu?"
+  ],
+  [
+   "p",
+   "Nie. Od 1.10.2026 gmina nie musi publikować w BIP uchwał i projektów planów, a podstawowym miejscem jest Rejestr. Ogłoszenie o zbieraniu wniosków trafia także do BIP, ale uchwałę i projekt sprawdzaj w Rejestrze."
+  ],
+  [
+   "h3",
+   "Czy w Rejestrze sprawdzę, czy sąsiad dostał warunki zabudowy?"
+  ],
+  [
+   "p",
+   "Nie teraz. Wnioski i decyzje o warunkach zabudowy trafią do Rejestru dopiero od 1.07.2029. Do tego czasu pytaj w urzędzie gminy."
+  ],
+  [
+   "h3",
+   "Jak długo działają powiadomienia e-mail z Rejestru?"
+  ],
+  [
+   "p",
+   "Najdłużej rok od dnia następującego po otrzymaniu wniosku albo do rezygnacji. Po roku składasz nowy wniosek."
   ]
  ]
 },
@@ -18138,7 +23808,7 @@ window.BLOG.push(
  "excerpt": "Skarga do WSA nie zatrzymuje budowy. Wniosek o wstrzymanie wykonania pozwolenia ma szansę tylko wtedy, gdy pokazuje konkretne zagrożenie dla Twojego domu, a nie wady decyzji.",
  "date": "25 grudnia 2026",
  "iso": "2026-12-25",
- "readTime": "9 min",
+ "readTime": "10 min",
  "category": "Planowanie przestrzenne",
  "tags": [
   "pozwolenie na budowę",
@@ -18204,7 +23874,7 @@ window.BLOG.push(
   ],
   [
    "p",
-   "WSA odmówił wstrzymania na posiedzeniu niejawnym (bez udziału stron). Uznał, że zagrożenie jest hipotetyczne, a opinia dotyczy w istocie legalności pozwolenia: odległości, przepisów przeciwpożarowych, posadowienia. To sąd oceni przy rozpoznaniu skargi, a nie przy wniosku. Wskazał też, że pozwolenie nakłada warunki zabezpieczenia robót, wymaga kierownika budowy, inspektora nadzoru i ekspertyzy stanu sąsiednich budynków. Naczelny Sąd Administracyjny oddalił zażalenie. Skarga główna toczy się dalej."
+   "WSA odmówił wstrzymania na posiedzeniu niejawnym (bez udziału stron). Uznał, że z prywatnej opinii nie wynika, by roboty groziły osiadaniem ich domu, więc na razie nie ma realnego niebezpieczeństwa. Wskazał też, że pozwolenie nakłada warunki zabezpieczenia robót i nadzoru (kierownik budowy, inspektor nadzoru), a do pozwolenia dołączono ekspertyzę stanu sąsiednich budynków z zaleceniem monitoringu. Naczelny Sąd Administracyjny oddalił zażalenie. Dodał, że zagrożenie jest hipotetyczne, a opinia dotyczy w istocie legalności pozwolenia: odległości, przepisów przeciwpożarowych, posadowienia. To sąd oceni przy rozpoznaniu skargi, a nie przy wniosku. Skarga główna toczy się dalej."
   ],
   [
    "h2",
@@ -18272,7 +23942,7 @@ window.BLOG.push(
   ],
   [
    "p",
-   "W orzecznictwie NSA z lat 2025–2026 przeważa pogląd, że wstrzymanie wykonania pozwolenia na budowę to środek wyjątkowy. W postanowieniach, które przeczytałem, sądy odmawiały wstrzymania na wniosek sąsiada. Nie znaczy to, że wniosek nigdy nie działa. Przepis pozwala na wstrzymanie, gdy skarżący wykaże realne niebezpieczeństwo znacznej szkody albo trudnych do odwrócenia skutków. Wniosek musi więc pokazać coś więcej niż wadliwą decyzję."
+   "W orzecznictwie NSA z lat 2025–2026 przeważa pogląd, że wstrzymanie wykonania pozwolenia na budowę to środek wyjątkowy. W postanowieniach, które przeczytałem, sądy odmawiały wstrzymania albo uznawały wniosek za zbędny. Nie znaczy to, że wniosek nigdy nie działa. Przepis pozwala na wstrzymanie, gdy skarżący wykaże realne niebezpieczeństwo znacznej szkody albo trudnych do odwrócenia skutków. Wniosek musi więc pokazać coś więcej niż wadliwą decyzję."
   ],
   [
    "p",
@@ -18284,11 +23954,11 @@ window.BLOG.push(
   ],
   [
    "p",
-   "**Liczą się dowody, nie twierdzenia.** W [postanowieniu z 27.10.2026, II OZ 1095/26](https://orzeczenia.nsa.gov.pl/doc/E613AFD88E) NSA utrzymał odmowę wstrzymania pozwolenia na duże budynki hotelowe w otulinie parku narodowego. Wniosek opierał się na własnych twierdzeniach skarżącego. NSA napisał: „Skarżący wnioskując o wstrzymanie wykonania decyzji, powinien z odpowiednią starannością uprawdopodabniać swoje racje, nie poprzestając wyłącznie na własnych twierdzeniach i opiniach, ale także popierać je np. stosownymi dokumentami i obiektywnymi faktami.”"
+   "**Liczą się dowody, nie twierdzenia.** W [postanowieniu z 27.10.2026, II OZ 1095/26](https://orzeczenia.nsa.gov.pl/doc/E613AFD88E) NSA utrzymał odmowę wstrzymania pozwolenia na cztery duże budynki hotelowe w otulinie parku narodowego. Skarżył park narodowy, a wniosek opierał się na ogólnych twierdzeniach o szkodzie dla przyrody. Ta sama miara dotyczy sąsiada. NSA napisał: „Skarżący wnioskując o wstrzymanie wykonania decyzji, powinien z odpowiednią starannością uprawdopodabniać swoje racje, nie poprzestając wyłącznie na własnych twierdzeniach i opiniach, ale także popierać je np. stosownymi dokumentami i obiektywnymi faktami.”"
   ],
   [
    "p",
-   "**Wygrana w WSA zatrzymuje budowę bez wniosku.** W [postanowieniu z 18.11.2026, II OZ 1217/26](https://orzeczenia.nsa.gov.pl/doc/C392064EB1) sąsiad zaskarżył pozwolenie na sześć domów dwulokalowych i wygrał: WSA uchylił decyzję wojewody. Dopiero potem sąsiad i inne osoby złożyli wniosek o wstrzymanie decyzji starosty. NSA potwierdził, że wniosek skarżącego był bezprzedmiotowy, bo po uchyleniu decyzji drugiej instancji pozwolenie znów jest nieostateczne i z mocy prawa nie podlega wykonaniu. Wskazał też, że „podstawy do wykonania nieostatecznej decyzji o pozwoleniu na budowę nie daje inwestorowi art. 28 ust. 1 Pr.bud.” oraz że wniosek o wstrzymanie może złożyć „wyłącznie skarżący”."
+   "**Wygrana w WSA zatrzymuje budowę bez wniosku.** W [postanowieniu z 18.11.2026, II OZ 1217/26](https://orzeczenia.nsa.gov.pl/doc/C392064EB1) skarga dotyczyła pozwolenia na sześć domów dwulokalowych. WSA ją uwzględnił i uchylił decyzję wojewody. Dopiero potem skarżący i dwie inne osoby złożyli wnioski o wstrzymanie decyzji starosty. NSA potwierdził, że wniosek skarżącego był bezprzedmiotowy, bo po uchyleniu decyzji drugiej instancji pozwolenie znów jest nieostateczne i z mocy prawa nie podlega wykonaniu. Wnioski pozostałych osób, które nie były skarżącymi, NSA oddalił. Wskazał też, że „podstawy do wykonania nieostatecznej decyzji o pozwoleniu na budowę nie daje inwestorowi art. 28 ust. 1 Pr.bud.” oraz że wniosek o wstrzymanie może złożyć „wyłącznie skarżący”."
   ],
   [
    "h2",
@@ -20675,6 +26345,4247 @@ window.BLOG.push(
   [
    "p",
    "Wnieś sprzeciw do WSA za pośrednictwem kolegium w 14 dni od doręczenia decyzji kasacyjnej. Wpis wynosi 100 zł."
+  ]
+ ]
+},
+{
+ "slug": "zazalenie-odmowa-dopuszczenia-stowarzyszenia-warunki-zabudowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie o odmowie, wniosek organizacji i statut, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Termin na zażalenie to tylko 7 dni od doręczenia.",
+ "title": "Odmowa dopuszczenia stowarzyszenia do sprawy o warunki zabudowy. Zażalenie w 7 dni",
+ "metaTitle": "Odmowa dopuszczenia stowarzyszenia do WZ: zażalenie",
+ "metaDesc": "Stowarzyszenie chce udziału w sprawie o warunki zabudowy, a wójt odmawia? Pokazuję przesłanki art. 31 k.p.a., zażalenie w 7 dni i skargę do WSA w 30 dni.",
+ "excerpt": "Stowarzyszenie zgłosiło się do sprawy o warunki zabudowy farmy fotowoltaicznej, a wójt odmówił. Pokazuję, czego wymagają sądy i jak napisać zażalenie, żeby nie przegrać na ogólnikach.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "warunki zabudowy",
+  "organizacja społeczna",
+  "art. 31 k.p.a.",
+  "zażalenie",
+  "stowarzyszenie",
+  "farma fotowoltaiczna"
+ ],
+ "cover": "/assets/blog-zazalenie-odmowa-dopuszczenia-stowarzyszenia-warunki-zabudowy.jpg",
+ "coverAlt": "Okładka wpisu: „Stowarzyszenie poza sprawą – zażalenie?”, obok piaszczyste pole na skraju wsi wytyczone pod farmę fotowoltaiczną",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na zażalenie na odmowę dopuszczenia organizacji?",
+   "a": "7 dni od doręczenia postanowienia. Jeżeli postanowienie ogłoszono ustnie, termin biegnie od dnia ogłoszenia (art. 141 § 2 k.p.a.)."
+  },
+  {
+   "q": "Czy wystarczy, że statut mówi o ochronie krajobrazu?",
+   "a": "Nie. Cele statutowe to tylko jedna z dwóch przesłanek. Trzeba jeszcze wykazać interes społeczny na faktach tej inwestycji. Ogólniki o krajobrazie i jakości życia sądy uznają za niewystarczające, ale wskazanie konkretnych skutków dla okolicznych mieszkańców może już wystarczyć."
+  },
+  {
+   "q": "Czy stowarzyszenie bez dopuszczenia może zaskarżyć decyzję o warunkach zabudowy do WSA?",
+   "a": "Co do zasady nie. Art. 50 § 1 p.p.s.a. wymaga, aby organizacja brała udział w postępowaniu administracyjnym. Może najwyżej zgłosić udział w sprawie sądowej jako uczestnik w zakresie swojej działalności statutowej (art. 33 § 2 p.p.s.a.)."
+  },
+  {
+   "q": "Czy inwestor może zaskarżyć dopuszczenie stowarzyszenia?",
+   "a": "Nie zażaleniem. Na postanowienie o dopuszczeniu zażalenie nie przysługuje, więc inwestor może je kwestionować w odwołaniu od decyzji (art. 142 k.p.a.)."
+  },
+  {
+   "q": "Co, jeżeli organ w ogóle nie zawiadomił organizacji o postępowaniu?",
+   "a": "Art. 31 § 4 k.p.a. każe organowi zawiadomić organizację, jeżeli uzna, że może być zainteresowana udziałem. To zależy jednak od oceny organu. Bezpieczniej samemu śledzić obwieszczenia gminy i złożyć wniosek na wczesnym etapie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Za wsią ma stanąć farma fotowoltaiczna. Działasz w stowarzyszeniu, które od lat dba o okolicę. Składasz w jego imieniu wniosek o dopuszczenie do postępowania o warunki zabudowy, a po kilku tygodniach przychodzi postanowienie: odmowa. Bez udziału w sprawie stowarzyszenie nie ma prawa strony do przeglądania akt, nie złoży odwołania od decyzji i nie zaskarży jej do sądu. Na odmowę dopuszczenia stowarzyszenia przysługuje zażalenie, ale tylko przez 7 dni."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Zażalenie ma sens tylko wtedy, gdy pokaże coś, czego zabrakło we wniosku. Sądy administracyjne oddalają skargi organizacji, które piszą ogólnikami, ale zdarza się, że uchylają odmowę, gdy organizacja pokazała konkretne skutki inwestycji dla mieszkańców. Pokażę to na przykładach."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor złożył wniosek o ustalenie warunków zabudowy dla farmy fotowoltaicznej o mocy 0,9 MW. Teren to około półtora hektara słabych gruntów (klasy V i VI) na skraju wsi. Nie obejmował go plan miejscowy, więc inwestor wystąpił o warunki zabudowy."
+  ],
+  [
+   "p",
+   "Lokalne stowarzyszenie ma w statucie „ochronę krajobrazu i jakości życia mieszkańców”. Zarząd złożył wniosek o dopuszczenie do udziału w postępowaniu na prawach strony. Napisał, że farma „zagraża krajobrazowi, lokalnej gospodarce i zdrowiu mieszkańców”. Nic więcej."
+  ],
+  [
+   "p",
+   "Wójt odmówił. Uznał, że stowarzyszenie nie wykazało interesu społecznego. Samorządowe kolegium odwoławcze utrzymało postanowienie w mocy. Wojewódzki sąd administracyjny (WSA) oddalił skargę, a Naczelny Sąd Administracyjny (NSA) oddalił skargę kasacyjną, czyli środek od wyroku WSA. W tle była jeszcze jedna okoliczność: część członków stowarzyszenia dzierżawiła grunty konkurencyjnemu inwestorowi."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Stowarzyszenie co do zasady nie jest stroną w rozumieniu art. 28 Kodeksu postępowania administracyjnego (k.p.a.). Nie ma własnego interesu prawnego, czyli prawa lub obowiązku, którego sprawa dotyczy bezpośrednio. Stroną byłoby na przykład wtedy, gdyby samo miało działkę obok. W typowej sprawie może wejść do postępowania tylko jako organizacja społeczna, na podstawie art. 31 k.p.a."
+  ],
+  [
+   "p",
+   "Ten przepis stawia dwa warunki naraz. Pierwszy to cele statutowe. Drugi to interes społeczny, czyli korzyść dla lokalnej społeczności, a nie dla samej organizacji ani jej członków. Wiele organizacji skupia się na pierwszym: przytacza statut i uznaje sprawę za zamkniętą. Tymczasem organ i sąd sprawdzają przede wszystkim drugi warunek. I sprawdzają go na faktach tej konkretnej inwestycji."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję zażalenie w takiej sprawie, zaczynam od porównania dwóch rzeczy: tego, co organizacja napisała we wniosku, i tego, co wiadomo o samej inwestycji z akt. Jeżeli wniosek mógłby dotyczyć każdej inwestycji w każdej gminie, to jest właśnie ten słaby punkt."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Art. 31 § 1 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„Organizacja społeczna może w sprawie dotyczącej innej osoby występować z żądaniem: 1) wszczęcia postępowania, 2) dopuszczenia jej do udziału w postępowaniu, jeżeli jest to uzasadnione celami statutowymi tej organizacji i gdy przemawia za tym interes społeczny.”"
+  ],
+  [
+   "p",
+   "Art. 31 § 2 k.p.a. przesądza o środku zaskarżenia:"
+  ],
+  [
+   "quote",
+   "„Na postanowienie o odmowie wszczęcia postępowania lub dopuszczenia do udziału w postępowaniu organizacji społecznej służy zażalenie.”"
+  ],
+  [
+   "p",
+   "Po dopuszczeniu organizacja „uczestniczy w postępowaniu na prawach strony” (art. 31 § 3 k.p.a.). Może przeglądać akta, składać wnioski dowodowe i odwołanie od decyzji."
+  ],
+  [
+   "p",
+   "Organizacją społeczną jest nie tylko stowarzyszenie. Art. 5 § 2 pkt 5 k.p.a. obejmuje „organizacje zawodowe, samorządowe, spółdzielcze i inne organizacje społeczne”."
+  ],
+  [
+   "p",
+   "Termin na zażalenie wynika z art. 141 § 2 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„Zażalenia wnosi się w terminie siedmiu dni od dnia doręczenia postanowienia stronie, a gdy postanowienie zostało ogłoszone ustnie – od dnia jego ogłoszenia stronie.”"
+  ],
+  [
+   "p",
+   "Stawka jest wyższa niż samo postępowanie przed wójtem. Art. 50 § 1 ustawy o postępowaniu przed sądami administracyjnymi (p.p.s.a.) daje organizacji społecznej prawo do skargi na decyzję tylko wtedy, gdy „brała udział w postępowaniu administracyjnym”. Kto przegra spór o dopuszczenie, traci też skargę do WSA na samą decyzję o warunkach zabudowy."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Naczelny Sąd Administracyjny w wyroku z 25.06.2025, II OSK 1262/24, oddalił skargę kasacyjną stowarzyszenia. Wcześniej WSA w Warszawie (wyrok z 29.01.2024, VII SA/Wa 2388/23) oddalił jego skargę na postanowienie kolegium. Chodziło o warunki zabudowy dla budynku handlowo-usługowego. Stowarzyszenie pisało ogólnie o wpływie na lokalną gospodarkę, krajobraz i jakość życia. Jego członkami były osoby związane z konkurencyjną siecią handlową, a organizacja zgłaszała się do postępowań dotyczących wyłącznie obiektów konkurencyjnych dla tej sieci."
+  ],
+  [
+   "p",
+   "NSA przypomniał, że warunki z art. 31 § 1 k.p.a. trzeba spełnić łącznie:"
+  ],
+  [
+   "quote",
+   "„Obie wymienione w tym przepisie przesłanki (cele statutowe i interes społeczny) muszą być spełnione jednocześnie, aby możliwe było uwzględnienie żądania organizacji społecznej. Przy tym dopuszczenie organizacji do udziału w postępowaniu nie może być »niejako automatyczne«.”"
+  ],
+  [
+   "p",
+   "Sąd wskazał też, co przesądziło o przegranej:"
+  ],
+  [
+   "quote",
+   "„Ogólnikowe powołanie się na potencjalne ryzyko znacznego oddziaływania na lokalną gospodarkę, krajobraz regionu, estetykę i jakość życia mieszkańców bez podania jakichkolwiek konkretnych okoliczności faktycznych związanych z zagrożeniem wartości chronionych w obszarze gdzie jest planowania [sic] inwestycja, przesądzają jednoznacznie o braku interesu społecznego i podstaw do udziału skarżącego Stowarzyszenia w postępowaniu na prawach strony.”"
+  ],
+  [
+   "p",
+   "Wniosek z tego wyroku jest praktyczny. Organ patrzy na dwie rzeczy: czy organizacja podała fakty związane z tą inwestycją i czy za wnioskiem nie stoi prywatny interes jej członków."
+  ],
+  [
+   "p",
+   "W innej sprawie tego samego stowarzyszenia, także o warunki zabudowy dla budynku handlowo-usługowego, NSA w wyroku z 27.06.2024, II OSK 2432/23, przyjął tę samą ocenę i również oddalił skargę kasacyjną. Dodał:"
+  ],
+  [
+   "quote",
+   "„Udział organizacji społecznej w postępowaniu administracyjnym na prawach strony nie może służyć partykularnym celom samej organizacji społecznej, lecz musi odpowiadać wymaganiom racjonalnie pojmowanej kontroli społecznej nad postępowaniem administracyjnym w sprawach indywidualnych i działaniem w nim organów administracyjnych.”"
+  ],
+  [
+   "p",
+   "To jednak nie znaczy, że organizacja zawsze przegra. WSA w Rzeszowie w wyroku z 3.02.2026, II SA/Rz 1345/25, uchylił postanowienia SKO i burmistrza o odmowie dopuszczenia stowarzyszenia do sprawy o warunki zabudowy dla trzech domów w zabudowie szeregowej. Stowarzyszenie, które statutowo zajmuje się ładem przestrzennym w gminie, wskazało, że inwestycja naruszy ład przestrzenny i będzie uciążliwa dla wszystkich mieszkańców ulicy. Sąd uznał, że interes mieszkańców osiedla czy jednej ulicy to też interes społeczny. Podkreślił też, że na etapie dopuszczenia organ nie ocenia, czy obawy organizacji są trafne:"
+  ],
+  [
+   "quote",
+   "„organ nie może odmówić dopuszczenia organizacji społecznej do udziału w postępowaniu z tego tylko względu, że uważa obawy lokalnej społeczności, co do uciążliwości planowanej inwestycji za niezasadne czy nieistotne.”"
+  ],
+  [
+   "p",
+   "Różnica między tymi sprawami leży w faktach. Przegrało stowarzyszenie, które pisało ogólnikami i działało w interesie konkurencji. Wygrało to, które wskazało konkretną inwestycję, konkretną ulicę i konkretne skutki dla mieszkańców."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: zażalenie na odmowę dopuszczenia stowarzyszenia"
+  ],
+  [
+   "p",
+   "**Krok 1. Policz termin.** Masz 7 dni od doręczenia postanowienia o odmowie (art. 141 § 2 k.p.a.). Zażalenie wnosisz za pośrednictwem organu, który wydał postanowienie, czyli wójta, burmistrza albo prezydenta miasta (art. 144 w zw. z art. 129 § 1 k.p.a.). Rozpatruje je samorządowe kolegium odwoławcze (SKO)."
+  ],
+  [
+   "p",
+   "**Krok 2. Pokaż związek celów statutowych z tą inwestycją.** Dołącz statut. Nie wystarczy go jednak zacytować. Napisz, jaki konkretny cel statutowy dotyczy tej farmy i dlaczego."
+  ],
+  [
+   "p",
+   "**Krok 3. Opisz interes społeczny faktami.** W takich sprawach najpierw sprawdzam, co da się ustalić o samym terenie i o otoczeniu. Zamiast „zagrożenia dla krajobrazu” wskaż na przykład:"
+  ],
+  [
+   "ol",
+   [
+    "odległość ogrodzenia farmy od najbliższych domów w metrach,",
+    "położenie terenu względem korytarza ekologicznego, doliny rzeki albo obszaru chronionego,",
+    "wpływ na odpływ wód z pola na drogę lub na sąsiednie działki,",
+    "to, że inwestycja dotyczy więcej niż kilku sąsiadów, a więc społeczności, a nie jednej rodziny."
+   ]
+  ],
+  [
+   "p",
+   "**Krok 4. Pokaż historię działalności.** Dołącz dowody, że organizacja działa w tej sprawie nie od wczoraj: wcześniejsze pisma, spotkania, akcje. Jeżeli organizacja zgłasza się wyłącznie do spraw jednego typu inwestora, organ może uznać to za interes partykularny."
+  ],
+  [
+   "p",
+   "**Krok 5. Sprawdź, czy ktoś z władz ma interes prywatny.** Jeżeli członek zarządu dzierżawi grunt innemu inwestorowi albo prowadzi konkurencyjną działalność, inwestor to wskaże. Lepiej wiedzieć o tym przed zażaleniem."
+  ],
+  [
+   "p",
+   "**Krok 6. Skarga do WSA.** Jeżeli SKO utrzyma odmowę, na postanowienie kolegium przysługuje skarga do wojewódzkiego sądu administracyjnego (art. 3 § 2 pkt 2 p.p.s.a.). Termin to 30 dni od doręczenia postanowienia (art. 53 § 1 p.p.s.a.). Skargę wnosisz za pośrednictwem SKO (art. 54 § 1 p.p.s.a.). Można ją wnieść dopiero po wyczerpaniu zażalenia (art. 52 § 1 p.p.s.a.), dlatego nie wolno pominąć kroku 1. Spór o dopuszczenie nie wstrzymuje z mocy prawa sprawy głównej. Jeżeli w tym czasie wójt wyda decyzję o warunkach zabudowy i stanie się ona ostateczna, wygrana w WSA sama jej nie uchyli. Trzeba wtedy rozważyć wniosek o wznowienie postępowania z powodu braku udziału w sprawie (art. 145 § 1 pkt 4 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Plan B: pogląd bez udziału.** Art. 31 § 5 k.p.a. pozwala organizacji, która nie uczestniczy w postępowaniu na prawach strony, przedstawić pogląd w sprawie, „wyrażony w uchwale lub oświadczeniu jej organu statutowego”, ale tylko za zgodą organu. To nie zastępuje udziału: nie daje odwołania ani skargi. Pozwala jednak wprowadzić do akt konkretne fakty."
+  ],
+  [
+   "h2",
+   "6. Farma, warunki zabudowy i ochrona środowiska: trzy rzeczy do sprawdzenia"
+  ],
+  [
+   "p",
+   "**Czy ta farma w ogóle może dostać warunki zabudowy.** Instalacje odnawialnych źródeł energii (OZE) niezamontowane na budynku wymagają planu miejscowego, jeżeli stoją na użytkach rolnych klasy I–III i gruntach leśnych, na użytkach rolnych klasy IV powyżej 150 kW lub gdy służą działalności gospodarczej w zakresie wytwarzania energii elektrycznej, a na innych gruntach powyżej 1000 kW (art. 14 ust. 6a pkt 2 ustawy o planowaniu i zagospodarowaniu przestrzennym, u.p.z.p.). Jeżeli farma spełnia którykolwiek z tych warunków (np. stoi na gruncie klasy III albo ma więcej niż 1000 kW na gruncie klasy V), potrzebny jest plan miejscowy, a decyzja o warunkach zabudowy nie jest właściwym trybem. To argument do odwołania od decyzji, jeżeli organizacja zostanie dopuszczona albo odwołanie wnosi sąsiad będący stroną. Piszę o nim w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad. Szerzej o tym w tekście Czy na każdej działce rolnej można postawić farmę fotowoltaiczną?"
+  ],
+  [
+   "p",
+   "**Czy gmina ma obowiązujący plan ogólny.** Na wniosek złożony od 1.09.2026 decyzję o warunkach zabudowy można wydać tylko wtedy, gdy w gminie wszedł w życie plan ogólny (art. 59 ust. 3 ustawy z 7.07.2023 o zmianie u.p.z.p.). Pisałem o tym w tekście Warunki zabudowy a plan ogólny: uchwalony to jeszcze nie obowiązujący. Dla instalacji OZE przepisy nie wymagają przy tym „dobrego sąsiedztwa”, czyli sąsiedniej działki zabudowanej w sposób, który pozwala określić parametry nowej zabudowy, położenia w obszarze uzupełnienia zabudowy wyznaczonym w planie ogólnym ani dostępu do drogi publicznej (art. 61 ust. 3 pkt 3 w zw. z ust. 1 pkt 1–2 u.p.z.p.). Argument, że obok nie ma podobnej zabudowy, nie zadziała."
+  ],
+  [
+   "p",
+   "**Czy inwestycja wymaga decyzji o środowiskowych uwarunkowaniach.** Jeżeli tak, a postępowanie wymaga udziału społeczeństwa, organizacja ekologiczna ma mocniejszą pozycję niż w sprawie o warunki zabudowy. Art. 44 ust. 1 ustawy o ocenach oddziaływania na środowisko stanowi, że organizacje ekologiczne, które zgłoszą chęć udziału, uczestniczą w postępowaniu na prawach strony, jeżeli prowadzą działalność statutową w zakresie ochrony środowiska lub ochrony przyrody „przez minimum 12 miesięcy przed dniem wszczęcia tego postępowania”. Przepis nie wymaga wtedy wykazania interesu społecznego. Organizacja może też wnieść odwołanie i skargę, nawet gdy nie brała udziału w postępowaniu przed organem pierwszej instancji (art. 44 ust. 2 i 3). Dla stowarzyszenia, którego statutowym celem jest ochrona środowiska, to często lepsze miejsce na spór niż warunki zabudowy."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zażalenie na odmowę dopuszczenia organizacji?"
+  ],
+  [
+   "p",
+   "7 dni od doręczenia postanowienia. Jeżeli postanowienie ogłoszono ustnie, termin biegnie od dnia ogłoszenia (art. 141 § 2 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy wystarczy, że statut mówi o ochronie krajobrazu?"
+  ],
+  [
+   "p",
+   "Nie. Cele statutowe to tylko jedna z dwóch przesłanek. Trzeba jeszcze wykazać interes społeczny na faktach tej inwestycji. Ogólniki o krajobrazie i jakości życia sądy uznają za niewystarczające, ale wskazanie konkretnych skutków dla okolicznych mieszkańców może już wystarczyć."
+  ],
+  [
+   "h3",
+   "Czy stowarzyszenie bez dopuszczenia może zaskarżyć decyzję o warunkach zabudowy do WSA?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Art. 50 § 1 p.p.s.a. wymaga, aby organizacja brała udział w postępowaniu administracyjnym. Może najwyżej zgłosić udział w sprawie sądowej jako uczestnik w zakresie swojej działalności statutowej (art. 33 § 2 p.p.s.a.)."
+  ],
+  [
+   "h3",
+   "Czy inwestor może zaskarżyć dopuszczenie stowarzyszenia?"
+  ],
+  [
+   "p",
+   "Nie zażaleniem. Na postanowienie o dopuszczeniu zażalenie nie przysługuje, więc inwestor może je kwestionować w odwołaniu od decyzji (art. 142 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Co, jeżeli organ w ogóle nie zawiadomił organizacji o postępowaniu?"
+  ],
+  [
+   "p",
+   "Art. 31 § 4 k.p.a. każe organowi zawiadomić organizację, jeżeli uzna, że może być zainteresowana udziałem. To zależy jednak od oceny organu. Bezpieczniej samemu śledzić obwieszczenia gminy i złożyć wniosek na wczesnym etapie."
+  ]
+ ]
+},
+{
+ "slug": "wniosek-o-ponowne-rozpatrzenie-sprawy-sko-czy-skarga-do-wsa",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję kolegium z datą doręczenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Wniosek o ponowne rozpatrzenie sprawy przez SKO czy od razu skarga do WSA?",
+ "metaTitle": "Wniosek o ponowne rozpatrzenie sprawy czy skarga do WSA",
+ "metaDesc": "SKO wydało decyzję w pierwszej instancji? Masz 14 dni na wniosek o ponowne rozpatrzenie sprawy albo 30 dni na skargę do WSA. Pokazuję, jak wybrać.",
+ "excerpt": "Kolegium stwierdziło nieważność warunków zabudowy. W pouczeniu dwie drogi: wniosek w 14 dni albo skarga w 30 dni. Pokazuję, co daje każda z nich.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "wniosek o ponowne rozpatrzenie sprawy",
+  "SKO",
+  "skarga do WSA",
+  "art. 127 § 3 k.p.a.",
+  "art. 52 § 3 p.p.s.a.",
+  "stwierdzenie nieważności"
+ ],
+ "cover": "/assets/blog-wniosek-o-ponowne-rozpatrzenie-sprawy-sko-czy-skarga-do-wsa.jpg",
+ "coverAlt": "Okładka wpisu: „Decyzja SKO – wniosek czy sąd?”, obok nowa hala magazynowa na skraju miejscowości",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy wniosek o ponowne rozpatrzenie sprawy to to samo co odwołanie?",
+   "a": "Nie, ale do wniosku stosuje się odpowiednio przepisy o odwołaniu (art. 127 § 3 k.p.a.). Różnica polega na tym, że wniosek rozpoznaje ten sam organ, który wydał decyzję, w innym składzie."
+  },
+  {
+   "q": "Ile mam czasu na wniosek o ponowne rozpatrzenie sprawy?",
+   "a": "14 dni od doręczenia decyzji (art. 129 § 2 w zw. z art. 127 § 3 k.p.a.). Skarga do WSA bez wniosku przysługuje w 30 dni od doręczenia (art. 53 § 1 p.p.s.a.)."
+  },
+  {
+   "q": "Czy mogę złożyć wniosek i skargę jednocześnie?",
+   "a": "Nie warto. Art. 52 § 3 p.p.s.a. pozwala wnieść skargę zamiast wniosku, nie obok niego. Złożony wniosek, także spóźniony, może zamknąć drogę do sądu do czasu nowej decyzji kolegium (I OSK 3129/19)."
+  },
+  {
+   "q": "Czy do wniosku mogę dołączyć nowe dokumenty?",
+   "a": "Tak. Kolegium może na żądanie strony przeprowadzić dodatkowe postępowanie w celu uzupełnienia dowodów (art. 136 § 1 w zw. z art. 127 § 3 k.p.a.). Przed sądem dopuszczalne są tylko dowody uzupełniające z dokumentów (art. 106 § 3 p.p.s.a.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dostajesz decyzję samorządowego kolegium odwoławczego. Na końcu pouczenie: „od decyzji nie służy odwołanie”, ale możesz złożyć wniosek o ponowne rozpatrzenie sprawy w 14 dni albo skargę do wojewódzkiego sądu administracyjnego w 30 dni. Nie wiesz, co wybrać. Boisz się, że jeden ruch zamknie drugi."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "To rozsądna obawa. Te drogi mają inne terminy, koszty i zakres kontroli. Wybór trzeba zrobić w ciągu 14 dni od doręczenia. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestorka od trzech lat ma decyzję o warunkach zabudowy dla hali o powierzchni 1400 m² na skraju miejscowości. Hala ma być magazynem z częścią produkcyjną. Burmistrz uznał ją za inwestycję produkcyjną na terenie, który dawny plan miejscowy przeznaczał pod produkcję. Dla takich inwestycji ustawa nie wymaga, żeby sąsiednia działka była zabudowana w sposób, który można kontynuować (art. 61 ust. 2 ustawy o planowaniu i zagospodarowaniu przestrzennym). Dlatego burmistrz nie badał zabudowy sąsiedztwa. Hala jest zaprojektowana, inwestorka szykuje wniosek o pozwolenie na budowę."
+  ],
+  [
+   "p",
+   "Dwóch sąsiadów składa do samorządowego kolegium odwoławczego wniosek o stwierdzenie nieważności decyzji o warunkach zabudowy. Kolegium prowadzi postępowanie i stwierdza nieważność. W uzasadnieniu pisze, że hala to przede wszystkim magazyn, a nie inwestycja produkcyjna. Wyjątek nie miał więc zastosowania, a analiza sąsiedniej zabudowy była obowiązkowa."
+  ],
+  [
+   "p",
+   "Inwestorka dostaje decyzję w czwartek. W pouczeniu czyta o dwóch możliwościach: wniosek o ponowne rozpatrzenie sprawy do tego samego kolegium w 14 dni albo skarga do WSA w 30 dni. Projekt hali zakłada częściowo produkcję, ale w aktach sprawy nie ma żadnego dokumentu, który opisywałby technologię i udział produkcji. A właśnie od tego zależy, czy hala jest inwestycją produkcyjną. Ma 14 dni na pierwszą decyzję."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W zwykłej sprawie od decyzji wójta składasz odwołanie do SKO. Tu kolegium samo wydało decyzję w pierwszej instancji. Nad nim nie ma organu, do którego można się odwołać."
+  ],
+  [
+   "p",
+   "W sprawach nieruchomości zdarza się to najczęściej przy stwierdzeniu nieważności decyzji wójta, burmistrza albo prezydenta miasta. Chodzi np. o warunki zabudowy, decyzję o podziale nieruchomości, opłatę adiacencką albo opłatę planistyczną. SKO jest dla tych organów organem wyższego stopnia, więc to ono w pierwszej instancji stwierdza nieważność albo odmawia jej stwierdzenia."
+  ],
+  [
+   "p",
+   "Pytanie inwestorki brzmi więc: czy dać kolegium drugą szansę, czy od razu iść do sądu. Kiedy analizuję taką decyzję, zaczynam od tego, czy błąd jest w faktach, czy w prawie. Od odpowiedzi zależy wybór drogi."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 127 § 3 Kodeksu postępowania administracyjnego:"
+  ],
+  [
+   "quote",
+   "„Od decyzji wydanej w pierwszej instancji przez ministra lub samorządowe kolegium odwoławcze nie służy odwołanie, jednakże strona niezadowolona z decyzji może zwrócić się do tego organu z wnioskiem o ponowne rozpatrzenie sprawy; do wniosku tego stosuje się odpowiednio przepisy dotyczące odwołań od decyzji.”"
+  ],
+  [
+   "p",
+   "Kluczowa jest ostatnia część zdania. Dlatego termin na wniosek to 14 dni od doręczenia decyzji (art. 129 § 2 k.p.a.). Wniosek w terminie wstrzymuje wykonanie decyzji (art. 130 § 2 k.p.a.). Kolegium może na żądanie strony albo z urzędu przeprowadzić dodatkowe postępowanie w celu uzupełnienia dowodów (art. 136 § 1 k.p.a.)."
+  ],
+  [
+   "p",
+   "Wniosku nie rozpoznają ci sami ludzie. Art. 27 § 1a k.p.a. stanowi:"
+  ],
+  [
+   "quote",
+   "„Członek samorządowego kolegium odwoławczego podlega wyłączeniu od udziału w postępowaniu w sprawie wniosku o ponowne rozpatrzenie sprawy, jeżeli brał udział w wydaniu decyzji objętej wnioskiem.”"
+  ],
+  [
+   "p",
+   "Drugą drogę otwiera art. 52 § 3 Prawa o postępowaniu przed sądami administracyjnymi (p.p.s.a.):"
+  ],
+  [
+   "quote",
+   "„Jeżeli stronie przysługuje prawo do zwrócenia się do organu, który wydał decyzję lub postanowienie, z wnioskiem o ponowne rozpatrzenie sprawy, strona może wnieść skargę na tę decyzję lub to postanowienie bez skorzystania z tego prawa.”"
+  ],
+  [
+   "p",
+   "To wyjątek od ogólnej zasady. Co do zasady skargę można wnieść dopiero po wyczerpaniu środków zaskarżenia (art. 52 § 1 p.p.s.a.). Przy decyzji SKO w pierwszej instancji ustawa pozwala ten etap pominąć. Przy decyzjach ta możliwość istniała już wcześniej. Zmiana z 13.07.2025 objęła nią także postanowienia."
+  ],
+  [
+   "p",
+   "Skargę wnosi się w terminie 30 dni od doręczenia decyzji (art. 53 § 1 p.p.s.a.), za pośrednictwem organu, który ją wydał (art. 54 § 1 p.p.s.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wybrany wniosek zamyka na razie drogę do sądu.** W sprawie rozstrzygniętej przez NSA postanowieniem z 30.01.2020 (I OSK 3129/19) kolegium odmówiło wszczęcia postępowania w sprawie stwierdzenia nieważności. Strona złożyła wniosek o ponowne rozpatrzenie sprawy, a około dwóch tygodni później skargę do WSA. Kolegium uznało wniosek za spóźniony. WSA w Warszawie odrzucił skargę jako niedopuszczalną, a NSA oddalił skargę kasacyjną. Gdy któraś ze stron wybierze wniosek, do sądu idzie się dopiero z rozstrzygnięciem wydanym po jego rozpatrzeniu: „W art. 54a p.p.s.a. potwierdzono zatem pierwszeństwo drogi administracyjnej”. Spóźnienie z wnioskiem tego nie zmienia: „To natomiast, że uchybiła terminowi do jego wniesienia nie może być okolicznością uruchamiającą kolejny tryb zaskarżenia.”"
+  ],
+  [
+   "p",
+   "**Dwóch środków naraz ustawa nie przewiduje.** WSA w Warszawie w wyroku z 12.03.2025 (VIII SA/Wa 119/25) oddalił skargę na postanowienie o niedopuszczalności wniosku o ponowne rozpatrzenie sprawy. Sprawa dotyczyła transportu, ale tych samych przepisów (art. 127 § 3 k.p.a. i art. 52 § 3 p.p.s.a.). Strona złożyła wniosek, a kilka dni później skargę. Sąd najpierw rozpoznał i oddalił skargę w osobnym wyroku, a potem organ uznał wniosek za niedopuszczalny. Sąd to potwierdził: „Nie przewiduje jednak, aby strona mogła jednocześnie złożyć wniosek o ponowne rozpatrzenie sprawy oraz skargę do sądu administracyjnego na rozstrzygnięcie organu I instancji.” I dalej: „Decyzja strony o wyborze środka zaskarżenia determinuje dalsze postępowania w sprawie.”"
+  ],
+  [
+   "p",
+   "Praktyka nie jest jednolita. W pierwszej sprawie wcześniejszy wniosek zamknął drogę do sądu. W drugiej sąd rozpoznał skargę, a przepadł wcześniejszy wniosek. Dwa pisma naraz to loteria, a nie zabezpieczenie."
+  ],
+  [
+   "p",
+   "**Wstrzymanie wykonania decyzji stwierdzającej nieważność warunków zabudowy.** NSA postanowieniem z 8.01.2015 (II OZ 1376/14) uchylił postanowienie WSA w Lublinie, które wstrzymało wykonanie decyzji SKO stwierdzającej nieważność warunków zabudowy dla farmy fotowoltaicznej. Kolegium najpierw odmówiło stwierdzenia nieważności, a po rozpatrzeniu wniosku o ponowne rozpatrzenie sprawy zmieniło zdanie. Inwestor bał się utraty pozwolenia na budowę i dotacji. NSA uznał to za skutki pośrednie: „Jedynym bezpośrednim skutkiem zaskarżonej decyzji jest wyeliminowanie z obrotu prawnego decyzji o warunkach zabudowy dla przedmiotowej inwestycji.” Ochrony trzeba szukać dopiero w sprawie pozwolenia na budowę. NSA zastrzegł jednak, że każdą sprawę trzeba ocenić osobno: „Jednakże zasady tej nie można stosować bez pełnej analizy stanu prawnego i faktycznego sprawy.”"
+  ],
+  [
+   "h2",
+   "5. Wniosek o ponowne rozpatrzenie sprawy czy skarga: co zrobić"
+  ],
+  [
+   "h3",
+   "Co daje każda droga"
+  ],
+  [
+   "table",
+   [
+    [
+     "",
+     "Wniosek o ponowne rozpatrzenie sprawy",
+     "Skarga do WSA"
+    ],
+    [
+     "Termin",
+     "14 dni od doręczenia",
+     "30 dni od doręczenia"
+    ],
+    [
+     "Gdzie",
+     "do SKO, które wydało decyzję",
+     "do WSA, za pośrednictwem SKO"
+    ],
+    [
+     "Koszt",
+     "k.p.a. nie przewiduje opłaty od wniosku",
+     "wpis, czyli opłata sądowa od skargi: 200 zł (stwierdzenie nieważności), 500 zł (np. warunki zabudowy w trybie zwykłym)"
+    ],
+    [
+     "Kto ocenia",
+     "kolegium w składzie bez członków, którzy wydali decyzję",
+     "niezależny sąd"
+    ],
+    [
+     "Zakres",
+     "sprawa rozpatrywana ponownie, także co do faktów (przy nieważności: czy wada jest rażąca)",
+     "kontrola legalności: sąd sprawdza tylko, czy decyzja jest zgodna z prawem"
+    ],
+    [
+     "Nowe dowody",
+     "kolegium może przeprowadzić dodatkowe postępowanie",
+     "sąd może dopuścić tylko dowody uzupełniające z dokumentów, bez świadków i biegłych"
+    ],
+    [
+     "Czas",
+     "co do zasady miesiąc od otrzymania wniosku",
+     "najpierw do 30 dni, w których kolegium może samo zmienić decyzję, potem postępowanie sądowe"
+    ],
+    [
+     "Wykonanie decyzji",
+     "wniosek w terminie wstrzymuje wykonanie",
+     "skarga nie wstrzymuje wykonania"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "**Za wnioskiem.** Druga pełna ocena sprawy, bez opłaty. Rozpoznają ją inni członkowie kolegium. Można dołączyć dokumenty, których w aktach nie było. Po decyzji wydanej na skutek wniosku nadal zostaje skarga do WSA."
+  ],
+  [
+   "p",
+   "**Za skargą.** Sprawa od razu trafia do sądu, który nie jest związany stanowiskiem kolegium ani zarzutami skargi (art. 134 § 1 p.p.s.a.). W ciągu 30 dni kolegium może samo uwzględnić skargę w całości, uchylić decyzję i wydać nową (art. 54 § 3 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "**Słabe strony.** Wniosek wydłuża drogę do sądu o jeden etap, a kolegium w innym składzie może utrzymać decyzję. Skarga oznacza ocenę na aktach, jakie są. Wyboru nie robię więc według zasady „zawsze wniosek” albo „zawsze skarga”."
+  ],
+  [
+   "p",
+   "W sprawie inwestorki problem leży głównie w faktach. W aktach nie ma opisu technologii ani udziału produkcji w hali. Sąd w postępowaniu skargowym zwykle ich nie uzupełni. Kolegium może je ocenić, jeżeli dostanie je razem z wnioskiem. W sprawie nieważności kolegium nie ocenia inwestycji od nowa, tylko bada, czy warunki zabudowy wydano z rażącym naruszeniem prawa (art. 156 § 1 pkt 2 k.p.a.). Dokumenty o technologii mają pokazać, że burmistrz miał podstawy uznać halę za inwestycję produkcyjną. Wniosek nie gwarantuje zmiany decyzji, ale daje drugą ocenę na pełniejszych aktach."
+  ],
+  [
+   "p",
+   "Niewyjaśnione fakty mogą być też zarzutem w skardze. Organ ma obowiązek dokładnie wyjaśnić stan faktyczny i zebrać cały materiał dowodowy (art. 7 i art. 77 § 1 k.p.a.). Jeżeli tego nie zrobił, a mogło to mieć istotny wpływ na wynik, sąd uchyla decyzję (art. 145 § 1 pkt 1 lit. c p.p.s.a.). Wtedy jednak sprawa i tak wraca do kolegium, tylko później."
+  ],
+  [
+   "p",
+   "Gdyby spór dotyczył tylko wykładni przepisu, czyli tego, jak go rozumieć, a fakty były bezsporne, skarga mogłaby szybciej doprowadzić do oceny niezależnego sądu."
+  ],
+  [
+   "h3",
+   "Krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Policz oba terminy od dnia doręczenia.** Najpierw sprawdzam datę doręczenia decyzji kolegium. Od niej liczę 14 dni na wniosek i 30 dni na skargę. Po 14 dniach na wniosek jest za późno, a na skargę czas biegnie do 30. dnia. Jeżeli termin minął bez Twojej winy, możesz w ciągu 7 dni od ustania przeszkody prosić o jego przywrócenie i jednocześnie złożyć wniosek (art. 58 k.p.a.). Nie składaj spóźnionego wniosku „na wszelki wypadek”. Zużywa on prawo wyboru drogi i może zamknąć drogę do sądu (I OSK 3129/19).",
+    "**Oceń, gdzie jest błąd.** Czy brakuje dokumentu, opinii, mapy, opisu technologii? Czy kolegium źle odczytało przepis? Braki w faktach przemawiają za wnioskiem. Spór o samą wykładnię przepisu może przemawiać za skargą.",
+    "**Sprawdź, czy w sprawie jest druga strona.** Jeżeli sąsiad albo inwestor złoży wniosek o ponowne rozpatrzenie sprawy, Twoja skarga nie trafi na razie do sądu (art. 54a p.p.s.a.).",
+    "**Jeżeli wybierasz wniosek.** Kiedy przygotowuję taki wniosek, piszę krótko, co w decyzji jest błędne i czego żądam. Dołączam nowe dokumenty i wnoszę o przeprowadzenie dodatkowego postępowania dowodowego. Wskazuję, że wniosek rozpoznają członkowie kolegium, którzy nie brali udziału w wydaniu decyzji (art. 27 § 1a k.p.a.). Złóż go do tego samego kolegium w 14 dni.",
+    "**Jeżeli wybierasz skargę.** Masz 30 dni od doręczenia. Skargę składasz w kolegium. Jeżeli trafi wprost do WSA, termin jest zachowany, a sąd przekaże ją kolegium (art. 53 § 4 p.p.s.a.). Wpis od skargi na decyzję w sprawie stwierdzenia nieważności wynosi 200 zł. Skarga nie wstrzymuje wykonania decyzji. Przy stwierdzeniu nieważności warunków zabudowy szanse na wstrzymanie wykonania przez sąd (art. 61 § 3 p.p.s.a.) są małe: NSA uznał ryzyko dla pozwolenia na budowę za skutek pośredni (II OZ 1376/14).",
+    "**Wybierz jedną drogę.** Nie składaj wniosku i skargi jednocześnie. Art. 52 § 3 p.p.s.a. pozwala na skargę „bez skorzystania z tego prawa”, a ustawa nie przewiduje dwóch środków naraz (VIII SA/Wa 119/25). Jeżeli złożysz wniosek, do sądu idziesz z decyzją, którą kolegium wyda po jego rozpatrzeniu."
+   ]
+  ],
+  [
+   "p",
+   "O podobnym wyborze terminów w zwykłym toku instancji piszę w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad. Gdy kolegium zwleka z rozpatrzeniem sprawy, przydaje się tekst Warunki zabudowy – ile się czeka? Kiedy złożyć ponaglenie do SKO."
+  ],
+  [
+   "h2",
+   "6. Na co uważać"
+  ],
+  [
+   "p",
+   "**Decyzja staje się ostateczna.** Jeżeli 14 dni minie bez wniosku, decyzja kolegium jest ostateczna (art. 16 § 1 k.p.a.), choć nadal można ją zaskarżyć do WSA w 30 dni."
+  ],
+  [
+   "p",
+   "**Druga strona składa wniosek.** Jeżeli Ty idziesz do sądu, a druga strona złoży wniosek o ponowne rozpatrzenie sprawy, kolegium potraktuje Twoją skargę jak wniosek i rozpatrzy sprawę ponownie. Jeżeli skarga była już w sądzie, sąd odeśle ją kolegium (art. 54a p.p.s.a.). Do sądu trafisz dopiero z nową decyzją. Dlatego przed wyborem drogi zawsze sprawdzam, kto jeszcze jest stroną postępowania."
+  ],
+  [
+   "p",
+   "**Dziesięć lat w sprawach nieważności.** Po dziesięciu latach od doręczenia albo ogłoszenia decyzji kolegium nie stwierdza już jej nieważności, tylko to, że wydano ją z naruszeniem prawa (art. 156 § 2 i art. 158 § 2 k.p.a.). Przy starszej decyzji sprawdzam to najpierw."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wniosek o ponowne rozpatrzenie sprawy to to samo co odwołanie?"
+  ],
+  [
+   "p",
+   "Nie, ale do wniosku stosuje się odpowiednio przepisy o odwołaniu (art. 127 § 3 k.p.a.). Różnica polega na tym, że wniosek rozpoznaje ten sam organ, który wydał decyzję, w innym składzie."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na wniosek o ponowne rozpatrzenie sprawy?"
+  ],
+  [
+   "p",
+   "14 dni od doręczenia decyzji (art. 129 § 2 w zw. z art. 127 § 3 k.p.a.). Skarga do WSA bez wniosku przysługuje w 30 dni od doręczenia (art. 53 § 1 p.p.s.a.)."
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć wniosek i skargę jednocześnie?"
+  ],
+  [
+   "p",
+   "Nie warto. Art. 52 § 3 p.p.s.a. pozwala wnieść skargę zamiast wniosku, nie obok niego. Złożony wniosek, także spóźniony, może zamknąć drogę do sądu do czasu nowej decyzji kolegium (I OSK 3129/19)."
+  ],
+  [
+   "h3",
+   "Czy do wniosku mogę dołączyć nowe dokumenty?"
+  ],
+  [
+   "p",
+   "Tak. Kolegium może na żądanie strony przeprowadzić dodatkowe postępowanie w celu uzupełnienia dowodów (art. 136 § 1 w zw. z art. 127 § 3 k.p.a.). Przed sądem dopuszczalne są tylko dowody uzupełniające z dokumentów (art. 106 § 3 p.p.s.a.)."
+  ]
+ ]
+},
+{
+ "slug": "ponaglenie-pozwolenie-na-budowe-wojewoda-wzor",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz potwierdzenie złożenia wniosku oraz pisma, które dostałeś ze starostwa, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Pozwolenie na budowę czeka 4 miesiące. Ponaglenie do wojewody: wzór i skutki",
+ "metaTitle": "Ponaglenie do wojewody: pozwolenie na budowę, wzór i skutki",
+ "metaDesc": "Starosta nie wydaje pozwolenia na budowę? Pokazuję, jak policzyć 65 dni, gdzie złożyć ponaglenie do wojewody i co musi się w nim znaleźć.",
+ "excerpt": "Ponaglenie w sprawie pozwolenia na budowę składa się u starosty, ale adresuje do wojewody. Pokazuję, jak policzyć termin, co napisać i co ponaglenie realnie zmienia.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "ponaglenie",
+  "pozwolenie na budowę",
+  "bezczynność organu",
+  "wojewoda",
+  "art. 37 k.p.a.",
+  "kara 500 zł"
+ ],
+ "cover": "/assets/blog-ponaglenie-pozwolenie-na-budowe-wojewoda-wzor.jpg",
+ "coverAlt": "Okładka wpisu: „Starosta milczy – ponaglenie”, obok wytyczona działka budowlana z paletą pustaków",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Gdzie złożyć ponaglenie w sprawie pozwolenia na budowę?",
+   "a": "U starosty, który prowadzi sprawę, ale zaadresowane do wojewody. Tak wynika z art. 37 § 3 pkt 1 k.p.a. i art. 82 ust. 3 Prawa budowlanego."
+  },
+  {
+   "q": "Kiedy mogę złożyć ponaglenie?",
+   "a": "Po upływie terminu załatwienia sprawy. Bezpiecznie jest liczyć 65 dni od złożenia wniosku, po odliczeniu czasu na poprawki i okresów zawieszenia. Ponaglenie przedwczesne starosta pozostawi bez rozpoznania."
+  },
+  {
+   "q": "Czy dostanę pieniądze z kary 500 zł za dzień?",
+   "a": "Nie, kara z art. 35 ust. 6 Prawa budowlanego jest dochodem budżetu państwa. W sprawie o bezczynność pieniądze od organu może Ci przyznać tylko sąd administracyjny. Za rzeczywistą szkodę można też pozwać w sądzie cywilnym, ale dopiero po stwierdzeniu, że niewydanie decyzji było niezgodne z prawem (art. 417¹ § 3 k.c.)."
+  },
+  {
+   "q": "Czy ponaglenie kosztuje?",
+   "a": "Samo ponaglenie nie podlega opłacie skarbowej. Opłata 17 zł dotyczy pełnomocnictwa, jeżeli działa pełnomocnik."
+  },
+  {
+   "q": "Co, jeśli starosta wyda decyzję po mojej skardze do sądu?",
+   "a": "Sąd nie zobowiąże go już do wydania decyzji, ale może stwierdzić, że postępowanie było przewlekłe. Tak orzekł WSA w Poznaniu w wyroku z 15.07.2026, II SAB/Po 118/26, gdy pozwolenie na budowę wydano po skardze."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Złożyłeś wniosek o pozwolenie na budowę domu. Poprawiłeś projekt, o co prosił starosta. Od tego czasu cisza. Minęły cztery miesiące, ekipa jest zamówiona na wiosnę, a w urzędzie słyszysz przez telefon, że wniosek „jest w kolejce”. Nie wiesz, czy ponaglenie składa się do starosty, czy do wojewody."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Ponaglenie to proste pismo, ale łatwo je złożyć za wcześnie albo w złym miejscu. Pokażę, jak policzyć termin, do kogo je zaadresować i czego się po nim spodziewać."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor składa w starostwie wniosek o pozwolenie na budowę domu jednorodzinnego. Po 30 dniach dostaje postanowienie: w projekcie są dwie nieprawidłowości do usunięcia. Projektant poprawia projekt w 21 dni i inwestor składa go w starostwie."
+  ],
+  [
+   "p",
+   "Potem nic się nie dzieje. Od złożenia wniosku mijają cztery miesiące, czyli ok. 122 dni. Starosta nie wydaje decyzji. Nie wysyła też pisma, że sprawa się przedłuża, i nie podaje nowego terminu."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor nie wie, gdzie złożyć ponaglenie. Słyszał, że ponaglenie idzie „do SKO”. Tak jest w sprawie warunków zabudowy, ale nie w sprawie pozwolenia na budowę. Nie wie też, czy cztery miesiące to już zwłoka, skoro po drodze poprawiał projekt."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję ponaglenie w takiej sprawie, zaczynam od osi czasu: data złożenia wniosku, data doręczenia każdego postanowienia lub wezwania, data złożenia poprawek. Dopiero z niej widać, czy termin minął i o ile."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Termin w Kodeksie postępowania administracyjnego.** Art. 35 § 3 k.p.a. stanowi:"
+  ],
+  [
+   "quote",
+   "„Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowanej – nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania (...)”"
+  ],
+  [
+   "p",
+   "Art. 35 § 4 k.p.a. dodaje, że przepisy szczególne mogą określać inne terminy."
+  ],
+  [
+   "p",
+   "**Termin w Prawie budowlanym.** Prawo budowlane ma własny termin. Art. 35 ust. 6 łączy go z karą: jeżeli organ nie wyda decyzji w sprawie pozwolenia na budowę w terminie 65 dni od dnia złożenia wniosku, to:"
+  ],
+  [
+   "quote",
+   "„organ wyższego stopnia wymierza temu organowi, w drodze postanowienia, na które przysługuje zażalenie, karę w wysokości 500 zł za każdy dzień zwłoki. Wpływy z kar stanowią dochód budżetu państwa.”"
+  ],
+  [
+   "p",
+   "Dla niektórych inwestycji termin jest krótszy: 45 dni (m.in. inwestycje kolejowe, biogazownie rolnicze) albo 30 dni (m.in. tereny zamknięte MON, fotowoltaika na budynku powyżej 150 kW). Kary nie stosuje się do pozwolenia dla przedsięwzięcia, które podlega ocenie oddziaływania na środowisko albo na obszar Natura 2000 (art. 35 ust. 6a)."
+  ],
+  [
+   "p",
+   "Przepis nie mówi wprost, czy 65 dni to także termin załatwienia sprawy, o którym mowa w art. 35 § 4 k.p.a., czy tylko próg kary dla urzędu. Sądy administracyjne traktują go jako termin wydania decyzji (sekcja 4). Mimo to w sekcji 5 liczę ostrożnie."
+  ],
+  [
+   "p",
+   "**Czego nie wlicza się do 65 dni.** Art. 35 ust. 8 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Do terminu, o którym mowa w ust. 6, nie wlicza się terminów przewidzianych w przepisach prawa do dokonania określonych czynności, okresów zawieszenia postępowania oraz okresów opóźnień spowodowanych z winy strony, albo z przyczyn niezależnych od organu.”"
+  ],
+  [
+   "p",
+   "**Obowiązek zawiadomienia.** Art. 36 § 1 k.p.a.:"
+  ],
+  [
+   "quote",
+   "„O każdym przypadku niezałatwienia sprawy w terminie organ administracji publicznej jest obowiązany zawiadomić strony, podając przyczyny zwłoki, wskazując nowy termin załatwienia sprawy oraz pouczając o prawie do wniesienia ponaglenia.”"
+  ],
+  [
+   "p",
+   "**Ponaglenie.** Art. 37 § 1 k.p.a. daje stronie prawo do wniesienia ponaglenia, jeżeli nie załatwiono sprawy w terminie (bezczynność) albo postępowanie jest prowadzone dłużej, niż jest to niezbędne (przewlekłość). Art. 37 § 2 wymaga tylko jednego: „Ponaglenie zawiera uzasadnienie.”"
+  ],
+  [
+   "p",
+   "**Gdzie.** Art. 37 § 3 pkt 1 k.p.a.: ponaglenie wnosi się „do organu wyższego stopnia za pośrednictwem organu prowadzącego postępowanie”. Organem pierwszej instancji w sprawie pozwolenia na budowę jest co do zasady starosta (art. 82 ust. 2 Prawa budowlanego), a w mieście na prawach powiatu prezydent miasta (art. 92 ust. 1 ustawy o samorządzie powiatowym). Organem wyższego stopnia jest w obu przypadkach wojewoda (art. 82 ust. 3), a nie samorządowe kolegium odwoławcze."
+  ],
+  [
+   "p",
+   "**Za wcześnie.** Art. 37 § 3a k.p.a.:"
+  ],
+  [
+   "quote",
+   "„Jeżeli ponaglenie zostało wniesione przed upływem terminu określonego w art. 35 albo przepisach szczególnych, organ prowadzący postępowanie pozostawia ponaglenie bez rozpoznania.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Od kiedy liczyć 65 dni.** W sprawie zakończonej wyrokiem NSA z 2.12.2025, II OSK 236/25, inwestor złożył wniosek o pozwolenie na budowę domu jednorodzinnego. Starosta przez ponad cztery miesiące nic nie zrobił, a potem wezwał do uzupełnienia wniosku. Inwestor uzupełnił go w tydzień, decyzja zapadła dwa tygodnie później. Wojewoda wymierzył staroście karę za 79 dni zwłoki. Starosta twierdził, że termin biegnie od uzupełnienia wniosku, a opóźnienie wynikało z nawału spraw i braków kadrowych. WSA w Warszawie (wyrok z 17.10.2024, VII SA/Wa 1582/24) oddalił jego skargę, a NSA oddalił skargę kasacyjną (środek zaskarżenia wyroku WSA do NSA):"
+  ],
+  [
+   "quote",
+   "„Po uzupełnieniu braków podania termin jest kontynuowany, a nie liczony od początku.”"
+  ],
+  [
+   "p",
+   "Czas wyznaczony na uzupełnienie się odlicza. Organizacja pracy urzędu co do zasady nie jest przyczyną niezależną od organu."
+  ],
+  [
+   "p",
+   "**65 dni jako termin załatwienia sprawy.** WSA w Gdańsku w wyroku z 22.03.2023, II SAB/Gd 145/22, ocenił sprawę, w której wniosek o pozwolenie na budowę czekał u starosty ponad dziewięć miesięcy. Inwestor złożył dwa ponaglenia. Za drugim razem wojewoda stwierdził przewlekłość i wyznaczył staroście termin, którego starosta nie dotrzymał. Sąd zobowiązał starostę do rozpoznania wniosku w miesiąc, stwierdził rażące naruszenie prawa, wymierzył grzywnę 1000 zł i przyznał inwestorowi 1000 zł. O terminie napisał:"
+  ],
+  [
+   "quote",
+   "„Przepis art. 35 ust. 6 pkt 1 Prawa budowlanego stanowi istotną modyfikację terminów załatwiania spraw z zakresu pozwolenia na budowę rozpoznawanych w pierwszej instancji (...)”"
+  ],
+  [
+   "p",
+   "Ten sam sąd zastrzegł jednak, że nie każde przekroczenie terminu oznacza bezczynność. Liczą się okoliczności sprawy, w tym postawa stron."
+  ],
+  [
+   "p",
+   "**Zawieszenie i pieniądze, które nie są automatyczne.** WSA w Poznaniu w wyroku z 15.07.2026, II SAB/Po 118/26, ocenił sprawę pozwolenia na dom jednorodzinny. Starosta zawiesił postępowanie do czasu zbadania ważności decyzji o warunkach zabudowy. Gdy SKO odmówiło stwierdzenia jej nieważności, starosta nie podjął postępowania, tylko pisał do prokuratury i ponownie do SKO. Inwestorka złożyła ponaglenie do wojewody, a dzień później skargę. Pozwolenie starosta wydał dopiero po skardze. Sąd uznał, że bezczynności nie było:"
+  ],
+  [
+   "quote",
+   "„Zgodnie z art. 35 ust. 8 Prawa budowlanego, do 65-dniowego terminu na wydanie decyzji o pozwoleniu na budowę nie wlicza się okresów zawieszenia postępowania.”"
+  ],
+  [
+   "p",
+   "Stwierdził za to przewlekłość od chwili, gdy przyczyna zawieszenia ustała, ale bez rażącego naruszenia prawa. Grzywny i sumy pieniężnej nie przyznał. Zasądził zwrot kosztów, w tym wpisu 100 zł i opłaty 17 zł od pełnomocnictwa."
+  ],
+  [
+   "p",
+   "**Skarga po ponagleniu.** Art. 53 § 2b p.p.s.a. stanowi, że skargę na bezczynność „można wnieść w każdym czasie po wniesieniu ponaglenia do właściwego organu”. Jeżeli urząd załatwi sprawę dopiero po skardze, sąd może mimo to stwierdzić zwłokę, jak w sprawie z Poznania. Inaczej jest, gdy decyzję doręczono Ci, zanim wniosłeś skargę. Wtedy zostaje zwykła droga: odwołanie od decyzji, jeżeli jest niekorzystna. Decyzja podpisana, ale jeszcze niedoręczona, drogi do sądu nie zamyka (wyrok TK z 26.02.2025, SK 100/22)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: ponaglenie do wojewody w sprawie pozwolenia na budowę"
+  ],
+  [
+   "h3",
+   "Krok pierwszy: policz termin"
+  ],
+  [
+   "p",
+   "Przepisy dają dwa terminy: miesiąc lub dwa miesiące z k.p.a. i 65 dni z Prawa budowlanego, z którym ustawa łączy karę. Żeby ponaglenie nie zostało pozostawione bez rozpoznania z art. 37 § 3a, składam je dopiero po upływie 65 dni, policzonych ostrożnie."
+  ],
+  [
+   "p",
+   "Ostrożnie, czyli odliczam okres od doręczenia postanowienia o usunięciu nieprawidłowości do złożenia poprawionego projektu. W tej sprawie wygląda to tak:"
+  ],
+  [
+   "ol",
+   [
+    "Od złożenia wniosku minęło ok. 122 dni.",
+    "Odliczam 21 dni od doręczenia postanowienia do złożenia poprawek.",
+    "Zostaje ok. 101 dni pracy urzędu.",
+    "Termin 65 dni minął ok. 36 dni temu, czyli ponad 5 tygodni."
+   ]
+  ],
+  [
+   "p",
+   "Ten rachunek nie odejmuje czasu, w którym postanowienie szło pocztą. Ustawa tego czasu wprost nie wyłącza, ale gdy zapas jest mały, odejmuję i te dni."
+  ],
+  [
+   "p",
+   "Ten rachunek pokazuje jedną rzecz: „cztery miesiące kalendarzowo” to nie zawsze to samo co cztery miesiące zwłoki. Gdyby poprawki trwały dwa miesiące, ponaglenie byłoby przedwczesne."
+  ],
+  [
+   "p",
+   "Przy 36 dniach zwłoki kara z art. 35 ust. 6 wyniosłaby 18 000 zł. Te pieniądze nie trafiają do inwestora. Są dochodem budżetu państwa. Kara jest więc dla urzędu powodem, żeby się pospieszyć, a nie odszkodowaniem dla Ciebie."
+  ],
+  [
+   "h3",
+   "Wszystkie kroki w skrócie"
+  ],
+  [
+   "ol",
+   [
+    "**Policz termin.** Jak wyżej: oś czasu, odliczenie czasu na poprawki i okresów zawieszenia. Jeżeli 65 dni nie minęło, poczekaj.",
+    "**Zaadresuj do wojewody.** W nagłówku: wojewoda, za pośrednictwem starosty.",
+    "**Złóż u starosty.** W biurze podawczym starostwa, pocztą albo elektronicznie (ePUAP, e-Doręczenia). Złożenie wprost u wojewody nie przyspiesza sprawy, bo ponaglenie i tak musi przejść przez starostę razem z aktami.",
+    "**Zachowaj dowód złożenia.** Kopia z pieczęcią wpływu, potwierdzenie nadania albo potwierdzenie wysłania elektronicznego.",
+    "**Licz kolejne terminy.** Starosta ma 7 dni na przekazanie ponaglenia wojewodzie, z odpisami akt i swoim stanowiskiem (art. 37 § 4 k.p.a.). Wojewoda ma 7 dni na jego rozpatrzenie (art. 37 § 5)."
+   ]
+  ],
+  [
+   "p",
+   "Ponaglenie nie podlega opłacie skarbowej. Jeżeli działa pełnomocnik, opłata skarbowa od pełnomocnictwa wynosi 17 zł."
+  ],
+  [
+   "h3",
+   "Wzór ponaglenia: co musi się w nim znaleźć"
+  ],
+  [
+   "p",
+   "To układ pisma, a nie urzędowy druk. Druku nie ma, bo ustawa wymaga tylko uzasadnienia."
+  ],
+  [
+   "ol",
+   [
+    "Miejscowość i data.",
+    "Twoje imię, nazwisko i adres (albo dane pełnomocnika).",
+    "Adresat: „Wojewoda (nazwa województwa) za pośrednictwem Starosty (nazwa powiatu)”.",
+    "Sygnatura sprawy ze starostwa i data złożenia wniosku o pozwolenie na budowę.",
+    "Tytuł: „Ponaglenie na niezałatwienie sprawy w terminie (art. 37 § 1 pkt 1 k.p.a.)”.",
+    "Żądanie: stwierdzenie, że starosta dopuścił się bezczynności, i zobowiązanie go do wydania decyzji w wyznaczonym terminie.",
+    "Uzasadnienie: oś czasu z datami, wyliczenie dni, informacja, że starosta nie zawiadomił o zwłoce zgodnie z art. 36 § 1 k.p.a., i wskazanie, że termin z art. 35 ust. 6 Prawa budowlanego minął.",
+    "Podpis."
+   ]
+  ],
+  [
+   "p",
+   "Uzasadnienie piszę liczbami, nie przymiotnikami. Nie „urząd rażąco zwleka”, tylko „wniosek złożono 122 dni temu, na poprawki projektu przypadło 21 dni, termin 65 dni minął 36 dni temu”."
+  ],
+  [
+   "h2",
+   "6. Co ponaglenie realnie daje"
+  ],
+  [
+   "p",
+   "**Postanowienie wojewody.** Zgodnie z art. 37 § 6 k.p.a. wojewoda wskazuje, czy starosta dopuścił się bezczynności lub przewlekłości i czy miało to miejsce z rażącym naruszeniem prawa. Jeżeli stwierdzi zwłokę, zobowiązuje starostę do załatwienia sprawy w wyznaczonym terminie i zarządza wyjaśnienie przyczyn oraz ustalenie osób winnych."
+  ],
+  [
+   "p",
+   "**Presja na urzędników.** Pracownik, który z nieuzasadnionych przyczyn nie załatwił sprawy w terminie, odpowiada porządkowo lub dyscyplinarnie (art. 38 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Kara dla organu.** Wojewoda wymierza ją postanowieniem na podstawie art. 35 ust. 6 Prawa budowlanego. Karę uiszcza się w 14 dni od doręczenia postanowienia (art. 35 ust. 7). Jak wyżej: to dochód budżetu państwa, nie Twój. Kara nie zależy od ponaglenia: ustawa wiąże ją z samym przekroczeniem 65 dni. W ponagleniu zwracam jednak wojewodzie uwagę, że ten termin minął."
+  ],
+  [
+   "p",
+   "**Droga do sądu.** Jeżeli starosta dalej nie wydaje decyzji, możesz złożyć skargę na bezczynność do wojewódzkiego sądu administracyjnego. Składasz ją za pośrednictwem starosty. Wpis sądowy wynosi 100 zł. Jeżeli sąd uwzględni skargę, zobowiązuje organ do wydania decyzji w określonym terminie i jednocześnie stwierdza, czy bezczynność była rażąca (art. 149 § 1 i 1a p.p.s.a.). Może też wymierzyć organowi grzywnę albo przyznać Ci sumę pieniężną, ale nie musi (art. 149 § 2)."
+  ],
+  [
+   "p",
+   "**Czego ponaglenie nie daje.** Nie daje pozwolenia na budowę i nie przesądza jego treści. Jeżeli w projekcie są braki, starosta nadal może je wskazać albo odmówić."
+  ],
+  [
+   "p",
+   "O tym, jak wygląda ponaglenie w sprawie warunków zabudowy, gdzie adresatem jest SKO, piszę w tekście Warunki zabudowy – ile się czeka? Kiedy złożyć ponaglenie do SKO. Cały przebieg postępowania opisuję w tekście Pozwolenie na budowę domu krok po kroku: wniosek, projekt, terminy i ważność decyzji."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Gdzie złożyć ponaglenie w sprawie pozwolenia na budowę?"
+  ],
+  [
+   "p",
+   "U starosty, który prowadzi sprawę, ale zaadresowane do wojewody. Tak wynika z art. 37 § 3 pkt 1 k.p.a. i art. 82 ust. 3 Prawa budowlanego."
+  ],
+  [
+   "h3",
+   "Kiedy mogę złożyć ponaglenie?"
+  ],
+  [
+   "p",
+   "Po upływie terminu załatwienia sprawy. Bezpiecznie jest liczyć 65 dni od złożenia wniosku, po odliczeniu czasu na poprawki i okresów zawieszenia. Ponaglenie przedwczesne starosta pozostawi bez rozpoznania."
+  ],
+  [
+   "h3",
+   "Czy dostanę pieniądze z kary 500 zł za dzień?"
+  ],
+  [
+   "p",
+   "Nie, kara z art. 35 ust. 6 Prawa budowlanego jest dochodem budżetu państwa. W sprawie o bezczynność pieniądze od organu może Ci przyznać tylko sąd administracyjny. Za rzeczywistą szkodę można też pozwać w sądzie cywilnym, ale dopiero po stwierdzeniu, że niewydanie decyzji było niezgodne z prawem (art. 417¹ § 3 k.c.)."
+  ],
+  [
+   "h3",
+   "Czy ponaglenie kosztuje?"
+  ],
+  [
+   "p",
+   "Samo ponaglenie nie podlega opłacie skarbowej. Opłata 17 zł dotyczy pełnomocnictwa, jeżeli działa pełnomocnik."
+  ],
+  [
+   "h3",
+   "Co, jeśli starosta wyda decyzję po mojej skardze do sądu?"
+  ],
+  [
+   "p",
+   "Sąd nie zobowiąże go już do wydania decyzji, ale może stwierdzić, że postępowanie było przewlekłe. Tak orzekł WSA w Poznaniu w wyroku z 15.07.2026, II SAB/Po 118/26, gdy pozwolenie na budowę wydano po skardze."
+  ]
+ ]
+},
+{
+ "slug": "odwolanie-od-pozwolenia-na-budowe-sasiada-zarzuty",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję z datą doręczenia oraz zdjęcia projektu zagospodarowania działki, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odwołanie od pozwolenia na budowę sąsiada: okna 3 m od granicy i zarzuty, które działają",
+ "metaTitle": "Odwołanie od pozwolenia na budowę sąsiada: zarzuty",
+ "metaDesc": "Sąsiad dostał pozwolenie na dom z oknami 3 m od Twojej granicy? Pokazuję, które zarzuty działają w odwołaniu do wojewody i co zrobić w 14 dni.",
+ "excerpt": "Odwołanie od pozwolenia na budowę sąsiada działa, gdy wskazuje konkretny przepis i wymiar z projektu. Okna bliżej niż 4 m od granicy to taki zarzut, utrata widoku nie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "pozwolenie na budowę",
+  "odwołanie",
+  "warunki techniczne",
+  "odległość od granicy",
+  "budowa sąsiada"
+ ],
+ "cover": "/assets/blog-odwolanie-od-pozwolenia-na-budowe-sasiada-zarzuty.jpg",
+ "coverAlt": "Okładka wpisu: „Okna sąsiada – 3 m od granicy?”, obok budowany dom ze ścianą szczytową z oknami tuż przy ogrodzeniu sąsiedniej działki",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Ile mam czasu na odwołanie od pozwolenia na budowę sąsiada?",
+   "a": "14 dni od doręczenia decyzji (art. 129 § 2 k.p.a.). Odwołanie składasz do wojewody za pośrednictwem starosty albo prezydenta miasta na prawach powiatu."
+  },
+  {
+   "q": "Czy okna 3 m od granicy to naruszenie przepisów?",
+   "a": "Co do zasady tak. Krawędź okna w ścianie zwróconej do granicy musi być co najmniej 4 m od niej. Dawne przepisy dopuszczają ścianę z oknami w odległości 3–4 m tylko wtedy, gdy nie jest równoległa do granicy."
+  },
+  {
+   "q": "Które warunki techniczne stosuje się do projektu sąsiada?",
+   "a": "Zależy od daty wniosku. Przy wniosku złożonym przed 1.12.2026 r. stosuje się dawne rozporządzenie w brzmieniu z 20.09.2026 r., chyba że inwestor wniósł o stosowanie nowych. Inwestor może też złożyć oświadczenie z art. 102a Prawa budowlanego."
+  },
+  {
+   "q": "Czy odwołanie zatrzyma budowę?",
+   "a": "Odwołanie wniesione w terminie wstrzymuje wykonanie decyzji, chyba że nadano jej rygor natychmiastowej wykonalności. Skarga do sądu na decyzję wojewody już tego skutku nie ma. Zwykle odwołanie kończy się poprawieniem projektu, a nie zakazem budowy."
+  },
+  {
+   "q": "Czy wystarczy napisać, że stracę prywatność?",
+   "a": "Formalnie odwołanie jest wtedy wniesione (art. 128 k.p.a.), ale do uchylenia pozwolenia to za mało. Projekt zgodny z wymaganiami art. 35 ust. 1 i art. 32 ust. 4 Prawa budowlanego daje prawo do pozwolenia (art. 35 ust. 4). Zarzut musi wskazywać przepis i wymiar z projektu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Za Twoim płotem ma stanąć piętrowy dom. Z zawiadomienia starosty dowiadujesz się, że sąsiad ma już pozwolenie na budowę. Na rysunku widzisz ścianę z oknami, która stoi trochę ponad 3 m od granicy. Okna będą wychodzić prosto na Twój ogród i taras. Zastanawiasz się, czy odwołanie od pozwolenia na budowę sąsiada ma sens."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl to napisać do wojewody, że to niesprawiedliwe, że stracisz prywatność i widok. Formalnie to wystarczy, bo odwołanie nie wymaga szczegółowego uzasadnienia (art. 128 k.p.a.). Takie odwołanie zwykle jednak niewiele daje. Realną szansę daje odwołanie, które wskazuje konkretny przepis i konkretny wymiar z projektu."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka domu jednorodzinnego dostaje od starosty decyzję o pozwoleniu na budowę dla sąsiedniej działki. Decyzję doręczono jej jako stronie postępowania. Sąsiad złożył wniosek jesienią 2026 r., przed 1 grudnia."
+  ],
+  [
+   "p",
+   "Po wglądzie w akta okazuje się, że ściana szczytowa nowego domu (boczna ściana pod trójkątem dachu) jest równoległa do wspólnej granicy i stoi 3,2 m od niej. W tej ścianie projekt przewiduje dwa okna na parterze i okno łazienki na piętrze."
+  ],
+  [
+   "p",
+   "Właścicielka ma 14 dni na odwołanie. Chce wiedzieć, czy w ogóle ma szansę i co napisać, żeby wojewoda potraktował sprawę poważnie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor ma pozwolenie. Sąsiad nie może zablokować budowy dlatego, że mu się nie podoba. Może jednak wykazać, że projekt narusza przepisy techniczno-budowlane, a organ tego nie wychwycił."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję odwołanie w takiej sprawie, zaczynam od projektu zagospodarowania działki. To rysunek, na którym projektant wpisuje odległości budynku od granic. Obok kładę rzuty i elewacje (rysunki pięter i ścian zewnętrznych), żeby zobaczyć, w której ścianie są okna."
+  ],
+  [
+   "p",
+   "Drugie pytanie brzmi: które warunki techniczne stosuje się do tego projektu. Od 1 grudnia 2026 r. obowiązuje nowe rozporządzenie, a numeracja przepisów się zmieniła. Błąd w tym miejscu osłabia całe odwołanie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kto jest stroną.** Art. 28 ust. 2 Prawa budowlanego stanowi:"
+  ],
+  [
+   "quote",
+   "„Stronami w postępowaniu w sprawie pozwolenia na budowę są: inwestor oraz właściciele, użytkownicy wieczyści lub zarządcy nieruchomości znajdujących się w obszarze oddziaływania obiektu.”"
+  ],
+  [
+   "p",
+   "Obszar oddziaływania obiektu (art. 3 pkt 20 Prawa budowlanego) to teren wyznaczony na podstawie przepisów odrębnych, które wprowadzają ograniczenia w zabudowie. Budynek postawiony bliżej granicy na zasadach z § 11 ust. 3 obejmuje sąsiednią działkę obszarem oddziaływania (§ 11 ust. 10). W kazusie decyzję doręczono sąsiadce jako stronie, więc spór o to, kto jest stroną, odpada."
+  ],
+  [
+   "p",
+   "**Które warunki techniczne.** Nowe rozporządzenie w sprawie warunków technicznych (Dz.U. 2026 poz. 1579) weszło w życie 1.12.2026. Jego § 394 ust. 1 przewiduje, że dla zamierzenia, wobec którego przed tym dniem złożono wniosek o pozwolenie na budowę albo wydano pozwolenie, stosuje się dawne rozporządzenie z 12.04.2002 r. w brzmieniu obowiązującym w dniu 20.09.2026 r. Inwestor może jednak złożyć wniosek o stosowanie nowych przepisów (§ 394 ust. 2). Z kolei art. 102a Prawa budowlanego pozwala przez 18 miesięcy od 20.09.2026 r. projektować według dawnych przepisów, jeżeli inwestor złoży oświadczenie o ich stosowaniu."
+  ],
+  [
+   "p",
+   "**Odległość od granicy według dawnych przepisów.** § 12 ust. 1 dawnego rozporządzenia stanowi, że budynek należy sytuować w odległości od granicy działki nie mniejszej niż:"
+  ],
+  [
+   "quote",
+   "„1) 4 m – w przypadku budynku zwróconego ścianą z oknami lub drzwiami w stronę tej granicy, 2) 3 m – w przypadku budynku zwróconego ścianą bez okien lub drzwi w stronę tej granicy”"
+  ],
+  [
+   "p",
+   "Od 15.08.2024 r. § 12 ust. 1a dopuszcza ścianę z oknami w odległości od 3 do 4 m, ale tylko przy łącznym spełnieniu dwóch warunków:"
+  ],
+  [
+   "quote",
+   "„1) ściana budynku jest usytuowana w sposób inny niż równoległy do tej granicy działki; 2) odległość zewnętrznej krawędzi okna lub drzwi wynosi nie mniej niż 4 m od granicy tej działki.”"
+  ],
+  [
+   "p",
+   "**Odległość od granicy według nowych przepisów.** § 11 ust. 2 nowego rozporządzenia stanowi, że odległość od granicy działki nie może być mniejsza niż:"
+  ],
+  [
+   "quote",
+   "„1) 4 m do zewnętrznej krawędzi okna, drzwi lub elementu doświetlającego w ścianie zwróconej w stronę tej granicy (…)”"
+  ],
+  [
+   "p",
+   "Ściana bez okien może stać 3 m od granicy (§ 11 ust. 1), a w przypadkach z § 11 ust. 3 nawet 1,5 m albo przy samej granicy."
+  ],
+  [
+   "p",
+   "W naszej sprawie ściana jest równoległa do granicy i stoi 3,2 m od niej, więc okna są bliżej niż 4 m. Przy dawnych przepisach nie działa wyjątek z § 12 ust. 1a, bo ściana jest równoległa. Przy nowych przepisach krawędź okna też jest bliżej niż 4 m. Wynik jest ten sam w obu wersjach."
+  ],
+  [
+   "p",
+   "**Co organ musi sprawdzić.** Art. 35 ust. 1 pkt 2 Prawa budowlanego nakazuje organowi sprawdzić zgodność projektu zagospodarowania działki lub terenu z przepisami, w tym techniczno-budowlanymi. Odległość od granicy wynika właśnie z tego projektu."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Odwołanie od decyzji starosty rozpatruje wojewoda. Może utrzymać decyzję, uchylić ją i orzec co do istoty albo uchylić ją i przekazać sprawę do ponownego rozpatrzenia (art. 138 § 1 i 2 k.p.a.)."
+  ],
+  [
+   "p",
+   "Prawo budowlane przewiduje przy tym drogę naprawczą. Jeżeli organ stwierdzi nieprawidłowości w projekcie, art. 35 ust. 3 każe mu nałożyć postanowieniem obowiązek ich usunięcia i wyznaczyć termin. Odmowa pozwolenia następuje dopiero wtedy, gdy inwestor tego obowiązku nie wykona w terminie (art. 35 ust. 5 pkt 1)."
+  ],
+  [
+   "p",
+   "**Okna bliżej niż 4 m.** NSA w wyroku z 24.03.2011 r., II OSK 534/10, oddalił skargę kasacyjną inwestorów. Chcieli zrobić drzwi balkonowe w ścianie stojącej 3,14 m od granicy, cofając tylko jej fragment. Wojewoda utrzymał pozwolenie, a WSA w Gdańsku na skargę sąsiadów uchylił obie decyzje. NSA to potwierdził: „Naruszałoby to wymóg odległości co najmniej 4 m od granicy dla sytuowania ścian zawierających otwory drzwiowe lub okienne.” Wyrok dotyczy dawnego brzmienia § 12. Od 15.08.2024 r. każdą płaszczyznę powstałą przez załamanie lub uskok ściany traktuje się jako oddzielną ścianę, więc przy ścianie z uskokiem ocena może być dziś inna. Przy ścianie płaskiej i równoległej, jak w kazusie, wymóg 4 m działa bez zmian. NSA przypomniał przy tym, że inwestor może w szczególnie uzasadnionych przypadkach uzyskać zgodę na odstępstwo od przepisów techniczno-budowlanych (art. 9 Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "**Odmowa dopiero po wezwaniu.** WSA w Kielcach w wyroku z 28.02.2020 r., II SA/Ke 104/20, oddalił sprzeciw inwestora od decyzji wojewody. Wojewoda uchylił odmowę pozwolenia i przekazał sprawę, bo organ pierwszej instancji odmówił z powodu wady, której wcześniej nie wskazał w postanowieniu z art. 35 ust. 3. Sąd uznał, że „przed wydaniem negatywnej dla inwestora decyzji należało wezwać stronę do doprowadzenia projektu architektoniczno-budowlanego do zgodności” z wymaganiami. Ten sam wyrok przypomina, że gdy brakuje niewiele, organ odwoławczy powinien sam uzupełnić postępowanie (art. 136 k.p.a.), zamiast przekazywać sprawę."
+  ],
+  [
+   "p",
+   "**Ogólniki nie wystarczą.** NSA w wyroku z 22.06.2023 r., II OSK 2300/20, oddalił skargę kasacyjną sąsiada, który kwestionował pozwolenie na garaż przy granicy. Sąd zauważył, że „poza ogólnikowymi twierdzeniami o utrudnieniach i uciążliwościach dla nieruchomości skarżącego, nie sformułowano żadnych zarzutów opartych na konkretnych przepisach prawa”. Przypomniał też, że art. 35 ust. 4 Prawa budowlanego nie pozwala uzależnić pozwolenia „od zgody sąsiadów czy wyrównania utraty wartości nieruchomości”."
+  ],
+  [
+   "p",
+   "**Kiedy interes sąsiada przeważa.** Uzasadniony interes osoby trzeciej (art. 5 ust. 1 pkt 9 Prawa budowlanego) może przesądzić sprawę, ale tylko w powiązaniu z konkretnym przepisem. WSA w Olsztynie w wyroku z 25.02.2021 r., II SA/Ol 930/20, uchylił pozwolenie na garaż dobudowany przy granicy do ściany sąsiedniego budynku z oknem. Wojewoda uznał, że okno nie doświetla pomieszczenia na pobyt ludzi, więc nie jest chronione. Sąd odpowiedział, że przepis o budowie przy granicy „nie dopuszcza budowy budynku garażowego przy granicy działek w taki sposób, że przylegałby on do ściany budynku, w której znajduje się okno”."
+  ],
+  [
+   "p",
+   "W praktyce dobrze umotywowane odwołanie zwykle nie kończy budowy. W kazusie wojewoda uchyla pozwolenie i przekazuje sprawę staroście. Starosta wzywa inwestora do usunięcia nieprawidłowości. Inwestor zamienia ścianę od strony granicy na ścianę pełną, bo przy 3,2 m ściana bez okien spełnia wymóg 3 m. Dom powstaje, ale bez okien wychodzących na działkę sąsiadki z odległości mniejszej niż 4 m."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: odwołanie od pozwolenia na budowę sąsiada krok po kroku"
+  ],
+  [
+   "p",
+   "**Termin.** Odwołanie wnosi się w terminie 14 dni od dnia doręczenia decyzji (art. 129 § 2 k.p.a.). Składasz je do wojewody za pośrednictwem organu, który wydał decyzję, czyli starosty albo prezydenta miasta na prawach powiatu (art. 129 § 1 k.p.a.). Odwołanie nie podlega opłacie."
+  ],
+  [
+   "p",
+   "**Skutek.** Wniesienie odwołania w terminie wstrzymuje wykonanie decyzji (art. 130 § 2 k.p.a.). Wyjątek: decyzji nadano rygor natychmiastowej wykonalności, czyli organ pozwolił ją wykonać mimo odwołania (art. 130 § 3 pkt 1 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Przed pisaniem:**"
+  ],
+  [
+   "ol",
+   [
+    "Umów wgląd w akta u starosty i zrób zdjęcia projektu zagospodarowania działki, rzutów i elewacji.",
+    "Ustal datę złożenia wniosku o pozwolenie. Sprawdź, czy w aktach jest oświadczenie inwestora z art. 102a Prawa budowlanego albo jego wniosek z § 394 ust. 2 nowego rozporządzenia.",
+    "Zmierz na rysunku odległość ściany i krawędzi każdego okna od granicy. Sprawdź, czy ściana jest równoległa do granicy."
+   ]
+  ],
+  [
+   "p",
+   "**W odwołaniu w takiej sprawie powinny się znaleźć trzy zarzuty:**"
+  ],
+  [
+   "ol",
+   [
+    "**Naruszenie przepisu o odległości od granicy.** Przy dawnych warunkach technicznych: § 12 ust. 1 pkt 1, bez możliwości zastosowania ust. 1a, bo ściana jest równoległa do granicy. Przy nowych: § 11 ust. 2 pkt 1. Podajesz wymiar z rysunku, np. 3,2 m zamiast wymaganych 4 m, i wskazujesz, które okna dotyczy.",
+    "**Naruszenie art. 35 ust. 1 pkt 2 Prawa budowlanego.** Organ nie sprawdził zgodności projektu zagospodarowania działki z przepisami techniczno-budowlanymi.",
+    "**Naruszenie art. 5 ust. 1 pkt 8 i 9 Prawa budowlanego.** Projekt nie zapewnia odpowiedniego usytuowania na działce i poszanowania uzasadnionych interesów osób trzecich w obszarze oddziaływania obiektu. Ten zarzut ma wartość tylko razem z zarzutem pierwszym."
+   ]
+  ],
+  [
+   "p",
+   "Na końcu wnosisz o uchylenie decyzji. Dołączasz zdjęcia rysunków z zaznaczonymi wymiarami."
+  ],
+  [
+   "p",
+   "**Jeżeli wojewoda utrzyma pozwolenie**, zostaje skarga do wojewódzkiego sądu administracyjnego w 30 dni od doręczenia decyzji (art. 53 § 1 p.p.s.a.). Wnosisz ją za pośrednictwem wojewody (art. 54 § 1 p.p.s.a.). Decyzja wojewody jest już ostateczna, a skarga nie wstrzymuje jej wykonania (art. 61 § 1 p.p.s.a.), więc inwestor może zacząć budowę. W skardze możesz wnieść o wstrzymanie wykonania decyzji. Sąd może je wstrzymać, gdy grozi znaczna szkoda albo trudne do odwrócenia skutki (art. 61 § 3 p.p.s.a.). Wpis od skargi w sprawach budownictwa i architektury wynosi 500 zł. Jeżeli działa pełnomocnik, opłata skarbowa od pełnomocnictwa wynosi 17 zł, z wyjątkiem m.in. pełnomocnictwa dla małżonka, wstępnego, zstępnego lub rodzeństwa."
+  ],
+  [
+   "p",
+   "Procedurę odwołania opisuję szerzej w tekście Odwołanie od pozwolenia na budowę: kto może je złożyć, termin, wzór i co dalej. Same odległości rozkładam na czynniki w tekście Odległość od granicy działki: dom 3 czy 4 metry, ściana bez okien i zgoda sąsiada."
+  ],
+  [
+   "h2",
+   "6. Zarzuty, które zwykle nie działają, i co, gdy nie dostałeś decyzji"
+  ],
+  [
+   "p",
+   "**Bez oparcia w przepisie.** Utrata widoku, prywatności, spadek wartości działki czy „nie podoba mi się ten dom” same w sobie nie są podstawą do uchylenia pozwolenia. Stają się nią dopiero wtedy, gdy da się je powiązać z konkretnym przepisem techniczno-budowlanym, planem miejscowym albo decyzją o warunkach zabudowy. Dlatego w odwołaniu takie argumenty odkładam na bok albo ograniczam do jednego zdania. Piszę o granicach praw sąsiada także w tekście Czy sąsiad może zablokować Twoją budowę? Prawo inwestora a interesy osób trzecich."
+  ],
+  [
+   "p",
+   "**Przesłanianie.** Jeżeli nowy budynek ma stanąć blisko okien Twojego domu, sprawdzam jeszcze przepis o naturalnym oświetleniu (§ 13 dawnego rozporządzenia, § 12 nowego). Wynik zależy od wysokości i położenia obu budynków, więc potrzebny jest dokładny rysunek."
+  ],
+  [
+   "p",
+   "**Nie dostałeś decyzji, choć powinieneś.** Jeżeli Twoja działka jest w obszarze oddziaływania, a organ pominął Cię w postępowaniu, decyzja mogła już stać się ostateczna. Wtedy co do zasady właściwą drogą nie jest odwołanie, tylko wznowienie postępowania, czyli ponowne otwarcie zakończonej sprawy. Podstawą jest to, że strona bez własnej winy nie brała udziału w postępowaniu (art. 145 § 1 pkt 4 k.p.a.). Podanie składasz w terminie jednego miesiąca od dnia, w którym dowiedziałeś się o decyzji (art. 148 § 2 k.p.a.). Uchylenie decyzji z tej przyczyny nie może nastąpić po 5 latach od jej doręczenia lub ogłoszenia (art. 146 § 1 k.p.a.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Ile mam czasu na odwołanie od pozwolenia na budowę sąsiada?"
+  ],
+  [
+   "p",
+   "14 dni od doręczenia decyzji (art. 129 § 2 k.p.a.). Odwołanie składasz do wojewody za pośrednictwem starosty albo prezydenta miasta na prawach powiatu."
+  ],
+  [
+   "h3",
+   "Czy okna 3 m od granicy to naruszenie przepisów?"
+  ],
+  [
+   "p",
+   "Co do zasady tak. Krawędź okna w ścianie zwróconej do granicy musi być co najmniej 4 m od niej. Dawne przepisy dopuszczają ścianę z oknami w odległości 3–4 m tylko wtedy, gdy nie jest równoległa do granicy."
+  ],
+  [
+   "h3",
+   "Które warunki techniczne stosuje się do projektu sąsiada?"
+  ],
+  [
+   "p",
+   "Zależy od daty wniosku. Przy wniosku złożonym przed 1.12.2026 r. stosuje się dawne rozporządzenie w brzmieniu z 20.09.2026 r., chyba że inwestor wniósł o stosowanie nowych. Inwestor może też złożyć oświadczenie z art. 102a Prawa budowlanego."
+  ],
+  [
+   "h3",
+   "Czy odwołanie zatrzyma budowę?"
+  ],
+  [
+   "p",
+   "Odwołanie wniesione w terminie wstrzymuje wykonanie decyzji, chyba że nadano jej rygor natychmiastowej wykonalności. Skarga do sądu na decyzję wojewody już tego skutku nie ma. Zwykle odwołanie kończy się poprawieniem projektu, a nie zakazem budowy."
+  ],
+  [
+   "h3",
+   "Czy wystarczy napisać, że stracę prywatność?"
+  ],
+  [
+   "p",
+   "Formalnie odwołanie jest wtedy wniesione (art. 128 k.p.a.), ale do uchylenia pozwolenia to za mało. Projekt zgodny z wymaganiami art. 35 ust. 1 i art. 32 ust. 4 Prawa budowlanego daje prawo do pozwolenia (art. 35 ust. 4). Zarzut musi wskazywać przepis i wymiar z projektu."
+  ]
+ ]
+},
+{
+ "slug": "skarga-na-decyzje-o-wymeldowaniu-wsa",
+ "cta": "Na skargę masz 30 dni od doręczenia decyzji wojewody. Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzje burmistrza i wojewody z datą doręczenia, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na decyzję o wymeldowaniu: gdy wojewoda uznał, że były partner wróci",
+ "metaTitle": "Skarga na decyzję o wymeldowaniu do WSA: co ocenia sąd",
+ "metaDesc": "Wojewoda odmówił wymeldowania byłego partnera, bo opuszczenie lokalu nie było trwałe. Pokazuję, co ocenia WSA, jakie dowody się liczą i jak złożyć skargę.",
+ "excerpt": "Były partner nie mieszka w lokalu od półtora roku, a wojewoda odmówił wymeldowania. Na przykładzie sprawy pokazuję, co ocenia WSA i jakie dowody decydują.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "wymeldowanie",
+  "skarga do WSA",
+  "ewidencja ludności",
+  "pobyt stały",
+  "były partner"
+ ],
+ "cover": "/assets/blog-skarga-na-decyzje-o-wymeldowaniu-wsa.jpg",
+ "coverAlt": "Okładka wpisu: „Odmowa wymeldowania – skarga do WSA?”, obok wejście do bloku mieszkalnego i klucze na progu",
+ "related": [
+  "eksmisja"
+ ],
+ "faq": [
+  {
+   "q": "Po jakim czasie nieobecności można wymeldować byłego partnera?",
+   "a": "Ustawa nie podaje takiego terminu. Liczy się to, czy opuszczenie lokalu było trwałe i dobrowolne, a nie liczba miesięcy."
+  },
+  {
+   "q": "Czy WSA sam wymelduje byłego partnera?",
+   "a": "Nie. Sąd może uchylić decyzję albo oddalić skargę. Po uchyleniu sprawa wraca do organu, który musi zastosować się do oceny prawnej sądu."
+  },
+  {
+   "q": "Czy meldunek czasowy byłego partnera gdzie indziej przekreśla wymeldowanie?",
+   "a": "Nie przesądza, ale bywa odczytywany jako wyraz woli powrotu. Tak uznał WSA w Krakowie w sprawie III SA/Kr 125/20. Inne sądy podkreślają, że samo oświadczenie o zamiarze powrotu musi być potwierdzone obiektywnymi faktami."
+  },
+  {
+   "q": "Ile kosztuje skarga do WSA na decyzję o wymeldowaniu?",
+   "a": "Wpis stały wynosi 100 zł. Jeżeli sąd uwzględni skargę, zasądza od organu zwrot kosztów, o ile zgłosisz taki wniosek najpóźniej przed zamknięciem rozprawy. Gdy sąd orzeka na posiedzeniu niejawnym, a działasz bez adwokata lub radcy, orzeka o kosztach z urzędu."
+  },
+  {
+   "q": "Czy po wymeldowaniu mogę wymienić zamki i nie wpuścić byłego partnera?",
+   "a": "Wymeldowanie nie rozstrzyga o prawie do lokalu, bo meldunek ma wyłącznie charakter ewidencyjny. O tym, kto może mieszkać w lokalu, decyduje sąd cywilny. Samowolna wymiana zamków wobec osoby, która nadal ma posiadanie lokalu, może skończyć się pozwem o przywrócenie posiadania (art. 344 k.c.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Były partner wyprowadził się półtora roku temu. Mieszka u nowej partnerki, nie ma kluczy, nie dokłada się do opłat. Burmistrz go wymeldował. Potem przyszła decyzja wojewody: odmowa wymeldowania, bo opuszczenie lokalu „nie ma charakteru trwałego”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Zostaje skarga na decyzję o wymeldowaniu do wojewódzkiego sądu administracyjnego. Zanim ją złożysz, sprawdź, co sąd w takiej sprawie ocenia, a czego nie zrobi."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka mieszkania kupiła je, zanim zamieszkała z partnerem. Lokal należy tylko do niej. Partner mieszkał z nią kilka lat i był tam zameldowany na pobyt stały."
+  ],
+  [
+   "p",
+   "Po rozstaniu partner przeprowadził się do nowej partnerki w innej miejscowości. Zabrał większość rzeczy, w szafie zostało kilka ubrań. Kluczy nie ma, do opłat przestał się dokładać. Kilka miesięcy później zameldował się u nowej partnerki na pobyt czasowy na dwa lata."
+  ],
+  [
+   "p",
+   "Po półtora roku właścicielka złożyła wniosek o wymeldowanie. Burmistrz przesłuchał sąsiadów i wydał decyzję o wymeldowaniu. Partner się odwołał. Napisał, że wyprowadził się „tylko na razie” i chce wrócić."
+  ],
+  [
+   "p",
+   "Wojewoda uchylił decyzję burmistrza i odmówił wymeldowania. Uznał, że skoro partner zameldował się gdzie indziej tylko czasowo, to wyraził wolę powrotu. Właścicielka złożyła skargę do WSA. Sąd ją oddalił."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Cała sprawa sprowadza się do jednego pytania: czy partner opuścił miejsce pobytu stałego trwale i dobrowolnie. Nie chodzi o to, ile czasu minęło. Ustawa o ewidencji ludności nie podaje minimalnego okresu nieobecności. Trzy miesiące z art. 25 ust. 4 to element definicji pobytu czasowego, a nie próg wymeldowania."
+  ],
+  [
+   "p",
+   "Drugi problem to pobyt czasowy gdzie indziej. Można mieć jednocześnie jedno miejsce pobytu stałego i jedno miejsce pobytu czasowego (art. 27 ust. 2). Organ może więc odczytać meldunek czasowy u nowej partnerki jako sygnał, że stary adres nadal jest dla tej osoby adresem stałym."
+  ],
+  [
+   "p",
+   "Trzeci problem to oczekiwania wobec sądu. WSA nie wymeldowuje. Może uchylić decyzję wojewody, jeżeli znajdzie naruszenie prawa, albo oddalić skargę."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw sprawdzam, czy osoba, której dotyczy wniosek, zameldowała się gdzie indziej i na jaki pobyt. Potem zestawiam jej oświadczenia z faktami: klucze, rzeczy, opłaty, korespondencja i to, czy podjęła jakiekolwiek kroki prawne, żeby wrócić."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą wymeldowania jest art. 35 ustawy o ewidencji ludności:"
+  ],
+  [
+   "quote",
+   "„Organ gminy, o którym mowa w art. 28 ust. 1, wydaje z urzędu lub na wniosek właściciela lub podmiotu wskazanych w art. 28 ust. 2, decyzję w sprawie wymeldowania obywatela polskiego, który opuścił miejsce pobytu stałego albo opuścił miejsce pobytu czasowego przed upływem deklarowanego okresu pobytu i nie dopełnił obowiązku wymeldowania się.”"
+  ],
+  [
+   "p",
+   "Decyzję w pierwszej instancji wydaje wójt, burmistrz albo prezydent miasta. Wniosek może złożyć właściciel albo inny podmiot dysponujący tytułem prawnym do lokalu. Organem wyższego stopnia jest wojewoda (art. 5 ust. 1)."
+  ],
+  [
+   "p",
+   "Co to jest pobyt stały, mówi art. 25 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Pobytem stałym jest zamieszkanie w określonej miejscowości pod oznaczonym adresem z zamiarem stałego przebywania.”"
+  ],
+  [
+   "p",
+   "Definicja ma dwa elementy: fakt zamieszkania i zamiar stałego przebywania. Na tym drugim elemencie opiera się obrona osoby, która „chce wrócić”."
+  ],
+  [
+   "p",
+   "Art. 28 ust. 4 ustala, czym jest meldunek:"
+  ],
+  [
+   "quote",
+   "„Zameldowanie na pobyt stały lub czasowy służy wyłącznie celom ewidencyjnym i ma na celu potwierdzenie faktu pobytu osoby w miejscu, w którym się zameldowała.”"
+  ],
+  [
+   "p",
+   "Skargę do sądu reguluje prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.). Art. 53 § 1:"
+  ],
+  [
+   "quote",
+   "„Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie (…).”"
+  ],
+  [
+   "p",
+   "Sąd uchyla decyzję, jeżeli stwierdzi naruszenie prawa materialnego, które miało wpływ na wynik sprawy, albo naruszenie przepisów postępowania, jeżeli mogło ono mieć istotny wpływ na wynik sprawy (art. 145 § 1 pkt 1 lit. a i c). W sprawach o wymeldowanie chodzi zwykle o art. 7 i art. 77 § 1 Kodeksu postępowania administracyjnego (dalej: k.p.a.). Ten drugi mówi wprost:"
+  ],
+  [
+   "quote",
+   "„Organ administracji publicznej jest obowiązany w sposób wyczerpujący zebrać i rozpatrzyć cały materiał dowodowy.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Test jest jednolity. Różnice dotyczą oceny faktów."
+  ],
+  [
+   "p",
+   "**NSA, wyrok z 17.07.2020, II OSK 392/20.** Kobieta w trakcie rozwodu wyprowadziła się z lokalu po zobowiązaniu złożonym przed sądem, zabrała rzeczy, meble i AGD, a następnego dnia oddała klucze. Twierdziła, że nie zrobiła tego dobrowolnie, ale nie podjęła kroków prawnych, żeby wrócić. NSA oddalił jej skargę kasacyjną i wymeldowanie zostało utrzymane. Sąd przypomniał zasadę:"
+  ],
+  [
+   "quote",
+   "„o opuszczeniu miejsca stałego pobytu można mówić wyłącznie wówczas gdy było ono trwałe i dobrowolne.”"
+  ],
+  [
+   "p",
+   "**WSA w Krakowie, wyrok z 28.07.2020, III SA/Kr 125/20.** To stan faktyczny najbliższy opisanej sprawie. Mężczyzna mieszkał u konkubiny i zameldował się tam na pobyt czasowy na dwa lata. Nie miał kluczy, nie płacił, zostawił kilka ubrań. Wójt go wymeldował, wojewoda uchylił tę decyzję i odmówił wymeldowania. WSA oddalił skargę właściciela. Uznał, że meldunek czasowy gdzie indziej wyrażał wolę powrotu:"
+  ],
+  [
+   "quote",
+   "„Nie można zatem uznać, że opuszczenie przez niego miejsca stałego zameldowania miało charakter trwały i uzasadniało jego wymeldowanie.”"
+  ],
+  [
+   "p",
+   "**WSA w Kielcach, wyrok z 11.03.2021, II SA/Ke 841/20.** Były mąż wyprowadził się z rzeczami, nie miał klucza, nie płacił za lokal. Sąsiedzi i córka potwierdzili, że nie ma go ponad rok. Nie odbierał korespondencji, jego miejsce pobytu było nieznane i działał za niego kurator. Burmistrz go wymeldował, wojewoda to utrzymał, a WSA oddalił skargę. Sąd podkreślił, że nawet istniejący zamiar powrotu nie wystarczy, jeśli nie potwierdzają go fakty:"
+  ],
+  [
+   "quote",
+   "„Podstawą przyjęcia, iż dana osoba nie opuściła stałego miejsca zameldowania nie może być przy tym samo oświadczenie zainteresowanej osoby, w którym stwierdza ona, że dane miejsce stanowi nadal jej centrum życiowe. Winno ono być potwierdzone obiektywnymi okolicznościami faktycznymi związanymi z daną sprawą.”"
+  ],
+  [
+   "p",
+   "**WSA w Opolu, wyrok z 16.11.2021, II SA/Op 445/21.** Żona, wyłączna właścicielka domu, wniosła o wymeldowanie męża, który wyprowadził się z meblami i rzeczami. Mąż twierdził, że wyprowadził się czasowo na podstawie porozumienia z żoną. Nie wpuszczano go do domu, a on wytoczył pozew o dopuszczenie do współposiadania (czyli o wpuszczenie do domu i korzystanie z niego). WSA uchylił decyzje wojewody i burmistrza, bo organy nie wyjaśniły dobrowolności i nie oceniły wszystkich dowodów:"
+  ],
+  [
+   "quote",
+   "„Dobrowolność opuszczenia miejsca pobytu stałego musi wynikać z własnej woli zainteresowanej osoby, a nie z powodu presji czy bezprawnego działania innych osób.”"
+  ],
+  [
+   "p",
+   "Wniosek z tych czterech wyroków: skarga właściciela ma sens, gdy są obiektywne dowody zerwania więzi z lokalem. Słabnie, gdy druga strona ma meldunek czasowy gdzie indziej albo walczy w sądzie o powrót."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: skarga na decyzję o wymeldowaniu krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź datę doręczenia decyzji wojewody.** Na skargę masz 30 dni od doręczenia (art. 53 § 1 p.p.s.a.). Skargę może złożyć ten, kto ma w tym interes prawny (art. 50 § 1), także właściciel, który wnioskował o wymeldowanie.",
+    "**Upewnij się, że odwołanie zostało już rozpatrzone.** Skargę można wnieść po wyczerpaniu środków zaskarżenia (art. 52 § 1). Jeżeli to burmistrz odmówił wymeldowania, najpierw składasz odwołanie do wojewody w 14 dni od doręczenia decyzji (art. 129 § 2 k.p.a.). Na decyzję wojewody odmawiającą wymeldowania przysługuje skarga. Gdy wojewoda tylko uchylił decyzję i przekazał sprawę burmistrzowi do ponownego rozpatrzenia (art. 138 § 2 k.p.a.), zamiast skargi wnosi się sprzeciw od decyzji w 14 dni od doręczenia (art. 64a i art. 64c § 1 p.p.s.a.).",
+    "**Złóż skargę za pośrednictwem wojewody** (art. 54 § 1 p.p.s.a.). Jeżeli wyślesz ją wprost do WSA, termin zostaje zachowany, a sąd przekaże skargę organowi (art. 53 § 4). Wojewoda ma 30 dni na przekazanie skargi z aktami i odpowiedzią. W tym czasie może też sam uwzględnić skargę (art. 54 § 2–3).",
+    "**Uiść wpis.** Wpis stały od skargi w sprawach ewidencji ludności wynosi 100 zł.",
+    "**Napisz zarzuty wprost.** W takiej skardze zwykle są dwa: - naruszenie art. 35 w związku z art. 25 ust. 1 ustawy o ewidencji ludności, bo organ oparł ocenę trwałości na samym oświadczeniu albo na samym meldunku czasowym, a pominął obiektywne fakty; - naruszenie art. 7 i art. 77 § 1 k.p.a., bo organ nie zebrał albo nie rozpatrzył całego materiału dowodowego (np. zeznań sąsiadów, dowodów opłat).",
+    "**Wskaż dowody, które już są w aktach.** Sądy patrzą na to, czy osoba zabrała rzeczy, oddała klucze, przestała płacić, nie odbiera korespondencji i czy zrobiła cokolwiek, żeby wrócić. Przy każdym zarzucie podaj, gdzie w aktach jest dowód. Kiedy przygotowuję skargę w takiej sprawie, zaczynam od zestawienia ustaleń wojewody z protokołami przesłuchań sąsiadów."
+   ]
+  ],
+  [
+   "p",
+   "Co dalej po wyroku:"
+  ],
+  [
+   "ul",
+   [
+    "**Sąd uwzględnia skargę.** Uchyla decyzję i sprawa wraca do wojewody albo, jeśli sąd uchyli obie decyzje, do burmistrza. Ocena prawna sądu wiąże organ (art. 153 p.p.s.a.). Zwrot kosztów od organu sąd zasądza na Twój wniosek, zgłoszony najpóźniej przed zamknięciem rozprawy (art. 200, art. 210 § 1). Na posiedzeniu niejawnym, gdy działasz bez adwokata lub radcy, sąd orzeka o kosztach z urzędu (art. 210 § 2).",
+    "**Sąd oddala skargę** (art. 151). W 7 dni od ogłoszenia wyroku albo doręczenia odpisu sentencji złóż wniosek o uzasadnienie (art. 141 § 2). Bez niego nie wniesiesz skargi kasacyjnej. Skargę kasacyjną wnosi się do WSA, który wydał wyrok, w 30 dni od doręczenia odpisu wyroku z uzasadnieniem (art. 177 § 1). Musi ją sporządzić adwokat albo radca prawny (art. 175 § 1)."
+   ]
+  ],
+  [
+   "h2",
+   "6. Meldunek a prawo do mieszkania"
+  ],
+  [
+   "p",
+   "Meldunek służy wyłącznie celom ewidencyjnym (art. 28 ust. 4). Nie daje prawa do lokalu ani go nie odbiera. Wymeldowanie byłego partnera nie oznacza więc, że traci on prawo do mieszkania, jeżeli takie prawo ma. Odmowa wymeldowania nie oznacza też, że takie prawo mu przysługuje."
+  ],
+  [
+   "p",
+   "Spór o to, kto może mieszkać w lokalu, rozstrzyga sąd cywilny. Jeżeli były partner wraca albo próbuje wrócić, potrzebna jest inna procedura. Opisuję ją w tekście Eksmisja lokatora krok po kroku: najemca, lokator bez umowy, były małżonek."
+  ],
+  [
+   "p",
+   "Ogólne zasady wymeldowania, także po sprzedaży mieszkania, opisuję w tekście Wymeldowanie z mieszkania bez zgody: byłego męża, lokatora i po sprzedaży."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Po jakim czasie nieobecności można wymeldować byłego partnera?"
+  ],
+  [
+   "p",
+   "Ustawa nie podaje takiego terminu. Liczy się to, czy opuszczenie lokalu było trwałe i dobrowolne, a nie liczba miesięcy."
+  ],
+  [
+   "h3",
+   "Czy WSA sam wymelduje byłego partnera?"
+  ],
+  [
+   "p",
+   "Nie. Sąd może uchylić decyzję albo oddalić skargę. Po uchyleniu sprawa wraca do organu, który musi zastosować się do oceny prawnej sądu."
+  ],
+  [
+   "h3",
+   "Czy meldunek czasowy byłego partnera gdzie indziej przekreśla wymeldowanie?"
+  ],
+  [
+   "p",
+   "Nie przesądza, ale bywa odczytywany jako wyraz woli powrotu. Tak uznał WSA w Krakowie w sprawie III SA/Kr 125/20. Inne sądy podkreślają, że samo oświadczenie o zamiarze powrotu musi być potwierdzone obiektywnymi faktami."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga do WSA na decyzję o wymeldowaniu?"
+  ],
+  [
+   "p",
+   "Wpis stały wynosi 100 zł. Jeżeli sąd uwzględni skargę, zasądza od organu zwrot kosztów, o ile zgłosisz taki wniosek najpóźniej przed zamknięciem rozprawy. Gdy sąd orzeka na posiedzeniu niejawnym, a działasz bez adwokata lub radcy, orzeka o kosztach z urzędu."
+  ],
+  [
+   "h3",
+   "Czy po wymeldowaniu mogę wymienić zamki i nie wpuścić byłego partnera?"
+  ],
+  [
+   "p",
+   "Wymeldowanie nie rozstrzyga o prawie do lokalu, bo meldunek ma wyłącznie charakter ewidencyjny. O tym, kto może mieszkać w lokalu, decyduje sąd cywilny. Samowolna wymiana zamków wobec osoby, która nadal ma posiadanie lokalu, może skończyć się pozwem o przywrócenie posiadania (art. 344 k.c.)."
+  ]
+ ]
+},
+{
+ "slug": "skarga-na-nakaz-rozbiorki-wstrzymanie-wykonania",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie o wstrzymaniu budowy, decyzję PINB i decyzję WINB, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na nakaz rozbiórki do WSA: kiedy sąd wstrzymuje rozbiórkę garażu",
+ "metaTitle": "Skarga na nakaz rozbiórki: kiedy WSA wstrzyma rozbiórkę",
+ "metaDesc": "Skarga do WSA sama nie wstrzymuje rozbiórki. Na przykładzie garażu sprzed 15 lat pokazuję, jak złożyć wniosek o wstrzymanie i co decyduje o wyroku.",
+ "excerpt": "PINB nakazał rozbiórkę garażu, bo właściciel nie złożył wniosku o legalizację w 30 dni. Pokazuję, kiedy WSA wstrzymuje rozbiórkę i czego skarga nie naprawi.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "nakaz rozbiórki",
+  "skarga do WSA",
+  "wstrzymanie wykonania",
+  "legalizacja samowoli",
+  "garaż"
+ ],
+ "cover": "/assets/blog-skarga-na-nakaz-rozbiorki-wstrzymanie-wykonania.jpg",
+ "coverAlt": "Okładka wpisu: „Nakaz rozbiórki – sąd wstrzyma?”, obok murowany garaż przy domu jednorodzinnym",
+ "related": [
+  "legalizacja-samowoli"
+ ],
+ "faq": [
+  {
+   "q": "Czy skarga do WSA wstrzymuje rozbiórkę?",
+   "a": "Nie. Wniesienie skargi nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). Potrzebny jest osobny wniosek o wstrzymanie wykonania, najlepiej zawarty już w skardze."
+  },
+  {
+   "q": "Kto decyduje o wstrzymaniu, zanim akta trafią do sądu?",
+   "a": "Organ, który wydał decyzję, czyli WINB (art. 61 § 2 pkt 1 p.p.s.a.). Po przekazaniu skargi wniosek rozpoznaje WSA, także wtedy, gdy organ wcześniej odmówił."
+  },
+  {
+   "q": "Ile trwa wstrzymanie wykonania?",
+   "a": "Do wyroku uwzględniającego skargę albo do uprawomocnienia się wyroku oddalającego skargę (art. 61 § 6 p.p.s.a.). To ochrona na czas procesu, nie rozstrzygnięcie sprawy."
+  },
+  {
+   "q": "Czy po 15 latach garaż można zalegalizować w trybie uproszczonym?",
+   "a": "Nie. Uproszczone postępowanie legalizacyjne wymaga co najmniej 20 lat od zakończenia budowy, a termin musi upłynąć przed wydaniem postanowienia o wstrzymaniu budowy (art. 49f ust. 1 i 5 Prawa budowlanego)."
+  },
+  {
+   "q": "Czy WSA może sam zalegalizować garaż?",
+   "a": "Nie. Sąd kontroluje legalność decyzji. Jeżeli ją uchyli, sprawa wraca do organu nadzoru budowlanego."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Garaż stoi od 15 lat. Kupiłeś dom razem z nim i nigdy nie pytałeś, czy ktoś miał na niego pozwolenie. Teraz masz w ręku decyzję: nakaz rozbiórki. Wojewódzki inspektor nadzoru budowlanego utrzymał ją w mocy. Zostaje skarga na nakaz rozbiórki do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Tyle że sama skarga rozbiórki nie zatrzymuje. Pokażę na przykładzie, kiedy sąd ją wstrzymuje, jak o to poprosić i czego skarga już nie naprawi."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel kupił dom z murowanym garażem na dwa samochody, o powierzchni ok. 40 m². Garaż postawił poprzedni właściciel ok. 15 lat wcześniej, bez pozwolenia na budowę."
+  ],
+  [
+   "p",
+   "Po skardze sąsiada powiatowy inspektor nadzoru budowlanego (PINB) przeprowadził kontrolę. Wydał postanowienie o wstrzymaniu budowy. W postanowieniu pouczył, że w 30 dni można złożyć wniosek o legalizację, i opisał zasady obliczania opłaty legalizacyjnej."
+  ],
+  [
+   "p",
+   "Właściciel uznał pismo za wezwanie do wyjaśnień. Wniosku o legalizację nie złożył. Po kilku miesiącach dostał decyzję o rozbiórce garażu. Wojewódzki inspektor (WINB) utrzymał ją w mocy."
+  ],
+  [
+   "p",
+   "W skardze do WSA właściciel wniósł o wstrzymanie wykonania decyzji. Opisał wartość garażu, koszt rozbiórki, to, że obiektu nie da się odtworzyć, i to, że chce go zalegalizować."
+  ],
+  [
+   "p",
+   "Taki przebieg jest w tych sprawach typowy i ma dwa etapy. Sąd wstrzymał wykonanie decyzji do czasu wyroku. Wyrokiem skargę oddalił: postanowienie o wstrzymaniu budowy zostało doręczone i zawierało pouczenie, a brak wniosku w 30 dni obliguje organ do nakazu rozbiórki. Właściciel nie poprosił w odwołaniu o przywrócenie terminu, więc nikt nie badał, dlaczego wniosku nie złożył."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Problem ma dwie warstwy. Pierwsza to czas. Skarga do WSA nie wstrzymuje wykonania decyzji. Jeżeli garaż zostanie rozebrany przed wyrokiem, nawet wygrana skarga go nie przywróci."
+  ],
+  [
+   "p",
+   "Druga warstwa to treść sporu. Nakaz rozbiórki wydano dlatego, że właściciel nie złożył wniosku o legalizację w terminie. Sąd administracyjny nie legalizuje garażu i nie ocenia, czy legalizacja byłaby możliwa. Sprawdza tylko, czy decyzja jest zgodna z prawem."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw oddzielam te dwie warstwy. Wstrzymanie wykonania daje czas. O wyniku decyduje to, czy w postępowaniu przed PINB i WINB jest wada, którą sąd może uchylić decyzję."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Legalizacja zaczyna się od postanowienia o wstrzymaniu budowy. Art. 48 ust. 3 Prawa budowlanego wymaga, by organ w tym postanowieniu poinformował o możliwości złożenia wniosku o legalizację i o opłacie legalizacyjnej. Termin wynika z art. 48a ust. 1:"
+  ],
+  [
+   "quote",
+   "„W terminie 30 dni od dnia doręczenia postanowienia o wstrzymaniu budowy inwestor, właściciel lub zarządca obiektu budowlanego może złożyć wniosek o legalizację.”"
+  ],
+  [
+   "p",
+   "Na postanowienie o wstrzymaniu budowy przysługuje zażalenie (art. 48 ust. 4), w 7 dni od doręczenia (art. 141 § 2 Kodeksu postępowania administracyjnego, k.p.a.). Jeżeli je wniesiono, 30 dni liczy się od dnia, w którym postanowienie stało się ostateczne (art. 48a ust. 3). Skutek przekroczenia terminu opisuje art. 49e:"
+  ],
+  [
+   "quote",
+   "„Organ nadzoru budowlanego wydaje decyzję o rozbiórce obiektu budowlanego lub jego części w przypadku: 1) niezłożenia wniosku o legalizację w wymaganym terminie; (…)”"
+  ],
+  [
+   "p",
+   "Przepis nie daje organowi wyboru. Brak wniosku w 30 dni oznacza decyzję o rozbiórce."
+  ],
+  [
+   "p",
+   "O wstrzymaniu wykonania decyduje art. 61 ustawy – Prawo o postępowaniu przed sądami administracyjnymi (p.p.s.a.). Zasada z § 1 brzmi: „Wniesienie skargi nie wstrzymuje wykonania aktu lub czynności.” Wyjątek jest w § 3:"
+  ],
+  [
+   "quote",
+   "„Po przekazaniu sądowi skargi sąd może na wniosek skarżącego wydać postanowienie o wstrzymaniu wykonania w całości lub w części aktu lub czynności, o których mowa w § 1, jeżeli zachodzi niebezpieczeństwo wyrządzenia znacznej szkody lub spowodowania trudnych do odwrócenia skutków (…)”"
+  ],
+  [
+   "p",
+   "Zanim skarga trafi do sądu, o wstrzymanie można prosić organ, który wydał decyzję (art. 61 § 2 pkt 1 p.p.s.a.). Odmowa organu nie pozbawia prawa do wniosku do sądu. Sąd może orzec na posiedzeniu niejawnym (§ 5)."
+  ],
+  [
+   "p",
+   "Wstrzymanie jest tymczasowe. Traci moc z dniem wydania wyroku uwzględniającego skargę albo z uprawomocnieniem się wyroku oddalającego skargę (art. 61 § 6 p.p.s.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Wstrzymanie rozbiórki.** WSA w Poznaniu w postanowieniu z 22.08.2017 (IV SA/Po 622/17) wstrzymał wykonanie decyzji WINB utrzymującej nakaz rozbiórki. Skarżąca wskazała, że rozbiórka jest nieodwracalna i odbierze jej możliwość legalizacji. Sąd powołał utrwaloną linię NSA i napisał, że „(…) rozbiórka każdego obiektu budowlanego, niezależnie od jego wielkości i wartości materialnej, z samej istoty tej czynności, może spowodować trudne do odwrócenia skutki”. Sprawa toczyła się według dawnych przepisów o samowoli, ale teza dotyczy art. 61 § 3 p.p.s.a., który się nie zmienił."
+  ],
+  [
+   "p",
+   "To nie znaczy, że wstrzymanie przychodzi automatycznie. NSA w postanowieniu z 6.04.2016 ([II OSK 605/16](https://orzeczenia.nsa.gov.pl/doc/F0A42B321B)) odmówił wstrzymania rozbiórki altany ogrodowej, choć wcześniej wstrzymał ją WSA. Napisał, że „nie każdy nakaz rozbiórki wiąże się z niebezpieczeństwem wyrządzenia znacznej szkody lub trudnych do odwrócenia skutków.” Ciężar wykazania tych skutków spoczywa na wnioskodawcy, a samo jego twierdzenie nie wystarcza. Altanę dało się rozebrać i użyć jej elementów ponownie. Dlatego nie ograniczam wniosku do przepisania art. 61 § 3."
+  ],
+  [
+   "p",
+   "**Brak wniosku o legalizację.** WSA w Poznaniu w wyroku z 8.10.2025 (IV SA/Po 746/25) oddalił skargę na nakaz rozbiórki domku postawionego bez pozwolenia i bez zgłoszenia. Skargę wniosło stowarzyszenie ogrodów działkowych. PINB wstrzymał budowę i pouczył o 30 dniach na wniosek o legalizację, a inwestorka wniosku nie złożyła. Sąd napisał: „W tym stanie rzeczy zaktualizowane zostały przesłanki wydania nakazu rozbiórki określone w art. 49e pkt 1 p.b.” Sąd uznał też, że legalizacja zależy od inicjatywy inwestora, a organ przed złożeniem wniosku nie bada zgodności obiektu z planem. Zarzut nieproporcjonalności rozbiórki nie pomógł."
+  ],
+  [
+   "p",
+   "**Termin na wniosek minął, ale jest prośba o przywrócenie.** NSA w wyroku z 18.11.2025 (II OSK 167/25) uchylił wyrok WSA i decyzję WINB utrzymującą nakaz rozbiórki domu. Właściciel złożył wniosek o legalizację po 30 dniach, a w odwołaniu tłumaczył spóźnienie chorobą i pobytem poza domem. NSA stwierdził: „termin określony w art. 48a ust. 1 Prawa budowlanego ma charakter procesowy. Możliwe jest zatem przywrócenie tego terminu w trybie art. 58 § 1-3 k.p.a.” Organ nie przywraca terminu z urzędu. Musi jednak ustalić, czy pismo strony zawiera prośbę o przywrócenie, nawet gdy tak się nie nazywa."
+  ],
+  [
+   "p",
+   "**Wniosek złożony, ale czeka na warunki zabudowy.** Inaczej wygląda sprawa, w której wniosek o legalizację złożono. WSA we Wrocławiu w wyroku z 2.10.2025 (II SA/Wr 910/24) uchylił decyzję WINB o nakazie rozbiórki nośników reklamowych. Inwestor dostał trzy miesiące na dokumenty legalizacyjne, w tym trzy decyzje o warunkach zabudowy. Sąd uznał ten termin za nierealny i wskazał, że organ odwoławczy powinien ustalić stan postępowań o warunki zabudowy i rozważyć zawieszenie postępowania. Podkreślił, że „uzyskanie decyzji o warunkach zabudowy w przypadku braku planu miejscowego jest warunkiem bezwzględnie koniecznym w procedurze legalizacyjnej”. Dodał, że termin na dokumenty można przedłużyć także po jego upływie."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: skarga na nakaz rozbiórki krok po kroku"
+  ],
+  [
+   "p",
+   "**Krok 1. Terminy.** Od decyzji PINB przysługuje odwołanie do WINB w 14 dni od doręczenia (art. 129 § 2 k.p.a.). Odwołanie wniesione w terminie wstrzymuje wykonanie decyzji (art. 130 § 2 k.p.a.). Od decyzji WINB wnosisz skargę do WSA w 30 dni od doręczenia, za pośrednictwem WINB (art. 53 § 1 i art. 54 § 1 p.p.s.a.). Wpis od skargi w sprawach budownictwa wynosi 500 zł."
+  ],
+  [
+   "p",
+   "**Krok 2. Wniosek o wstrzymanie wykonania.** Składam go w skardze, a nie w osobnym piśmie po kilku tygodniach. WINB ma 30 dni na przekazanie skargi do sądu (art. 54 § 2 p.p.s.a.), a sąd orzeka o wstrzymaniu dopiero po jej przekazaniu. W tej luce o wstrzymanie prosi się WINB (art. 61 § 2 pkt 1 p.p.s.a.). Wniosek o wstrzymanie nie podlega wpisowi."
+  ],
+  [
+   "p",
+   "We wniosku opisuję konkretne skutki, najlepiej z dokumentami:"
+  ],
+  [
+   "ol",
+   [
+    "co stoi w obiekcie i do czego służy (samochody, narzędzia, instalacje);",
+    "ile kosztowała budowa i ile kosztowałaby rozbiórka;",
+    "że obiektu po rozbiórce nie da się przywrócić, nawet jeżeli sąd uchyli decyzję;",
+    "jaka jest realna droga legalizacji, jeżeli decyzja zostanie uchylona."
+   ]
+  ],
+  [
+   "p",
+   "**Krok 3. Szukanie wady w aktach.** W takich sprawach najpierw sprawdzam:"
+  ],
+  [
+   "ol",
+   [
+    "**Komu i jak doręczono postanowienie o wstrzymaniu budowy.** 30 dni liczy się od doręczenia (art. 48a ust. 1). Sprawdzam, czy i kiedy postanowienie doręczono obecnemu właścicielowi i czy doręczenie było prawidłowe.",
+    "**Czy postanowienie zawierało pouczenie z art. 48 ust. 3 Prawa budowlanego.** Brak informacji o wniosku o legalizację i o opłacie to wada, którą podnoszę w skardze.",
+    "**Kiedy zakończono budowę.** Jeżeli od zakończenia budowy minęło co najmniej 20 lat przed postanowieniem o wstrzymaniu budowy, organ powinien wszcząć uproszczone postępowanie legalizacyjne (art. 49f ust. 1 i 5). Przy 15 latach ta droga odpada.",
+    "**Jak organ zakwalifikował obiekt.** Garaż wolno stojący do 35 m² zabudowy wymaga dziś zgłoszenia, a nie pozwolenia, jeżeli na działce nie ma więcej niż dwóch takich obiektów na każde 500 m² (art. 29 ust. 1 pkt 14 lit. b). Sprawdzam też, czy w dacie budowy obiekt w ogóle wymagał pozwolenia albo zgłoszenia."
+   ]
+  ],
+  [
+   "p",
+   "Sam wniosek o legalizację złożony po terminie nie wystarcza. Jeżeli właściciel nie zrozumiał pouczenia albo nie mógł działać, trzeba to ująć w prośbę o przywrócenie terminu (krok 4)."
+  ],
+  [
+   "p",
+   "**Krok 4. Przywrócenie terminu.** Jeżeli termin na wniosek o legalizację minął bez winy właściciela, rozważam prośbę o przywrócenie terminu z art. 58 k.p.a. Składa się ją w 7 dni od ustania przyczyny uchybienia i jednocześnie składa się wniosek o legalizację. Brak winy trzeba uprawdopodobnić, czyli pokazać dokumentami, że jest wiarygodny (np. zaświadczeniem lekarskim). NSA potwierdził, że ten termin można przywrócić (II OSK 167/25). Organ nie zrobi tego z urzędu, więc prośbę nazywam wprost, także gdy wpisuję ją do odwołania."
+  ],
+  [
+   "p",
+   "Piszę szerzej o samym nakazie w tekście Nakaz rozbiórki samowoli budowlanej: kiedy PINB go wydaje i jak się bronić."
+  ],
+  [
+   "h2",
+   "6. Ryzyko od 2026 r.: legalizacja wymaga warunków zabudowy"
+  ],
+  [
+   "p",
+   "Nawet wygrana skarga nie daje legalizacji. Po uchyleniu decyzji sprawa wraca do organu, a właściciel musi przejść całą procedurę."
+  ],
+  [
+   "p",
+   "Garaż z kazusu ma ok. 40 m², więc wymaga pozwolenia na budowę. Do dokumentów legalizacyjnych należy wtedy zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z miejscowym planem albo, gdy planu nie ma, z decyzją o warunkach zabudowy. Do tego dokumenty z art. 33 ust. 2 pkt 1, 2 i 4 Prawa budowlanego i dwa egzemplarze projektu technicznego (art. 48b ust. 2). Przy garażu do 35 m² na zgłoszenie zaświadczenie o zgodności z planem albo z warunkami zabudowy też jest potrzebne (art. 48b ust. 3 pkt 1). Garaż nie jest zwolniony z obowiązku uzyskania warunków zabudowy (art. 59 ust. 2a ustawy o planowaniu i zagospodarowaniu przestrzennym, u.p.z.p., go nie wymienia)."
+  ],
+  [
+   "p",
+   "Od 1.09.2026 decyzję o warunkach zabudowy na nowy wniosek wydaje się tylko w gminie, w której wszedł w życie plan ogólny. Dla nowego obiektu teren musi dodatkowo leżeć w obszarze uzupełnienia zabudowy, czyli obszarze wyznaczonym w planie ogólnym gminy, w którym można uzupełniać istniejącą zabudowę (art. 61 ust. 1 pkt 1a u.p.z.p.). Jeżeli działka nie ma planu miejscowego i leży poza tym obszarem, legalizacja garażu jest w praktyce niemożliwa. Tę ocenę robię przed skargą, żeby właściciel wiedział, o co realnie walczy."
+  ],
+  [
+   "p",
+   "Opłata legalizacyjna za garaż do dwóch stanowisk wymagający pozwolenia na budowę, jak w kazusie, wynosi 25 000 zł (stawka 500 zł × 1,0 × 1,0 × 50, art. 49d ust. 1 pkt 1 i art. 59f). Za garaż do 35 m² na zgłoszenie to 5000 zł (art. 49d ust. 1 pkt 2 lit. a). Przez 18 miesięcy od 20.09.2026 dokumenty legalizacyjne można sporządzić według warunków technicznych obowiązujących do 19.09.2026, po oświadczeniu inwestora (art. 102a ust. 3 Prawa budowlanego)."
+  ],
+  [
+   "p",
+   "O legalizacji zwykłej i uproszczonej piszę w tekście Samowola budowlana: legalizacja zwykła i uproszczona po 20 latach, koszty i kary."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy skarga do WSA wstrzymuje rozbiórkę?"
+  ],
+  [
+   "p",
+   "Nie. Wniesienie skargi nie wstrzymuje wykonania decyzji (art. 61 § 1 p.p.s.a.). Potrzebny jest osobny wniosek o wstrzymanie wykonania, najlepiej zawarty już w skardze."
+  ],
+  [
+   "h3",
+   "Kto decyduje o wstrzymaniu, zanim akta trafią do sądu?"
+  ],
+  [
+   "p",
+   "Organ, który wydał decyzję, czyli WINB (art. 61 § 2 pkt 1 p.p.s.a.). Po przekazaniu skargi wniosek rozpoznaje WSA, także wtedy, gdy organ wcześniej odmówił."
+  ],
+  [
+   "h3",
+   "Ile trwa wstrzymanie wykonania?"
+  ],
+  [
+   "p",
+   "Do wyroku uwzględniającego skargę albo do uprawomocnienia się wyroku oddalającego skargę (art. 61 § 6 p.p.s.a.). To ochrona na czas procesu, nie rozstrzygnięcie sprawy."
+  ],
+  [
+   "h3",
+   "Czy po 15 latach garaż można zalegalizować w trybie uproszczonym?"
+  ],
+  [
+   "p",
+   "Nie. Uproszczone postępowanie legalizacyjne wymaga co najmniej 20 lat od zakończenia budowy, a termin musi upłynąć przed wydaniem postanowienia o wstrzymaniu budowy (art. 49f ust. 1 i 5 Prawa budowlanego)."
+  ],
+  [
+   "h3",
+   "Czy WSA może sam zalegalizować garaż?"
+  ],
+  [
+   "p",
+   "Nie. Sąd kontroluje legalność decyzji. Jeżeli ją uchyli, sprawa wraca do organu nadzoru budowlanego."
+  ]
+ ]
+},
+{
+ "slug": "oplata-legalizacyjna-zazalenie-skarga-kategoria-obiektu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie o ustaleniu opłaty legalizacyjnej oraz projekt budowlany, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Zażalenie wnosisz w 7 dni od doręczenia.",
+ "title": "Opłata legalizacyjna 50 tys. zł: zażalenie, skarga do sądu i kiedy kwota jest błędna",
+ "metaTitle": "Opłata legalizacyjna: zażalenie i skarga na kwotę",
+ "metaDesc": "PINB ustalił 50 000 zł opłaty legalizacyjnej? Pokazuję, jak sprawdzić kategorię obiektu, złożyć zażalenie w 7 dni, skargę do WSA i kiedy prosić o ulgę.",
+ "excerpt": "Nadzór budowlany policzył budynek gospodarczy jak dom i ustalił 50 000 zł opłaty legalizacyjnej. Pokazuję, gdzie szukać błędu w wyliczeniu i jak go podnieść na czas.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "opłata legalizacyjna",
+  "samowola budowlana",
+  "zażalenie",
+  "skarga do WSA",
+  "art. 49d Prawa budowlanego",
+  "umorzenie opłaty"
+ ],
+ "cover": "/assets/blog-oplata-legalizacyjna-zazalenie-skarga-kategoria-obiektu.jpg",
+ "coverAlt": "Okładka wpisu: „Opłata legalizacyjna – 50 tys. zł?”, obok murowany budynek gospodarczy za domem jednorodzinnym",
+ "related": [
+  "legalizacja-samowoli"
+ ],
+ "faq": [
+  {
+   "q": "Czy sąd może obniżyć opłatę legalizacyjną, bo jest za wysoka?",
+   "a": "Nie. Kwota wynika ze wzoru w ustawie. Sąd może uchylić postanowienie, jeżeli organ przyjął złą kategorię, zły współczynnik albo zły tryb legalizacji."
+  },
+  {
+   "q": "Ile wynosi opłata legalizacyjna za dom jednorodzinny?",
+   "a": "50 000 zł przy budowie na pozwolenie albo na zgłoszenie z art. 29 ust. 1 pkt 1–3 Prawa budowlanego, bez względu na powierzchnię domu."
+  },
+  {
+   "q": "Ile mam czasu na zażalenie na postanowienie o opłacie legalizacyjnej?",
+   "a": "7 dni od doręczenia postanowienia. Jeżeli termin minął bez Twojej winy, w 7 dni od ustania przyczyny możesz złożyć prośbę o przywrócenie terminu razem z zażaleniem (art. 58 k.p.a.). Poza tym zostają tryby nadzwyczajne, np. stwierdzenie nieważności, a tam wymagane jest rażące naruszenie prawa."
+  },
+  {
+   "q": "Czy po 20 latach od budowy płaci się opłatę legalizacyjną?",
+   "a": "Nie. Legalizacja uproszczona (art. 49f–49i Prawa budowlanego) jest bez opłaty, jeżeli 20 lat minęło przed wydaniem postanowienia o wstrzymaniu budowy."
+  },
+  {
+   "q": "Czy mogę rozłożyć opłatę legalizacyjną na raty?",
+   "a": "Tak, na wniosek do wojewody (art. 49c Prawa budowlanego w zw. z art. 67a § 1 Ordynacji podatkowej). Trzeba wykazać ważny interes albo interes publiczny i przedstawić dokumenty o sytuacji finansowej."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Po kontroli nadzoru budowlanego przychodzi postanowienie: opłata legalizacyjna 50 000 zł. Za murowany budynek za domem, w którym jest warsztat i kotłownia. Masz wrażenie, że urząd policzył go jak drugi dom. Możliwe, że masz rację. Zostaje zażalenie, a potem skarga do sądu na opłatę legalizacyjną."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Opłata wynika ze wzoru w ustawie. Sąd nie obniży jej dlatego, że jest wysoka. Może jednak podważyć wyliczenie, jeżeli organ wstawił do wzoru złą kategorię obiektu."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel domu postawił kilka lat temu, bez pozwolenia na budowę, murowany budynek o powierzchni ok. 50 m² zabudowy. W środku jest warsztat, kotłownia ogrzewająca dom i małe pomieszczenie socjalne: umywalka, WC i tapczan dla pracownika sezonowego. Kuchni nie ma."
+  ],
+  [
+   "p",
+   "Po kontroli powiatowy inspektor nadzoru budowlanego (PINB) wstrzymał budowę. Właściciel złożył dokumenty i projekt, który opisuje obiekt jako budynek gospodarczy. PINB ustalił opłatę legalizacyjną jak za budynek mieszkalny jednorodzinny: 50 000 zł."
+  ],
+  [
+   "p",
+   "Właściciel złożył zażalenie. Wojewódzki inspektor nadzoru budowlanego (WINB) utrzymał postanowienie. Wojewódzki sąd administracyjny oddalił skargę. Dopiero Naczelny Sąd Administracyjny uchylił wyrok i oba postanowienia. Budynek należy do kategorii „inne niewielkie budynki”. Organ ma przeliczyć opłatę według kategorii III, czyli 25 000 zł."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Spór dotyczył tylko kwoty. W takich sprawach pytania są trzy:"
+  ],
+  [
+   "ol",
+   [
+    "Do której kategorii z załącznika do Prawa budowlanego należy obiekt.",
+    "W jakim trybie i terminie można to podważyć.",
+    "Co zrobić, jeżeli kwota jest policzona dobrze, ale nie da się jej zapłacić."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Opłatę ustala PINB w postanowieniu, na które „przysługuje zażalenie” (art. 49 ust. 2a i 2b ustawy – Prawo budowlane). Sposób liczenia określa art. 49d ust. 1:"
+  ],
+  [
+   "quote",
+   "„Wysokość opłaty legalizacyjnej w przypadku: 1) budowy wymagającej decyzji o pozwoleniu na budowę lub budowy, o której mowa w art. 29 ust. 1 pkt 1–3 – oblicza się zgodnie z przepisem art. 59f, z tym że stawka opłaty podlega pięćdziesięciokrotnemu podwyższeniu (…)”"
+  ],
+  [
+   "p",
+   "Według art. 59f ust. 1 i 2 kwota to iloczyn „stawki opłaty (s), współczynnika kategorii obiektu budowlanego (k) i współczynnika wielkości obiektu budowlanego (w)”, a „stawka opłaty (s) wynosi 500 zł”. Kategorie i współczynniki są w załączniku do ustawy."
+  ],
+  [
+   "p",
+   "Wzór przy budowie wymagającej pozwolenia wygląda więc tak: 500 zł × k × w × 50. Kilka przykładów z załącznika:"
+  ],
+  [
+   "table",
+   [
+    [
+     "Kategoria obiektu",
+     "k",
+     "w",
+     "Opłata"
+    ],
+    [
+     "I – budynki mieszkalne jednorodzinne",
+     "2,0",
+     "1,0",
+     "50 000 zł"
+    ],
+    [
+     "II – budynki służące gospodarce rolnej",
+     "1,0",
+     "1,0",
+     "25 000 zł"
+    ],
+    [
+     "III – inne niewielkie budynki (np. domy letniskowe, budynki gospodarcze, garaże do dwóch stanowisk włącznie)",
+     "1,0",
+     "1,0",
+     "25 000 zł"
+    ],
+    [
+     "XVII – budynki handlu, gastronomii i usług (np. sklepy, restauracje, warsztaty rzemieślnicze, garaże powyżej dwóch stanowisk)",
+     "15,0",
+     "od 1,0",
+     "od 375 000 zł"
+    ],
+    [
+     "XVIII – budynki przemysłowe i obiekty magazynowe (np. budynki składowe, hangary, wiaty)",
+     "10,0",
+     "od 1,0",
+     "od 250 000 zł"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Trzy rzeczy wynikają z tego wprost:"
+  ],
+  [
+   "ol",
+   [
+    "**Przy domu jednorodzinnym metraż nie ma znaczenia.** Opłata to 50 000 zł, także przy domu na zgłoszenie z art. 29 ust. 1 pkt 1–3.",
+    "**Dom się nie sumuje.** Art. 59f ust. 4 każe sumować opłaty za części obiektu różnych kategorii, ale z wyjątkiem budynku mieszkalnego jednorodzinnego.",
+    "**Różnica między kategoriami jest duża.** Ten sam budynek może kosztować 25 000 zł, 50 000 zł albo 250 000 zł. Spór o kwotę to prawie zawsze spór o kategorię."
+   ]
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "h3",
+   "Spór o wyliczenie"
+  ],
+  [
+   "p",
+   "Naczelny Sąd Administracyjny w wyroku z 6.06.2023, II OSK 1914/20, rozpatrywał opłatę za kontenerową pompownię przeciwpożarową o powierzchni zabudowy ok. 54 m², postawioną bez pozwolenia przy hali magazynowej. PINB zaliczył ją do kategorii pompowni i ustalił 500 000 zł. WINB przyjął kategorię „inne budowle” i obniżył opłatę do 125 000 zł. WSA w Warszawie uznał, że właściwa byłaby kategoria budynków przemysłowych, ale skargę oddalił. NSA uchylił wyrok i oba postanowienia. Kategoria III działa jak kategoria zbiorcza:"
+  ],
+  [
+   "quote",
+   "„Inne niewielkie budynki to każdego rodzaju budynki, których nie można zakwalifikować do budynków z kategorii I i II oraz do pozostałych kategorii wymienionych w tabeli.”"
+  ],
+  [
+   "p",
+   "NSA wskazał, że organy mają przyjąć dla tej pompowni współczynniki kategorii III. Sprawa toczyła się według przepisów sprzed reformy z 19.09.2020, ale wzór opłaty i kategorie w załączniku są te same."
+  ],
+  [
+   "p",
+   "Drugi wyrok pokazuje skutki spóźnienia. WSA w Warszawie w wyroku z 28.06.2023, VII SA/Wa 765/23, oddalił skargę inwestora, który dobudował do budynku gospodarczego część mieszkalną z własną konstrukcją i wejściem. PINB ustalił 50 000 zł jak za dom. Inwestor nie złożył zażalenia, tylko poprosił wojewodę o zmniejszenie opłaty i ją zapłacił. Po latach wniósł o stwierdzenie nieważności postanowienia. Sąd odpowiedział:"
+  ],
+  [
+   "quote",
+   "„(…) postępowanie w sprawie stwierdzenia nieważności określonego aktu administracyjnego nie jest postępowaniem prowadzonym niejako w \"trzeciej instancji\" (…)”"
+  ],
+  [
+   "p",
+   "Kategorię można wtedy ocenić tylko na podstawie materiału zebranego przed PINB. Prośba do wojewody o obniżenie opłaty nie jest zażaleniem."
+  ],
+  [
+   "h3",
+   "Ulga, gdy kwota jest policzona dobrze"
+  ],
+  [
+   "p",
+   "WSA w Warszawie w wyroku z 13.03.2026, VII SA/Wa 2044/25, oddalił skargę na odmowę umorzenia 300 000 zł opłaty za parking dla ciężarówek. Wnioskodawcy mimo wezwań nie przedstawili dokumentów o sytuacji rodzinnej, majątkowej i finansowej. Sąd wskazał, że postępowanie o umorzenie nie służy badaniu, czy PINB dobrze ustalił opłatę:"
+  ],
+  [
+   "quote",
+   "„Funkcję tę realizuje bowiem strona poprzez złożenie zażalenia na rozstrzygnięcie organu nadzoru budowlanego, ustalające opłatę legalizacyjną.”"
+  ],
+  [
+   "p",
+   "W tym wyroku WSA uznał też, że adekwatność opłaty do stopnia naruszenia nie może być podstawą umorzenia. Naczelny Sąd Administracyjny patrzy na to inaczej. W wyroku z 4.06.2024, III FSK 1345/22, uchylił wyrok WSA i decyzję ministra w sprawie tablicy reklamowej ok. 5 × 3 m, za którą ustalono 125 000 zł opłaty. Wojewoda umorzył tylko część kwoty. NSA wskazał:"
+  ],
+  [
+   "quote",
+   "„Pojęcia ważnego interesu podatnika nie można ograniczać tylko i wyłącznie do sytuacji wyjątkowych, czy też zdarzeń losowych uniemożliwiających uregulowanie zaległości (…)”"
+  ],
+  [
+   "p",
+   "NSA wziął pod uwagę także znikomy stopień naruszenia przepisów i to, że opłata wielokrotnie przewyższała roczny dochód z tablicy. Orzecznictwo co do znaczenia stopnia naruszenia jest więc rozbieżne. Ulga jest uznaniowa, a bez pełnych dokumentów o dochodach i wydatkach wojewoda odmówi."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: zażalenie i skarga na opłatę legalizacyjną"
+  ],
+  [
+   "p",
+   "**Krok 1. Policz termin.** Zażalenie na postanowienie o ustaleniu opłaty legalizacyjnej wnosisz w 7 dni od doręczenia (art. 141 § 2 Kodeksu postępowania administracyjnego, dalej: k.p.a.). Składasz je za pośrednictwem PINB, rozpatruje WINB. Argument o kategorii podnieś już w zażaleniu. Później, w trybie stwierdzenia nieważności, organ i sąd praktycznie go nie zbadają (VII SA/Wa 765/23)."
+  ],
+  [
+   "p",
+   "**Krok 2. Sprawdź, jak PINB policzył kwotę.** Kiedy przygotowuję zażalenie na postanowienie o opłacie, zaczynam od rozpisania wzoru z uzasadnienia: jaka kategoria, jaki współczynnik k, jaki współczynnik w. Potem porównuję to z projektem i faktycznym użytkowaniem."
+  ],
+  [
+   "p",
+   "**Krok 3. Zbierz dowody na funkcję obiektu.** Liczą się: opis w projekcie, brak kuchni i pokoi mieszkalnych, zdjęcia wnętrza, przeznaczenie kotłowni i warsztatu. Załącznik wymienia „warsztaty rzemieślnicze” w kategorii XVII, czyli wśród budynków usług. Jeżeli w budynku prowadzisz działalność usługową, organ może przyjąć współczynnik 15,0. Opisz więc dokładnie, do czego warsztat służy. Ostrożnie też z dobudówkami: w sprawie VII SA/Wa 765/23 część z samodzielną konstrukcją i wejściem potraktowano jak nowy dom, tym bardziej że inwestor sam wniósł o legalizację domu jednorodzinnego i złożył projekt takiego domu."
+  ],
+  [
+   "p",
+   "**Krok 4. Sprawdź, czy wystarczało zgłoszenie.** Jeżeli obiekt mieści się w art. 29 ust. 1 pkt 4–10, 12, 14–18 lub 29 Prawa budowlanego, opłata wynosi 5000 zł. Pkt 14 obejmuje wolno stojące parterowe budynki gospodarcze, garaże i wiaty do 35 m² zabudowy, najwyżej dwa takie obiekty na każde 500 m² działki. Przy pkt 11, 13, 19–21 i 28 opłata wynosi 2500 zł. To argument do zażalenia."
+  ],
+  [
+   "p",
+   "**Krok 5. Sprawdź datę zakończenia budowy.** Po 20 latach od zakończenia budowy właściwa jest legalizacja uproszczona, bez opłaty (art. 49f ust. 1). Nie wszczyna się jej, jeżeli 20 lat upłynęło dopiero po postanowieniu o wstrzymaniu budowy (art. 49f ust. 5). Piszę o tym szerzej w tekście Samowola budowlana: legalizacja zwykła i uproszczona po 20 latach, koszty i kary."
+  ],
+  [
+   "p",
+   "**Krok 6. Skarga do WSA.** Na skargę na postanowienie WINB masz 30 dni od doręczenia (art. 53 § 1 ustawy – Prawo o postępowaniu przed sądami administracyjnymi, dalej: p.p.s.a.). Skargę składasz za pośrednictwem WINB (art. 54 § 1 p.p.s.a.). Wpis jest stosunkowy, bo postanowienie ustala kwotę pieniężną (art. 231 p.p.s.a.; NSA, postanowienie z 20.09.2018, II OZ 813/18). Przy 50 000 zł to 3%, czyli 1500 zł (§ 1 pkt 2 rozporządzenia w sprawie wpisu). Bez środków na wpis możesz wnieść o prawo pomocy. Sąd może rozpoznać skargę w trybie uproszczonym, czyli na posiedzeniu niejawnym, bez rozprawy (art. 119 pkt 3 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "**Krok 7. Pilnuj terminu zapłaty.** Opłatę wnosi się w 7 dni od doręczenia postanowienia (art. 59g ust. 2 w zw. z art. 49d ust. 2 Prawa budowlanego). Zażalenie nie wstrzymuje wykonania postanowienia, ale PINB może je wstrzymać (art. 143 k.p.a.). Wniosek o to złóż razem z zażaleniem. Brak zapłaty w terminie prowadzi do nakazu rozbiórki (art. 49e pkt 5). Gdy po zapłacie decyzja o legalizacji zostanie uchylona w wyniku odwołania i zapadnie nakaz rozbiórki, opłata wraca w 30 dni od stwierdzenia wykonania rozbiórki (art. 49a ust. 1). O tym, jak bronić się przed rozbiórką, piszę w tekście Nakaz rozbiórki samowoli budowlanej: kiedy PINB go wydaje i jak się bronić."
+  ],
+  [
+   "h2",
+   "6. Raty, odroczenie, umorzenie: wniosek do wojewody"
+  ],
+  [
+   "p",
+   "Gdy kwota jest policzona dobrze, ale przekracza Twoje możliwości, zostaje art. 49c Prawa budowlanego. Na wniosek, w przypadkach uzasadnionych „ważnym interesem podatnika lub interesem publicznym”, wojewoda może odroczyć termin płatności, rozłożyć opłatę na raty albo umorzyć ją w całości lub w części (art. 67a § 1 Ordynacji podatkowej)."
+  ],
+  [
+   "p",
+   "Złożenie wniosku zawiesza postępowanie legalizacyjne do czasu jego rozstrzygnięcia. Przy ratach lub odroczeniu zawieszenie trwa do upływu terminu wniesienia całej opłaty (art. 49c ust. 2). Dlatego wniosek składa się przed upływem terminu zapłaty."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw zbieram dokumenty o dochodach, wydatkach, zadłużeniu i sytuacji rodzinnej. Bez nich wniosek przegrywa, jak w sprawie VII SA/Wa 2044/25. Od decyzji wojewody przysługuje odwołanie do ministra właściwego do spraw finansów publicznych. Wniosek o ulgę nie zastępuje zażalenia."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sąd może obniżyć opłatę legalizacyjną, bo jest za wysoka?"
+  ],
+  [
+   "p",
+   "Nie. Kwota wynika ze wzoru w ustawie. Sąd może uchylić postanowienie, jeżeli organ przyjął złą kategorię, zły współczynnik albo zły tryb legalizacji."
+  ],
+  [
+   "h3",
+   "Ile wynosi opłata legalizacyjna za dom jednorodzinny?"
+  ],
+  [
+   "p",
+   "50 000 zł przy budowie na pozwolenie albo na zgłoszenie z art. 29 ust. 1 pkt 1–3 Prawa budowlanego, bez względu na powierzchnię domu."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zażalenie na postanowienie o opłacie legalizacyjnej?"
+  ],
+  [
+   "p",
+   "7 dni od doręczenia postanowienia. Jeżeli termin minął bez Twojej winy, w 7 dni od ustania przyczyny możesz złożyć prośbę o przywrócenie terminu razem z zażaleniem (art. 58 k.p.a.). Poza tym zostają tryby nadzwyczajne, np. stwierdzenie nieważności, a tam wymagane jest rażące naruszenie prawa."
+  ],
+  [
+   "h3",
+   "Czy po 20 latach od budowy płaci się opłatę legalizacyjną?"
+  ],
+  [
+   "p",
+   "Nie. Legalizacja uproszczona (art. 49f–49i Prawa budowlanego) jest bez opłaty, jeżeli 20 lat minęło przed wydaniem postanowienia o wstrzymaniu budowy."
+  ],
+  [
+   "h3",
+   "Czy mogę rozłożyć opłatę legalizacyjną na raty?"
+  ],
+  [
+   "p",
+   "Tak, na wniosek do wojewody (art. 49c Prawa budowlanego w zw. z art. 67a § 1 Ordynacji podatkowej). Trzeba wykazać ważny interes albo interes publiczny i przedstawić dokumenty o sytuacji finansowej."
+  ]
+ ]
+},
+{
+ "slug": "oplata-adiacencka-po-podziale-skarga-bledny-operat",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję, operat szacunkowy oraz decyzję zatwierdzającą podział, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Opłata adiacencka po podziale działki: skarga i błędny operat szacunkowy",
+ "metaTitle": "Opłata adiacencka po podziale: skarga i błędny operat",
+ "metaDesc": "Gmina naliczyła opłatę adiacencką po podziale działki na podstawie wadliwego operatu? Pokazuję, jak go podważyć w odwołaniu i w skardze do WSA.",
+ "excerpt": "Rzeczoznawca porównał działkę z nieruchomościami o zupełnie innych cechach, a gmina przepisała wynik do decyzji. Pokazuję, gdzie w takiej sprawie zapada rozstrzygnięcie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "10 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "opłata adiacencka",
+  "operat szacunkowy",
+  "podział nieruchomości",
+  "art. 98a u.g.n.",
+  "skarga do WSA",
+  "rzeczoznawca majątkowy"
+ ],
+ "cover": "/assets/blog-oplata-adiacencka-po-podziale-skarga-bledny-operat.jpg",
+ "coverAlt": "Okładka wpisu: „Opłata adiacencka – błędny operat?”, obok podzielona działka z palikami geodezyjnymi na skraju miasta",
+ "related": [
+  "oplaty-odszkodowania-planistyczne"
+ ],
+ "faq": [
+  {
+   "q": "Czy gmina może naliczyć opłatę adiacencką po każdym podziale działki?",
+   "a": "Nie. Podział musi być dokonany na wniosek właściciela lub użytkownika wieczystego, nie może być podziałem dokonywanym niezależnie od ustaleń planu miejscowego i musi podnieść wartość nieruchomości. W dniu ostateczności decyzji podziałowej musi obowiązywać uchwała rady gminy ze stawką, a postępowanie trzeba wszcząć w ciągu 3 lat."
+  },
+  {
+   "q": "Czy mogę rozłożyć opłatę na raty?",
+   "a": "Tak, na Twój wniosek złożony w toku postępowania, bo warunki rat określa decyzja o ustaleniu opłaty. Raty są roczne, płatne do 10 lat i oprocentowane według stopy redyskonta weksli NBP. Należność gminy podlega zabezpieczeniu, np. hipoteką (art. 147 u.g.n.). Po ostatecznej decyzji możesz jeszcze wnioskować o ulgę w spłacie, np. rozłożenie na raty, na podstawie ustawy o finansach publicznych (art. 98a ust. 5 u.g.n.)."
+  },
+  {
+   "q": "Ile kosztuje skarga do WSA na decyzję o opłacie adiacenckiej?",
+   "a": "Pobiera się wpis stosunkowy, bo przedmiotem zaskarżenia jest należność pieniężna. Przy opłacie ponad 10 000 zł do 50 000 zł wpis wynosi 3%, nie mniej niż 400 zł. Przy opłacie 22 500 zł to 675 zł."
+  },
+  {
+   "q": "Co, jeżeli działka ma kilku współwłaścicieli?",
+   "a": "Według WSA w Bydgoszczy (II SA/Bd 462/19) opłatę ustala się w jednej decyzji, ale rozdziela na współwłaścicieli według udziałów. Decyzja bez takiego podziału została uchylona."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dwa lata po podziale działki dostajesz z urzędu zawiadomienie o wszczęciu postępowania w sprawie opłaty adiacenckiej. Potem decyzję: kilkadziesiąt tysięcy złotych, bo podział rzekomo podniósł wartość Twojej nieruchomości. Otwierasz operat szacunkowy i widzisz, że rzeczoznawca porównał Twoją działkę z gruntami, które nie mają z nią nic wspólnego. Zastanawiasz się, czy odwołanie i skarga do WSA mają sens."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Taki operat da się podważyć, jeżeli wskażesz konkretną wadę i poprzesz ją dowodem. Nie samym stwierdzeniem, że „te działki są inne”, i nie dopiero w sądzie. W tej sprawie o wyniku zwykle przesądza to, co złożysz przed gminą i kolegium."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel ma w granicach miasta działkę o powierzchni ok. 4000 m², przeznaczoną w planie miejscowym pod zabudowę jednorodzinną. Na jego wniosek podzielono ją na pięć działek budowlanych i działkę pod drogę wewnętrzną."
+  ],
+  [
+   "p",
+   "Dwa lata po tym, jak decyzja podziałowa stała się ostateczna, burmistrz wszczął postępowanie w sprawie opłaty adiacenckiej. Uchwała rady gminy ze stawką 25% obowiązywała już w dniu, w którym ta decyzja stała się ostateczna. Gmina zleciła operat szacunkowy."
+  ],
+  [
+   "p",
+   "Rzeczoznawca wycenił nieruchomość przed podziałem, porównując ją z dużymi działkami rolnymi spoza miasta, sprzedanymi ponad trzy lata przed datą wyceny. Nie uzasadnił tak długiego okresu badania cen. Stan po podziale porównał z działkami uzbrojonymi w centrum miasta. Wzrost wartości wyszedł 90 000 zł, a opłata 22 500 zł."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Opłata adiacencka po podziale to procent różnicy między wartością nieruchomości przed podziałem i po nim. Jeżeli stan „przed” zaniżono, a stan „po” zawyżono, różnica rośnie z obu stron."
+  ],
+  [
+   "p",
+   "Tu oba błędy widać bez wiedzy specjalnej: inne położenie, przeznaczenie i uzbrojenie działek porównawczych oraz niewyjaśnione stare transakcje."
+  ],
+  [
+   "p",
+   "Druga trudność jest procesowa. Sąd administracyjny nie wyceni działki od nowa i nie przeprowadzi dowodu z kontroperatu (operatu zamówionego przez właściciela u innego rzeczoznawcy). Ocenia decyzję na podstawie akt. Kiedy przygotowuję stanowisko w takiej sprawie, zaczynam więc od pytania, co musi trafić do akt, zanim sprawa w ogóle dojdzie do sądu."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 98a ust. 1 ustawy o gospodarce nieruchomościami (dalej: u.g.n.):"
+  ],
+  [
+   "quote",
+   "„Jeżeli w wyniku podziału nieruchomości dokonanego na wniosek właściciela lub użytkownika wieczystego, który wniósł opłaty roczne za cały okres użytkowania tego prawa, wzrośnie jej wartość, wójt, burmistrz albo prezydent miasta może ustalić, w drodze decyzji, opłatę adiacencką z tego tytułu. Wysokość stawki procentowej opłaty adiacenckiej ustala rada gminy, w drodze uchwały, w wysokości niewiększej niż 30 % różnicy wartości nieruchomości.”"
+  ],
+  [
+   "p",
+   "Ten sam przepis daje gminie 3 lata na wszczęcie postępowania, licząc od dnia, w którym decyzja zatwierdzająca podział stała się ostateczna. Opłatę można ustalić tylko wtedy, gdy w dniu, w którym decyzja zatwierdzająca podział stała się ostateczna, obowiązywała uchwała rady gminy ze stawką. Przyjmuje się stawkę z tego dnia (art. 98a ust. 1a u.g.n.)."
+  ],
+  [
+   "p",
+   "Zasady wyceny określa art. 98a ust. 1b u.g.n.:"
+  ],
+  [
+   "quote",
+   "„Wartość nieruchomości przed podziałem i po podziale określa się według cen na dzień, w którym decyzja zatwierdzająca podział nieruchomości stała się ostateczna albo orzeczenie o podziale stało się prawomocne. (…) Wartość nieruchomości przyjmuje się jako sumę wartości działek możliwych do samodzielnego zagospodarowania wchodzących w skład nieruchomości podlegającej podziałowi.”"
+  ],
+  [
+   "p",
+   "Opłatę ustala się po uzyskaniu opinii rzeczoznawcy majątkowego (art. 146 ust. 1a w zw. z art. 98a ust. 1 u.g.n.), który porównuje nieruchomości podobne (art. 4 pkt 16 u.g.n.):"
+  ],
+  [
+   "quote",
+   "„nieruchomości podobnej – należy przez to rozumieć nieruchomość, która jest porównywalna z nieruchomością stanowiącą przedmiot wyceny, ze względu na położenie, stan prawny, przeznaczenie, sposób korzystania oraz inne cechy wpływające na jej wartość”"
+  ],
+  [
+   "p",
+   "Rozporządzenie w sprawie wyceny nieruchomości dodaje wymóg co do czasu transakcji (§ 5 ust. 1):"
+  ],
+  [
+   "quote",
+   "„Do określenia wartości nieruchomości przyjmuje się nieruchomości podobne do nieruchomości wycenianej, które były przedmiotem obrotu rynkowego w okresie możliwie najbliższym poprzedzającym datę, na którą określa się wartość nieruchomości. Przyjęcie dłuższego niż dwuletni okresu badania cen wymaga uzasadnienia w operacie szacunkowym.”"
+  ],
+  [
+   "p",
+   "Operat musi też opisać cechy, według których porównano działki (§ 6 ust. 2 rozporządzenia). Przy metodzie porównywania parami opiera się na co najmniej trzech nieruchomościach, a przy korygowaniu ceny średniej na co najmniej kilkunastu (§ 8 ust. 1 i 2 rozporządzenia)."
+  ],
+  [
+   "p",
+   "Strona może przeglądać operat i robić z niego notatki i odpisy (art. 156 ust. 1a u.g.n.). Prawidłowość operatu, także przy dwóch rozbieżnych operatach, ocenia organizacja zawodowa rzeczoznawców majątkowych, w terminie do 2 miesięcy od zawarcia umowy o ocenę (art. 157 ust. 1 i 4 u.g.n.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Organ musi sam ocenić operat.** [WSA w Warszawie w wyroku z 12.05.2023, I SA/Wa 1662/22](https://orzeczenia.nsa.gov.pl/doc/77AFAC2AFD), uchylił decyzję kolegium i decyzję prezydenta miasta o opłacie. Chodziło o połączenie i ponowny podział z art. 98b u.g.n. Sąd zakwestionował m.in. wycenę stanu po podziale, która objęła także grunt z drugiej, sąsiedniej nieruchomości (przedmiotem opłaty była działka o powierzchni ok. 0,30 ha), a zarzut niepodobnych nieruchomości porównawczych kazał wyjaśnić. Organy przyjęły operat ogólną formułką. Sąd napisał:"
+  ],
+  [
+   "quote",
+   "„Ocena operatu szacunkowego nie może sprowadzać się tylko do stwierdzenia, że operat jest spójny, logiczny i nie zawiera niejasności.”"
+  ],
+  [
+   "p",
+   "Wyrok jest prawomocny. NSA w wyroku z 29.10.2026, I OSK 2434/23, oddalił skargę kasacyjną kolegium. Potwierdził, że operat był wadliwy, bo wycena po podziale objęła grunt spoza podzielonej działki, a do dostrzeżenia tej wady nie trzeba było wiedzy specjalnej. Przypomniał zarazem, że organ i sąd sprawdzają operat tylko pod względem formalnym, logiki, spójności i przekonującego uzasadnienia założeń."
+  ],
+  [
+   "p",
+   "Ten sam sąd nie uwzględnił jednak kontroperatu, który właściciele złożyli dopiero ze skargą. Uznał, że taka opinia złożona w sądzie „ma wyłącznie cechy dokumentu prywatnego”."
+  ],
+  [
+   "p",
+   "**Samo „te działki są inne” nie wystarcza.** [WSA w Bydgoszczy w wyroku z 22.10.2019, II SA/Bd 462/19](https://orzeczenia.nsa.gov.pl/doc/8DE765058F), odrzucił zarzuty wobec operatu, bo skarżący nie złożyli kontroperatu ani wniosku o ocenę operatu przez organizację zawodową. Decyzję uchylił z innego powodu. O operacie napisał za NSA (I OSK 1604/14):"
+  ],
+  [
+   "quote",
+   "„Nie wystarczą same gołosłowne twierdzenia strony, że wartość nieruchomości nie wzrosła, bowiem skoro strona postępowania administracyjnego czyni zarzuty dotyczące wad operatu szacunkowego, powinna wykazać konkretnie istnienie takich wad, gdyż leży to w jej interesie prawnym”"
+  ],
+  [
+   "p",
+   "**Dowodem przeciw operatowi jest drugi operat.** [NSA w wyroku z 6.02.2018, I OSK 1815/17](https://orzeczenia.nsa.gov.pl/doc/B7BF0C22DB), oddalił skargę kasacyjną właściciela. Najpierw kolegium uchyliło pierwszą decyzję, bo operat nie odpowiadał, czy i jak podział zwiększył wartość. Po nowym operacie opłata spadła z 3718,40 zł do 638 zł. Dalsze zarzuty właściciel zgłaszał już bez własnego operatu i przegrał. NSA wskazał drogę:"
+  ],
+  [
+   "quote",
+   "„Gdyby skarżący przedstawił inny operat szacunkowy, a pomiędzy opiniami o wzroście wartości nieruchomości zaistniały istotne rozbieżności, oceny prawidłowości tych wycen winna dokonać organizacja zawodowa rzeczoznawców majątkowych.”"
+  ],
+  [
+   "p",
+   "Sprawa toczyła się na tle dawnego brzmienia art. 98a u.g.n., ale teza o drugim operacie pozostaje aktualna."
+  ],
+  [
+   "p",
+   "**Linia ograniczająca.** [NSA w wyroku z 27.01.2017, I OSK 691/15](https://orzeczenia.nsa.gov.pl/doc/CD418BBE31), uchylił wyrok WSA korzystny dla skarżącego. Uznał, że sąd nie może kazać organowi kontrolować doboru nieruchomości porównawczych, jeżeli rzeczoznawca go uzasadnił i logicznie skorygował różnice:"
+  ],
+  [
+   "quote",
+   "„Zakwestionowanie operatu szacunkowego i opartych na nim decyzji nie może być zatem wynikiem zakwestionowania wyboru dokonanego przez rzeczoznawcę, a zdeterminowanego jego wiedzą fachową i uargumentowanego, gdyż taki wybór rzeczoznawcy mieści się w granicach prawa.”"
+  ],
+  [
+   "p",
+   "Wyrok zapadł na tle dawnych przepisów. Dziś okres badania cen dłuższy niż dwa lata trzeba uzasadnić w operacie (§ 5 ust. 1 rozporządzenia z 2023 r.)."
+  ],
+  [
+   "p",
+   "Wniosek z tych wyroków jest prosty. Wygrywa zarzut, który wskazuje konkretną lukę w operacie i jest poparty dowodem złożonym przed organem. Przegrywa polemika z rzeczoznawcą i dowód przyniesiony dopiero do sądu."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "W opisanej sprawie właściciel przeszedł przez postępowanie tak:"
+  ],
+  [
+   "ol",
+   [
+    "**Przejrzał operat w urzędzie** i zrobił z niego odpisy (art. 156 ust. 1a u.g.n.).",
+    "**Odpowiedział na zawiadomienie o zebraniu materiału** (art. 10 § 1 k.p.a.). Wskazał konkretne różnice: położenie poza miastem, przeznaczenie rolne zamiast budowlanego, brak uzbrojenia, daty transakcji starsze niż dwa lata bez uzasadnienia (§ 5 ust. 1 rozporządzenia).",
+    "**W odwołaniu dołączył kontroperat** i wniósł o przekazanie obu operatów do oceny organizacji zawodowej rzeczoznawców (art. 157 ust. 4 u.g.n.), powołując art. 78 § 1 i art. 80 k.p.a. Organ nie musi takiego wniosku uwzględnić, ale ocenę możesz też zamówić sam.",
+    "**Zarzucił organowi brak własnej oceny operatu.** Burmistrz odpowiedział na zarzuty formułką, że operat jest spójny i logiczny."
+   ]
+  ],
+  [
+   "p",
+   "Kolegium uchyliło decyzję i przekazało sprawę do ponownego rozpatrzenia (art. 138 § 2 k.p.a.). Operat nie wyjaśniał doboru nieruchomości porównawczych, a organ pierwszej instancji nie odniósł się do zarzutów. Nowa wycena dała wzrost wartości kilkakrotnie niższy niż pierwsza. Opłata nie zniknęła, ale spadła do kilku tysięcy złotych."
+  ],
+  [
+   "p",
+   "Jeżeli sam dostajesz taką decyzję, pracuj według tej kolejności:"
+  ],
+  [
+   "ul",
+   [
+    "**Sprawdź daty, zanim zaczniesz spór o wycenę.** Czy postępowanie wszczęto w ciągu 3 lat od ostateczności decyzji podziałowej? Czy w dniu, w którym ta decyzja stała się ostateczna, obowiązywała uchwała ze stawką? Przyjmuje się stawkę z tego dnia (art. 98a ust. 1 i 1a u.g.n.). To pewniejszy argument niż spór o operat.",
+    "**Sprawdź, czy opłata w ogóle przysługuje.** Nie ustala się jej przy podziale dokonywanym niezależnie od ustaleń planu miejscowego (art. 98a ust. 2 u.g.n.).",
+    "**Sprawdź datę cen i stan nieruchomości.** Ceny mają być z dnia, w którym decyzja podziałowa stała się ostateczna. Stan „przed” przyjmuje się na dzień wydania decyzji podziałowej, stan „po” na dzień jej ostateczności (art. 98a ust. 1b u.g.n.).",
+    "**Sprawdź zbiór porównawczy.** Liczbę porównań (zależnie od metody co najmniej trzy albo kilkanaście), opis cech, źródło transakcji, okres badania cen.",
+    "**Złóż kontroperat przed organem.** Odwołanie do samorządowego kolegium odwoławczego wnosisz za pośrednictwem burmistrza w 14 dni od doręczenia decyzji (art. 129 § 1 i 2 k.p.a.). Kolegium może przeprowadzić dodatkowe postępowanie dowodowe (art. 136 § 1 k.p.a.)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli kolegium utrzyma decyzję, zostaje skarga do wojewódzkiego sądu administracyjnego w 30 dni od doręczenia decyzji kolegium (art. 53 § 1 p.p.s.a.). Wnosisz ją za pośrednictwem kolegium (art. 54 § 1 p.p.s.a.). Sąd przeprowadza tylko dowody uzupełniające z dokumentów i orzeka na podstawie akt (art. 106 § 3, art. 133 § 1 p.p.s.a.). Dlatego w skardze opierasz się na tym, co już jest w aktach."
+  ],
+  [
+   "p",
+   "Szerzej o samej instytucji piszę w tekście Opłata adiacencka a renta planistyczna: kiedy gmina może żądać pieniędzy i jak się bronić. O tym, jak czytać wycenę, piszę w tekście Operat szacunkowy: co to jest, ile jest ważny i jak go skutecznie podważyć."
+  ],
+  [
+   "h2",
+   "6. Skarga na opłatę adiacencką i operat: na co uważać"
+  ],
+  [
+   "p",
+   "**Kontroperat dopiero w sądzie.** Sąd nie oceni go jako dowodu. Jeżeli jednak uchyli decyzję z innego powodu, sprawa wraca do organu i wtedy możesz złożyć kontroperat jako dowód."
+  ],
+  [
+   "p",
+   "**Realny wynik to zwykle nowy operat.** Uchylenie decyzji nie znosi opłaty. Gmina ustala wartości jeszcze raz."
+  ],
+  [
+   "p",
+   "**Płatność biegnie od ostateczności.** Obowiązek zapłaty powstaje po 14 dniach od dnia, w którym decyzja stała się ostateczna, a kwota podlega waloryzacji (art. 148 ust. 1 i 3 u.g.n.)."
+  ],
+  [
+   "p",
+   "**Rozliczenie działką.** Za zgodą gminy możesz zamiast zapłaty przenieść na nią prawa do działki wydzielonej w wyniku podziału (art. 98a ust. 4 u.g.n.). O samym podziale piszę w tekście Podział działki krok po kroku: kiedy jest możliwy, ile trwa i ile kosztuje."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy gmina może naliczyć opłatę adiacencką po każdym podziale działki?"
+  ],
+  [
+   "p",
+   "Nie. Podział musi być dokonany na wniosek właściciela lub użytkownika wieczystego, nie może być podziałem dokonywanym niezależnie od ustaleń planu miejscowego i musi podnieść wartość nieruchomości. W dniu ostateczności decyzji podziałowej musi obowiązywać uchwała rady gminy ze stawką, a postępowanie trzeba wszcząć w ciągu 3 lat."
+  ],
+  [
+   "h3",
+   "Czy mogę rozłożyć opłatę na raty?"
+  ],
+  [
+   "p",
+   "Tak, na Twój wniosek złożony w toku postępowania, bo warunki rat określa decyzja o ustaleniu opłaty. Raty są roczne, płatne do 10 lat i oprocentowane według stopy redyskonta weksli NBP. Należność gminy podlega zabezpieczeniu, np. hipoteką (art. 147 u.g.n.). Po ostatecznej decyzji możesz jeszcze wnioskować o ulgę w spłacie, np. rozłożenie na raty, na podstawie ustawy o finansach publicznych (art. 98a ust. 5 u.g.n.)."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga do WSA na decyzję o opłacie adiacenckiej?"
+  ],
+  [
+   "p",
+   "Pobiera się wpis stosunkowy, bo przedmiotem zaskarżenia jest należność pieniężna. Przy opłacie ponad 10 000 zł do 50 000 zł wpis wynosi 3%, nie mniej niż 400 zł. Przy opłacie 22 500 zł to 675 zł."
+  ],
+  [
+   "h3",
+   "Co, jeżeli działka ma kilku współwłaścicieli?"
+  ],
+  [
+   "p",
+   "Według WSA w Bydgoszczy (II SA/Bd 462/19) opłatę ustala się w jednej decyzji, ale rozdziela na współwłaścicieli według udziałów. Decyzja bez takiego podziału została uchylona."
+  ]
+ ]
+},
+{
+ "slug": "odmowa-podzialu-nieruchomosci-skarga-plan-miejscowy",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz postanowienie lub decyzję, wyrys z planu miejscowego i projekt podziału, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odmowa podziału nieruchomości niezgodnego z planem: kiedy skarga ma sens",
+ "metaTitle": "Odmowa podziału nieruchomości: kiedy skarga ma sens",
+ "metaDesc": "Wójt odmówił podziału, bo działki są mniejsze, niż wymaga plan miejscowy? Pokazuję, kiedy skarga do WSA ma sens i co zrobić zamiast niej.",
+ "excerpt": "Dwie działki po 950 m², plan wymaga 1000 m². Pokazuję, co sprawdzić przed skargą na odmowę podziału i jakie są realne wyjścia, gdy plan jest jednoznaczny.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "podział nieruchomości",
+  "odmowa podziału",
+  "plan miejscowy",
+  "art. 93 u.g.n.",
+  "skarga do WSA",
+  "SKO"
+ ],
+ "cover": "/assets/blog-odmowa-podzialu-nieruchomosci-skarga-plan-miejscowy.jpg",
+ "coverAlt": "Okładka wpisu: „Odmowa podziału – skarga czy nowy projekt?”, obok działka z palikami geodezyjnymi wyznaczającymi linię podziału",
+ "related": [
+  "audyt-stanu-prawnego-nieruchomosci"
+ ],
+ "faq": [
+  {
+   "q": "Czy wójt może zatwierdzić podział, jeżeli działki są tylko trochę mniejsze, niż wymaga plan?",
+   "a": "Nie, jeżeli plan nie przewiduje odstępstwa. Art. 93 ust. 1 u.g.n. wymaga zgodności z ustaleniami planu, a minimalna powierzchnia jest jednym z nich."
+  },
+  {
+   "q": "Ile mam czasu na skargę na odmowę podziału?",
+   "a": "30 dni od doręczenia decyzji samorządowego kolegium odwoławczego. Skargę składasz za pośrednictwem kolegium. Skarga wysłana wprost do sądu też zachowuje termin (art. 53 § 4 p.p.s.a.), ale sąd i tak prześle ją do kolegium. Ten sam termin 30 dni dotyczy skargi na postanowienie kolegium w sprawie opinii o podziale."
+  },
+  {
+   "q": "Czy mogę podzielić działkę na podstawie warunków zabudowy, jeżeli plan mi nie pasuje?",
+   "a": "Nie. Na terenie objętym planem miejscowym warunków zabudowy się nie wydaje (art. 59 ust. 1 u.p.z.p.), a art. 94 u.g.n. dotyczy tylko terenów bez planu."
+  },
+  {
+   "q": "Czy od 2027 r. muszę uzyskać opinię o zgodności podziału z planem?",
+   "a": "Nie. Od 1.01.2027 opinię wydaje się na wniosek osoby, która ma interes prawny w podziale (np. właściciela działki). Do spraw wszczętych wcześniej stosuje się przepisy dotychczasowe."
+  },
+  {
+   "q": "Co, jeśli żadna z nowych działek nie będzie miała dojazdu?",
+   "a": "Podział nie jest wtedy dopuszczalny (art. 93 ust. 3 u.g.n.). Rozwiązaniem może być wydzielenie drogi wewnętrznej ze służebnościami albo ustanowienie innych służebności drogowych."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz działkę o powierzchni prawie 2000 m². Chcesz ją podzielić na dwie: jedną zostawić dla siebie, drugą sprzedać albo dać dziecku. Geodeta rysuje projekt, składasz wniosek, a wójt odmawia. W uzasadnieniu odmowy podziału jedno zdanie: podział jest niezgodny z planem miejscowym."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Pierwsza myśl to skarga do sądu. Czasem ma sens. Często jednak odmowa wynika wprost z liczby zapisanej w planie i wtedy skarga tylko wydłuża sprawę. Pokażę na przykładzie, jak to odróżnić i co zrobić zamiast skargi."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel ma działkę o powierzchni ok. 1900 m² na obrzeżach gminy podmiejskiej. Obowiązuje tam plan miejscowy, który przeznacza teren pod zabudowę mieszkaniową jednorodzinną. Działka ma dostęp do drogi gminnej."
+  ],
+  [
+   "p",
+   "Właściciel chce wydzielić dwie działki pod zabudowę po ok. 950 m². Plan w części tekstowej określa minimalną powierzchnię nowo wydzielanej działki budowlanej na 1000 m². Plan nie przewiduje żadnego odstępstwa od tej wartości."
+  ],
+  [
+   "p",
+   "Wniosek złożono w 2026 r., więc sprawa toczy się według przepisów sprzed 1.01.2027. Wójt najpierw wydaje postanowienie z negatywną opinią o zgodności podziału z planem: każda z nowych działek ma mniej niż 1000 m². Właściciel składa zażalenie. Samorządowe kolegium odwoławcze (dalej: kolegium) utrzymuje postanowienie w mocy. Bez pozytywnej opinii wójt nie zatwierdzi podziału w tym kształcie."
+  ],
+  [
+   "p",
+   "Właściciel ma 30 dni na skargę do wojewódzkiego sądu administracyjnego (dalej: WSA) na postanowienie kolegium i zastanawia się, czy ją składać. W podobnej sprawie sąd oddalił taką skargę. Opisuję ją w punkcie 4."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Podział nieruchomości przy obowiązującym planie miejscowym to nie kwestia uznania wójta. Ustawa wiąże zgodę z ustaleniami planu. Jeżeli plan wymaga 1000 m², a obie działki mają po 950 m², organ nie ma pola do decyzji „na tak”."
+  ],
+  [
+   "p",
+   "Dlatego w takiej sprawie pytanie nie brzmi „czy odmowa jest niesprawiedliwa”, tylko „czy organ dobrze odczytał plan”. Kiedy analizuję odmowę podziału, zaczynam od trzech dokumentów: części tekstowej planu (w całości, nie tylko od przepisu o podziale), rysunku planu i mapy z projektem podziału. Odpowiedź, czy skarga ma sens, zwykle jest w porównaniu tych trzech dokumentów."
+  ],
+  [
+   "p",
+   "Drugi problem pojawia się w rozmowach bardzo często: „to może podzielę na podstawie warunków zabudowy”. Przy obowiązującym planie to nie jest droga. Wyjaśniam to w punkcie 5."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 93 ust. 1 i 2 ustawy o gospodarce nieruchomościami (dalej: u.g.n.):"
+  ],
+  [
+   "quote",
+   "„Podziału nieruchomości można dokonać, jeżeli jest on zgodny z ustaleniami planu miejscowego. W razie braku tego planu stosuje się przepisy art. 94.”"
+  ],
+  [
+   "quote",
+   "„Zgodność z ustaleniami planu w myśl ust. 1 dotyczy zarówno przeznaczenia terenu, jak i możliwości zagospodarowania wydzielonych działek gruntu.”"
+  ],
+  [
+   "p",
+   "Zgodność z planem to więc dwie rzeczy. Po pierwsze przeznaczenie terenu (np. zabudowa jednorodzinna). Po drugie możliwość zagospodarowania każdej nowej działki zgodnie z planem."
+  ],
+  [
+   "p",
+   "Skąd w planie biorą się parametry działek? Ustawa o planowaniu i zagospodarowaniu przestrzennym (dalej: u.p.z.p.) w art. 15 ust. 2 wymaga, aby plan określał obowiązkowo m.in. „zasady kształtowania zabudowy oraz wskaźniki zagospodarowania terenu (…) oraz linie zabudowy i gabaryty obiektów” (pkt 6) i „szczegółowe zasady i warunki scalania i podziału nieruchomości objętych planem miejscowym” (pkt 8). Art. 15 ust. 3 pkt 10 pozwala dodatkowo określić „minimalną powierzchnię nowo wydzielonych działek budowlanych”."
+  ],
+  [
+   "p",
+   "Trzeci warunek dotyczy dojazdu. Art. 93 ust. 3 u.g.n. stanowi, że podział „nie jest dopuszczalny, jeżeli projektowane do wydzielenia działki gruntu nie mają dostępu do drogi publicznej”. Za dostęp uważa się również wydzielenie drogi wewnętrznej ze służebnościami albo ustanowienie innych służebności drogowych, jeżeli drogi wewnętrznej wydzielić się nie da."
+  ],
+  [
+   "p",
+   "Procedura. Decyzję zatwierdzającą podział wydaje wójt, burmistrz albo prezydent miasta (art. 96 ust. 1 u.g.n.). Do 31.12.2026 wstępną zgodność podziału z planem obowiązkowo opiniował ten sam organ, w formie postanowienia, na które przysługuje zażalenie (art. 93 ust. 4 i 5 u.g.n.). Na postanowienie kolegium wydane po zażaleniu można złożyć skargę do WSA (art. 3 § 2 pkt 2 p.p.s.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "W orzeczeniach opisanych niżej sądy administracyjne traktują minimalną powierzchnię z planu jako warunek podziału, a nie jako wskazówkę."
+  ],
+  [
+   "p",
+   "Wojewódzki Sąd Administracyjny w Gliwicach w wyroku z 19 września 2025 r. (II SA/Gl 962/25) oddalił skargę na postanowienie kolegium, które utrzymało negatywną opinię o podziale. Plan wymagał dla nowej działki pod zabudowę jednorodzinną wolnostojącą 1200 m². W obu projektowanych działkach część leżąca w terenie zabudowy była mniejsza. Sąd wskazał: „Takim parametrem wynikającym z planu, który w wyraźny sposób determinuje dopuszczalność podziału, jest np. minimalna powierzchnia działek na terenie przeznaczonym w planie pod zabudowę.” Dodał, że „każda z powstałych w wyniku podziału działek ewidencyjnych musi spełniać warunki określone w planie miejscowym, jeżeli taki obowiązuje”."
+  ],
+  [
+   "p",
+   "Wojewódzki Sąd Administracyjny w Warszawie w wyroku z 9 maja 2023 r. (I SA/Wa 2958/22) oddalił skargę na odmowę zatwierdzenia podziału. Plan wymagał 1000 m², a projekt przewidywał działki o powierzchni 467 m² (z domem) i 600 m² (pustą). Właściciel powoływał się na wyjątek z art. 95 pkt 7 u.g.n. Sąd odpowiedział, że wyjątki od zgodności z planem „muszą być wykładane w sposób ścisły, nie jest natomiast dopuszczalne ich rozszerzanie”. Podział w tym trybie musi być niezbędny do korzystania z budynku."
+  ],
+  [
+   "p",
+   "Jest też druga strona. Naczelny Sąd Administracyjny w wyroku z 8 lipca 2020 r. (I OSK 2721/19) uchylił wyrok WSA oraz postanowienia obu organów, które negatywnie zaopiniowały podział. Organy uznały podział za niezgodny z planem m.in. dlatego, że jedna z działek miała 459 m² przy minimum 1500 m². NSA zauważył, że ta działka miała być drogą dojazdową: „Projektowana działka nr (...) nie ma charakteru budowlanego, a stanowić ma drogę wewnętrzną.” Organ nie sprawdził też, czy działki budowlane spełniają minimum, jeżeli liczyć tylko ich część położoną w terenie zabudowy mieszkaniowej."
+  ],
+  [
+   "h3",
+   "Skarga na odmowę podziału nieruchomości: kiedy ma sens"
+  ],
+  [
+   "p",
+   "Sąd administracyjny ocenia, czy organ prawidłowo zastosował art. 93 u.g.n. i ustalenia planu. Nie zastąpi planu własną oceną, że 950 m² to „prawie 1000”. Dlatego w sprawie takiej jak opisana, gdy plan podaje jedną wartość bez odstępstw, a obie działki są mniejsze, skarga nie zmienia tej liczby."
+  ],
+  [
+   "p",
+   "Spór o to, jak odczytać plan, zwykle rozstrzyga się już na etapie opinii. Obie opisane wyżej sprawy o minimalną powierzchnię, w Gliwicach i przed NSA, zapadły na skargę na postanowienie kolegium, a nie na decyzję o podziale."
+  ],
+  [
+   "p",
+   "Skarga ma sens, jeżeli analiza akt pokaże, że organ błędnie odczytał plan. W takich sprawach najpierw sprawdzam:"
+  ],
+  [
+   "ol",
+   [
+    "**Czy minimum dotyczy tej kategorii działki.** Plan może różnie traktować działki budowlane, działki pod drogi wewnętrzne i działki wydzielane na powiększenie sąsiedniej nieruchomości. W sprawie opisanej wyżej NSA uznał, że minimum ustalone dla działki budowlanej nie dotyczyło działki pod drogę.",
+    "**Czy plan nie dopuszcza odstępstwa.** Zdarzają się zapisy pozwalające w określonych sytuacjach wydzielić działkę mniejszą. Organ musi je zastosować, jeżeli są w planie.",
+    "**Czy odmowa opiera się na zapisie, który naprawdę jest w planie.** Jeżeli uzasadnienie powołuje wymóg, którego nie ma w części tekstowej ani na rysunku, zgodność z ustaleniami planu jest oceniona błędnie.",
+    "**Czy organ dobrze policzył powierzchnię i przypisał działkę do właściwego terenu.** Granica między terenami o różnym przeznaczeniu na rysunku planu może przebiegać przez działkę. Wtedy liczy się powierzchnia w terenie zabudowy, a organ musi ją ustalić.",
+    "**Czy uzasadnienie odnosi się do projektu podziału.** Postanowienie albo decyzja musi wyjaśniać, który zapis planu i w jaki sposób projekt narusza."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli żaden z tych punktów nie daje argumentu, zwykle mówię wprost: skarga kosztuje czas, a wyniku nie zmieni. Lepiej zmienić projekt podziału."
+  ],
+  [
+   "p",
+   "Więcej o samej procedurze, etapach i kosztach piszę w tekście Podział działki krok po kroku: kiedy jest możliwy, ile trwa i ile kosztuje."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli jesteś przed wnioskiem albo po negatywnej opinii:**"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź wszystkie parametry planu, nie tylko powierzchnię.** Minimalna powierzchnia, zasady podziału, linie zabudowy, wskaźniki zagospodarowania, dojazd. Art. 93 ust. 2 u.g.n. wymaga, aby każda nowa działka dała się zagospodarować zgodnie z planem.",
+    "**Przeprojektuj podział.** W opisanej sprawie jedną z dróg jest wydzielenie jednej działki budowlanej spełniającej minimum planu i przeznaczenie pozostałej części na powiększenie sąsiedniej nieruchomości. Inną jest zmiana przebiegu linii podziału albo wydzielenie drogi wewnętrznej, jeżeli plan na to pozwala.",
+    "**Złóż do gminy wniosek o zmianę planu.** Nie ma roszczenia o zmianę planu. Gmina nie musi go uwzględnić. To droga długa i niepewna, ale przy jednoznacznym planie zwykle jedyna, która pozwala wydzielić dwie takie działki.",
+    "**Sprawdź wyjątki z art. 95 u.g.n.** Podział może nastąpić niezależnie od ustaleń planu m.in. w celu „wydzielenia działki budowlanej niezbędnej do korzystania z budynku mieszkalnego” (pkt 7). Działka budowlana w rozumieniu u.g.n. (inaczej niż w planie miejscowym) to działka zabudowana (art. 4 pkt 3a). Ten wyjątek dotyczy więc sytuacji, gdy dom już stoi. Działa tylko wtedy, gdy bez podziału nie da się prawidłowo korzystać z domu, a sądy wykładają go ściśle. Nie służy do wydzielenia z ogrodu nowej działki na sprzedaż."
+   ]
+  ],
+  [
+   "p",
+   "**Terminy, jeżeli chcesz się bronić w postępowaniu:**"
+  ],
+  [
+   "ul",
+   [
+    "**Zażalenie na postanowienie opiniujące:** 7 dni od doręczenia (art. 93 ust. 5 u.g.n., art. 141 § 2 k.p.a.).",
+    "**Skarga do WSA na postanowienie kolegium w sprawie opinii:** 30 dni od doręczenia (art. 3 § 2 pkt 2 i art. 53 § 1 p.p.s.a.), za pośrednictwem kolegium. Wpis od skargi na postanowienie wynosi 100 zł.",
+    "**Odwołanie od decyzji odmawiającej zatwierdzenia podziału:** 14 dni od doręczenia (art. 129 § 2 k.p.a.), do samorządowego kolegium odwoławczego za pośrednictwem wójta, burmistrza albo prezydenta miasta.",
+    "**Skarga do WSA na decyzję kolegium:** 30 dni od doręczenia decyzji (art. 53 § 1 p.p.s.a.). Skargę wnosisz za pośrednictwem kolegium (art. 54 § 1 p.p.s.a.). Wpis od skargi jest stały. Od skargi na decyzję w sprawach z zakresu nieruchomości wynosi 200 zł."
+   ]
+  ],
+  [
+   "p",
+   "**Dlaczego „podział po warunkach zabudowy” nie zadziała przy planie.** Art. 94 ust. 1 u.g.n. pozwala dzielić nieruchomość zgodnie z decyzją o warunkach zabudowy tylko „w przypadku braku planu miejscowego”, i to na obszarze, który nie jest objęty obowiązkiem sporządzenia planu. Z kolei decyzję o warunkach zabudowy wydaje się przy zmianie zagospodarowania terenu „w przypadku braku planu miejscowego” (art. 59 ust. 1 u.p.z.p.). Jeżeli działkę obejmuje plan, warunków zabudowy się nie wyda, więc nie da się nimi obejść planu."
+  ],
+  [
+   "p",
+   "Nawet tam, gdzie planu nie ma, od reformy ta droga jest węższa. Na wniosek złożony od 1.09.2026 warunki zabudowy można wydać tylko w gminie, w której wszedł w życie plan ogólny. Jak podział zgodny z warunkami zabudowy wygląda tam, gdzie jest możliwy, opisuję w tekście Podział działki z warunkami zabudowy: czy WZ przetrwa nowe numery?"
+  ],
+  [
+   "h2",
+   "6. Zmiana od 1.01.2027: opinia wstępna na wniosek"
+  ],
+  [
+   "p",
+   "Od 1.01.2027 zmieniło się pierwsze zdanie art. 93 ust. 4 u.g.n. Obecnie brzmi tak:"
+  ],
+  [
+   "quote",
+   "„Osoba, która ma interes prawny w dokonaniu podziału nieruchomości, może wystąpić do wójta, burmistrza albo prezydenta miasta o opinię dotyczącą zgodności proponowanego podziału nieruchomości z ustaleniami planu miejscowego, z wyjątkiem podziałów, o których mowa w art. 95.”"
+  ],
+  [
+   "p",
+   "Co to oznacza w praktyce:"
+  ],
+  [
+   "ol",
+   [
+    "**Opinia nie jest już obowiązkowym etapem.** Możesz o nią wystąpić, jeżeli chcesz najpierw sprawdzić projekt.",
+    "**Na opinię nadal przysługuje zażalenie.** Art. 93 ust. 5 u.g.n. się nie zmienił. Po zażaleniu możesz też złożyć skargę do WSA na postanowienie kolegium.",
+    "**Sprawy wszczęte przed 1.01.2027 toczą się po staremu.** Do postępowań o zatwierdzenie podziału wszczętych i niezakończonych przed tą datą stosuje się przepisy dotychczasowe (art. 18 pkt 4 ustawy zmieniającej). Tak jest w opisanej sprawie."
+   ]
+  ],
+  [
+   "p",
+   "Moim zdaniem przy wątpliwym projekcie opinię nadal warto uzyskać przed zleceniem geodecie pełnej dokumentacji. Dokumentację geodezyjną (m.in. protokół przyjęcia granic, wykaz zmian gruntowych i mapę z projektem podziału, art. 97 ust. 1a pkt 5–8 u.g.n.) przygotowuje geodeta. W sprawach wszczętych przed 2027 r., w których opinia była obowiązkowa, te dokumenty dołącza się do wniosku dopiero po pozytywnej opinii (art. 97 ust. 1b u.g.n.). Teraz, jeżeli nie występujesz o opinię, dołączasz je od razu do wniosku (art. 97 ust. 1a u.g.n.). Negatywna opinia na etapie wstępnego projektu oznacza mniej pracy do powtórzenia niż odmowa po komplecie dokumentów."
+  ],
+  [
+   "p",
+   "Nie zmieniono natomiast zasady z art. 93 ust. 1 u.g.n. Podział nadal musi być zgodny z ustaleniami planu."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy wójt może zatwierdzić podział, jeżeli działki są tylko trochę mniejsze, niż wymaga plan?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli plan nie przewiduje odstępstwa. Art. 93 ust. 1 u.g.n. wymaga zgodności z ustaleniami planu, a minimalna powierzchnia jest jednym z nich."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę na odmowę podziału?"
+  ],
+  [
+   "p",
+   "30 dni od doręczenia decyzji samorządowego kolegium odwoławczego. Skargę składasz za pośrednictwem kolegium. Skarga wysłana wprost do sądu też zachowuje termin (art. 53 § 4 p.p.s.a.), ale sąd i tak prześle ją do kolegium. Ten sam termin 30 dni dotyczy skargi na postanowienie kolegium w sprawie opinii o podziale."
+  ],
+  [
+   "h3",
+   "Czy mogę podzielić działkę na podstawie warunków zabudowy, jeżeli plan mi nie pasuje?"
+  ],
+  [
+   "p",
+   "Nie. Na terenie objętym planem miejscowym warunków zabudowy się nie wydaje (art. 59 ust. 1 u.p.z.p.), a art. 94 u.g.n. dotyczy tylko terenów bez planu."
+  ],
+  [
+   "h3",
+   "Czy od 2027 r. muszę uzyskać opinię o zgodności podziału z planem?"
+  ],
+  [
+   "p",
+   "Nie. Od 1.01.2027 opinię wydaje się na wniosek osoby, która ma interes prawny w podziale (np. właściciela działki). Do spraw wszczętych wcześniej stosuje się przepisy dotychczasowe."
+  ],
+  [
+   "h3",
+   "Co, jeśli żadna z nowych działek nie będzie miała dojazdu?"
+  ],
+  [
+   "p",
+   "Podział nie jest wtedy dopuszczalny (art. 93 ust. 3 u.g.n.). Rozwiązaniem może być wydzielenie drogi wewnętrznej ze służebnościami albo ustanowienie innych służebności drogowych."
+  ]
+ ]
+},
+{
+ "slug": "odmowa-zjazdu-z-drogi-publicznej-skarga",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję zarządcy drogi, decyzję SKO (jeśli już jest) i mapę z zaznaczonym miejscem zjazdu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odmowa zjazdu z drogi publicznej: skarga do WSA, gdy zarządca pisze o skrzyżowaniu",
+ "metaTitle": "Odmowa zjazdu z drogi publicznej: odwołanie i skarga",
+ "metaDesc": "Zarząd powiatu odmówił zjazdu, bo obok jest skrzyżowanie? Pokazuję, co musi wykazać zarządca drogi i jak napisać odwołanie do SKO oraz skargę do WSA.",
+ "excerpt": "Zarządca drogi odmówił zjazdu jednym zdaniem o skrzyżowaniu i rosnącym ruchu. Pokazuję, dlaczego to za mało i co zrobić w 14 i 30 dni.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "zjazd z drogi publicznej",
+  "odmowa zjazdu",
+  "droga powiatowa",
+  "art. 29 u.d.p.",
+  "odwołanie do SKO",
+  "skarga do WSA"
+ ],
+ "cover": "/assets/blog-odmowa-zjazdu-z-drogi-publicznej-skarga.jpg",
+ "coverAlt": "Okładka wpisu: „Odmowa zjazdu – przez skrzyżowanie?”, obok droga powiatowa z poboczem i niezabudowaną działką",
+ "related": [
+  "droga-konieczna"
+ ],
+ "faq": [
+  {
+   "q": "Czy zarządca drogi może odmówić zjazdu tylko dlatego, że w pobliżu jest skrzyżowanie?",
+   "a": "Przepis zakazuje zjazdu zwykłego w obszarze skrzyżowania, z wyjątkiem trudnych warunków (§ 55 ust. 2 rozporządzenia). Organ musi ustalić, że zjazd leży w tym obszarze albo że miejsce zagraża bezpieczeństwu ruchu. Sama bliskość skrzyżowania to za mało."
+  },
+  {
+   "q": "Jaka jest minimalna odległość zjazdu od skrzyżowania?",
+   "a": "Obecne rozporządzenie z 2022 r. nie podaje odległości w metrach. Jeżeli organ powołuje liczbę metrów, musi wskazać jej źródło i wykazać zagrożenie w tym miejscu."
+  },
+  {
+   "q": "Do kogo składam odwołanie od odmowy zjazdu z drogi powiatowej?",
+   "a": "Do samorządowego kolegium odwoławczego, za pośrednictwem zarządu powiatu, w terminie 14 dni od doręczenia decyzji."
+  },
+  {
+   "q": "Ile mam czasu na skargę do WSA?",
+   "a": "30 dni od doręczenia decyzji SKO. Skargę wnosisz za pośrednictwem kolegium, nie bezpośrednio do sądu."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz działkę przy drodze powiatowej. Chcesz postawić dom, więc składasz wniosek o zjazd z drogi publicznej. Po kilku tygodniach przychodzi odmowa: „zjazd w strefie skrzyżowania”, „wzrost natężenia ruchu”, „każdy nowy zjazd stanowi zagrożenie”. Bez zjazdu nie wjedziesz na działkę, a bez dostępu do drogi publicznej budowa domu staje pod znakiem zapytania."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Zarządca drogi może odmówić, ale musi wykazać zagrożenie w tym konkretnym miejscu, a nie przy każdej drodze w Polsce."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właściciel działki o powierzchni 1100 m² przy drodze powiatowej poza miastem chce wybudować dom jednorodzinny. Działka ma front do tej drogi. Innego dojazdu nie ma. Składa wniosek o zezwolenie na lokalizację zjazdu indywidualnego. Proponowane miejsce leży ok. 40 m od skrzyżowania z drogą gminną."
+  ],
+  [
+   "p",
+   "Zarząd powiatu odmawia. W uzasadnieniu pisze trzy rzeczy: zjazd leżałby „w strefie oddziaływania skrzyżowania”, ruch na drodze rośnie, a każdy zjazd to dodatkowy punkt kolizji. Nie podaje danych o ruchu z tego odcinka. Nie ocenia widoczności. Nie pisze, jaką klasę ma droga. Nie wyjaśnia, czy miejsce zjazdu leży w obszarze skrzyżowania w rozumieniu przepisów."
+  ],
+  [
+   "p",
+   "Samorządowe kolegium odwoławcze utrzymuje decyzję w mocy. Powtarza argumenty zarządu powiatu. Właściciel wnosi skargę do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "p",
+   "Sąd uchyla obie decyzje. Organy nie wyjaśniły, na czym polega zagrożenie w tym miejscu. Kolegium wnosi skargę kasacyjną, ale Naczelny Sąd Administracyjny ją oddala. Sprawa wraca do zarządu powiatu. Ten musi zebrać dane o ruchu i widoczności i rozstrzygnąć jeszcze raz. Może znowu odmówić, ale już z konkretnym uzasadnieniem."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Zarządca drogi ma tu uznanie administracyjne (czyli przepis pozwala mu wybrać, czy wyda zezwolenie). Uznanie nie oznacza jednak dowolności. Odmowa musi wynikać z przepisów technicznych albo z zasad wiedzy technicznej i musi być wykazana na faktach."
+  ],
+  [
+   "p",
+   "Drugi problem to język decyzji. Decyzja mówi o „strefie oddziaływania skrzyżowania”. Takie pojęcie („obszar oddziaływania skrzyżowania”) znało dawne rozporządzenie z 1999 r., które nie obowiązuje od 21.09.2022. Obecne rozporządzenie go nie ma i nie podaje minimalnej odległości zjazdu od skrzyżowania w metrach. Liczba metrów bez źródła i bez danych z tego odcinka to pierwszy zarzut."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką odmowę, zaczynam od trzech pytań. Jaką klasę ma droga? Czy miejsce zjazdu leży w obszarze skrzyżowania, tak jak definiuje go rozporządzenie? Jakie dane o ruchu i widoczności organ naprawdę zebrał? Odpowiedzi szukam w aktach sprawy, nie w uzasadnieniu decyzji."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Zjazd to w ustawie o drogach publicznych (dalej: u.d.p.) część drogi publicznej łącząca jezdnię z nieruchomością poza pasem drogowym, „stanowiącą bezpośrednie miejsce dostępu do drogi publicznej w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym” (art. 4 pkt 8 u.d.p.)."
+  ],
+  [
+   "p",
+   "Podstawa zezwolenia to art. 29 ust. 1 u.d.p.:"
+  ],
+  [
+   "quote",
+   "„Budowa lub przebudowa zjazdu należy do właściciela lub użytkownika nieruchomości przyległych do drogi, po uzyskaniu, w drodze decyzji administracyjnej, zezwolenia zarządcy drogi na lokalizację zjazdu lub przebudowę zjazdu (...)”"
+  ],
+  [
+   "p",
+   "Przy drodze powiatowej zarządcą jest zarząd powiatu, a w mieście na prawach powiatu prezydent miasta (art. 19 ust. 2 pkt 3 i ust. 5 u.d.p.)."
+  ],
+  [
+   "p",
+   "Kiedy wolno odmówić, mówi art. 29 ust. 4 u.d.p.:"
+  ],
+  [
+   "quote",
+   "„Ze względu na warunki określone w przepisach wydanych na podstawie art. 7 ustawy z dnia 7 lipca 1994 r. ‒ Prawo budowlane lub zasady wiedzy technicznej w rozumieniu art. 5 ust. 1 tej ustawy zarządca drogi może odmówić wydania zezwolenia na lokalizację zjazdu lub jego przebudowę albo wydać zezwolenie na lokalizację zjazdu na czas określony.”"
+  ],
+  [
+   "p",
+   "Przepisami wydanymi na podstawie art. 7 Prawa budowlanego jest rozporządzenie Ministra Infrastruktury z 24.06.2022 w sprawie przepisów techniczno-budowlanych dotyczących dróg publicznych. Kluczowy jest § 55 ust. 2:"
+  ],
+  [
+   "quote",
+   "„Zjazdu, wyjazdu lub wjazdu zwykłego nie projektuje się w miejscu, które zagraża bezpieczeństwu ruchu. W szczególności zjazdu zwykłego nie projektuje się w obszarze węzła lub skrzyżowania, z wyjątkiem trudnych warunków.”"
+  ],
+  [
+   "p",
+   "Rozporządzenie definiuje obszar skrzyżowania jako „wspólną część łączących się dróg wraz z wlotami i wylotami” (§ 4 pkt 12). Wloty i wyloty to odcinki dróg, którymi wjeżdża się na skrzyżowanie i z niego wyjeżdża. Nie jest to pas o określonej szerokości w metrach."
+  ],
+  [
+   "p",
+   "Trudne warunki to warunki wynikające z ukształtowania lub zagospodarowania terenu, z warunków gruntowo-wodnych albo z potrzeby ograniczenia oddziaływania drogi na środowisko. Chodzi o sytuację, w której rozwiązania standardowego nie da się zastosować albo byłoby ono rażąco drogie (§ 4 pkt 22). Powołanie się na trudne warunki wymaga pisemnego uzasadnienia dołączanego do dokumentacji projektowej (§ 2 ust. 5)."
+  ],
+  [
+   "p",
+   "Klasa drogi ma znaczenie, bo od niej zależą wymagania techniczne. Droga powiatowa ma standardowo klasę Z (zbiorcza). Dopuszcza się klasę G (główna) lub GP (główna ruchu przyspieszonego), a w trudnych warunkach L (lokalna) (§ 12 ust. 3 pkt 3). Z jezdni głównej drogi klasy GP zjazdu zwykłego nie projektuje się, z wyjątkiem trudnych warunków (§ 55 ust. 1 pkt 1). Od 22.10.2025 na drodze zamiejskiej klasy GP o jednej dwukierunkowej jezdni głównej dopuszcza się zjazd w miejscu zjazdu dotychczas istniejącego, jeżeli natężenie ruchu na zjeździe jest bardzo małe (§ 55 ust. 1a)."
+  ],
+  [
+   "p",
+   "Druga sprawa to widoczność. Przy drodze klasy GP, G lub Z kierowca na zjeździe bez pasa włączania (dodatkowego pasa do rozpędzenia się) ma widzieć drogę na tyle daleko, żeby pojazd jadący drogą z pierwszeństwem zdążył bezpiecznie się zatrzymać. Pole widoczności przy ruszaniu ma być wolne od przeszkód (§ 81 ust. 1 pkt 6)."
+  ],
+  [
+   "p",
+   "Do tego dochodzi kodeks postępowania administracyjnego (dalej: k.p.a.). Organ podejmuje „wszelkie czynności niezbędne do dokładnego wyjaśnienia stanu faktycznego” (art. 7 k.p.a.) i ma „w sposób wyczerpujący zebrać i rozpatrzyć cały materiał dowodowy” (art. 77 § 1 k.p.a.). W uzasadnieniu musi wskazać fakty uznane za udowodnione i dowody, na których się oparł (art. 107 § 3 k.p.a.)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Sąd administracyjny nie wydaje zezwolenia na zjazd. Sprawdza, czy decyzja jest zgodna z prawem. Zgodnie z art. 145 § 1 pkt 1 ustawy Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.) sąd uchyla decyzję, jeżeli stwierdzi:"
+  ],
+  [
+   "quote",
+   "„a) naruszenie prawa materialnego, które miało wpływ na wynik sprawy, (...) c) inne naruszenie przepisów postępowania, jeżeli mogło ono mieć istotny wpływ na wynik sprawy”"
+  ],
+  [
+   "p",
+   "**Ogólne argumenty nie wystarczą.** Naczelny Sąd Administracyjny w wyroku z 19.03.2026 (II GSK 1795/25) badał odmowę zjazdu do pawilonu handlowego, ok. 15 m od skrzyżowania i przy zatoce autobusowej. WSA w Łodzi uchylił decyzje obu instancji, a NSA oddalił skargę kasacyjną kolegium. NSA wskazał, że nie są wystarczające „ogólne i schematyczne ustalenia lub argumenty wskazujące na możliwe zagrożenia dla bezpieczeństwa ruchu drogowego”. Organ musi oprzeć się na aktualnych danych o ruchu z tego odcinka (§ 8 ust. 1 rozporządzenia) i ocenić, czy zachodzą trudne warunki."
+  ],
+  [
+   "p",
+   "**Definicja z rozporządzenia wiąże organ.** Wojewódzki Sąd Administracyjny w Gdańsku w wyroku z 25.05.2023 (III SA/Gd 593/22) uchylił odmowę zjazdu z drogi wojewódzkiej położonego ok. 50 m od ronda. Organy wyznaczyły obszar oddziaływania skrzyżowania znakiem i podwójną linią ciągłą. Sąd odpowiedział: „Pojęcie «obszaru oddziaływania skrzyżowania» nie może podlegać dowolnej interpretacji, bowiem jest ono w sposób wiążący definiowane w rozporządzeniu.” Wyrok dotyczył dawnego rozporządzenia z 1999 r., ale ta sama logika dotyczy dziś definicji obszaru skrzyżowania z § 4 pkt 12."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: odmowa oparta na danych się broni.** Naczelny Sąd Administracyjny w wyroku z 11.08.2026 (II GSK 241/26) uchylił korzystny dla właściciela wyrok WSA w Warszawie i oddalił skargę na odmowę zjazdu z drogi krajowej klasy GP. Zarządca podał natężenie ruchu z Generalnego Pomiaru Ruchu, wskazał sąsiednie zjazdy i brak trudnych warunków. Działka mogła też korzystać z istniejącego zjazdu sąsiedniej działki. NSA przypomniał: „Organ nie może wydać decyzji o lokalizacji zjazdu z drogi, który powodowałby zwiększenie zagrożenia bezpieczeństwa w ruchu drogowym.”"
+  ],
+  [
+   "p",
+   "Odmowę opartą na danych z danego odcinka trudno podważyć. Odmowa oparta na formułach jest słaba. Więcej piszę w tekście Zjazd z drogi publicznej na działkę: zezwolenie, zgłoszenie, szerokość i odmowa zarządcy."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**Krok 1. Odwołanie do SKO w 14 dni.** Od decyzji zarządu powiatu przysługuje odwołanie do samorządowego kolegium odwoławczego (art. 17 pkt 1 i art. 127 § 1 k.p.a.). Wnosisz je w terminie 14 dni od doręczenia decyzji, za pośrednictwem zarządu powiatu (art. 129 § 1–2 k.p.a.). Sprawdź w pouczeniu, kto wydał decyzję."
+  ],
+  [
+   "p",
+   "**Krok 2. Zarzuty.** Kiedy przygotowuję odwołanie w takiej sprawie, każdy zarzut opieram na rozbieżności między decyzją a aktami:"
+  ],
+  [
+   "ol",
+   [
+    "**Naruszenie art. 29 ust. 4 u.d.p. w związku z § 55 ust. 2 rozporządzenia.** Organ nie ustalił, czy miejsce zjazdu leży w obszarze skrzyżowania (§ 4 pkt 12), ani na czym polega zagrożenie bezpieczeństwa ruchu w tym miejscu.",
+    "**Nieobowiązujące pojęcie albo liczba metrów bez źródła.** Jeżeli decyzja mówi o „strefie oddziaływania skrzyżowania” albo podaje minimalną odległość w metrach, wskaż, że obecne rozporządzenie nie zna ani takiego pojęcia, ani takiej odległości. Organ nie wskazał zasady wiedzy technicznej ani danych z tego odcinka.",
+    "**Brak ustaleń technicznych.** Organ nie ustalił klasy drogi, nie ocenił widoczności z § 81 ust. 1 pkt 6 rozporządzenia i nie podał danych o ruchu z tego odcinka. Tymczasem decyzje o rozwiązaniach w zakresie projektowania, budowy, przebudowy lub użytkowania drogi podejmuje się „w szczególności na podstawie danych o ruchu drogowym” (§ 8 ust. 1 rozporządzenia).",
+    "**Naruszenie art. 7, 77 § 1 i 107 § 3 k.p.a.** Organ nie wyjaśnił stanu faktycznego i nie wskazał dowodów, na których się oparł.",
+    "**Pominięcie rozwiązania łagodniejszego.** Art. 29 ust. 4 u.d.p. pozwala wydać zezwolenie na czas określony. Organ nie wyjaśnił, dlaczego tę możliwość odrzucił."
+   ]
+  ],
+  [
+   "p",
+   "Do odwołania dołącz:"
+  ],
+  [
+   "ul",
+   [
+    "mapę z zaznaczonym miejscem zjazdu i odległościami w metrach,",
+    "zdjęcia z datą, które pokazują widoczność w obie strony,",
+    "opis, że działka nie ma innego dostępu do drogi publicznej."
+   ]
+  ],
+  [
+   "p",
+   "**Krok 3. Czas na decyzję SKO.** Kolegium powinno załatwić sprawę w ciągu miesiąca od otrzymania odwołania (art. 35 § 3 k.p.a.). Jeżeli uzna, że postępowanie wyjaśniające jest niepełne, może uchylić decyzję i przekazać sprawę zarządowi powiatu (art. 138 § 2 k.p.a.)."
+  ],
+  [
+   "p",
+   "**Krok 4. Skarga do WSA w 30 dni.** Jeżeli SKO utrzyma odmowę, masz 30 dni od doręczenia decyzji kolegium na skargę (art. 53 § 1 p.p.s.a.). Wnosisz ją za pośrednictwem SKO (art. 54 § 1 p.p.s.a.). Kolegium może w ciągu 30 dni samo uwzględnić skargę w całości (art. 54 § 3 p.p.s.a.). Od skargi pobiera się wpis stały. Jego wysokość wskaże sąd w wezwaniu."
+  ],
+  [
+   "p",
+   "**Krok 5. Po wyroku.** Po uchyleniu decyzji sprawa wraca do zarządu powiatu. Złóż wtedy od razu pismo z dowodami: pomiary, zdjęcia, informację o klasie drogi."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i ważne szczegóły"
+  ],
+  [
+   "p",
+   "**Wyrok to nie zezwolenie.** Uchylenie decyzji nie oznacza, że zjazd powstanie. Zarządca może ponownie odmówić, jeżeli tym razem wykaże zagrożenie na konkretnych danych."
+  ],
+  [
+   "p",
+   "**Droga klasy GP to trudniejsza sprawa.** Jeżeli droga powiatowa ma klasę GP, zakaz zjazdu zwykłego z jezdni głównej wynika wprost z § 55 ust. 1 pkt 1 rozporządzenia. Wtedy odmowa może mieć twardą podstawę, a spór dotyczy głównie trudnych warunków i wyjątku z § 55 ust. 1a. Kto powołuje się na trudne warunki, powinien przedstawić na to dowody (NSA, II GSK 241/26)."
+  ],
+  [
+   "p",
+   "**Drugi zjazd to inna sytuacja.** Argument o braku innego dostępu do drogi publicznej działa tylko wtedy, gdy działka rzeczywiście takiego dostępu nie ma. Jeżeli ma już zjazd, zarządca łatwiej uzasadni odmowę kolejnego. Po podziale działki organ może też wskazać dojazd przez istniejący zjazd sąsiedniej działki, na podstawie umowy albo służebności drogi koniecznej."
+  ],
+  [
+   "p",
+   "**Zezwolenie ma termin.** Zezwolenie wydaje się na czas nieokreślony, ale wygasa, jeżeli w ciągu 3 lat zjazd nie zostanie wybudowany (art. 29 ust. 3 i 5 u.d.p.). W zezwoleniu zarządca określa miejsce zjazdu i jego parametry techniczne."
+  ],
+  [
+   "p",
+   "**Warunki zabudowy.** Sam zjazd nie wymaga decyzji o warunkach zabudowy (art. 29 ust. 6 u.d.p.). Dom musi być zgodny z planem miejscowym, a gdy planu nie ma, wymaga decyzji o warunkach zabudowy (art. 59 ust. 1 u.p.z.p.). Jednym z warunków tej decyzji jest dostęp do drogi publicznej (art. 61 ust. 1 pkt 2 u.p.z.p.). Przy wnioskach złożonych od 1.09.2026 warunki zabudowy można uzyskać tylko w gminie z planem ogólnym, a teren musi leżeć na obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.). Jeżeli zjazdu nie będzie, zostaje dojazd przez sąsiednią działkę. Piszę o tym w tekście Droga konieczna a warunki zabudowy – jaki dokument dołączyć do wniosku?"
+  ],
+  [
+   "p",
+   "**Przebudowa to inna sprawa.** Gdy zjazd już istnieje, granice kompetencji zarządcy opisuję w tekście Przebudowa czy nowy zjazd? NSA o granicach kompetencji zarządcy drogi."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy zarządca drogi może odmówić zjazdu tylko dlatego, że w pobliżu jest skrzyżowanie?"
+  ],
+  [
+   "p",
+   "Przepis zakazuje zjazdu zwykłego w obszarze skrzyżowania, z wyjątkiem trudnych warunków (§ 55 ust. 2 rozporządzenia). Organ musi ustalić, że zjazd leży w tym obszarze albo że miejsce zagraża bezpieczeństwu ruchu. Sama bliskość skrzyżowania to za mało."
+  ],
+  [
+   "h3",
+   "Jaka jest minimalna odległość zjazdu od skrzyżowania?"
+  ],
+  [
+   "p",
+   "Obecne rozporządzenie z 2022 r. nie podaje odległości w metrach. Jeżeli organ powołuje liczbę metrów, musi wskazać jej źródło i wykazać zagrożenie w tym miejscu."
+  ],
+  [
+   "h3",
+   "Do kogo składam odwołanie od odmowy zjazdu z drogi powiatowej?"
+  ],
+  [
+   "p",
+   "Do samorządowego kolegium odwoławczego, za pośrednictwem zarządu powiatu, w terminie 14 dni od doręczenia decyzji."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę do WSA?"
+  ],
+  [
+   "p",
+   "30 dni od doręczenia decyzji SKO. Skargę wnosisz za pośrednictwem kolegium, nie bezpośrednio do sądu."
+  ]
+ ]
+},
+{
+ "slug": "odmowa-zwrotu-wywlaszczonej-dzialki-skarga-do-wsa",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję o wywłaszczeniu, wniosek o zwrot z datą złożenia oraz decyzje starosty i wojewody, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Odmowa zwrotu wywłaszczonej działki pod drogę, której nie zbudowano: skarga do WSA",
+ "metaTitle": "Odmowa zwrotu wywłaszczonej działki: skarga do WSA",
+ "metaDesc": "Działkę wywłaszczono w latach 70. pod drogę, której nie ma, a starosta odmawia zwrotu? Pokazuję, co sprawdzić przed skargą do WSA: terminy i zbędność.",
+ "excerpt": "Działkę zabrano pod drogę w 1975 r. Drogi nie ma, a starosta i wojewoda odmawiają zwrotu. Pokazuję, jak czytać przesłanki zbędności i terminy przed skargą do WSA.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "zwrot wywłaszczonej nieruchomości",
+  "odmowa zwrotu",
+  "zbędność nieruchomości",
+  "art. 137 u.g.n.",
+  "skarga do WSA",
+  "wywłaszczenie pod drogę"
+ ],
+ "cover": "/assets/blog-odmowa-zwrotu-wywlaszczonej-dzialki-skarga-do-wsa.jpg",
+ "coverAlt": "Okładka wpisu: „Drogi nie ma – a zwrotu też?”, obok zarośnięty pas pola na skraju miasteczka",
+ "related": [
+  "odszkodowanie-wywlaszczenie"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę dziś złożyć wniosek o zwrot działki wywłaszczonej w 1975 r.?",
+   "a": "Co do zasady nie. Uprawnienie wygasło po 20 latach od ostateczności decyzji, a dodatkowy termin z ustawy z 2019 r. minął w 2020 r. Wyjątek to sprawy wszczęte przed 14.05.2019 r., które nie zakończyły się przed tą datą ostateczną decyzją."
+  },
+  {
+   "q": "Czy stare pomiary albo zapis drogi w planie wykluczają zwrot?",
+   "a": "Nie same w sobie. Art. 137 ust. 1 pkt 2 u.g.n. uznaje nieruchomość za zbędną, jeżeli cel nie został zrealizowany w ciągu 10 lat od ostateczności decyzji o wywłaszczeniu. Zwrot wyklucza natomiast droga albo jej element, który faktycznie powstał na działce, np. zjazd czy parking."
+  },
+  {
+   "q": "Co, jeśli Skarb Państwa sprzedał działkę komuś innemu?",
+   "a": "Sprzedaż przed 1.01.1998 r. ujawniona w księdze wieczystej wyłącza zwrot. Przy późniejszej sprzedaży bez zawiadomienia zostaje odszkodowanie przed sądem powszechnym."
+  },
+  {
+   "q": "Ile mam czasu na skargę do WSA na decyzję wojewody?",
+   "a": "30 dni od doręczenia decyzji. Skargę składasz za pośrednictwem wojewody."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "W 1975 r. rodzina straciła pole „pod budowę drogi”. Minęło ponad 40 lat. Drogi nie ma, pole zarosło, a w papierach po ojcu leży stara decyzja o wywłaszczeniu. Składasz wniosek o zwrot. Przychodzi odmowa zwrotu wywłaszczonej działki, a wojewoda ją utrzymuje. W uzasadnieniu: „w planie jest droga” i „w latach 80. wykonano pomiary”."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 24.12.2026."
+  ],
+  [
+   "p",
+   "Taka odmowa nie zawsze jest końcem sprawy. Zanim napiszesz skargę do sądu administracyjnego, sprawdź dwie rzeczy. Od nich zależy, czy sąd w ogóle zajmie się drogą: terminy i to, co stało się z działką po wywłaszczeniu."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Rodzina miała pole o powierzchni ok. 0,4 ha na skraju miasteczka. W połowie lat 70. decyzją o wywłaszczeniu przejęto je na rzecz Skarbu Państwa pod budowę drogi. Rodzina dostała odszkodowanie."
+  ],
+  [
+   "p",
+   "Drogi nigdy nie zbudowano. Przez lata pole leżało odłogiem, część dzierżawił sąsiad. Po śmierci ojca córka i jej rodzeństwo znaleźli decyzję w domowych dokumentach. W styczniu 2020 r. złożyli u starosty wniosek o zwrot."
+  ],
+  [
+   "p",
+   "Postępowanie trwało kilka lat. Starosta odmówił zwrotu. Napisał, że w dokumentach planistycznych gminy nadal jest projektowana droga, a w latach 80. wykonano pomiary pod jej przebieg. Wojewoda utrzymał decyzję w mocy. Rodzeństwo ma 30 dni na skargę do wojewódzkiego sądu administracyjnego."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Organy potraktowały zamiar zbudowania drogi w przyszłości i stare pomiary jak dowód, że nieruchomość nadal jest potrzebna na cel wywłaszczenia. Tymczasem ustawa ocenia „zbędność” po upływie czasu i po tym, co faktycznie zrobiono na gruncie."
+  ],
+  [
+   "p",
+   "Drugi problem często rozstrzyga sprawę: przy wywłaszczeniach z lat 70. trzeba ustalić, czy uprawnienie do zwrotu jeszcze istniało w dniu złożenia wniosku."
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw zestawiam trzy daty: dzień, w którym decyzja o wywłaszczeniu stała się ostateczna, dzień złożenia wniosku o zwrot i daty wszystkich prac na gruncie, o których piszą organy. Potem sprawdzam księgę wieczystą, bo z niej wynika, czy po drodze ktoś nie kupił działki."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest ustawa o gospodarce nieruchomościami (u.g.n.). Art. 136 ust. 3 daje poprzedniemu właścicielowi i jego spadkobiercom prawo do żądania zwrotu:"
+  ],
+  [
+   "quote",
+   "„Poprzedni właściciel lub jego spadkobierca mogą żądać zwrotu wywłaszczonej nieruchomości (...), jeżeli, stosownie do przepisu art. 137, nieruchomość lub jej część stała się zbędna na cel określony w decyzji o wywłaszczeniu.”"
+  ],
+  [
+   "p",
+   "O zwrocie orzeka w decyzji starosta, a w mieście na prawach powiatu prezydent miasta (art. 142 ust. 1 u.g.n.)."
+  ],
+  [
+   "p",
+   "Kiedy nieruchomość jest „zbędna”, mówi art. 137 ust. 1 u.g.n.:"
+  ],
+  [
+   "quote",
+   "„Nieruchomość uznaje się za zbędną na cel określony w decyzji o wywłaszczeniu, jeżeli: 1) pomimo upływu 7 lat od dnia, w którym decyzja o wywłaszczeniu stała się ostateczna, nie rozpoczęto prac związanych z realizacją tego celu albo 2) pomimo upływu 10 lat od dnia, w którym decyzja o wywłaszczeniu stała się ostateczna, cel ten nie został zrealizowany.”"
+  ],
+  [
+   "p",
+   "To dwie odrębne przesłanki połączone słowem „albo”. Wystarczy jedna. Nawet jeżeli organ uzna pomiary z lat 80. za „rozpoczęcie prac”, zostaje pkt 2: cel, czyli droga, nie został zrealizowany w ciągu 10 lat. Jeżeli droga powstała tylko na części gruntu, zwrotowi podlega pozostała część (art. 137 ust. 2 u.g.n.)."
+  ],
+  [
+   "h3",
+   "Termin 20 lat i przepis przejściowy"
+  ],
+  [
+   "p",
+   "Od 14.05.2019 r. obowiązuje art. 136 ust. 7 u.g.n.:"
+  ],
+  [
+   "quote",
+   "„Uprawnienie do zwrotu, o którym mowa w ust. 3, wygasa, jeżeli od dnia, w którym decyzja o wywłaszczeniu stała się ostateczna, upłynęło 20 lat, a w tym terminie uprawniony nie złożył wniosku, o którym mowa w ust. 3.”"
+  ],
+  [
+   "p",
+   "Przy wywłaszczeniu z 1975 r. 20 lat minęło w 1995 r. Ustawodawca dał jednak dodatkowy czas. Art. 2 ust. 1 ustawy z 4.04.2019 r. o zmianie ustawy o gospodarce nieruchomościami pozwolił złożyć wniosek w ciągu 12 miesięcy, także gdy do końca 20 lat zostało nie więcej niż rok. Termin liczył się od 14.05.2019 r., więc co do zasady mijał w maju 2020 r."
+  ],
+  [
+   "p",
+   "W 2020 r. art. 15zzr ustawy covidowej zawiesił bieg części terminów prawa administracyjnego, także terminów zawitych. Bieg wznowiono w maju 2020 r. Według WSA w Lublinie termin na wniosek o zwrot upłynął przez to 25.07.2020 r., ale organy i sądy liczą go różnie."
+  ],
+  [
+   "p",
+   "Art. 4 ustawy z 2019 r. wyłącza stosowanie art. 136 ust. 7 w sprawach wszczętych przed 14.05.2019 r. Warunek: sprawa nie zakończyła się przed tą datą ostateczną decyzją."
+  ],
+  [
+   "p",
+   "W opisanej sprawie wniosek złożono w styczniu 2020 r., w okresie przejściowym. Uprawnienie do zwrotu nie wygasło."
+  ],
+  [
+   "h3",
+   "Kiedy zwrotu nie będzie mimo zbędności"
+  ],
+  [
+   "p",
+   "Art. 229 u.g.n. wyłącza roszczenie o zwrot, jeżeli przed 1.01.1998 r. nieruchomość sprzedano albo oddano w użytkowanie wieczyste osobie trzeciej i to prawo ujawniono w księdze wieczystej. Dlatego przed skargą trzeba przeczytać księgę wieczystą działki, i to także jej historię."
+  ],
+  [
+   "p",
+   "Drugą przeszkodą jest istniejąca droga publiczna. Według art. 2a ustawy o drogach publicznych drogi gminne, powiatowe i wojewódzkie są własnością samorządu, a krajowe Skarbu Państwa. Dlatego organy i sądy nie zwracają działki, która w dniu orzekania jest częścią drogi publicznej. Sama uchwała rady o zaliczeniu terenu do dróg gminnych nie tworzy jednak drogi, gdy na gruncie jej nie ma (WSA w Krakowie, II SA/Kr 713/18, opisany niżej)."
+  ],
+  [
+   "p",
+   "Jest też wyjątek dla dawnych wywłaszczeń. Jeżeli grunt wywłaszczono przed 27.05.1990 r., a droga powstała z opóźnieniem, ale przed wnioskiem o zwrot i przed 22.09.2004 r., zwrotu nie ma. Wynika to z wyroku Trybunału Konstytucyjnego opisanego niżej. W opisanej sprawie drogi nie ma, więc wyjątek nie działa."
+  ],
+  [
+   "h3",
+   "Co trzeba zwrócić"
+  ],
+  [
+   "p",
+   "Zwrot nie jest darmowy. Warunkiem jest zwrot odszkodowania otrzymanego przy wywłaszczeniu (art. 136 ust. 3 zd. 3 u.g.n.). Art. 140 ust. 2 u.g.n. stanowi:"
+  ],
+  [
+   "quote",
+   "„Odszkodowanie pieniężne podlega waloryzacji, z tym że jego wysokość po waloryzacji (...) nie może być wyższa niż wartość rynkowa nieruchomości w dniu zwrotu (...)”."
+  ],
+  [
+   "p",
+   "Waloryzacja to przeliczenie starej kwoty na dzisiejszą wartość pieniądza. Jeżeli po wywłaszczeniu ktoś zrobił coś na samej działce i zmienił jej wartość, kwota rośnie albo maleje o tę różnicę (art. 140 ust. 4 u.g.n.). Zmiany w planie i w otoczeniu działki się przy tym nie liczą."
+  ],
+  [
+   "p",
+   "Na wniosek należność można rozłożyć na raty, najdłużej na 10 lat (art. 141 ust. 1 u.g.n.). Raty są oprocentowane stopą redyskonta weksli NBP (art. 141 ust. 3 u.g.n.)."
+  ],
+  [
+   "p",
+   "Szerzej o samych przesłankach i rozliczeniu piszę w tekście Zwrot wywłaszczonej nieruchomości: kiedy możesz odzyskać działkę i co zapłacisz."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Trybunał Konstytucyjny, wyrok z 13.03.2014 r., P 38/11** ([Dz.U. 2014 poz. 376](https://dziennikustaw.gov.pl/DU/2014/376)). Trybunał uznał art. 137 ust. 1 pkt 2 u.g.n. za niezgodny z Konstytucją w zakresie, w jakim:"
+  ],
+  [
+   "quote",
+   "„za nieruchomość zbędną uznaje nieruchomość wywłaszczoną przed 27 maja 1990 r., na której w dniu złożenia wniosku o zwrot, a nie później niż przed 22 września 2004 r., zrealizowano cel określony w decyzji o wywłaszczeniu”."
+  ],
+  [
+   "p",
+   "Przy drodze, której nigdy nie zbudowano, ten wyrok nie wyklucza zwrotu."
+  ],
+  [
+   "p",
+   "**Wojewódzki Sąd Administracyjny w Krakowie, wyrok z 2.10.2018 r., II SA/Kr 713/18.** Grunt wywłaszczono pod osiedle i ulicę. Jedna z działek nigdy nie została zagospodarowana i zarosła samosiejkami. Starosta i wojewoda odmówili jej zwrotu, bo rada gminy zaliczyła teren do dróg gminnych. Sąd uchylił odmowę. Uchwała dotyczyła dróg istniejących, a przez tę działkę żadna droga nigdy nie biegła. Tak samo sąd ocenił zapis w planie miejscowym:"
+  ],
+  [
+   "quote",
+   "„Okoliczność przeznaczenia w planie miejscowym określonego terenu pod drogę, może i zazwyczaj wiąże się z ograniczeniami w zagospodarowaniu tego terenu przez jego właściciela ale samoistnie nie może być przesłanką odmowy zwrotu nieruchomości.”"
+  ],
+  [
+   "p",
+   "**Inny wynik: Naczelny Sąd Administracyjny, wyrok z 4.08.2015 r., I OSK 2587/13.** Grunt wywłaszczono w 1976 r. „pod przebudowę ulicy”. Samej jezdni na nim nie poszerzono, ale najpóźniej do 1984 r. urządzono tam wjazd, chodnik i parking. NSA utrzymał odmowę zwrotu:"
+  ],
+  [
+   "quote",
+   "„W ówczesnym stanie funkcjonalnym wywłaszczenie pod drogę organ mógł rozumieć szeroko jako pozwalające wykorzystać wywłaszczoną nieruchomość na dojazdy do tej drogi czy parkingi.”"
+  ],
+  [
+   "p",
+   "Dlatego przed skargą sprawdzam, czy na działce nie powstał choćby zjazd, chodnik albo parking związany z drogą."
+  ],
+  [
+   "p",
+   "**Wojewódzki Sąd Administracyjny w Lublinie, wyrok z 25.11.2021 r., II SA/Lu 563/21.** Wniosek o zwrot gruntu wywłaszczonego w 1977 r. złożono w sierpniu 2020 r. Organy odmówiły wszczęcia postępowania, a sąd oddalił skargę. Uznał, że przepisy covidowe zawiesiły bieg terminu z ustawy z 2019 r., ale i tak było za późno:"
+  ],
+  [
+   "quote",
+   "„termin do złożenia wniosku o zwrot wywłaszczonej nieruchomości (...), zawieszony w związku z ogłoszeniem na obszarze Rzeczypospolitej Polskiej stanu zagrożenia epidemicznego oraz stanu epidemii, upłynął z dniem 25 lipca 2020 r.”"
+  ],
+  [
+   "p",
+   "Organy w tej sprawie liczyły koniec terminu na 6 albo 7.07.2020 r. Wniosek złożony do połowy maja 2020 r. był w terminie. Każdy późniejszy trzeba sprawdzać osobno."
+  ],
+  [
+   "p",
+   "**Sąd Apelacyjny w Krakowie, wyrok z 27.09.2022 r., I ACa 1440/21** ([SAOS](https://www.saos.org.pl/judgments/493623)). Nieruchomość wywłaszczono w 1985 r. pod inwestycję, której po 1990 r. nie zrealizowano. W 1999 r. działki sprzedano prywatnym nabywcom bez zawiadomienia byłej właścicielki. Organ odmówił zwrotu, choć stwierdził zbędność. Sąd zasądził od Skarbu Państwa wartość działek pomniejszoną o zwaloryzowane odszkodowanie. Wskazał źródło szkody:"
+  ],
+  [
+   "quote",
+   "„Podkreślenia wymaga okoliczność, iż powstanie szkody spowodowane jest zaniechaniem obowiązku informacyjnego, o którym mowa w art. 136 ust. 1 ugn, a nie samym zbyciem nieruchomości.”"
+  ],
+  [
+   "p",
+   "Sąd, za orzecznictwem Sądu Najwyższego, przyjął też, że przedawnienie takiego roszczenia biegnie „z chwilą, w której decyzja odmawiająca zwrotu wywłaszczonej nieruchomości stała się ostateczna”. Inaczej jest, gdy zwrot wyłącza art. 229 u.g.n. Wtedy termin liczy się od 1.01.1998 r."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "p",
+   "**1. Sprawdź daty, zanim napiszesz cokolwiek.** Potrzebujesz dnia, w którym decyzja o wywłaszczeniu stała się ostateczna, i dnia złożenia wniosku o zwrot. Jeżeli przy wywłaszczeniu z lat 70. wniosek złożono po okresie przejściowym z lat 2019–2020, co do zasady uprawnienie wygasło (art. 136 ust. 7 u.g.n.). Sprawdź wtedy, czy wniosek z 2020 r. mieści się w terminie wydłużonym przez art. 15zzr (według WSA w Lublinie do 25.07.2020 r.)."
+  ],
+  [
+   "p",
+   "**2. Przeczytaj księgę wieczystą i jej historię.** Sprzedaż albo użytkowanie wieczyste na rzecz osoby trzeciej przed 1.01.1998 r. z wpisem do księgi wyłącza zwrot (art. 229 u.g.n.). Sprzedaż późniejsza, bez zawiadomienia, może otworzyć drogę do odszkodowania przed sądem powszechnym."
+  ],
+  [
+   "p",
+   "**3. Zestaw prace na gruncie z datami.** Wypisz, co według organu zrobiono i kiedy: pomiary, projekt, zapis w planie, roboty. Porównaj to z terminami 7 i 10 lat z art. 137 ust. 1 u.g.n. W skardze pokaż, że nawet jeśli pomiary uznać za rozpoczęcie prac, cel nie został zrealizowany w 10 lat. Dodaj, że zapis drogi w planie sam nie uzasadnia odmowy zwrotu (II SA/Kr 713/18)."
+  ],
+  [
+   "p",
+   "**4. Napisz skargę do WSA w 30 dni.** Termin liczy się od doręczenia decyzji wojewody (art. 53 § 1 ustawy – Prawo o postępowaniu przed sądami administracyjnymi, dalej: p.p.s.a.). Skargę wnosisz za pośrednictwem wojewody (art. 54 § 1 p.p.s.a.). Skarga złożona w terminie wprost do WSA też zachowuje termin (art. 53 § 4 p.p.s.a.). Zarzuty numeruj: błędna wykładnia art. 137 ust. 1 u.g.n., brak ustaleń, jakie prace i kiedy wykonano, pominięcie pkt 2 tego przepisu."
+  ],
+  [
+   "p",
+   "**5. Przygotuj się na rozliczenie.** Policz zwaloryzowane odszkodowanie. Wniosek o raty składasz w postępowaniu przed starostą."
+  ],
+  [
+   "p",
+   "**6. Pilnuj terminu na plan B.** Jeżeli zwrot jest niemożliwy, bo działkę sprzedano, zostaje odszkodowanie. Roszczenie przedawnia się z upływem 3 lat od dnia, w którym dowiedziałeś się albo przy zachowaniu należytej staranności mogłeś się dowiedzieć o szkodzie i o osobie obowiązanej do jej naprawienia. Nie później niż 10 lat od zdarzenia, które wywołało szkodę (art. 442¹ § 1 Kodeksu cywilnego). Gdy działkę sprzedano po 1997 r., sądy liczą ten termin od dnia, w którym odmowa zwrotu stała się ostateczna (SA w Krakowie, I ACa 1440/21)."
+  ],
+  [
+   "p",
+   "Gdy spór dotyczy samej wysokości odszkodowania za wywłaszczenie, opisuję go w tekście Odszkodowanie za wywłaszczenie pod drogę: ile wynosi i jak się odwołać od decyzji."
+  ],
+  [
+   "h2",
+   "6. Na co uważać"
+  ],
+  [
+   "p",
+   "**Wszyscy spadkobiercy.** Ustal wszystkich uprawnionych spadkobierców, od właściciela z 1975 r. do dziś, i zbierz dokumenty dziedziczenia."
+  ],
+  [
+   "p",
+   "**Umowa zamiast decyzji.** Jeżeli grunt przejęto nie decyzją, tylko umową, zwrot też wchodzi w grę. Art. 216 ust. 1 u.g.n. każe stosować przepisy o zwrocie odpowiednio także do nieruchomości nabytych na podstawie art. 6 ustawy z 12.03.1958 r. o zasadach i trybie wywłaszczania nieruchomości."
+  ],
+  [
+   "p",
+   "**Zawiadomienie o innym celu.** Jeżeli organ zawiadomił Cię, że chce przeznaczyć działkę na inny cel, masz 3 miesiące na wniosek o zwrot. Potem uprawnienie wygasa (art. 136 ust. 5 u.g.n.)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę dziś złożyć wniosek o zwrot działki wywłaszczonej w 1975 r.?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Uprawnienie wygasło po 20 latach od ostateczności decyzji, a dodatkowy termin z ustawy z 2019 r. minął w 2020 r. Wyjątek to sprawy wszczęte przed 14.05.2019 r., które nie zakończyły się przed tą datą ostateczną decyzją."
+  ],
+  [
+   "h3",
+   "Czy stare pomiary albo zapis drogi w planie wykluczają zwrot?"
+  ],
+  [
+   "p",
+   "Nie same w sobie. Art. 137 ust. 1 pkt 2 u.g.n. uznaje nieruchomość za zbędną, jeżeli cel nie został zrealizowany w ciągu 10 lat od ostateczności decyzji o wywłaszczeniu. Zwrot wyklucza natomiast droga albo jej element, który faktycznie powstał na działce, np. zjazd czy parking."
+  ],
+  [
+   "h3",
+   "Co, jeśli Skarb Państwa sprzedał działkę komuś innemu?"
+  ],
+  [
+   "p",
+   "Sprzedaż przed 1.01.1998 r. ujawniona w księdze wieczystej wyłącza zwrot. Przy późniejszej sprzedaży bez zawiadomienia zostaje odszkodowanie przed sądem powszechnym."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na skargę do WSA na decyzję wojewody?"
+  ],
+  [
+   "p",
+   "30 dni od doręczenia decyzji. Skargę składasz za pośrednictwem wojewody."
+  ]
+ ]
+},
+{
+ "slug": "skarga-na-decyzje-srodowiskowa-ferma-drobiu",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję wójta, decyzję SKO oraz raport albo obwieszczenie z BIP, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Skarga na decyzję środowiskową dla fermy drobiu: raport, odory i uwagi mieszkańców",
+ "metaTitle": "Skarga na decyzję środowiskową dla fermy: co bada WSA",
+ "metaDesc": "Wójt wydał decyzję środowiskową dla kurnika obok wsi? Pokazuję, kto może złożyć skargę do WSA i dlaczego liczą się wady raportu, a nie sam odór.",
+ "excerpt": "Kurnik na 45 tys. brojlerów 90 m od domu, decyzja wójta utrzymana przez SKO. Pokazuję, kiedy WSA uchyla decyzję środowiskową dla fermy i co przygotować.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "decyzja o środowiskowych uwarunkowaniach",
+  "ferma drobiu",
+  "skarga do WSA",
+  "raport ooś",
+  "odory",
+  "udział społeczeństwa"
+ ],
+ "cover": "/assets/blog-skarga-na-decyzje-srodowiskowa-ferma-drobiu.jpg",
+ "coverAlt": "Okładka wpisu: „Kurnik za płotem – a odór?”, obok budynek fermy drobiu na skraju wsi",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy sprzeciw całej wsi wystarczy, żeby wójt odmówił decyzji środowiskowej?",
+   "a": "Nie. Sądy przyjmują, że protest mieszkańców i obawy przed uciążliwością nie są ustawową przesłanką odmowy. Liczą się wady raportu i postępowania."
+  },
+  {
+   "q": "Mieszkam 600 m od fermy. Czy mogę złożyć skargę do WSA?",
+   "a": "Jako strona co do zasady nie, chyba że masz prawo rzeczowe do działki i wykażesz, że leży ona w zasięgu znaczącego oddziaływania fermy. Jeżeli jest ocena oddziaływania, możesz złożyć uwagi w 30 dni, a skargę może wnieść organizacja ekologiczna."
+  },
+  {
+   "q": "Skoro nie ma norm odorowych, to odór się nie liczy?",
+   "a": "Liczy się. Brak norm nie zwalnia organu z wyjaśnienia, czy uciążliwość zapachowa wystąpi. Potrzebny jest jednak dowód, najlepiej opinia specjalisty."
+  },
+  {
+   "q": "Wójt uznał, że ocena oddziaływania nie jest potrzebna. Co wtedy?",
+   "a": "Strona może w odwołaniu zarzucić, że wójt źle ocenił kumulację z innymi fermami i odległość od domów. Uzasadnienie musi pokazać, jak organ zbadał kryteria z art. 63 ust. 1 u.o.o.ś."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Na skraju wsi ma stanąć kurnik na kilkadziesiąt tysięcy brojlerów. Wójt wydał decyzję o środowiskowych uwarunkowaniach, a samorządowe kolegium odwoławcze (SKO) ją utrzymało. Mieszkańcy pytają, czy skarga na decyzję środowiskową dla fermy ma jeszcze sens, zanim we wsi będzie czuć kurnik."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Ma, ale nie z samym argumentem „będzie śmierdzieć”. W polskim prawie nie ma norm odorowych, a protest mieszkańców nie jest ustawową przesłanką odmowy. Skarga do wojewódzkiego sądu administracyjnego (WSA) ma szansę wtedy, gdy wskazuje konkretne wady raportu i postępowania."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Rolnik chce postawić drugi kurnik na 45 tys. brojlerów, czyli 180 DJP (duże jednostki przeliczeniowe, w których liczy się wielkość fermy). Około 100 m dalej stoi kurnik jego brata na 30 tys. sztuk. Najbliższy dom, należący do małżeństwa, stoi ok. 90 m od granicy terenu inwestycji. Reszta wsi jest 400–600 m dalej."
+  ],
+  [
+   "p",
+   "Kurnik powstaje blisko domu i drugiej fermy, więc wójt postanowieniem nakłada obowiązek oceny oddziaływania i sporządzenia raportu. Jako wariant alternatywny raport podaje ogrzewanie pompą ciepła zamiast gazu albo rezygnację z inwestycji. Odory raport ocenia tylko przez stężenia amoniaku i siarkowodoru."
+  ],
+  [
+   "p",
+   "Mieszkańcy składają kilkadziesiąt uwag. Wójt odpowiada na nie jednym akapitem. Małżonkowie, jako strona, wnoszą odwołanie z opinią specjalisty od odorów. SKO utrzymuje decyzję i pomija tę opinię. Skargę do WSA wnoszą małżonkowie i lokalne stowarzyszenie ekologiczne."
+  ],
+  [
+   "p",
+   "WSA uchyla decyzje obu instancji i sprawa wraca do wójta. Wyrok nie przesądza, że ferma nie powstanie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sama obawa przed odorem jest słabym zarzutem. Trzeba odpowiedzieć na trzy pytania."
+  ],
+  [
+   "ol",
+   [
+    "**Kto w ogóle może skarżyć.** Mieszkaniec domu 600 m od fermy co do zasady nie jest stroną postępowania. Może złożyć uwagi, jeżeli organ przeprowadza ocenę oddziaływania. Odwołania ani skargi jako strona nie ma.",
+    "**Czym wygrać.** Skoro nie ma norm odorowych, potrzebny jest dowód: opinia specjalisty albo wskazanie luki w raporcie.",
+    "**Co można wygrać.** WSA nie wydaje zakazu budowy fermy. Uchyla decyzję i sprawa wraca do organu."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy analizuję decyzję środowiskową dla fermy, zaczynam od trzech miejsc w aktach: postanowienia o obowiązku oceny (albo o jego braku), rozdziału raportu o wariantach i odpowiedzi organu na uwagi. Tam widać, czy organ ocenił raport, czy tylko go przepisał."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kto wydaje decyzję.** Dla fermy drobiu decyzję wydaje wójt, burmistrz albo prezydent miasta (art. 75 ust. 1 pkt 4 ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, dalej: u.o.o.ś.)."
+  ],
+  [
+   "p",
+   "**Kiedy ferma wymaga oceny.** Decyduje rozporządzenie Rady Ministrów z 10.09.2019 w sprawie przedsięwzięć mogących znacząco oddziaływać na środowisko. Dla kur przelicznik wynosi 0,004 DJP na sztukę."
+  ],
+  [
+   "table",
+   [
+    [
+     "Wielkość fermy drobiu",
+     "Kwalifikacja",
+     "Podstawa"
+    ],
+    [
+     "od 210 DJP (52 500 kur)",
+     "przedsięwzięcie mogące zawsze znacząco oddziaływać",
+     "§ 2 ust. 1 pkt 51 lit. b"
+    ],
+    [
+     "40–210 DJP (10 000–52 500 kur), bliżej niż 210 m od terenów mieszkaniowych i innych zabudowanych według ewidencji gruntów (bez gruntów samego gospodarstwa) albo od innej fermy od 40 DJP; także na obszarze formy ochrony przyrody lub w jej otulinie",
+     "potencjalnie znacząco",
+     "§ 3 ust. 1 pkt 104 lit. a"
+    ],
+    [
+     "60–210 DJP (15 000–52 500 kur) w innych miejscach",
+     "potencjalnie znacząco",
+     "§ 3 ust. 1 pkt 104 lit. b"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Przy przedsięwzięciu „potencjalnie znacząco” organ postanowieniem nakłada obowiązek oceny. Jeżeli uzna ją za zbędną, stwierdza to w samej decyzji (art. 84 ust. 1 u.o.o.ś.). W obu przypadkach bierze pod uwagę m.in. kumulację z innymi przedsięwzięciami, emisje i liczbę ludności, na którą przedsięwzięcie może oddziaływać (art. 63 ust. 1 u.o.o.ś.)."
+  ],
+  [
+   "p",
+   "**Kto jest stroną.** Art. 74 ust. 3a u.o.o.ś. przyznaje ten status podmiotowi, któremu przysługuje prawo rzeczowe do nieruchomości w obszarze oddziaływania przedsięwzięcia w wariancie zaproponowanym przez wnioskodawcę. Ten obszar to przede wszystkim:"
+  ],
+  [
+   "quote",
+   "„1) przewidywany teren, na którym będzie realizowane przedsięwzięcie, oraz obszar znajdujący się w odległości 100 m od granic tego terenu;”"
+  ],
+  [
+   "p",
+   "Obszar obejmuje też działki, na których zostałyby przekroczone standardy jakości środowiska (pkt 2). Obejmuje wreszcie działki w zasięgu znaczącego oddziaływania, które może wprowadzić ograniczenia w zagospodarowaniu nieruchomości (pkt 3)."
+  ],
+  [
+   "p",
+   "**Udział społeczeństwa.** Tu uprawnienia ma każdy, nie tylko strona. Art. 29 u.o.o.ś.:"
+  ],
+  [
+   "quote",
+   "„Każdy ma prawo składania uwag i wniosków w postępowaniu wymagającym udziału społeczeństwa.”"
+  ],
+  [
+   "p",
+   "Udział społeczeństwa organ zapewnia jednak tylko w postępowaniu, w którym przeprowadza ocenę oddziaływania (art. 79 ust. 1). Ogłasza wtedy 30-dniowy termin na uwagi (art. 33 ust. 1 pkt 7). Art. 35 stanowi:"
+  ],
+  [
+   "quote",
+   "„Uwagi lub wnioski złożone po upływie terminu, o którym mowa w art. 33 ust. 1 pkt 7, pozostawia się bez rozpatrzenia.”"
+  ],
+  [
+   "p",
+   "**Raport.** Art. 66 ust. 1 pkt 5 u.o.o.ś. wymaga opisu wariantów: wybranego do realizacji, racjonalnego wariantu alternatywnego i racjonalnego wariantu najkorzystniejszego dla środowiska. Ten ostatni może być tożsamy z jednym z dwóch pierwszych. Raport opisuje też kumulację oddziaływań (pkt 3b) i zawiera „analizę możliwych konfliktów społecznych związanych z planowanym przedsięwzięciem” (pkt 15)."
+  ],
+  [
+   "p",
+   "**Decyzja.** Organ bierze pod uwagę ustalenia raportu i wyniki udziału społeczeństwa (art. 80 ust. 1). Uzasadnienie musi zawierać, zgodnie z art. 85 ust. 2 pkt 1 lit. a:"
+  ],
+  [
+   "quote",
+   "„informacje o przeprowadzonym postępowaniu wymagającym udziału społeczeństwa oraz o tym, w jaki sposób zostały wzięte pod uwagę, i w jakim zakresie zostały uwzględnione uwagi i wnioski zgłoszone w związku z udziałem społeczeństwa”."
+  ],
+  [
+   "p",
+   "**Organizacja ekologiczna.** Uczestniczy w postępowaniu na prawach strony, jeżeli zgłosi chęć udziału, powołując się na cele statutowe. Musi też prowadzić działalność statutową w zakresie ochrony środowiska lub przyrody co najmniej 12 miesięcy przed wszczęciem postępowania (art. 44 ust. 1). Odwołanie i skargę do sądu może wnieść także bez wcześniejszego udziału, jeżeli uzasadniają to jej cele statutowe (art. 44 ust. 2 i 3). Te uprawnienia dotyczą jednak tylko postępowania z oceną oddziaływania."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pozorny wariant alternatywny.** WSA w Bydgoszczy w wyroku z 30.03.2022, II SA/Bd 1435/21, uchylił decyzje obu instancji dla kurnika na 40 tys. brojlerów, ok. 120 m od innego kurnika. Raport jako alternatywę podał tylko inny system grzewczy. Wyrok zapadł przed zmianą art. 66 z 2023 r., ale obowiązek opisania racjonalnego wariantu alternatywnego pozostał. Sąd stwierdził:"
+  ],
+  [
+   "quote",
+   "„Zatem brak w raporcie opisu racjonalnego wariantu alternatywnego musi być uznane za wadę pozbawiającą raportu przydatności dla postępowania.”"
+  ],
+  [
+   "p",
+   "**„Rezygnacja z inwestycji” to nie wariant.** Naczelny Sąd Administracyjny (NSA) w wyroku z 15.04.2025, III OSK 6994/21, rozpoznał sprawę rozbudowy fermy drobiu. Skargę na decyzję SKO wniosło stowarzyszenie, a WSA ją oddalił, choć raport opisywał poza wariantem inwestora tylko budowę płyty obornikowej i „wariant 0”. NSA uchylił ten wyrok i przekazał sprawę WSA do ponownego rozpoznania. Wskazał:"
+  ],
+  [
+   "quote",
+   "„Z tego powodu za wariant alternatywny nie może być uznany tzw. »wariant zerowy«, ponieważ w ogóle nie oddziałuje na środowisko.”"
+  ],
+  [
+   "p",
+   "Dodał, że raport nie korzysta z domniemania zgodności ze stanem faktycznym i organ ocenia go jak każdy dowód. Skutki niepodejmowania przedsięwzięcia raport opisuje osobno (art. 66 ust. 1 pkt 4 u.o.o.ś.), poza wariantami."
+  ],
+  [
+   "p",
+   "**Amoniak w normie to nie brak odoru.** WSA w Warszawie w wyroku z 15.09.2021, IV SA/Wa 805/21, uchylił decyzje dla fermy trzody chlewnej (również przed zmianą art. 66 z 2023 r.). Raport badał tylko rozprzestrzenianie amoniaku i siarkowodoru. Sąd uznał:"
+  ],
+  [
+   "quote",
+   "„Aczkolwiek ww. gazy mają właściwości odorotwórcze, to dotrzymywanie przez inwestora wymogów co do dopuszczalnego pułapu takiej emisji (wymogi te ściśle określają stosowne przepisy wykonawcze) nie można automatycznie utożsamiać z brakiem uciążliwości odorowych.”"
+  ],
+  [
+   "p",
+   "Sąd wytknął też organom, że zbyły kontrraport biologa."
+  ],
+  [
+   "p",
+   "**Linia przeciwna: bez kontrdowodu skarga przegrywa.** WSA w Rzeszowie w wyroku z 8.05.2024, II SA/Rz 1971/23, oddalił skargę sąsiadki na decyzję dla rozbudowy fermy (nowy budynek inwentarski, modernizacja wentylacji i ogrzewania). Raport był kilkakrotnie uzupełniany, a skarżąca przedstawiła tylko wątpliwości. Sąd wskazał, że:"
+  ],
+  [
+   "quote",
+   "„(…) żaden przepis prawa nie wymaga, aby do pozytywnej decyzji konieczne było uzyskanie akceptacji, zgody właścicieli sąsiadujących z inwestycją nieruchomości.”"
+  ],
+  [
+   "p",
+   "Z tych wyroków wynika jedno. Sądy uchylały decyzje albo oddalający skargę wyrok z powodu wad raportu (warianty, metoda oceny odorów) i procedury (jak organ odniósł się do uwag i dowodów). Sam sprzeciw wsi nie wystarczył."
+  ],
+  [
+   "h2",
+   "5. Co zrobić"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy jest ocena oddziaływania.** Szukaj postanowienia wójta o obowiązku oceny. Jeżeli wójt uznał, że ocena nie jest potrzebna, nie ma udziału społeczeństwa ani 30 dni na uwagi. Strona zarzuca wtedy w odwołaniu wadliwą ocenę kryteriów z art. 63 ust. 1: kumulacji z drugą fermą, odległości od domów, liczby mieszkańców. Uzasadnienie decyzji musi te kryteria omówić (art. 85 ust. 2 pkt 2 u.o.o.ś.).",
+    "**Pilnuj ogłoszenia.** Sprawdzaj Biuletyn Informacji Publicznej (BIP) i tablicę ogłoszeń gminy. Od ogłoszenia masz 30 dni na uwagi. Uwagi złożone po terminie pozostają bez rozpatrzenia (art. 35 u.o.o.ś.).",
+    "**Złóż uwagi konkretne.** Nie „nie chcemy fermy”, tylko: brak wariantu alternatywnego, brak oceny kumulacji, odory oceniane tylko przez amoniak, odległość od domów w metrach.",
+    "**Sprawdź, czy jesteś stroną.** Potrzebujesz prawa rzeczowego do działki, np. własności. Działka musi leżeć w jednej z trzech stref z art. 74 ust. 3a opisanych wyżej. Najprościej wykazać pas 100 m od granic terenu inwestycji.",
+    "**Licz termin odwołania od właściwego dnia.** Odwołanie wnosisz w 14 dni od doręczenia decyzji (art. 129 § 2 Kodeksu postępowania administracyjnego, k.p.a.). Gdy stron jest więcej niż 10, wójt zawiadamia je obwieszczeniem i w BIP (art. 74 ust. 3 u.o.o.ś.). Zawiadomienie uważa się za dokonane po 14 dniach od obwieszczenia (art. 49 § 2 k.p.a.). Dopiero od tego dnia liczysz 14 dni na odwołanie. Nie czekaj na list.",
+    "**Jeżeli nie jesteś stroną, szukaj innej drogi.** Przy ocenie oddziaływania odwołanie i skargę może wnieść organizacja ekologiczna (art. 44 ust. 2 i 3 u.o.o.ś.). Bez oceny organizacja społeczna musi najpierw przystąpić do postępowania (art. 31 k.p.a.). Prokurator i Rzecznik Praw Obywatelskich mają na skargę 6 miesięcy od doręczenia decyzji stronie (art. 53 § 3 ustawy – Prawo o postępowaniu przed sądami administracyjnymi, p.p.s.a.).",
+    "**Zamów opinię specjalisty jeszcze w postępowaniu.** Kontrraport złożony przed wójtem albo w odwołaniu organ musi rozważyć. Sąd co do zasady nie przeprowadza nowych dowodów. Bez opinii, przy starannym raporcie, skarga może zostać oddalona, jak w sprawie II SA/Rz 1971/23.",
+    "**Skarga do WSA.** Wnosisz ją w 30 dni od doręczenia decyzji SKO, za pośrednictwem SKO (art. 53 § 1 i art. 54 § 1 p.p.s.a.). Jeżeli SKO zawiadamia strony obwieszczeniem, doręczenie następuje po 14 dniach od obwieszczenia lub udostępnienia w BIP (art. 49 § 2 k.p.a.) i dopiero od tego dnia liczysz 30 dni. Musisz mieć interes prawny (art. 50 § 1 p.p.s.a.). Skarga nie wstrzymuje wykonania decyzji. Możesz wnieść o wstrzymanie, jeżeli grozi znaczna szkoda lub trudne do odwrócenia skutki (art. 61 § 3 p.p.s.a.). Sama decyzja środowiskowa nie pozwala jednak budować, dlatego ważniejsze jest skarżenie kolejnych decyzji: warunków zabudowy i pozwolenia na budowę."
+   ]
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw zestawiam warianty z raportu z tym, co organ napisał o nich w uzasadnieniu. Potem porównuję listę uwag z akapitem, w którym organ na nie odpowiada. Każdy zarzut idzie w skardze w osobnym punkcie."
+  ],
+  [
+   "h2",
+   "6. Ryzyka i zmiany od 2027 r."
+  ],
+  [
+   "p",
+   "**Uchylenie to nie zakaz.** Inwestor uzupełnia raport, organ znów ogłasza udział społeczeństwa. Przy rzetelnym raporcie decyzja może zapaść ponownie."
+  ],
+  [
+   "p",
+   "**Od 1.01.2027 niezgodność z planem nie zawsze kończy sprawę.** Dotąd przy fermie niezgodnej z obowiązującym planem miejscowym wójt odmawiał zgody na realizację (art. 59a ust. 3 i art. 80 ust. 2 u.o.o.ś.). Teraz inwestor może dołączyć uchwałę gminy o przystąpieniu do sporządzenia lub zmiany planu albo o zgodzie na zintegrowany plan inwestycyjny (art. 74 ust. 1aa i art. 59a ust. 6). Wtedy postępowanie toczy się mimo niezgodności z planem, a umarza się je, jeżeli w 5 lat od wszczęcia nie będzie wypisu i wyrysu z planu (art. 59a ust. 7). Sama decyzja może zapaść dopiero wtedy, gdy nowy plan dopuści fermę, bo art. 80 ust. 2 nadal wymaga zgodności z planem. Sąsiad powinien więc śledzić też procedurę planistyczną i składać w niej uwagi."
+  ],
+  [
+   "p",
+   "**Decyzja środowiskowa to dopiero pierwszy krok.** Potem inwestor potrzebuje warunków zabudowy albo planu miejscowego i pozwolenia na budowę. Na etapie warunków zabudowy sąsiad znów może się bronić, o czym piszę w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad."
+  ],
+  [
+   "p",
+   "Jeżeli ferma już stoi, a decyzji nie było, to inna sprawa. Opisuję ją w tekście Decyzja środowiskowa po wybudowaniu: czy można ją uzyskać, gdy inwestycja już stoi, i co z legalizacją."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sprzeciw całej wsi wystarczy, żeby wójt odmówił decyzji środowiskowej?"
+  ],
+  [
+   "p",
+   "Nie. Sądy przyjmują, że protest mieszkańców i obawy przed uciążliwością nie są ustawową przesłanką odmowy. Liczą się wady raportu i postępowania."
+  ],
+  [
+   "h3",
+   "Mieszkam 600 m od fermy. Czy mogę złożyć skargę do WSA?"
+  ],
+  [
+   "p",
+   "Jako strona co do zasady nie, chyba że masz prawo rzeczowe do działki i wykażesz, że leży ona w zasięgu znaczącego oddziaływania fermy. Jeżeli jest ocena oddziaływania, możesz złożyć uwagi w 30 dni, a skargę może wnieść organizacja ekologiczna."
+  ],
+  [
+   "h3",
+   "Skoro nie ma norm odorowych, to odór się nie liczy?"
+  ],
+  [
+   "p",
+   "Liczy się. Brak norm nie zwalnia organu z wyjaśnienia, czy uciążliwość zapachowa wystąpi. Potrzebny jest jednak dowód, najlepiej opinia specjalisty."
+  ],
+  [
+   "h3",
+   "Wójt uznał, że ocena oddziaływania nie jest potrzebna. Co wtedy?"
+  ],
+  [
+   "p",
+   "Strona może w odwołaniu zarzucić, że wójt źle ocenił kumulację z innymi fermami i odległość od domów. Uzasadnienie musi pokazać, jak organ zbadał kryteria z art. 63 ust. 1 u.o.o.ś."
+  ]
+ ]
+},
+{
+ "slug": "milczace-zalatwienie-sprawy-zgloszenie-budowy-21-dni",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zgłoszenie z datą wpływu oraz pisma z urzędu, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Milczące załatwienie sprawy przy zgłoszeniu budowy: kiedy 21 dni ciszy to zgoda",
+ "metaTitle": "Milczące załatwienie sprawy: zgłoszenie budowy i 21 dni",
+ "metaDesc": "Urząd milczy 21 dni od zgłoszenia budowy? Pokazuję, kiedy to milcząca zgoda, dlaczego liczy się dzień nadania pisma i co sprawdzić przed startem.",
+ "excerpt": "Trzy tygodnie ciszy po zgłoszeniu budowy to nie zawsze zgoda. Pokazuję, jak liczyć 21 dni, dlaczego liczy się dzień nadania pisma przez urząd i co sprawdzić, zanim wjedzie ekipa.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "milczące załatwienie sprawy",
+  "zgłoszenie budowy",
+  "sprzeciw",
+  "milcząca zgoda",
+  "21 dni"
+ ],
+ "cover": "/assets/blog-milczace-zalatwienie-sprawy-zgloszenie-budowy-21-dni.jpg",
+ "coverAlt": "Okładka wpisu: „21 dni ciszy – to zgoda?”, obok wytyczony plac budowy małego budynku gospodarczego",
+ "related": [
+  "pozwolenie-na-budowe"
+ ],
+ "faq": [
+  {
+   "q": "Czy po 21 dniach bez odpowiedzi mogę zaczynać budowę?",
+   "a": "Co do zasady tak, jeżeli w tym czasie urząd nie nadał sprzeciwu ani postanowienia o uzupełnieniu zgłoszenia. Sprawdź to w aktach, nie w skrzynce."
+  },
+  {
+   "q": "Sprzeciw przyszedł po 21 dniach. Czy jest spóźniony?",
+   "a": "Nie, jeżeli urząd nadał go przed upływem terminu. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji (art. 30 ust. 6a Prawa budowlanego). Termin na odwołanie biegnie od doręczenia."
+  },
+  {
+   "q": "Czy urząd musi mi potwierdzić, że nie wniósł sprzeciwu?",
+   "a": "Prawo budowlane nie daje inwestorowi takiego roszczenia. Zaświadczenie o braku podstaw do sprzeciwu urząd może wydać z własnej inicjatywy. Wniosek o zaświadczenie z art. 122f k.p.a. można złożyć, ale sądy różnie oceniają, czy ten przepis dotyczy zgłoszenia."
+  },
+  {
+   "q": "Czy sąsiad może zaskarżyć brak sprzeciwu?",
+   "a": "Według NSA (wyrok z 15.12.2021, II OSK 427/21) „milczące załatwienie sprawy nie podlega kontroli ani w toku instancji, ani też na drodze sądowej”. Część sądów w ogóle nie uważa braku sprzeciwu za milczące załatwienie sprawy. Sąsiad może natomiast zwrócić się do nadzoru budowlanego."
+  },
+  {
+   "q": "Ile ważne jest zgłoszenie?",
+   "a": "Roboty trzeba zacząć przed upływem 3 lat od terminu rozpoczęcia wskazanego w zgłoszeniu. Później potrzebne jest ponowne zgłoszenie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Złożyłeś w starostwie zgłoszenie budowy. Minęły trzy tygodnie. W skrzynce nic, z urzędu nikt nie dzwoni. Ekipa pyta, czy może wjechać w poniedziałek. Ty pytasz, czy to już milczące załatwienie sprawy, czyli zgoda urzędu, czy jeszcze nie."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Co do zasady możesz zaczynać, ale tylko wtedy, gdy urząd w tym czasie niczego nie wysłał. Sprzeciw działa od dnia nadania na poczcie, a nie od dnia, w którym list trafi do Ciebie. Tak stanowi ustawa. Według NSA tak samo działa postanowienie wzywające do uzupełnienia zgłoszenia. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor zgłasza w starostwie budowę wolnostojącego, parterowego budynku gospodarczego o powierzchni ok. 30 m². Zgłoszenie zostaje doręczone urzędowi 3 marca. Przez trzy tygodnie inwestor nie dostaje żadnego pisma. Liczy: 21 dni minęło, sprzeciwu nie ma, więc urząd „milcząco się zgodził”. Umawia ekipę na początek kwietnia."
+  ],
+  [
+   "p",
+   "Tymczasem 13 marca, 10. dnia, starostwo nadało na poczcie postanowienie o uzupełnieniu zgłoszenia. Brakowało rysunku z odległościami budynku od granicy działki. Na uzupełnienie urząd dał 7 dni od doręczenia. Przesyłka czekała w placówce pocztowej (awizo). Inwestor odebrał ją dopiero 30 marca, 27. dnia od doręczenia zgłoszenia."
+  ],
+  [
+   "p",
+   "Braków nie uzupełnia. Uważa, że postanowienie przyszło po 21 dniach, więc nie mogło niczego zatrzymać. Po upływie 7 dni starosta wnosi sprzeciw. Wojewoda utrzymuje go w mocy. Inwestor składa skargę do wojewódzkiego sądu administracyjnego, a potem skargę kasacyjną do Naczelnego Sądu Administracyjnego. Obie zostają oddalone."
+  ],
+  [
+   "p",
+   "Powód jest jeden. Bieg 21 dni przerwało nadanie postanowienia przed upływem terminu. Doręczenie w terminie nie było potrzebne."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Inwestor pomylił dwie rzeczy: brak pisma w skrzynce i brak pisma w aktach. Urząd nie musi zdążyć z doręczeniem. Wystarczy, że zdąży z wysłaniem."
+  ],
+  [
+   "p",
+   "Druga sprawa to liczenie terminu. 21 dni biegnie od doręczenia zgłoszenia urzędowi, a nie od dnia, w którym je wysłałeś. Dnia doręczenia się nie liczy, a koniec terminu to upływ ostatniego dnia (art. 57 § 1 Kodeksu postępowania administracyjnego, dalej k.p.a.). Przy zgłoszeniu doręczonym 3 marca termin upływa 24 marca."
+  ],
+  [
+   "p",
+   "Kiedy inwestor pyta, czy może zaczynać budowę po zgłoszeniu, najpierw ustalam trzy daty:"
+  ],
+  [
+   "ol",
+   [
+    "kiedy zgłoszenie doręczono urzędowi,",
+    "czy przed upływem 21 dni urząd nadał jakiekolwiek pismo,",
+    "czy było to postanowienie o uzupełnieniu, a jeżeli tak, kiedy minął termin na uzupełnienie."
+   ]
+  ],
+  [
+   "p",
+   "Dopiero z tych trzech dat wynika, czy milczenie urzędu oznacza zgodę."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis o milczącym załatwieniu sprawy"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 30 ust. 5 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Zgłoszenia należy dokonać przed terminem zamierzonego rozpoczęcia robót budowlanych. Organ administracji architektoniczno-budowlanej, w terminie 21 dni od dnia doręczenia zgłoszenia, może, w drodze decyzji, wnieść sprzeciw. Do wykonywania robót budowlanych można przystąpić, jeżeli organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu w tym terminie.”"
+  ],
+  [
+   "p",
+   "Kodeks postępowania administracyjnego zna taki mechanizm pod nazwą milczącej zgody. Według art. 122a § 2 k.p.a. sprawę uznaje się za załatwioną milcząco w sposób w całości uwzględniający żądanie strony, jeżeli w terminie organ:"
+  ],
+  [
+   "quote",
+   "„nie wniesie sprzeciwu w drodze decyzji (milcząca zgoda).”"
+  ],
+  [
+   "p",
+   "Sprawa może być jednak załatwiona milcząco tylko wtedy, gdy przepis szczególny tak stanowi (art. 122a § 1 k.p.a.). Art. 30 ust. 5 Prawa budowlanego nie odsyła do tych przepisów wprost i dlatego sądy nie są zgodne (punkt 4). Nawet NSA, który uważa brak sprzeciwu za milczącą zgodę, przyjmuje, że o terminie rozstrzyga samo Prawo budowlane, a nie ogólny przepis k.p.a. o dniu milczącego załatwienia sprawy (art. 122c § 1 k.p.a.). Tak orzekł w wyroku z 15.12.2021, II OSK 427/21. W praktyce roboty wolno zacząć dzień po upływie 21 dni, jeżeli urząd w tym czasie nie wniósł sprzeciwu. W naszym przykładzie byłby to 25 marca, gdyby urząd niczego nie nadał."
+  ],
+  [
+   "p",
+   "Rachunek zmieniają dwa przepisy. Pierwszy to art. 30 ust. 5c i 5d. Jeżeli zgłoszenie trzeba uzupełnić, urząd w drodze postanowienia nakłada obowiązek uzupełnienia brakujących dokumentów w określonym terminie. Jeżeli ich nie uzupełnisz, wnosi sprzeciw. Do tego:"
+  ],
+  [
+   "quote",
+   "„Nałożenie obowiązku, o którym mowa w ust. 5c, przerywa bieg terminu, o którym mowa w ust. 5.”"
+  ],
+  [
+   "p",
+   "Drugi to art. 30 ust. 6a:"
+  ],
+  [
+   "quote",
+   "„Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji w placówce pocztowej operatora pocztowego (...)”"
+  ],
+  [
+   "p",
+   "Przy doręczeniu na adres do doręczeń elektronicznych liczy się dzień wystawienia dowodu wysłania, a przy publicznej usłudze hybrydowej dzień odebrania dokumentu przez operatora wyznaczonego."
+  ],
+  [
+   "p",
+   "Są też dwa wyjątki na korzyść inwestora:"
+  ],
+  [
+   "ol",
+   [
+    "**Zaświadczenie o braku podstaw do sprzeciwu (art. 30 ust. 5aa).** Urząd może z urzędu, przed upływem 21 dni, wydać takie zaświadczenie. Wtedy wolno zaczynać od razu, a sprzeciwu już wnieść nie można. To uprawnienie urzędu, nie Twoje roszczenie.",
+    "**Dom do 70 m² powierzchni zabudowy (art. 29 ust. 1 pkt 1a).** Do takiej budowy można przystąpić po doręczeniu zgłoszenia urzędowi, bez czekania 21 dni (art. 30 ust. 5k). Piszę o tym w tekście Dom do 70 m² bez pozwolenia na budowę: warunki, zgłoszenie krok po kroku i pułapki (2026)."
+   ]
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Nadanie wezwania przerywa termin.** NSA, wyrok z 26.06.2025, II OSK 212/23. Spółka zgłosiła ustawienie nośnika reklamowego. Urząd nadał postanowienie o uzupełnieniu zgłoszenia 11. dnia, a spółka dostała je po upływie 21 dni. Twierdziła, że termin minął, więc późniejszy sprzeciw był spóźniony. NSA oddalił skargę kasacyjną:"
+  ],
+  [
+   "quote",
+   "„W ocenie Naczelnego Sądu Administracyjnego dla skutecznego przerwania biegu 21-dniowego terminu na wniesienie sprzeciwu przez organ administracji architektoniczno-budowlanej wystarczy, że organ nada postanowienie wzywające do uzupełnienia braków formalnych zgłoszenia w polskiej placówce pocztowej operatora publicznego, przed upływem tego terminu. Nie jest konieczne doręczenie tego postanowienia w samym terminie.”"
+  ],
+  [
+   "p",
+   "NSA dodał, że po przerwaniu termin na sprzeciw biegnie ponownie od daty uzupełnienia zgłoszenia albo od upływu terminu na uzupełnienie braków. Ustawa mówi wprost o dniu nadania tylko przy sprzeciwie (art. 30 ust. 6a). Przy postanowieniu o uzupełnieniu to ocena sądu."
+  ],
+  [
+   "p",
+   "**Sprzeciw nadany w terminie działa, nawet gdy list wróci.** WSA w Krakowie, wyrok z 11.12.2025, II SA/Kr 889/25 (bez informacji o prawomocności). Inwestor zgłosił rozbiórkę starej stodoły i budynku gospodarczego. Starosta nadał sprzeciw 13. dnia. Przesyłka wróciła niedoręczona, a drugą inwestor odebrał po ok. miesiącu od złożenia zgłoszenia. Twierdził, że sprzeciw jest spóźniony. WSA oddalił skargę:"
+  ],
+  [
+   "quote",
+   "„Wobec tego, że organ I instancji prawidłowo i w terminie nadał decyzję sprzeciwu w placówce pocztowej, to decyzja ta weszła do obrotu prawnego bez względu na fakt, że przesyłka ta została do organu zwrócona po nieskutecznym doręczeniu do strony.”"
+  ],
+  [
+   "p",
+   "W tej samej sprawie termin na odwołanie liczono od faktycznego doręczenia decyzji."
+  ],
+  [
+   "p",
+   "**Brak sprzeciwu to milcząca zgoda.** NSA, wyrok z 15.12.2021, II OSK 427/21. Właścicielka segmentu zgłosiła ganek, ogród zimowy i panele fotowoltaiczne. Urząd nie wniósł sprzeciwu. Dwie inne osoby w kolejnym roku zażądały stwierdzenia nieważności, powołując art. 156 k.p.a. w związku z art. 122g k.p.a. Ten drugi przepis każe stosować do spraw załatwionych milcząco przepisy o wznowieniu postępowania i stwierdzeniu nieważności. NSA uznał:"
+  ],
+  [
+   "quote",
+   "„Skład orzekający przychyla się do oceny Sądu Wojewódzkiego, że unormowanie art. 30 ust. 5 Prawa budowlanego odpowiada hipotezie art. 122a § 2 pkt 2 k.p.a.”"
+  ],
+  [
+   "p",
+   "Wnioskodawcy mimo to przegrali. Według NSA przepisy o stwierdzeniu nieważności (art. 156 § 1 pkt 2 i 3 w związku z art. 122g k.p.a.) nie mają zastosowania do zgłoszenia, bo Prawo budowlane ma własne narzędzia kontroli robót ze zgłoszenia, czyli postępowania przed nadzorem budowlanym. NSA uchylił wyrok WSA i oddalił skargę wnioskodawcy."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Część orzecznictwa uważa, że brak sprzeciwu to nie milczące załatwienie sprawy w rozumieniu k.p.a. NSA w wyroku z 16.12.2020, II OSK 2625/20, oceniał zgłoszenie zmiany sposobu użytkowania budynku (art. 71 Prawa budowlanego). Zaznaczył, że podobny charakter ma postępowanie ze zgłoszenia robót z art. 30. Uznał wznowienie postępowania za niedopuszczalne i stwierdził:"
+  ],
+  [
+   "quote",
+   "„Zdaniem Naczelnego Sądu Administracyjnego, mimo wejścia w życie z dniem 1 czerwca 2017 r. przepisów rozdziału 8a dotyczących milczącego załatwienia sprawy, sytuacja prawna w tych sprawach nie uległa zmianie.”"
+  ],
+  [
+   "p",
+   "W obu opisanych sprawach osobom trzecim nie udało się podważyć zgłoszenia trybem nadzwyczajnym (czyli wznowieniem postępowania albo stwierdzeniem nieważności, które otwierają sprawę już zakończoną). Drogą pozostał dla nich nadzór budowlany. Obie linie różnią się jednak uzasadnieniem, więc wynik innej sprawy nie jest przesądzony. Różnica wychodzi też przy zaświadczeniu o milczącym załatwieniu sprawy (punkt 5)."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, zanim wjedzie ekipa"
+  ],
+  [
+   "p",
+   "W takich sprawach najpierw zbieram dowody dat, a dopiero potem odpowiadam na pytanie, czy można budować. Kolejno:"
+  ],
+  [
+   "ol",
+   [
+    "**Ustal datę doręczenia zgłoszenia urzędowi.** Pieczęć wpływu na kopii zgłoszenia, potwierdzenie odbioru albo urzędowe poświadczenie odbioru z e-Budownictwa. Bez tej daty nie policzysz 21 dni.",
+    "**Policz termin.** Dzień doręczenia pomiń. 21. dzień po nim to ostatni dzień urzędu na sprzeciw. Jeżeli ten dzień wypada w sobotę albo w dzień ustawowo wolny od pracy, licz ostrożnie. To, czy termin przesuwa się wtedy na następny dzień roboczy (art. 57 § 4 k.p.a.), jest w praktyce sporne.",
+    "**Po upływie terminu sprawdź akta.** Masz prawo przeglądać akta sprawy (art. 73 k.p.a.). Sprawdź, czy urząd nie nadał sprzeciwu albo postanowienia o uzupełnieniu. Jeżeli akt nie sprawdzasz, odczekaj co najmniej 2–3 tygodnie. Poczta przechowuje awizowaną przesyłkę przez 14 dni (art. 44 § 1 k.p.a.). Pusta skrzynka niczego nie dowodzi.",
+    "**Jeżeli jest postanowienie o uzupełnieniu, uzupełnij w terminie.** Także wtedy, gdy list przyszedł po 21 dniach. 21 dni biegnie wtedy od nowa, od uzupełnienia albo od upływu terminu na uzupełnienie.",
+    "**Przy domu zgłaszanym na zasadach ogólnych poczekaj na ostemplowany projekt.** Przy budowie z art. 29 ust. 1 pkt 1–4, np. domu jednorodzinnego z pkt 1, urząd ostemplowuje projekt zagospodarowania i projekt architektoniczno-budowlany niezwłocznie po upływie terminu na sprzeciw (art. 30 ust. 5e). Ostemplowany projekt to praktyczne potwierdzenie, że sprzeciwu nie było. Przy domu do 70 m² (art. 29 ust. 1 pkt 1a) nie ma terminu na sprzeciw (art. 30 ust. 5j), więc nie ma momentu, po którym projekt miałby zostać ostemplowany.",
+    "**Zawiadom nadzór budowlany.** Przy budowie z art. 29 ust. 1 pkt 1–4 inwestor zawiadamia organ nadzoru budowlanego i projektanta o zamierzonym terminie rozpoczęcia robót (art. 41 ust. 4).",
+    "**Rozważ wniosek o zaświadczenie (art. 122f k.p.a.).** Urząd wydaje je na wniosek strony w drodze postanowienia, a na odmowę przysługuje zażalenie. Przy zgłoszeniu budowy to sporne, bo zależy od tego, czy w ogóle stosować tu przepisy o milczącym załatwieniu sprawy. Nie opieraj na tym harmonogramu ekipy.",
+    "**Jeżeli przyszedł sprzeciw, masz 14 dni na odwołanie od jego doręczenia (art. 129 § 2 k.p.a.).** Najpierw sprawdź datę nadania sprzeciwu w aktach. Jeżeli nadano go po upływie 21 dni, to główny zarzut odwołania. Jeżeli przed, zarzut spóźnienia odpada i odwołanie musi podważyć podstawy sprzeciwu."
+   ]
+  ],
+  [
+   "p",
+   "Zgłoszenie nie działa bezterminowo. Jeżeli nie zaczniesz robót przed upływem 3 lat od terminu rozpoczęcia wskazanego w zgłoszeniu, potrzebne jest ponowne zgłoszenie (art. 30 ust. 5b). Cały tryb, od formularza po sprzeciw, opisuję w tekście Zgłoszenie robót budowlanych: jak je złożyć, 21 dni i co zrobić, gdy urząd wniesie sprzeciw."
+  ],
+  [
+   "h2",
+   "6. Ryzyko: budowa przed końcem terminu"
+  ],
+  [
+   "p",
+   "Rozpoczęcie robót przed upływem 21 dni to samo w sobie podstawa sprzeciwu. Art. 30 ust. 6 pkt 4 Prawa budowlanego pozwala go wnieść, jeżeli „roboty budowlane zostały rozpoczęte z naruszeniem ust. 5.”"
+  ],
+  [
+   "p",
+   "Jeżeli budowa trwa mimo sprzeciwu, sprawą zajmuje się nadzór budowlany. Art. 48 ust. 1 Prawa budowlanego stanowi:"
+  ],
+  [
+   "quote",
+   "„Organ nadzoru budowlanego wydaje postanowienie o wstrzymaniu budowy w przypadku obiektu budowlanego lub jego części będącego w budowie albo wybudowanego: 1) bez wymaganej decyzji o pozwoleniu na budowę albo 2) bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu do tego zgłoszenia.”"
+  ],
+  [
+   "p",
+   "W naszym przykładzie sprzeciw oznacza, że budynku nie wolno stawiać na podstawie tego zgłoszenia. Dalej są legalizacja albo rozbiórka. Piszę o tym w tekście Nakaz rozbiórki samowoli budowlanej: kiedy PINB go wydaje i jak się bronić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po 21 dniach bez odpowiedzi mogę zaczynać budowę?"
+  ],
+  [
+   "p",
+   "Co do zasady tak, jeżeli w tym czasie urząd nie nadał sprzeciwu ani postanowienia o uzupełnieniu zgłoszenia. Sprawdź to w aktach, nie w skrzynce."
+  ],
+  [
+   "h3",
+   "Sprzeciw przyszedł po 21 dniach. Czy jest spóźniony?"
+  ],
+  [
+   "p",
+   "Nie, jeżeli urząd nadał go przed upływem terminu. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji (art. 30 ust. 6a Prawa budowlanego). Termin na odwołanie biegnie od doręczenia."
+  ],
+  [
+   "h3",
+   "Czy urząd musi mi potwierdzić, że nie wniósł sprzeciwu?"
+  ],
+  [
+   "p",
+   "Prawo budowlane nie daje inwestorowi takiego roszczenia. Zaświadczenie o braku podstaw do sprzeciwu urząd może wydać z własnej inicjatywy. Wniosek o zaświadczenie z art. 122f k.p.a. można złożyć, ale sądy różnie oceniają, czy ten przepis dotyczy zgłoszenia."
+  ],
+  [
+   "h3",
+   "Czy sąsiad może zaskarżyć brak sprzeciwu?"
+  ],
+  [
+   "p",
+   "Według NSA (wyrok z 15.12.2021, II OSK 427/21) „milczące załatwienie sprawy nie podlega kontroli ani w toku instancji, ani też na drodze sądowej”. Część sądów w ogóle nie uważa braku sprzeciwu za milczące załatwienie sprawy. Sąsiad może natomiast zwrócić się do nadzoru budowlanego."
+  ],
+  [
+   "h3",
+   "Ile ważne jest zgłoszenie?"
+  ],
+  [
+   "p",
+   "Roboty trzeba zacząć przed upływem 3 lat od terminu rozpoczęcia wskazanego w zgłoszeniu. Później potrzebne jest ponowne zgłoszenie."
+  ]
+ ]
+},
+{
+ "slug": "jak-napisac-skarge-do-wsa-bledy-formalne",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję kolegium z datą doręczenia oraz decyzję pierwszej instancji, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Jak napisać skargę do WSA samodzielnie. Najczęstsze błędy formalne i jak ich uniknąć",
+ "metaTitle": "Jak napisać skargę do WSA: błędy formalne",
+ "metaDesc": "Skargę do WSA wnosisz w 30 dni przez organ, z odpisem i wpisem. Na przykładzie sprawy o warunki zabudowy pokazuję, które błędy kończą się odrzuceniem.",
+ "excerpt": "Skargę do WSA możesz napisać sam. Pokazuję, co musi zawierać, gdzie ją złożyć, ile wynosi wpis i które błędy formalne kończą się odrzuceniem.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "12 min",
+ "category": "Planowanie przestrzenne",
+ "tags": [
+  "skarga do WSA",
+  "jak napisać skargę do WSA",
+  "braki formalne skargi",
+  "odrzucenie skargi",
+  "wpis od skargi",
+  "art. 54 p.p.s.a.",
+  "warunki zabudowy"
+ ],
+ "cover": "/assets/blog-jak-napisac-skarge-do-wsa-bledy-formalne.jpg",
+ "coverAlt": "Okładka wpisu: „Skarga do WSA – bez błędów”, obok biurko z decyzją, kopertą i długopisem przy oknie",
+ "related": [
+  "warunki-zabudowy"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę złożyć skargę bezpośrednio w WSA, a nie przez kolegium?",
+   "a": "Tak. Termin jest zachowany, jeżeli przed upływem 30 dni złożysz skargę w sądzie albo nadasz ją do sądu na Poczcie Polskiej. Sąd prześle ją organowi (art. 53 § 4 p.p.s.a.), co wydłuża sprawę."
+  },
+  {
+   "q": "Ile kosztuje skarga do WSA na decyzję o warunkach zabudowy?",
+   "a": "Wpis stały wynosi 500 zł. Możesz zapłacić go od razu na rachunek WSA. Jeżeli tego nie zrobisz, sąd wezwie Cię do zapłaty w 7 dni od doręczenia wezwania."
+  },
+  {
+   "q": "Czy do napisania skargi do WSA potrzebny jest adwokat?",
+   "a": "Nie. Przed WSA możesz działać osobiście (art. 34 p.p.s.a.). Pełnomocnikiem może być adwokat lub radca prawny, a także m.in. małżonek, rodzeństwo, wstępni lub zstępni, czyli rodzice, dziadkowie, dzieci i wnuki (art. 35 § 1)."
+  },
+  {
+   "q": "Co się stanie, jeśli zapomnę podpisać skargę albo dołączyć odpis?",
+   "a": "Sąd wezwie Cię do uzupełnienia braku w 7 dni. Jeżeli zrobisz to w terminie, skarga wywołuje skutki od dnia jej wniesienia (art. 49 § 3). Jeżeli nie, sąd ją odrzuci, także wtedy, gdy brak uzupełnisz po terminie."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dostajesz z samorządowego kolegium odwoławczego decyzję, która utrzymuje odmowę warunków zabudowy. Na końcu pouczenie: skarga do wojewódzkiego sądu administracyjnego w 30 dni, za pośrednictwem kolegium. Chcesz napisać ją sam i sprawdzasz, jak napisać skargę do WSA. Przepisy na to pozwalają."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Problem zwykle nie leży w argumentach, tylko w formie. Skarga trafia pod zły adres, bez podpisu, bez odpisu, a wpis nie zostaje zapłacony po wezwaniu. Część tych błędów da się naprawić. Kilka kończy sprawę, zanim sąd przeczyta choć jeden zarzut. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka działki na skraju wsi złożyła wniosek o warunki zabudowy dla domu jednorodzinnego. Wójt odmówił. Kolegium utrzymało odmowę w mocy."
+  ],
+  [
+   "p",
+   "W pouczeniu decyzji kolegium napisano, że skargę wnosi się do WSA za pośrednictwem kolegium. Właścicielka przeczytała tylko „do WSA”. Napisała skargę sama i w 25. dniu od doręczenia decyzji wysłała ją listem poleconym z placówki Poczty Polskiej na adres sądu. Jeden egzemplarz, bez podpisu. W treści opisała, że sąsiedzi mają domy, więc ona też powinna móc się budować."
+  ],
+  [
+   "p",
+   "Po 6 tygodniach przyszły dwa pisma. Z kolegium: sąd przesłał mu jej skargę, a kolegium przekazuje ją do WSA razem z aktami. Z sądu: wezwanie, żeby w 7 dni podpisała skargę, dołączyła jej odpis i uiściła wpis 500 zł."
+  ],
+  [
+   "p",
+   "Wpis zapłaciła po trzech dniach. Podpisany egzemplarz i odpis wysłała dopiero dziesiątego dnia od doręczenia wezwania, bo uznała, że to formalność. Sąd odrzucił skargę. Nie ocenił, czy wójt i kolegium mieli rację."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Tu zbiegły się trzy pytania, typowe dla skargi pisanej samodzielnie:"
+  ],
+  [
+   "ol",
+   [
+    "Czy skarga wysłana wprost do sądu, a nie przez kolegium, jest spóźniona?",
+    "Czy brak podpisu i odpisu przekreśla skargę?",
+    "Kiedy i ile płaci się wpis?"
+   ]
+  ],
+  [
+   "p",
+   "Kiedy sprawdzam skargę przygotowaną przez kogoś samodzielnie, zaczynam od trzech dat: doręczenia decyzji, nadania skargi i doręczenia ewentualnych wezwań z sądu. Dopiero potem czytam treść. Jeżeli daty się nie zgadzają, treść nie będzie miała znaczenia."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Wszystkie reguły są w ustawie – Prawo o postępowaniu przed sądami administracyjnymi (dalej: p.p.s.a.)."
+  ],
+  [
+   "p",
+   "**Termin.** Art. 53 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "„Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie (...)”"
+  ],
+  [
+   "p",
+   "Terminy liczy się według przepisów prawa cywilnego. Jeżeli ostatni dzień przypada na sobotę lub dzień ustawowo wolny od pracy, termin kończy się w najbliższym dniu roboczym (art. 83 § 1 i 2 p.p.s.a.)."
+  ],
+  [
+   "p",
+   "**Droga skargi.** Art. 54 § 1 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "„Skargę do sądu administracyjnego wnosi się za pośrednictwem organu, którego działanie, bezczynność lub przewlekłe prowadzenie postępowania jest przedmiotem skargi.”"
+  ],
+  [
+   "p",
+   "Przy warunkach zabudowy po odwołaniu tym organem jest kolegium, które wydało decyzję w drugiej instancji. Kolegium ma 30 dni na przekazanie skargi do sądu z aktami i odpowiedzią na skargę (art. 54 § 2). W tym samym czasie może samo uwzględnić skargę w całości, uchylić swoją decyzję i wydać nową (art. 54 § 3)."
+  ],
+  [
+   "p",
+   "**Skarga złożona wprost w sądzie.** Od 1.06.2017 obowiązuje art. 53 § 4 p.p.s.a.:"
+  ],
+  [
+   "quote",
+   "„Termin, o którym mowa w § 1 i 2, uważa się za zachowany także wtedy, gdy przed jego upływem strona wniosła skargę wprost do sądu administracyjnego. W takim przypadku sąd ten niezwłocznie przesyła skargę odpowiednio do organu, który wydał zaskarżone rozstrzygnięcie (...)”"
+  ],
+  [
+   "p",
+   "To odpowiedź na pierwsze pytanie. Skarga wysłana do WSA w 25. dniu jest w terminie. Kosztem jest czas, bo skarga wędruje z sądu do kolegium i z powrotem."
+  ],
+  [
+   "p",
+   "**Treść skargi.** Art. 57 § 1 p.p.s.a. wymaga, żeby skarga spełniała wymagania pisma w postępowaniu sądowym i zawierała:"
+  ],
+  [
+   "quote",
+   "„1) wskazanie zaskarżonej decyzji, postanowienia, innego aktu lub czynności; 2) oznaczenie organu, którego działania, bezczynności lub przewlekłego prowadzenia postępowania skarga dotyczy; 3) określenie naruszenia prawa lub interesu prawnego.”"
+  ],
+  [
+   "p",
+   "Wymagania pisma są w art. 46 § 1 i 2: oznaczenie sądu i stron, rodzaj pisma, osnowa wniosku, podpis, wymienienie załączników. W pierwszym piśmie w sprawie także adres, numer PESEL osoby fizycznej i oznaczenie przedmiotu sprawy."
+  ],
+  [
+   "p",
+   "**Odpisy.** Do pisma dołącza się jego odpisy i odpisy załączników dla doręczenia ich stronom (art. 47 § 1). Przy skardze elektronicznej odpisów się nie dołącza (art. 47 § 3)."
+  ],
+  [
+   "p",
+   "**Braki i wpis.** Jeżeli pismo nie może otrzymać prawidłowego biegu z powodu braków formalnych, przewodniczący wzywa do ich uzupełnienia w 7 dni (art. 49 § 1). Pismo uzupełnione w terminie wywołuje skutki od dnia jego wniesienia (art. 49 § 3). Wpis to osobna sprawa. Opłatę sądową uiszcza się przy wniesieniu pisma, na rachunek bankowy albo do kasy właściwego sądu administracyjnego (art. 219). Jeżeli wpis nie został zapłacony, przewodniczący wzywa do jego uiszczenia w 7 dni od doręczenia wezwania (art. 220 § 1)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "Sąd nie odrzuca skargi od razu za każdy brak. Przepisy przewidują dwa etapy."
+  ],
+  [
+   "p",
+   "**Etap pierwszy: wezwanie.** Brak podpisu, odpisu albo PESEL to braki formalne (art. 49). Nieuiszczony wpis to brak fiskalny (art. 220). W obu przypadkach sąd najpierw wzywa i daje 7 dni od doręczenia wezwania."
+  ],
+  [
+   "p",
+   "**Etap drugi: odrzucenie.** Art. 58 § 1 p.p.s.a. wylicza, kiedy sąd odrzuca skargę. Przy skargach pisanych samodzielnie najczęściej wchodzą w grę trzy punkty:"
+  ],
+  [
+   "quote",
+   "„2) wniesioną po upływie terminu do jej wniesienia; 3) gdy nie uzupełniono w wyznaczonym terminie braków formalnych skargi; (...) 6) jeżeli z innych przyczyn wniesienie skargi jest niedopuszczalne.”"
+  ],
+  [
+   "p",
+   "Do tego art. 220 § 3: skarga, od której pomimo wezwania nie uiszczono wpisu, podlega odrzuceniu."
+  ],
+  [
+   "p",
+   "**Spóźnione uzupełnienie nie ratuje skargi.** Naczelny Sąd Administracyjny w składzie 7 sędziów rozstrzygnął to w uchwale z 18.12.2013 (I OPS 13/13). Wcześniej część składów dopuszczała, żeby sąd sam zrobił kopie brakujących odpisów. Uchwała to wykluczyła i dodała: „Złożenie przez skarżącego wymaganych odpisów skargi po wyznaczonym terminie, o którym mowa w art. 49 § 1 P.p.s.a., ale przed odrzuceniem skargi, oznacza, że skarga nie może otrzymać prawidłowego biegu i podlega odrzuceniu na podstawie art. 58 § 1 pkt 3 P.p.s.a.” Tak skończył się kazus: odpis doszedł po terminie."
+  ],
+  [
+   "p",
+   "**Ta sama zasada w sprawie o warunki zabudowy.** Wojewódzki Sąd Administracyjny w Krakowie w wyroku z 30.01.2023 (II SA/Kr 1259/22) rozpoznawał trzy skargi na decyzję kolegium o warunkach zabudowy. Jedna skarżąca, reprezentowana przez radcę prawnego, nie złożyła w 7 dni odpisów skargi ani pełnomocnictwa i nie uiściła wpisu. Sąd odrzucił jej skargę na podstawie art. 58 § 1 pkt 3 i art. 220 § 3, a pozostałe skargi oddalił. Podkreślił: „Pouczenie zawarte na tym wezwaniu w sposób jednoznaczny wskazywało, że jego niewykonanie spowoduje odrzucenie skargi.”"
+  ],
+  [
+   "p",
+   "**Skarga wprost do sądu też musi zmieścić się w 30 dniach.** Wojewódzki Sąd Administracyjny w Gdańsku w postanowieniu z 24.03.2022 (III SA/Gd 109/22) badał skargę wysłaną wprost do sądu. Skarżący nie odebrał w terminie awizowanej decyzji, więc doręczenie nastąpiło z upływem 14 dni od pierwszego awizo. Skargę nadał dzień po upływie 30 dni. Sąd przekazał ją organowi w trybie art. 53 § 4, a potem ją odrzucił: „Wniesienie skargi po upływie ustawowego terminu jest okolicznością, która obligowała Wojewódzki Sąd Administracyjny w Gdańsku do odrzucenia skargi”. Naczelny Sąd Administracyjny oddalił zażalenie. Wniosek o przywrócenie terminu skarżący złożył dopiero po ponad 10 miesiącach, więc WSA odrzucił go jako spóźniony (postanowienie z 4.07.2022). Na taki wniosek jest 7 dni."
+  ],
+  [
+   "p",
+   "**Kiedy brak odpisu nie szkodzi.** W uzasadnieniu uchwały I OPS 13/13 przywołano pogląd, że brak odpisu tylko dla organu nie blokuje skargi, bo organ ma akta. Inaczej jest, gdy w sprawie są inne strony, na przykład sąsiedzi z postępowania o warunki zabudowy. Jeżeli sąd wzywa do odpisów, wyślij je w 7 dni."
+  ],
+  [
+   "h2",
+   "5. Jak napisać skargę do WSA krok po kroku"
+  ],
+  [
+   "ol",
+   [
+    "**Policz termin.** Zapisz datę odbioru decyzji kolegium z potwierdzenia odbioru. Jeżeli nie odebrałeś awizowanego listu, decyzja jest doręczona z upływem 14 dni od pierwszego awizo (art. 44 k.p.a.). Dodaj 30 dni. Jeżeli wypada sobota lub święto, termin przesuwa się na najbliższy dzień roboczy.",
+    "**Sprawdź, czy wyczerpałeś odwołanie.** Skargę można wnieść po wyczerpaniu środków zaskarżenia (art. 52 § 1). Na decyzję wójta o warunkach zabudowy najpierw składasz odwołanie do kolegium. Piszę o tym szerzej w tekście Odwołanie od warunków zabudowy: 14 dni, SKO i zarzuty, także gdy WZ dostał sąsiad.",
+    "**Napisz skargę.** Na górze: wojewódzki sąd administracyjny wskazany w pouczeniu decyzji, za pośrednictwem kolegium. Dalej: Twoje imię, nazwisko, adres i PESEL, nazwa i adres kolegium, tytuł „Skarga na decyzję”, numer i data decyzji.",
+    "**Opisz naruszenie prawa.** Art. 57 § 1 pkt 3 wymaga określenia naruszenia prawa lub interesu prawnego. Zdanie „sąsiedzi mają domy” to za mało, żeby przekonać sąd. Wskaż, który przepis organ zastosował źle i na czym polega błąd. Każdy zarzut w osobnym punkcie, z konkretem: odległość w metrach, budynek, strona analizy.",
+    "**Podpisz.** Własnoręcznie, na papierowej skardze.",
+    "**Zrób odpisy.** Przygotuj odpis skargi i załączników dla doręczenia stronom (art. 47 § 1). Zachowaj egzemplarz dla siebie.",
+    "**Złóż skargę w kolegium.** Osobiście w biurze podawczym, z potwierdzeniem na Twoim egzemplarzu, albo listem poleconym z placówki Poczty Polskiej, z potwierdzeniem nadania. Art. 83 § 3 zrównuje nadanie pisma w polskiej placówce pocztowej operatora wyznaczonego (dziś jest nim Poczta Polska) z wniesieniem go do sądu. Nie zostawiaj nadania na ostatni dzień terminu.",
+    "**Zapłać wpis.** Przy skardze na decyzję o warunkach zabudowy wpis wynosi 500 zł. Możesz zapłacić go od razu na rachunek WSA (nie kolegium), wskazując w tytule rodzaj pisma i zaskarżoną decyzję. Jeżeli tego nie zrobisz, sąd wezwie Cię do uiszczenia wpisu w 7 dni od doręczenia wezwania.",
+    "**Odbieraj korespondencję z sądu.** Wezwanie do uzupełnienia braków i wezwanie do wpisu mają po 7 dni od doręczenia. Po ich upływie skarga może zostać odrzucona."
+   ]
+  ],
+  [
+   "p",
+   "**Skarga elektroniczna.** Możesz złożyć skargę przez ePUAP, do elektronicznej skrzynki podawczej kolegium (art. 54 § 1a). Musi być podpisana kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym i zawierać adres elektroniczny (art. 46 § 2a). Odpisów wtedy nie dołączasz. Datą wniesienia jest data z urzędowego poświadczenia odbioru (art. 83 § 5). Zwykły e-mail nie jest wniesieniem skargi do elektronicznej skrzynki podawczej, nawet z podpisanym załącznikiem. Nie wysyłaj skargi mailem."
+  ],
+  [
+   "p",
+   "**Wysokość wpisu w sprawach nieruchomości** (rozporządzenie Rady Ministrów z 16.12.2003, Dz.U. 2021 poz. 535):"
+  ],
+  [
+   "table",
+   [
+    [
+     "Rodzaj skargi",
+     "Wpis stały"
+    ],
+    [
+     "decyzja w sprawie zagospodarowania przestrzennego, np. warunki zabudowy",
+     "500 zł"
+    ],
+    [
+     "decyzja w sprawie budownictwa i architektury, np. pozwolenie na budowę",
+     "500 zł"
+    ],
+    [
+     "uchwała, która jest aktem prawa miejscowego (przepisy obowiązujące na terenie gminy), np. plan miejscowy",
+     "300 zł"
+    ],
+    [
+     "sprawa z zakresu nieruchomości",
+     "200 zł"
+    ],
+    [
+     "postanowienie w postępowaniu administracyjnym",
+     "100 zł"
+    ],
+    [
+     "bezczynność organu",
+     "100 zł"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli skarżysz decyzję wydaną w trybie wznowienia postępowania albo stwierdzenia nieważności, wpis wynosi 200 zł bez względu na przedmiot sprawy (§ 2 ust. 5 rozporządzenia)."
+  ],
+  [
+   "p",
+   "Jeżeli nie stać Cię na wpis, złóż wniosek o prawo pomocy (zwolnienie od kosztów sądowych albo ustanowienie adwokata lub radcy prawnego z urzędu, art. 245) na urzędowym formularzu. Wniosek jest wolny od opłat (art. 243 § 1, art. 252 § 2)."
+  ],
+  [
+   "h2",
+   "6. Cztery błędy, które kończą się odrzuceniem skargi"
+  ],
+  [
+   "p",
+   "Braki formalne same w sobie nie kończą sprawy, bo sąd najpierw wzywa do ich uzupełnienia. Przy skargach pisanych samodzielnie odrzucenie najczęściej grozi w czterech sytuacjach."
+  ],
+  [
+   "ol",
+   [
+    "**Skarga po terminie.** Skarga wysłana w 35. dniu jest spóźniona, niezależnie od tego, czy trafiła do kolegium, czy do sądu. Sąd ją odrzuca (art. 58 § 1 pkt 2). Ratunkiem jest wniosek o przywrócenie terminu: w 7 dni od ustania przyczyny uchybienia, za pośrednictwem organu, razem ze skargą. We wniosku trzeba uprawdopodobnić (uwiarygodnić, bez pełnego dowodu), że spóźnienie nastąpiło bez Twojej winy (art. 86 § 1, art. 87).",
+    "**Nieuzupełnione braki po wezwaniu.** Brak podpisu czy odpisu da się naprawić. Brak reakcji na wezwanie w 7 dni już nie (art. 58 § 1 pkt 3). Uzupełnienie po terminie też nie pomaga.",
+    "**Niezapłacony wpis po wezwaniu.** Skarga podlega odrzuceniu (art. 220 § 3). Jeżeli chcesz prosić o zwolnienie od wpisu, złóż albo nadaj wniosek o prawo pomocy przed upływem terminu na wpis.",
+    "**Skarga bez odwołania.** Skarga na decyzję wójta, od której nie złożono odwołania do kolegium, jest niedopuszczalna (art. 52 § 1 i art. 58 § 1 pkt 6). Skarga nie zastąpi odwołania."
+   ]
+  ],
+  [
+   "p",
+   "Inaczej wygląda skarga na bezczynność: można ją wnieść w każdym czasie po wniesieniu ponaglenia (pisma, w którym zarzucasz organowi zwłokę) do właściwego organu (art. 53 § 2b). O skardze na plan piszę w tekście Skarga na plan miejscowy: uwagi do projektu, skarga do WSA i kiedy sąd stwierdzi nieważność."
+  ],
+  [
+   "p",
+   "**Od 1.10.2029** zmienią się przepisy o skardze elektronicznej: zamiast elektronicznej skrzynki podawczej pojawi się adres do doręczeń elektronicznych (Dz.U. 2023 poz. 1860). Do tego czasu obowiązują zasady opisane wyżej."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć skargę bezpośrednio w WSA, a nie przez kolegium?"
+  ],
+  [
+   "p",
+   "Tak. Termin jest zachowany, jeżeli przed upływem 30 dni złożysz skargę w sądzie albo nadasz ją do sądu na Poczcie Polskiej. Sąd prześle ją organowi (art. 53 § 4 p.p.s.a.), co wydłuża sprawę."
+  ],
+  [
+   "h3",
+   "Ile kosztuje skarga do WSA na decyzję o warunkach zabudowy?"
+  ],
+  [
+   "p",
+   "Wpis stały wynosi 500 zł. Możesz zapłacić go od razu na rachunek WSA. Jeżeli tego nie zrobisz, sąd wezwie Cię do zapłaty w 7 dni od doręczenia wezwania."
+  ],
+  [
+   "h3",
+   "Czy do napisania skargi do WSA potrzebny jest adwokat?"
+  ],
+  [
+   "p",
+   "Nie. Przed WSA możesz działać osobiście (art. 34 p.p.s.a.). Pełnomocnikiem może być adwokat lub radca prawny, a także m.in. małżonek, rodzeństwo, wstępni lub zstępni, czyli rodzice, dziadkowie, dzieci i wnuki (art. 35 § 1)."
+  ],
+  [
+   "h3",
+   "Co się stanie, jeśli zapomnę podpisać skargę albo dołączyć odpis?"
+  ],
+  [
+   "p",
+   "Sąd wezwie Cię do uzupełnienia braku w 7 dni. Jeżeli zrobisz to w terminie, skarga wywołuje skutki od dnia jej wniesienia (art. 49 § 3). Jeżeli nie, sąd ją odrzuci, także wtedy, gdy brak uzupełnisz po terminie."
   ]
  ]
 },
@@ -41457,6 +51368,339 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "uproszczona-legalizacja-samowoli-budowlanej-dom-sprzed-20-lat",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zawiadomienie z nadzoru budowlanego oraz to, co wiesz o dacie zakończenia budowy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Uproszczona legalizacja samowoli budowlanej: dom sprzed 20 lat, PINB i trzy dokumenty",
+ "metaTitle": "Uproszczona legalizacja samowoli budowlanej po 20 latach",
+ "metaDesc": "Dom z 2003 r. bez pozwolenia, a PINB wszczął postępowanie? Pokazuję, jak działa uproszczona legalizacja, jakie 3 dokumenty złożyć i kiedy ten tryb odpada.",
+ "excerpt": "PINB wszczyna postępowanie w sprawie domu postawionego bez pozwolenia ponad 20 lat temu. Pokazuję, jak wygląda uproszczona legalizacja i co decyduje o tym, czy dom zostanie.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "9 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "uproszczona legalizacja",
+  "samowola budowlana",
+  "art. 49f Prawa budowlanego",
+  "nadzór budowlany",
+  "nakaz rozbiórki",
+  "ekspertyza techniczna"
+ ],
+ "cover": "/assets/blog-uproszczona-legalizacja-samowoli-budowlanej-dom-sprzed-20-lat.jpg",
+ "coverAlt": "Okładka wpisu: „Dom sprzed 20 lat – bez rozbiórki?”, obok parterowy dom jednorodzinny na wiejskiej działce",
+ "related": [
+  "legalizacja-samowoli"
+ ],
+ "faq": [
+  {
+   "q": "Czy po 20 latach samowola legalizuje się sama?",
+   "a": "Nie. Po 20 latach od zakończenia budowy zmienia się tylko tryb. Legalizacja wymaga decyzji inspektora po złożeniu trzech dokumentów i pozytywnej ekspertyzy."
+  },
+  {
+   "q": "Od kiedy liczę 20 lat?",
+   "a": "Od zakończenia budowy, czyli od zakończenia prac budowlanych. Jeżeli sąsiad kwestionuje datę, organ ustala ją na podstawie wszystkich dowodów, także ortofotomap z geoportalu (II SA/Gl 596/25)."
+  },
+  {
+   "q": "Czy zapłacę opłatę legalizacyjną?",
+   "a": "W trybie uproszczonym nie. Przepisy jej nie przewidują. Płacisz za geodetę i ekspertyzę. W trybie zwykłym opłata za dom jednorodzinny wynosi 50 000 zł."
+  },
+  {
+   "q": "Kupiłem dom z samowolą. Czy mogę sam złożyć wniosek?",
+   "a": "Tak. Właściciel lub zarządca obiektu może żądać wszczęcia uproszczonego postępowania legalizacyjnego (art. 53a ust. 2). Przepis mówi o właścicielu obiektu, a nie o osobie, która go zbudowała."
+  },
+  {
+   "q": "Co, jeśli PINB wstrzymał budowę kilka lat temu?",
+   "a": "Jeżeli 20 lat od zakończenia budowy upłynęło po dniu wydania postanowienia o wstrzymaniu budowy, trybu uproszczonego nie wszczyna się (art. 49f ust. 5). Zostaje tryb zwykły."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Mieszkasz w domu, który ktoś postawił ponad 20 lat temu bez pozwolenia na budowę. Nagle przychodzi pismo z powiatowego inspektoratu nadzoru budowlanego: zawiadomienie o wszczęciu postępowania. Pierwsza myśl: rozbiórka. Tymczasem to może być sprawa na uproszczoną legalizację samowoli budowlanej."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Po 20 latach od zakończenia budowy Prawo budowlane przewiduje osobną, łagodniejszą ścieżkę: uproszczone postępowanie legalizacyjne. Nie ma w niej opłaty legalizacyjnej ani projektu budowlanego. Są trzy dokumenty i jedno kluczowe pytanie: kiedy budowa naprawdę się zakończyła."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżonkowie kupili w 2019 r. działkę z parterowym domem. Dom postawił poprzedni właściciel, bez pozwolenia na budowę. Według sąsiadów wprowadził się na przełomie 2003 i 2004 r."
+  ],
+  [
+   "p",
+   "Wiosną 2025 r. sąsiad, skłócony z nimi o ogrodzenie, zawiadomił nadzór budowlany. Inspektor przeprowadził oględziny, ustalił, że pozwolenia nie ma, i zawiadomił o wszczęciu postępowania. Postanowienia o wstrzymaniu budowy nie wydał."
+  ],
+  [
+   "p",
+   "Sąsiad twierdził, że dom był wykańczany jeszcze w 2008 r. Na dowód pokazał zdjęcie z internetu z tego roku."
+  ],
+  [
+   "p",
+   "Zawiadomienie nie wskazywało trybu. Właściciele złożyli więc wniosek o wszczęcie uproszczonego postępowania legalizacyjnego i dołączyli dowody daty zakończenia budowy:"
+  ],
+  [
+   "ol",
+   [
+    "archiwalne ortofotomapy z geoportalu (dom widoczny na zdjęciu lotniczym z 2004 r.),",
+    "rachunki za prąd od 2004 r.,",
+    "oświadczenia dwóch sąsiadów,",
+    "wpis w ewidencji budynków."
+   ]
+  ],
+  [
+   "p",
+   "Inspektor przyjął, że od zakończenia budowy minęło co najmniej 20 lat. Postanowieniem nałożył obowiązek przedłożenia dokumentów legalizacyjnych w terminie 90 dni. Właściciele złożyli w terminie oświadczenie o prawie do dysponowania nieruchomością na cele budowlane, geodezyjną inwentaryzację powykonawczą (mapę istniejącego budynku wykonaną przez geodetę) i ekspertyzę techniczną."
+  ],
+  [
+   "p",
+   "W tym czasie sąsiad złożył zażalenie, a potem skargę do sądu administracyjnego. Wojewódzki inspektor nadzoru budowlanego i sąd uznali, że zdjęcie z 2008 r. potwierdza tylko, że dom wtedy stał, a nie że budowę zakończono dopiero wtedy. Ekspertyza wykazała, że stan techniczny domu nie stwarza zagrożenia i pozwala na bezpieczne użytkowanie. Inspektor wydał decyzję o legalizacji. Bez opłaty legalizacyjnej."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "W takiej sprawie rozbiórka nie jest pierwszym pytaniem. Pierwsze pytania są dwa:"
+  ],
+  [
+   "ol",
+   [
+    "Kiedy zakończono budowę i czy da się to udowodnić?",
+    "Czy w sprawie nie zapadło już rozstrzygnięcie, które zamyka tryb uproszczony?"
+   ]
+  ],
+  [
+   "p",
+   "Kiedy dostaję do przejrzenia akta z nadzoru budowlanego w sprawie starego domu, zaczynam od drugiego pytania. Szukam w aktach postanowienia o wstrzymaniu budowy i decyzji o nakazie rozbiórki oraz ich dat. Dopiero potem zbieram dowody na datę zakończenia budowy. Jeżeli przeszkoda istnieje, nawet najlepsze ortofotomapy nie pomogą."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Podstawą jest art. 49f ust. 1 Prawa budowlanego. W przypadku stwierdzenia budowy obiektu budowlanego lub jego części bez wymaganej decyzji o pozwoleniu na budowę albo bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu do tego zgłoszenia:"
+  ],
+  [
+   "quote",
+   "„– jeżeli od zakończenia budowy upłynęło co najmniej 20 lat, organ nadzoru budowlanego wszczyna uproszczone postępowanie legalizacyjne.”"
+  ],
+  [
+   "p",
+   "Według art. 53a ust. 2 właściciel może wystąpić do organu nadzoru budowlanego z żądaniem wszczęcia uproszczonego postępowania legalizacyjnego. Wniosek składa się w postaci papierowej albo przez portal e-Budownictwo (art. 53a ust. 3). Przy domach ukończonych przed 1.01.1995 r. inspektor nie wszczyna trybu uproszczonego sam. Trzeba złożyć żądanie (art. 49f ust. 2 w zw. z art. 103 ust. 2)."
+  ],
+  [
+   "p",
+   "Co trzeba złożyć, mówi art. 49g. Organ nakłada postanowieniem obowiązek przedłożenia dokumentów legalizacyjnych:"
+  ],
+  [
+   "quote",
+   "„w terminie niekrótszym niż 60 dni od dnia jego doręczenia.”"
+  ],
+  [
+   "p",
+   "Dokumenty legalizacyjne to (art. 49g ust. 2):"
+  ],
+  [
+   "ol",
+   [
+    "oświadczenie o prawie do dysponowania nieruchomością na cele budowlane (art. 32 ust. 4 pkt 2),",
+    "geodezyjna inwentaryzacja powykonawcza obiektu budowlanego,",
+    "ekspertyza techniczna sporządzona przez osobę z odpowiednimi uprawnieniami budowlanymi, wskazująca, czy stan techniczny obiektu nie stwarza zagrożenia dla życia lub zdrowia ludzi oraz pozwala na bezpieczne użytkowanie zgodne z dotychczasowym lub zamierzonym sposobem użytkowania."
+   ]
+  ],
+  [
+   "p",
+   "Na to postanowienie przysługuje zażalenie (art. 49g ust. 3)."
+  ],
+  [
+   "p",
+   "W trybie uproszczonym organ sprawdza tylko kompletność dokumentów i to, co wynika z ekspertyzy (art. 49h ust. 1). Nie bada zgodności domu z planem miejscowym ani z warunkami zabudowy."
+  ],
+  [
+   "p",
+   "Na końcu są tylko dwie możliwe decyzje (art. 49i ust. 1):"
+  ],
+  [
+   "ol",
+   [
+    "decyzja o legalizacji, gdy dokumenty są kompletne, a ekspertyza jest pozytywna,",
+    "decyzja o nakazie rozbiórki, gdy dokumentów nie przedłożono w terminie, nie usunięto niekompletności albo ekspertyza wykazała zagrożenie."
+   ]
+  ],
+  [
+   "p",
+   "Art. 49i ust. 2: „Decyzja o legalizacji stanowi podstawę użytkowania obiektu budowlanego.”"
+  ],
+  [
+   "p",
+   "Opłaty legalizacyjnej w trybie uproszczonym nie ma. Przepisy art. 49f–49i jej nie przewidują."
+  ],
+  [
+   "p",
+   "Są też dwie przeszkody. Pierwsza to art. 49f ust. 5:"
+  ],
+  [
+   "quote",
+   "„Nie można wszcząć uproszczonego postępowania legalizacyjnego, o którym mowa w ust. 1, jeżeli termin, o którym mowa w ust. 1, upłynął po dniu wydania postanowienia o wstrzymaniu budowy, o którym mowa w art. 48 ust. 1.”"
+  ],
+  [
+   "p",
+   "Druga to art. 32 ustawy z 13.02.2020 o zmianie ustawy – Prawo budowlane, która wprowadziła tryb uproszczony od 19.09.2020:"
+  ],
+  [
+   "quote",
+   "„Nie można wszcząć uproszczonego postępowania legalizacyjnego (...) w stosunku do obiektów budowlanych, do których wydano przed dniem wejścia w życie niniejszej ustawy decyzję o nakazie rozbiórki.”"
+  ],
+  [
+   "p",
+   "Osobno trzeba sprawdzić stare postępowania. Sprawy wszczęte i niezakończone przed 19.09.2020 toczą się według przepisów dawnych (art. 25 tej ustawy). NSA przyjmuje jednak, że tryb uproszczony jest nowym, odrębnym postępowaniem. Może mieć pierwszeństwo przed starym, jeżeli spełniono jego warunki i nie ma przeszkody ustawowej, np. z art. 32 (II OSK 2453/24)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Data zakończenia budowy: WSA w Gliwicach, wyrok z 25.09.2025, II SA/Gl 596/25.** Właścicielka budynku gospodarczego postawionego bez pozwolenia podała rok budowy 1989. Sąsiadka twierdziła, że budynek powstał ok. 2012 r., i pokazała zdjęcie z Google Street View z tego roku. Wojewódzki inspektor ustalił z archiwalnej ortofotomapy, że budynek był widoczny już w 2004 r. Sąd oddalił skargę sąsiadki na postanowienie o obowiązku przedłożenia dokumentów. Napisał: „Dowodem mogą być także wydruki ze stron internetowych czy zdjęcia z witryny geoportal.” Oraz: „Wydruk z mapy serwisu internetowego google street view nie potwierdza, że dopiero w 2012 r. budowa budynku gospodarczego została zakończona, lecz potwierdza tylko istnienie w tej dacie spornego budynku.”"
+  ],
+  [
+   "p",
+   "**Brak jednego dokumentu: WSA w Kielcach, wyrok z 26.03.2026, II SA/Ke 36/26.** Na przełomie 2003 i 2004 r. dawny budynek gospodarczy przystosowano bez pozwolenia na domek letniskowy. Sąd przyjął: „W niniejszej sprawie bezsporne jest, że budynek powstał bez wymaganego pozwolenia na budowę ponad 20 lat temu (2003 r.), a zatem podlegał uproszczonej procedurze legalizacyjnej.” Użytkownik złożył inwentaryzację i ekspertyzę, ale nie złożył oświadczenia o prawie do dysponowania nieruchomością. Działka nie należała do niego. Inspektor nakazał rozbiórkę. Sąd potwierdził, że nieprzedstawienie dokumentów w terminie „obliguje organ - na podstawie art. 49i ust. 1 pkt 2 P.b. - do wydania decyzji o nakazie rozbiórki.” Decyzje uchylił z innego powodu: organy pominęły toczące się postępowanie o wpis obszaru do rejestru zabytków."
+  ],
+  [
+   "p",
+   "**Stary nakaz rozbiórki: NSA, wyrok z 19.03.2026, II OSK 2453/24.** Dom jednorodzinny wybudowano w 1998 r. bez pozwolenia. Inspektor wstrzymał roboty w 2017 r., a 20.11.2019 r. nakazał rozbiórkę. Odwołanie od nakazu czekało zawieszone u wojewódzkiego inspektora. W 2023 r. właścicielka chciała trybu uproszczonego. Organy odmówiły wszczęcia, a sądy to potwierdziły. NSA wyjaśnił: „Ustawodawca wprowadził korzystniejszą ścieżkę legalizacyjną dla obiektów istniejących od co najmniej 20 lat, ale wyłączył ją wobec tych obiektów, co do których przed dniem wejścia w życie nowelizacji zapadło już rozstrzygnięcie o nakazie rozbiórki.” I dodał: „art. 32 zm.P.b. nie uzależnia zakazu wszczęcia uproszczonego postępowania legalizacyjnego od ostateczności ani od wykonalności nakazu rozbiórki.”"
+  ],
+  [
+   "p",
+   "Nie znalazłem orzeczeń podważających samą zasadę. Spory przegrywa się na przeszkodach ustawowych i na dokumentach."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy PINB wszczął postępowanie"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź akta.** Czy w sprawie wydano postanowienie o wstrzymaniu budowy (art. 48 ust. 1)? Jeżeli tak, w jakiej dacie i czy 20 lat od zakończenia budowy minęło przed nią? Czy przed 19.09.2020 wydano nakaz rozbiórki, nawet nieostateczny, i czy nadal pozostaje w obrocie (nie został uchylony)? Czy postępowanie wszczęto przed 19.09.2020?",
+    "**Ustal datę zakończenia budowy.** Liczy się zakończenie prac budowlanych. Zbierz dowody: archiwalne ortofotomapy z geoportalu, stare zdjęcia, rachunki za media, oświadczenia sąsiadów, wpis w ewidencji budynków.",
+    "**Złóż wniosek o wszczęcie uproszczonego postępowania legalizacyjnego** (art. 53a ust. 2). Dołącz dowody daty.",
+    "**Po postanowieniu z art. 49g od razu zamów geodetę i ekspertyzę.** Termin to co najmniej 60 dni, a inwentaryzacja i ekspertyza wymagają czasu.",
+    "**Sprawdź, kto podpisze oświadczenie o prawie do dysponowania nieruchomością.** W sprawie II SA/Ke 36/26 zabrakło właśnie tego dokumentu.",
+    "**Czytaj każde postanowienie o niekompletności** (art. 49h ust. 2) i wykonaj je w terminie. Niewykonanie oznacza nakaz rozbiórki."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli ekspertyza wykaże zagrożenie, inspektor nakaże rozbiórkę (art. 49i ust. 1 pkt 2 lit. c)."
+  ],
+  [
+   "h2",
+   "6. Kiedy uproszczona legalizacja samowoli budowlanej odpada"
+  ],
+  [
+   "p",
+   "Jeżeli zadziała przeszkoda z art. 49f ust. 5 albo z art. 32 ustawy z 2020 r., zostaje tryb zwykły. Różnice są duże:"
+  ],
+  [
+   "table",
+   [
+    [
+     "",
+     "Tryb uproszczony",
+     "Tryb zwykły"
+    ],
+    [
+     "Początek",
+     "wszczęcie z urzędu albo wniosek właściciela (budowa zakończona przed 1995 r.: tylko na żądanie)",
+     "postanowienie o wstrzymaniu budowy (art. 48 ust. 1)"
+    ],
+    [
+     "Termin",
+     "co najmniej 60 dni na dokumenty",
+     "30 dni na wniosek o legalizację od doręczenia postanowienia (art. 48a ust. 1)"
+    ],
+    [
+     "Opłata legalizacyjna",
+     "brak",
+     "dom jednorodzinny: 500 zł × 50 × 2,0 × 1,0 = 50 000 zł"
+    ],
+    [
+     "Co sprawdza organ",
+     "kompletność i ekspertyzę",
+     "m.in. kompletność projektu budowlanego i zgodność z przepisami (art. 49 ust. 1)"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Kwota 50 000 zł wynika z art. 49d ust. 1 pkt 1 i art. 59f ust. 2 Prawa budowlanego oraz z kategorii I załącznika (budynki mieszkalne jednorodzinne). Piszę o trybie zwykłym szerzej w tekście Samowola budowlana: legalizacja zwykła i uproszczona po 20 latach, koszty i kary."
+  ],
+  [
+   "p",
+   "Reforma planistyczna (plan ogólny, obszar uzupełnienia zabudowy) nie ma znaczenia dla trybu uproszczonego. Ma je w trybie zwykłym. Tryb uproszczony nie dotyczy też obiektów budowlanych na działkach w rodzinnych ogrodach działkowych (art. 13b ustawy o rodzinnych ogrodach działkowych)."
+  ],
+  [
+   "p",
+   "Jeżeli sprawa doszła już do decyzji o rozbiórce, czytaj tekst Nakaz rozbiórki samowoli budowlanej: kiedy PINB go wydaje i jak się bronić."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy po 20 latach samowola legalizuje się sama?"
+  ],
+  [
+   "p",
+   "Nie. Po 20 latach od zakończenia budowy zmienia się tylko tryb. Legalizacja wymaga decyzji inspektora po złożeniu trzech dokumentów i pozytywnej ekspertyzy."
+  ],
+  [
+   "h3",
+   "Od kiedy liczę 20 lat?"
+  ],
+  [
+   "p",
+   "Od zakończenia budowy, czyli od zakończenia prac budowlanych. Jeżeli sąsiad kwestionuje datę, organ ustala ją na podstawie wszystkich dowodów, także ortofotomap z geoportalu (II SA/Gl 596/25)."
+  ],
+  [
+   "h3",
+   "Czy zapłacę opłatę legalizacyjną?"
+  ],
+  [
+   "p",
+   "W trybie uproszczonym nie. Przepisy jej nie przewidują. Płacisz za geodetę i ekspertyzę. W trybie zwykłym opłata za dom jednorodzinny wynosi 50 000 zł."
+  ],
+  [
+   "h3",
+   "Kupiłem dom z samowolą. Czy mogę sam złożyć wniosek?"
+  ],
+  [
+   "p",
+   "Tak. Właściciel lub zarządca obiektu może żądać wszczęcia uproszczonego postępowania legalizacyjnego (art. 53a ust. 2). Przepis mówi o właścicielu obiektu, a nie o osobie, która go zbudowała."
+  ],
+  [
+   "h3",
+   "Co, jeśli PINB wstrzymał budowę kilka lat temu?"
+  ],
+  [
+   "p",
+   "Jeżeli 20 lat od zakończenia budowy upłynęło po dniu wydania postanowienia o wstrzymaniu budowy, trybu uproszczonego nie wszczyna się (art. 49f ust. 5). Zostaje tryb zwykły."
+  ]
+ ]
+},
+{
  "slug": "wykonawca-porzucil-budowe-odstapienie-zwrot-zaliczki",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz umowę albo korespondencję z wykonawcą, potwierdzenia wpłat i zdjęcia budowy, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
  "title": "Wykonawca porzucił budowę domu po stanie zerowym. Odstąpienie od umowy i zwrot zaliczki",
@@ -41989,6 +52233,584 @@ window.BLOG.push(
   [
    "p",
    "Dopiero gdy inwestor nie zapłaci po skutecznym wezwaniu, zwykle od dnia po upływie terminu z wezwania. Nie od terminu z faktury wystawionej generalnemu wykonawcy (SN, II CSKP 108/25)."
+  ]
+ ]
+},
+{
+ "slug": "sasiad-buduje-za-blisko-granicy-pinb",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zdjęcia budowy z datami, szkic z odległością od granicy oraz pisma z PINB, jeżeli je masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Sąsiad buduje za blisko granicy bez zgłoszenia. Jak PINB wstrzymuje budowę",
+ "metaTitle": "Sąsiad buduje za blisko granicy: co zrobi PINB",
+ "metaDesc": "Sąsiad stawia budynek gospodarczy 1 m od granicy bez zgłoszenia. Pokazuję, jak zawiadomić PINB, co daje wstrzymanie budowy i kiedy grozi rozbiórka.",
+ "excerpt": "Sąsiad stawia budynek gospodarczy metr od Twojego płotu i nie zgłosił budowy. Pokazuję, jak działa PINB, legalizacja i co możesz zrobić jako sąsiad.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "sąsiad buduje za blisko granicy",
+  "budynek gospodarczy",
+  "PINB",
+  "wstrzymanie budowy",
+  "samowola budowlana",
+  "odległość od granicy"
+ ],
+ "cover": "/assets/blog-sasiad-buduje-za-blisko-granicy-pinb.jpg",
+ "coverAlt": "Okładka wpisu: „Metr od płotu – bez zgłoszenia?”, obok budowany murowany budynek gospodarczy tuż przy ogrodzeniu sąsiedniej działki",
+ "related": [
+  "nadzor-budowlany-pinb"
+ ],
+ "faq": [
+  {
+   "q": "Czy sąsiad może postawić budynek gospodarczy 1 m od granicy?",
+   "a": "Co do zasady nie. Budynek gospodarczy może stać przy samej granicy albo co najmniej 1,5 m od niej, ścianą bez okna i drzwi, jeżeli ma najwyżej 7 m długości i 3,5 m wysokości (§ 11 ust. 3 pkt 3 lit. c rozporządzenia). W innych przypadkach obowiązuje 3 m albo 4 m."
+  },
+  {
+   "q": "Czy budynek gospodarczy do 35 m² wymaga zgłoszenia?",
+   "a": "Tak, jeżeli jest wolno stojący i parterowy (art. 29 ust. 1 pkt 14 Prawa budowlanego). Bez zgłoszenia można postawić m.in. parterowy budynek gospodarczy do 35 m² związany z produkcją rolną, na istniejącej działce siedliskowej, o rozpiętości konstrukcji do 4,80 m, a także wiatę do 50 m² przy domu (art. 29 ust. 2)."
+  },
+  {
+   "q": "Czy wstrzymanie budowy oznacza rozbiórkę?",
+   "a": "Nie. Postanowienie o wstrzymaniu budowy otwiera drogę do legalizacji. Rozbiórka grozi, jeżeli sąsiad nie złoży wniosku, nie dostarczy dokumentów, nie usunie nieprawidłowości, nie zapłaci opłaty albo buduje dalej (art. 49e)."
+  },
+  {
+   "q": "Co zrobić, gdy PINB nie reaguje na zawiadomienie?",
+   "a": "Poproś na piśmie o informację, czy wszczęto postępowanie, i o uznanie Cię za stronę. Ponaglenie do wojewódzkiego inspektora nadzoru budowlanego przysługuje stronie po upływie terminu z art. 35 k.p.a., do którego nie wlicza się terminów na czynności sąsiada (art. 35 § 5 i art. 37 k.p.a.)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "W sobotę rano za płotem pracuje betoniarka. W poniedziałek stoi już fundament, metr od Twojego ogrodzenia. Sąsiad buduje za blisko granicy, a mówi, że to „tylko budynek gospodarczy” i że na taki nic nie trzeba."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Nie zawsze ma rację. Wolno stojący parterowy budynek gospodarczy do 35 m² wymaga zgłoszenia. Metr od granicy co do zasady nie pozwalają go postawić ani nowe, ani stare warunki techniczne. Pokażę na przykładzie, co w takiej sytuacji robi nadzór budowlany, jak rozstrzygają sądy i co możesz zrobić Ty."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Właścicielka domu na przedmieściu zauważa, że sąsiad wylewa fundament pod murowany budynek gospodarczy o powierzchni ok. 30 m². Budynek stoi 1 m od jej ogrodzenia. W ścianie od jej strony są drzwi i małe okno. Woda z dachu ma spływać w stronę jej działki."
+  ],
+  [
+   "p",
+   "W starostwie dowiaduje się, że sąsiad nie zgłosił tej budowy. Pisze do powiatowego inspektora nadzoru budowlanego (PINB) zawiadomienie. Dołącza zdjęcia z datami i szkic z odległością od granicy. Prosi o informację o wszczęciu postępowania i o uznanie jej za stronę."
+  ],
+  [
+   "p",
+   "PINB przeprowadza oględziny, wszczyna postępowanie z urzędu i wstrzymuje budowę. Sąsiad składa wniosek o legalizację. PINB nakłada na niego obowiązek przedłożenia dokumentów legalizacyjnych w terminie co najmniej 60 dni, a na jego prośbę raz termin przedłuża. Projektant odmawia: zgodnego z przepisami projektu z budynkiem 1 m od granicy nie sporządzi. Sąsiad dokumentów nie składa, pisze tylko, że przerobi budynek na altanę."
+  ],
+  [
+   "p",
+   "PINB wydaje decyzję o rozbiórce. Wojewódzki inspektor nadzoru budowlanego ją utrzymuje. Sąd administracyjny oddala skargę sąsiada: brak dokumentów w terminie oznacza rozbiórkę, a organ nie ma tu swobody."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Ludzie pytają zwykle, czy sąsiad może postawić budynek metr od granicy. To ważne pytanie, ale nie pierwsze."
+  ],
+  [
+   "p",
+   "Kiedy analizuję sprawę sąsiada, który buduje za blisko granicy, najpierw sprawdzam, czy budowa była zgłoszona. Od tego zależy, który przepis stosuje PINB i jak sprawa może się skończyć."
+  ],
+  [
+   "ol",
+   [
+    "**Nie było zgłoszenia, a było wymagane.** To samowola budowlana. PINB działa z art. 48 Prawa budowlanego, a sąsiad ma szansę na legalizację.",
+    "**Zgłoszenie było, ale budynek stoi inaczej.** Np. w zgłoszeniu 1,5 m od granicy, w naturze 1 m. Wtedy PINB zwykle stosuje art. 50 i 51. Przy zgłoszeniu obiektu, który wymagał pozwolenia (np. ponad 35 m²), ustawa wskazuje art. 50 ust. 1 pkt 3, ale organ może też uznać, że powstał inny obiekt, i zastosować art. 48.",
+    "**Obiekt nie wymagał zgłoszenia.** Np. wiata do 50 m² przy domu, altana albo mały budynek gospodarczy w gospodarstwie rolnym spełniający warunki z art. 29 ust. 2 pkt 1 lit. a (opisuję je w pytaniach na końcu). Wtedy też wchodzi w grę art. 50 i 51."
+   ]
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Kiedy budynek gospodarczy wymaga zgłoszenia.** Art. 29 ust. 1 pkt 14 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Nie wymaga decyzji o pozwoleniu na budowę, natomiast wymaga zgłoszenia, o którym mowa w art. 30, budowa: (…) 14) wolno stojących: a) parterowych budynków gospodarczych, b) garaży, c) wiat – o powierzchni zabudowy do 35 m2, przy czym łączna liczba tych obiektów na działce nie może przekraczać dwóch na każde 500 m2 powierzchni działki”"
+  ],
+  [
+   "p",
+   "Zgłoszenia dokonuje się przed rozpoczęciem robót, a organ ma 21 dni na sprzeciw (art. 30 ust. 5)."
+  ],
+  [
+   "p",
+   "**Co robi PINB przy budowie bez zgłoszenia.** Art. 48 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Organ nadzoru budowlanego wydaje postanowienie o wstrzymaniu budowy w przypadku obiektu budowlanego lub jego części będącego w budowie albo wybudowanego: 1) bez wymaganej decyzji o pozwoleniu na budowę albo 2) bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu do tego zgłoszenia.”"
+  ],
+  [
+   "p",
+   "Postanowienie wydaje się także po zakończeniu budowy, a przysługuje na nie zażalenie (art. 48 ust. 4 i 5)."
+  ],
+  [
+   "p",
+   "**Jak daleko od granicy.** Od 1.12.2026 odległości reguluje nowe rozporządzenie w sprawie warunków technicznych (Dz.U. 2026 poz. 1579). Zasada z § 11 ust. 1: budynek sytuuje się co najmniej 3 m od granicy działki, jeżeli plan miejscowy albo inne przepisy nie wymagają innej odległości. Jeżeli w ścianie zwróconej w stronę granicy jest okno lub drzwi, odległość wynosi co najmniej 4 m (§ 11 ust. 2 pkt 1)."
+  ],
+  [
+   "p",
+   "Wyjątek dla budynku gospodarczego w zabudowie jednorodzinnej i zagrodowej to § 11 ust. 3 pkt 3 lit. c:"
+  ],
+  [
+   "quote",
+   "„sytuowanie wolno stojącego budynku gospodarczego lub wolno stojącego garażu o długości niewiększej niż 7 m i wysokości niewiększej niż 3,5 m bezpośrednio przy granicy tej działki budowlanej lub w odległości niemniejszej niż 1,5 m ścianą bez okna, drzwi lub elementu doświetlającego.”"
+  ],
+  [
+   "p",
+   "Czyli są dwie możliwości: przy samej granicy albo co najmniej 1,5 m od niej, ścianą bez otworów. Metr od granicy nie mieści się w żadnej z nich. Tak samo było w starym rozporządzeniu z 2002 r. (§ 12 ust. 4 pkt 3), tylko że budynek przy granicy mógł mieć najwyżej 6,5 m długości i 3 m wysokości. Jest jeszcze § 11 ust. 5: budynku gospodarczego nie sytuuje się ścianą z oknem lub drzwiami bliżej niż 8 m od ściany istniejącego budynku mieszkalnego na sąsiedniej działce."
+  ],
+  [
+   "p",
+   "**Co dalej po wstrzymaniu.** Inwestor, właściciel lub zarządca ma 30 dni od doręczenia postanowienia na wniosek o legalizację, a po zażaleniu od dnia, w którym postanowienie stało się ostateczne (art. 48a ust. 1 i 3). Potem PINB nakłada obowiązek przedłożenia dokumentów legalizacyjnych w terminie niekrótszym niż 60 dni (art. 48b ust. 1). Są to m.in. zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z planem miejscowym albo z decyzją o warunkach zabudowy oraz projekt zagospodarowania działki, czyli rysunek pokazujący, gdzie stoi budynek (art. 48b ust. 3)."
+  ],
+  [
+   "p",
+   "Art. 49 ust. 1 pkt 2 każe PINB sprawdzić:"
+  ],
+  [
+   "quote",
+   "„zgodność projektu zagospodarowania działki lub terenu z przepisami ustawy, w tym zgodność z przepisami techniczno-budowlanymi; jeżeli budowa została zakończona, sprawdza się zgodność z przepisami obowiązującymi w chwili zakończenia budowy.”"
+  ],
+  [
+   "p",
+   "Projekt z budynkiem 1 m od granicy nie jest zgodny z warunkami technicznymi. PINB wydaje wtedy postanowienie o usunięciu nieprawidłowości w dokumentach legalizacyjnych (art. 49 ust. 1a). Legalizuje się jednak budynek taki, jaki stoi. Fundamentu postawionego metr od granicy nie przesunie się samym projektem. Opłata legalizacyjna za budynek gospodarczy z art. 29 ust. 1 pkt 14 wynosi 5000 zł (art. 49d ust. 1 pkt 2 lit. a)."
+  ],
+  [
+   "p",
+   "**Kiedy rozbiórka.** Art. 49e wylicza sytuacje, w których PINB wydaje decyzję o rozbiórce. Dla sąsiada najważniejsze są cztery:"
+  ],
+  [
+   "quote",
+   "„1) niezłożenia wniosku o legalizację w wymaganym terminie; (…) 3) nieprzedłożenia, w wyznaczonym terminie, dokumentów legalizacyjnych; 4) niewykonania, w wyznaczonym terminie, postanowienia o usunięciu nieprawidłowości w dokumentach legalizacyjnych; (…) 6) kontynuowania budowy pomimo postanowienia o wstrzymaniu budowy.”"
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Przy granicy albo 1,5 m od niej, nic pośrodku.** NSA w wyroku z 7.05.2014, II OSK 2920/12, zajmował się budynkiem gospodarczym, który według zgłoszenia miał stać 1,5 m od granicy, a stanął 1,33–1,39 m od ogrodzenia. Nadzór budowlany nakazał inwestorce roboty: skrócić budynek i postawić ścianę od strony sąsiadki bezpośrednio przy granicy, jako ścianę przeciwpożarową. Inwestorka twierdziła, że „bezpośrednio przy granicy” to każda odległość od 0 do 1,5 m. NSA oddalił jej skargę kasacyjną:"
+  ],
+  [
+   "quote",
+   "„Podkreślenie bezpośredniości usytuowania ściany przy granicy wyklucza więc przedstawione w skardze kasacyjnej rozumienie tego przepisu, aby ściana taka mogła być usytuowana w dowolnej odległości od granicy, byleby mieściła się w przedziale od 0-1,5 m.”"
+  ],
+  [
+   "p",
+   "Wyrok dotyczył starego rozporządzenia z 2002 r., ale nowy § 11 ust. 3 używa tej samej alternatywy, więc teza zachowuje znaczenie."
+  ],
+  [
+   "p",
+   "**Brak dokumentów w terminie to rozbiórka.** WSA w Gliwicach w wyroku z 11.03.2025, II SA/Gl 1285/24, oceniał budynek gospodarczy o powierzchni ok. 36 m², postawiony bez pozwolenia i bez zgłoszenia 0,76–0,86 m od granicy, z drzwiami od strony sąsiada. PINB dwa razy przedłużył termin na dokumenty legalizacyjne. Inwestor ich nie złożył, prosił tylko, by nie nakazywać rozbiórki, bo przerobi budynek na altanę. PINB nakazał rozbiórkę (art. 49e pkt 3), wojewódzki inspektor utrzymał decyzję, a WSA oddalił skargę:"
+  ],
+  [
+   "quote",
+   "„Przepisy art. 48 pr.b. mają charakter związany i nie pozostawiają organom nadzoru budowlanego żadnego luzu decyzyjnego.”"
+  ],
+  [
+   "p",
+   "Organ odrzucił też argument, że był to budynek rolniczy bez formalności: miał ponad 35 m², a jego obszar oddziaływania wychodził poza działkę inwestora. Sąd podzielił ocenę, że budynek wymagał pozwolenia."
+  ],
+  [
+   "p",
+   "**Linia przeciwna.** Nie znalazłem orzeczeń, które dopuszczałyby odległość pośrednią, między granicą a 1,5 m. Inwestorzy twierdzą zwykle, że „bezpośrednio przy granicy” znaczy „do 1,5 m” albo że budynek nie wymagał formalności. W obu sprawach te argumenty nie przeszły."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy sąsiad buduje za blisko granicy"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź, czy było zgłoszenie.** Zapytaj w wydziale architektury starostwa albo urzędu miasta na prawach powiatu.",
+    "**Udokumentuj budowę.** Zdjęcia z datami, pomiar odległości od granicy (najlepiej od znaków granicznych), okna i drzwi w ścianie od Twojej strony, spływ wody z dachu.",
+    "**Zawiadom PINB na piśmie.** Podaj adres działki, opis budynku, odległość od granicy i informację, że zgłoszenia nie było. Wnieś o kontrolę. Samo zawiadomienie nie wszczyna postępowania. To sygnał, po którym PINB sprawdza budowę i wszczyna postępowanie z urzędu (art. 61 § 1 k.p.a.). Poproś o zawiadomienie Cię o wszczęciu postępowania.",
+    "**Wnieś o uznanie za stronę.** Stroną jest każdy, czyjego interesu prawnego dotyczy postępowanie (art. 28 k.p.a.). Twój interes wynika z tego, że budynek narusza odległość od Twojej granicy. Gdyby stał przy granicy albo 1,5 m od niej, przepis wprost obejmowałby Twoją działkę obszarem oddziaływania obiektu, czyli terenem, na którym budynek ogranicza zabudowę (§ 11 ust. 10 rozporządzenia). Strona dostaje postanowienia i decyzje i może je zaskarżać.",
+    "**Pilnuj terminów sąsiada.** 30 dni na wniosek o legalizację, co najmniej 60 dni na dokumenty, termin na usunięcie nieprawidłowości, opłata 5000 zł. Każde zaniedbanie to podstawa do rozbiórki z art. 49e.",
+    "**Ponaglaj we właściwym momencie.** PINB powinien załatwić sprawę w miesiącu od wszczęcia, a sprawę szczególnie skomplikowaną w dwóch miesiącach (art. 35 § 3 k.p.a.). Nie wlicza się do tego terminów przewidzianych w przepisach na dokonanie czynności (art. 35 § 5), a w legalizacji biegnie ich kilka. Ponaglenie ma sens, gdy terminy sąsiada minęły, a PINB nadal nie wydaje decyzji, np. o rozbiórce. Strona składa je do wojewódzkiego inspektora nadzoru budowlanego za pośrednictwem PINB (art. 37 § 1 i § 3 pkt 1 k.p.a.). Ponaglenie przedwczesne organ pozostawi bez rozpoznania (art. 37 § 3a)."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję zawiadomienie do PINB w takiej sprawie, zaczynam od szkicu z odległością w metrach i od informacji o braku zgłoszenia. To dwa fakty, które organ może sprawdzić od razu na oględzinach."
+  ],
+  [
+   "p",
+   "Sama odległość od granicy to szerszy temat. Piszę o nim w tekście Odległość od granicy działki: dom 3 czy 4 metry, ściana bez okien i zgoda sąsiada."
+  ],
+  [
+   "h2",
+   "6. Na co uważać"
+  ],
+  [
+   "p",
+   "**Które warunki techniczne.** Nowe rozporządzenie obowiązuje od 1.12.2026. Przy wniosku o legalizację złożonym wcześniej stosuje się stare w brzmieniu z 20.09.2026, chyba że inwestor wniesie o nowe (§ 394 ust. 1 pkt 4 i ust. 2). Stare warunki dopuszcza też przez 18 miesięcy art. 102a Prawa budowlanego. Przy 1 m od granicy wynik jest ten sam: ani stary, ani nowy przepis na to co do zasady nie pozwala."
+  ],
+  [
+   "p",
+   "**Brak planu miejscowego.** Budynek gospodarczy z art. 29 ust. 1 pkt 14 nie jest zwolniony z decyzji o warunkach zabudowy (art. 59 ust. 2a u.p.z.p.). Bez planu miejscowego legalizacja wymaga zaświadczenia o zgodności z taką decyzją (art. 48b ust. 3 pkt 1). Na wniosek złożony od 1.09.2026 decyzję o warunkach zabudowy wydaje się tylko w gminie z planem ogólnym. Jeżeli gmina nie ma ani planu miejscowego, ani ogólnego, a sąsiad nie ma decyzji wydanej na wcześniejszy wniosek, zaświadczenia nie uzyska. Brak dokumentów w terminie prowadzi do rozbiórki (art. 49e pkt 3)."
+  ],
+  [
+   "p",
+   "**Samowola sprzed 20 lat.** Jeżeli od zakończenia budowy upłynęło co najmniej 20 lat, PINB wszczyna uproszczone postępowanie legalizacyjne (art. 49f ust. 1). Szczegółowo opisuję je w tekście Samowola budowlana: legalizacja zwykła i uproszczona po 20 latach, koszty i kary."
+  ],
+  [
+   "p",
+   "**Woda, cień, hałas.** Spływ wody z dachu na Twoją działkę to także sprawa cywilna, niezależna od postępowania przed PINB. Piszę o tym w tekście Hałas, dym i drzewo sąsiada: co możesz zrobić przy immisjach, gałęziach i korzeniach."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy sąsiad może postawić budynek gospodarczy 1 m od granicy?"
+  ],
+  [
+   "p",
+   "Co do zasady nie. Budynek gospodarczy może stać przy samej granicy albo co najmniej 1,5 m od niej, ścianą bez okna i drzwi, jeżeli ma najwyżej 7 m długości i 3,5 m wysokości (§ 11 ust. 3 pkt 3 lit. c rozporządzenia). W innych przypadkach obowiązuje 3 m albo 4 m."
+  ],
+  [
+   "h3",
+   "Czy budynek gospodarczy do 35 m² wymaga zgłoszenia?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli jest wolno stojący i parterowy (art. 29 ust. 1 pkt 14 Prawa budowlanego). Bez zgłoszenia można postawić m.in. parterowy budynek gospodarczy do 35 m² związany z produkcją rolną, na istniejącej działce siedliskowej, o rozpiętości konstrukcji do 4,80 m, a także wiatę do 50 m² przy domu (art. 29 ust. 2)."
+  ],
+  [
+   "h3",
+   "Czy wstrzymanie budowy oznacza rozbiórkę?"
+  ],
+  [
+   "p",
+   "Nie. Postanowienie o wstrzymaniu budowy otwiera drogę do legalizacji. Rozbiórka grozi, jeżeli sąsiad nie złoży wniosku, nie dostarczy dokumentów, nie usunie nieprawidłowości, nie zapłaci opłaty albo buduje dalej (art. 49e)."
+  ],
+  [
+   "h3",
+   "Co zrobić, gdy PINB nie reaguje na zawiadomienie?"
+  ],
+  [
+   "p",
+   "Poproś na piśmie o informację, czy wszczęto postępowanie, i o uznanie Cię za stronę. Ponaglenie do wojewódzkiego inspektora nadzoru budowlanego przysługuje stronie po upływie terminu z art. 35 k.p.a., do którego nie wlicza się terminów na czynności sąsiada (art. 35 § 5 i art. 37 k.p.a.)."
+  ]
+ ]
+},
+{
+ "slug": "dom-do-70-m2-sprzeciw-sasiada",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz zdjęcia budowy z datami, szkic z odległością od granicy oraz pisma ze starostwa albo PINB, jeżeli je masz, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy.",
+ "title": "Dom do 70 m² bez pozwolenia a sprzeciw sąsiada. Co może nadzór budowlany",
+ "metaTitle": "Dom do 70 m² a sprzeciw sąsiada: co może nadzór budowlany",
+ "metaDesc": "Przy domu do 70 m² starosta nie wnosi sprzeciwu. Pokazuję, co może zrobić sąsiad, kiedy działa nadzór budowlany i dlaczego ryzyko ponosi inwestor.",
+ "excerpt": "Zgłoszenia domu do 70 m² nie da się zaskarżyć u starosty. Pokazuję, jak sąsiad może uruchomić nadzór budowlany i kiedy taka budowa wymaga pozwolenia.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "dom do 70 m2",
+  "sprzeciw sąsiada",
+  "zgłoszenie budowy",
+  "nadzór budowlany",
+  "obszar oddziaływania",
+  "samowola budowlana",
+  "art. 29 ust. 1 pkt 1a Prawa budowlanego"
+ ],
+ "cover": "/assets/blog-dom-do-70-m2-sprzeciw-sasiada.jpg",
+ "coverAlt": "Okładka wpisu: „Dom 70 m² – a sąsiad?”, obok budowany mały dom przy łące na skraju wsi",
+ "related": [
+  "pozwolenie-na-budowe",
+  "nadzor-budowlany-pinb"
+ ],
+ "faq": [
+  {
+   "q": "Czy mogę złożyć sprzeciw od zgłoszenia domu do 70 m² sąsiada?",
+   "a": "Nie w starostwie. Starosta nie wnosi sprzeciwu do takiego zgłoszenia (art. 30 ust. 5j Prawa budowlanego). Możesz zawiadomić nadzór budowlany i wnieść o uznanie Cię za stronę."
+  },
+  {
+   "q": "Czy sąsiad może zacząć budowę od razu po zgłoszeniu?",
+   "a": "Tak. Do budowy domu do 70 m² można przystąpić po doręczeniu zgłoszenia organowi (art. 30 ust. 5k). Nie czeka się 21 dni."
+  },
+  {
+   "q": "Czy sprzeciw sąsiada zatrzyma budowę domu do 70 m²?",
+   "a": "Sam sprzeciw nie. Budowę może wstrzymać nadzór budowlany, jeżeli ustali, że dom nie spełnia warunków z art. 29 ust. 1 pkt 1a. Dlatego pismo do PINB musi wskazywać konkretny warunek i dowody."
+  },
+  {
+   "q": "Kiedy nadzór budowlany może zakwestionować dom do 70 m²?",
+   "a": "W trakcie budowy może wstrzymać roboty (art. 50 ust. 1 pkt 3). Po zawiadomieniu o zakończeniu budowy ma 14 dni na sprzeciw (art. 54 ust. 1), a postępowanie może wszcząć także później (art. 51 ust. 7)."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Za płotem rusza budowa. Sąsiad mówi, że to dom do 70 m² „na zgłoszenie” i nikt nie może mu tego zabronić. Idziesz do starostwa, żeby złożyć sprzeciw sąsiada wobec zgłoszenia. Słyszysz, że urząd nie może wnieść sprzeciwu, a budowę wolno było zacząć po doręczeniu zgłoszenia."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 2.01.2027."
+  ],
+  [
+   "p",
+   "To prawda tylko w połowie. Przy domu do 70 m² sprzeciw sąsiada u starosty nic nie da, bo starosta nie ma takiego narzędzia. Kontrola jednak nie znika. Przenosi się do nadzoru budowlanego, a ryzyko błędnego zgłoszenia zostaje po stronie inwestora."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestorka ma działkę na skraju wsi, przy łące. Dwa lata wcześniej starała się o pozwolenie na budowę większego domu. Regionalny dyrektor ochrony środowiska (RDOŚ) stwierdził wtedy, że działka leży w obszarze Natura 2000, na chronionym siedlisku łąkowym. Zażądał oceny oddziaływania na ten obszar. Pozwolenia nie dostała."
+  ],
+  [
+   "p",
+   "Wiosną składa w starostwie zgłoszenie budowy wolno stojącego domu jednorodzinnego o powierzchni zabudowy 68 m². Oświadcza, że buduje na własne potrzeby mieszkaniowe. Dzień po doręczeniu zgłoszenia na działkę wjeżdża ekipa."
+  ],
+  [
+   "p",
+   "Sąsiad idzie do starostwa „zaskarżyć zgłoszenie”. Sprzeciwu nie będzie, ale urząd przekazuje swoje wątpliwości powiatowemu inspektorowi nadzoru budowlanego (PINB). Sąsiad pisze też do PINB, ze zdjęciami budowy i informacją o stanowisku RDOŚ."
+  ],
+  [
+   "p",
+   "PINB wzywa inwestorkę i pyta RDOŚ. RDOŚ potwierdza, że przedsięwzięcie wymaga oceny oddziaływania na obszar Natura 2000. Inwestorka nie stawia się na wezwania i buduje dalej. Po skończeniu domu zawiadamia PINB o zakończeniu budowy."
+  ],
+  [
+   "p",
+   "W ciągu 14 dni PINB wnosi sprzeciw. Uznaje, że budowa wymagała pozwolenia na budowę, a nie zgłoszenia (art. 29 ust. 6 Prawa budowlanego). Była więc prowadzona bez wymaganego pozwolenia. Wojewódzki inspektor utrzymuje sprzeciw. Wojewódzki sąd administracyjny (WSA) oddala skargę inwestorki. Naczelny Sąd Administracyjny (NSA) oddala jej skargę kasacyjną, czyli odwołanie od wyroku WSA. Dom stoi, ale nie można go legalnie użytkować. Przed inwestorką postępowanie naprawcze."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Sąsiad pyta zwykle: „jak zaskarżyć zgłoszenie?”. Przy domu do 70 m² to złe pytanie. Starosta nie wydaje tu decyzji, od której przysługuje odwołanie."
+  ],
+  [
+   "p",
+   "Właściwe pytanie brzmi: czy ten dom w ogóle mieści się w trybie z art. 29 ust. 1 pkt 1a Prawa budowlanego. Jeżeli nie, budowa jest prowadzona bez wymaganego pozwolenia na budowę i zajmuje się nią nadzór budowlany."
+  ],
+  [
+   "p",
+   "Kiedy analizuję sprawę sąsiada takiego domu, sprawdzam po kolei warunki z przepisu:"
+  ],
+  [
+   "ol",
+   [
+    "**Budynek wolno stojący.**",
+    "**Nie więcej niż dwie kondygnacje,** np. parter i piętro.",
+    "**Powierzchnia zabudowy do 70 m².** Liczy się rzut zewnętrznych krawędzi budynku na teren, nie powierzchnia użytkowa.",
+    "**Obszar oddziaływania w całości na działce inwestora.**",
+    "**Własne potrzeby mieszkaniowe inwestora.**"
+   ]
+  ],
+  [
+   "p",
+   "Potem sprawdzam przepisy odrębne. To inne ustawy i rozporządzenia, które ograniczają zabudowę: plan miejscowy albo decyzja o warunkach zabudowy, ochrona środowiska, Natura 2000. Sama uciążliwość („zasłoni mi słońce”, „będzie głośno”) to za mało."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "**Dom do 70 m² na zgłoszenie.** Art. 29 ust. 1 pkt 1a Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "„Nie wymaga decyzji o pozwoleniu na budowę, natomiast wymaga zgłoszenia, o którym mowa w art. 30, budowa: (…) 1a) wolno stojących, nie więcej niż dwukondygnacyjnych budynków mieszkalnych jednorodzinnych o powierzchni zabudowy do 70 m², których obszar oddziaływania mieści się w całości na działce lub działkach, na których zostały zaprojektowane, a budowa jest prowadzona w celu zaspokojenia własnych potrzeb mieszkaniowych inwestora”"
+  ],
+  [
+   "p",
+   "Ten tryb obowiązuje od 3.01.2022 (Dz.U. 2021 poz. 1986). Oświadczenie o własnych potrzebach mieszkaniowych inwestor składa pod rygorem odpowiedzialności karnej (art. 30 ust. 2a pkt 6 Prawa budowlanego, art. 233 § 6 k.k.). Za fałszywe oświadczenie grozi od 6 miesięcy do 8 lat pozbawienia wolności (art. 233 § 1 k.k.)."
+  ],
+  [
+   "p",
+   "**Natura 2000 wyłącza zgłoszenie.** Art. 29 ust. 6:"
+  ],
+  [
+   "quote",
+   "„Decyzji o pozwoleniu na budowę wymagają przedsięwzięcia, które wymagają przeprowadzenia oceny oddziaływania na środowisko, oraz przedsięwzięcia wymagające przeprowadzenia oceny oddziaływania na obszar Natura 2000, zgodnie z art. 59 ustawy z dnia 3 października 2008 r. (…), z wyłączeniem przedsięwzięć, o których mowa w ust. 1 pkt 17–19.”"
+  ],
+  [
+   "p",
+   "Czyli jeżeli dom wymaga oceny oddziaływania na obszar Natura 2000, potrzebne jest pozwolenie na budowę. Dlatego inwestorka z kazusu przegrała."
+  ],
+  [
+   "p",
+   "**Bez sprzeciwu starosty.** Art. 30 ust. 5j:"
+  ],
+  [
+   "quote",
+   "„Do zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1a, przepisów ust. 4b zdanie drugie, ust. 5 zdanie drugie i trzecie, ust. 5aa, 5c, 5d i 6–7 nie stosuje się.”"
+  ],
+  [
+   "p",
+   "Starosta nie sprawdza więc projektu i nie ma 21 dni na sprzeciw. Nie może też nałożyć obowiązku uzyskania pozwolenia, nawet z powodu uciążliwości dla terenów sąsiednich (ust. 6–7)."
+  ],
+  [
+   "p",
+   "**Start budowy.** Art. 30 ust. 5k:"
+  ],
+  [
+   "quote",
+   "„Do budowy, o której mowa w art. 29 ust. 1 pkt 1a, można przystąpić po doręczeniu zgłoszenia organowi administracji architektoniczno-budowlanej.”"
+  ],
+  [
+   "p",
+   "Ten organ to w praktyce starosta albo prezydent miasta na prawach powiatu."
+  ],
+  [
+   "p",
+   "**Obszar oddziaływania.** To pojęcie decyduje o sporze z sąsiadem. Art. 3 pkt 20:"
+  ],
+  [
+   "quote",
+   "„obszarze oddziaływania obiektu – należy przez to rozumieć teren wyznaczony w otoczeniu obiektu budowlanego na podstawie przepisów odrębnych, wprowadzających związane z tym obiektem ograniczenia w zabudowie tego terenu”"
+  ],
+  [
+   "p",
+   "Jeżeli z przepisów odrębnych wynikają ograniczenia w zabudowie działki sąsiada, obszar oddziaływania wychodzi poza działkę inwestora. Dom nie spełnia wtedy warunku z pkt 1a. W postępowaniu o pozwolenie na budowę właściciel takiej działki byłby stroną (art. 28 ust. 2)."
+  ],
+  [
+   "p",
+   "**Co może nadzór budowlany.** Przy budowie bez wymaganego pozwolenia albo zgłoszenia PINB wstrzymuje ją i pozwala złożyć wniosek o legalizację (art. 48 ust. 1). W innych przypadkach art. 50 ust. 1 pkt 3 pozwala wstrzymać roboty wykonywane:"
+  ],
+  [
+   "quote",
+   "„na podstawie zgłoszenia z naruszeniem art. 29 ust. 1 i 3”"
+  ],
+  [
+   "p",
+   "Dalej toczy się postępowanie naprawcze, które może skończyć się np. nakazem rozbiórki (art. 51 ust. 1). Który tryb zastosować do domu zgłoszonego wbrew warunkom z pkt 1a, bywa sporny."
+  ],
+  [
+   "p",
+   "Po zawiadomieniu o zakończeniu budowy PINB ma 14 dni na sprzeciw w drodze decyzji (art. 54 ust. 1). Postępowanie wobec domu już wybudowanego jest możliwe także później (art. 48 ust. 1 i 5, art. 51 ust. 7)."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Starosta nie ma sprzeciwu: WSA we Wrocławiu, wyrok z 28.05.2024, II SA/Wr 188/24.** Inwestorce odmówiono pozwolenia na budowę domu na działce w obszarze Natura 2000. Miesiąc później zgłosiła dom do 70 m². Starosta przyjął zgłoszenie bez sprzeciwu, ale od razu zawiadomił nadzór budowlany. Sąd wyjaśnił: „Oznacza to, że organy administracji architektoniczno - budowlanej, kiedy otrzymują zgłoszenie budowy na podstawie art. 29 ust. 1 pkt 1a, nie mają możliwości wniesienia sprzeciwu, nawet jeżeli dostrzegą wadliwość otrzymanego zgłoszenia.” Mogą jedynie poinformować nadzór budowlany o swoich wątpliwościach. Sąd oddalił skargę inwestorki na sprzeciw wobec zawiadomienia o zakończeniu budowy."
+  ],
+  [
+   "p",
+   "**Ryzyko po stronie inwestora: NSA, wyrok z 25.11.2025, II OSK 210/25.** Podobny stan: dom do 70 m² w obszarze Natura 2000. PINB wstrzymał roboty, wojewódzki inspektor uchylił to postanowienie, a inwestor dokończył dom. Po zawiadomieniu o zakończeniu budowy PINB wniósł sprzeciw. NSA oddalił skargę kasacyjną inwestora i napisał: „Dokonywanie zgłoszenia budowy, od którego organ administracji nie może wnieść sprzeciwu oznacza, że wszelkie ryzyko związane z niewłaściwą interpretacją przepisów prawa oraz niewłaściwym ich zastosowaniem obciąża inwestora.” Dodał też, że do sprzeciwu z art. 54 „nie jest wymagane uprzednie wydanie postanowienia o wstrzymaniu robót budowlanych”."
+  ],
+  [
+   "p",
+   "**Obszar oddziaływania to nie tylko odległość od granicy: NSA, wyrok z 27.02.2023, II OSK 2360/19.** Sprawa dotyczyła stwierdzenia nieważności pozwolenia na przebudowę budynku inwentarskiego, czyli budynku dla zwierząt gospodarskich. Organy umorzyły postępowanie. Uznały, że sąsiad zza drogi, ok. 17 m od inwestycji, nie jest stroną, bo zachowano odległości z warunków technicznych. NSA uchylił wyrok i decyzje: „Obszar oddziaływania obiektu budowlanego nie może być utożsamiany tylko i wyłącznie z zachowaniem przez inwestora wymogów określonych przepisami techniczno-budowlanymi.” Wyrok dotyczył wcześniejszego brzmienia definicji, dlatego traktuję go jako wskazówkę."
+  ],
+  [
+   "p",
+   "**Bez doręczonego zgłoszenia nie ma trybu 70 m²: WSA w Gliwicach, wyrok z 27.08.2025, II SA/Gl 385/25.** Inwestor postawił piętrowy dom i twierdził, że go „zgłosił”. W urzędzie nie było ani pozwolenia, ani zgłoszenia. PINB wstrzymał budowę i pouczył o legalizacji. Inwestor nie złożył wniosku w terminie, więc PINB nakazał rozbiórkę. Sąd oddalił skargę: „Z samowolą budowlaną mamy zatem do czynienia wówczas, gdy obiekt budowlany wybudowany został bez wymaganego pozwolenia na budowę bądź zgłoszenia albo pomimo wniesienia sprzeciwu do tego zgłoszenia.”"
+  ],
+  [
+   "p",
+   "**Gdzie orzecznictwo nie jest jednolite.** Po pierwsze, spór o tryb: w sprawie II SA/Wr 188/24 wojewódzki inspektor wskazywał art. 48, a sąd postępowanie naprawcze z art. 50–51."
+  ],
+  [
+   "p",
+   "Po drugie, obszar oddziaływania. NSA w II OSK 2360/19 przyjął szerokie ujęcie: liczy się też potencjalne oddziaływanie, np. immisje (hałas, zapachy, cień, spływ wody). Uchylony przez niego wyrok WSA w Warszawie z 5.03.2019, VII SA/Wa 1958/18, ujmował je wąsko: tylko prawne ograniczenia w zagospodarowaniu działki sąsiada, bez emisji zapachowych. Sama uciążliwość to wtedy interes faktyczny, nie prawny: budowa Ci przeszkadza, ale żaden przepis Cię przed nią nie chroni. Nie znalazłem orzeczenia, w którym sąd uznałby sprzeciw starosty do zgłoszenia domu do 70 m² za dopuszczalny."
+  ],
+  [
+   "h2",
+   "5. Co zrobić, gdy sąsiad buduje dom do 70 m²"
+  ],
+  [
+   "ol",
+   [
+    "**Sprawdź zgłoszenie.** W postępowaniu zgłoszeniowym nie jesteś stroną. Datę zgłoszenia i rodzaj budynku znajdziesz w jawnym rejestrze zgłoszeń w BIP Głównego Inspektora Nadzoru Budowlanego (art. 82b ust. 7 Prawa budowlanego). O projekt zagospodarowania działki zapytaj starostwo we wniosku o informację publiczną. Urząd może odmówić.",
+    "**Zmierz i udokumentuj.** Zmierz odległość budynku od granicy. Sprawdź okna w ścianie od Twojej strony i liczbę kondygnacji. Oceń, czy obrys nie przekracza 70 m². Zrób zdjęcia z datami.",
+    "**Sprawdź przepisy odrębne.** Plan miejscowy albo decyzję o warunkach zabudowy, położenie w obszarze Natura 2000, wcześniejsze decyzje dla tej działki. Stroną decyzji o warunkach zabudowy dla domu do 70 m² jest tylko wnioskodawca (art. 64a ust. 1 u.p.z.p.).",
+    "**Złóż pismo do PINB.** Wnieś o kontrolę i wszczęcie postępowania (art. 48 ust. 1 albo art. 50 ust. 1 pkt 3 Prawa budowlanego). Wskaż, który warunek z art. 29 ust. 1 pkt 1a nie jest spełniony, i dołącz dowody.",
+    "**Wnieś o uznanie za stronę.** Stroną jest ten, czyjego interesu prawnego dotyczy postępowanie (art. 28 k.p.a.). Wykaż, że Twoja działka leży w obszarze oddziaływania budynku.",
+    "**Działaj od razu.** Nadzór wie o budowie, bo inwestor zawiadamia go o terminie rozpoczęcia robót (art. 41 ust. 4). Daty zawiadomienia o zakończeniu budowy zwykle nie poznasz.",
+    "**Rozważ drogę cywilną.** Hałas, zacienienie czy spływ wody to także sprawa o immisje, czyli zakłócenia z sąsiedniej działki (art. 144 k.c.), niezależna od PINB."
+   ]
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję pismo do PINB w takiej sprawie, zaczynam od jednego pytania: który z warunków art. 29 ust. 1 pkt 1a inwestor narusza i jak to pokazać dokumentem albo pomiarem. Konkretny warunek i pomiar PINB może sprawdzić na oględzinach."
+  ],
+  [
+   "p",
+   "Szerzej o roli sąsiada w procesie budowlanym piszę w tekście Czy sąsiad może zablokować Twoją budowę? Prawo inwestora a interesy osób trzecich. Jak działa PINB, opisuję w tekście Nadzór budowlany (PINB): kontrola, zgłoszenie rozpoczęcia budowy i Twoje prawa."
+  ],
+  [
+   "h2",
+   "6. Jeżeli to Ty budujesz: ryzyko inwestora"
+  ],
+  [
+   "p",
+   "Tryb 70 m² jest szybki, ale nikt nie sprawdza projektu przed budową. Zrobi to nadzór budowlany, często po jej zakończeniu."
+  ],
+  [
+   "ol",
+   [
+    "**Błąd kosztuje.** Opłata legalizacyjna dla domu jednorodzinnego wynosi 50 000 zł (art. 49d ust. 1 pkt 1 i art. 59f Prawa budowlanego). Bez wniosku o legalizację w terminie PINB nakaże rozbiórkę (art. 49e pkt 1). Rozbiórką może skończyć się też postępowanie naprawcze (art. 51).",
+    "**Zmiany w trakcie.** Istotne odstąpienie od projektu, np. powiększenie powierzchni zabudowy o ponad 5% albo dodatkowa kondygnacja, wymaga pozwolenia albo ponownego zgłoszenia (art. 36a ust. 1a i 5).",
+    "**Plan albo warunki zabudowy.** Dom do 70 m² nie zwalnia z planu miejscowego ani z decyzji o warunkach zabudowy (art. 30 ust. 2a pkt 1a). Na wniosek złożony od 1.09.2026 decyzję o warunkach zabudowy wyda się tylko w gminie z planem ogólnym i w obszarze uzupełnienia zabudowy (art. 61 ust. 1 pkt 1a u.p.z.p.).",
+    "**Przy wątpliwościach wybierz pozwolenie.** Inwestor może zamiast zgłoszenia wystąpić o pozwolenie na budowę (art. 29 ust. 5). Dłużej, ale organ sprawdza projekt przed budową."
+   ]
+  ],
+  [
+   "p",
+   "Warunki i zgłoszenie krok po kroku opisuję w tekście Dom do 70 m² bez pozwolenia na budowę: warunki, zgłoszenie krok po kroku i pułapki (2026)."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy mogę złożyć sprzeciw od zgłoszenia domu do 70 m² sąsiada?"
+  ],
+  [
+   "p",
+   "Nie w starostwie. Starosta nie wnosi sprzeciwu do takiego zgłoszenia (art. 30 ust. 5j Prawa budowlanego). Możesz zawiadomić nadzór budowlany i wnieść o uznanie Cię za stronę."
+  ],
+  [
+   "h3",
+   "Czy sąsiad może zacząć budowę od razu po zgłoszeniu?"
+  ],
+  [
+   "p",
+   "Tak. Do budowy domu do 70 m² można przystąpić po doręczeniu zgłoszenia organowi (art. 30 ust. 5k). Nie czeka się 21 dni."
+  ],
+  [
+   "h3",
+   "Czy sprzeciw sąsiada zatrzyma budowę domu do 70 m²?"
+  ],
+  [
+   "p",
+   "Sam sprzeciw nie. Budowę może wstrzymać nadzór budowlany, jeżeli ustali, że dom nie spełnia warunków z art. 29 ust. 1 pkt 1a. Dlatego pismo do PINB musi wskazywać konkretny warunek i dowody."
+  ],
+  [
+   "h3",
+   "Kiedy nadzór budowlany może zakwestionować dom do 70 m²?"
+  ],
+  [
+   "p",
+   "W trakcie budowy może wstrzymać roboty (art. 50 ust. 1 pkt 3). Po zawiadomieniu o zakończeniu budowy ma 14 dni na sprzeciw (art. 54 ust. 1), a postępowanie może wszcząć także później (art. 51 ust. 7)."
   ]
  ]
 },
@@ -45418,6 +56240,340 @@ window.BLOG.push(
  ]
 },
 {
+ "slug": "oplata-za-wylaczenie-gruntu-z-produkcji-rolnej-odwolanie",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz decyzję starosty z wypisem z rejestru gruntów, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Na odwołanie od decyzji masz 14 dni od jej doręczenia.",
+ "title": "Opłata za wyłączenie gruntu z produkcji rolnej. 80 tys. zł za grunt klasy III i odwołanie",
+ "metaTitle": "Opłata za wyłączenie gruntu z produkcji rolnej: odwołanie",
+ "metaDesc": "Starosta naliczył ponad 80 tys. zł należności za grunt klasy III? Pokazuję, jak liczy się opłatę, kiedy odjąć wartość gruntu i jak odwołać się w 14 dni.",
+ "excerpt": "Decyzja o wyłączeniu gruntu z produkcji: 80 tys. zł należności i opłata roczna przez 10 lat. Pokazuję, skąd ta kwota, co może ją obniżyć i co napisać w odwołaniu.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Grunty rolne i OZE",
+ "tags": [
+  "wyłączenie z produkcji rolnej",
+  "odrolnienie",
+  "należność",
+  "opłata roczna",
+  "grunt klasy III",
+  "odwołanie do SKO"
+ ],
+ "cover": "/assets/blog-oplata-za-wylaczenie-gruntu-z-produkcji-rolnej-odwolanie.jpg",
+ "coverAlt": "Okładka wpisu: „80 tys. zł za grunt klasy III”, obok pole uprawne na skraju wsi z wytyczoną palikami działką budowlaną",
+ "related": [
+  "odrolnienie"
+ ],
+ "faq": [
+  {
+   "q": "Czy obszar uzupełnienia zabudowy zwalnia z opłaty za wyłączenie gruntu z produkcji rolnej?",
+   "a": "Nie. Zwalnia tylko ze zgody ministra na przeznaczenie gruntów klas I–III na cele nierolnicze (art. 7 ust. 2a u.o.g.r.l.). Decyzja o wyłączeniu i należność zostają."
+  },
+  {
+   "q": "Czy muszę sam zamówić wycenę, żeby starosta odjął wartość gruntu?",
+   "a": "Nie. Ustalenie wartości gruntu należy do organu (wyrok NSA z 13.02.2014, II OSK 2093/12). Własny operat może przyspieszyć sprawę i pomaga sprawdzić wycenę starosty."
+  },
+  {
+   "q": "Kiedy trzeba zapłacić należność?",
+   "a": "W terminie do 60 dni od dnia, w którym decyzja stała się ostateczna (art. 12 ust. 13)."
+  },
+  {
+   "q": "Czy odzyskam należność, jeśli zrezygnuję z budowy?",
+   "a": "Tak, jeżeli jako właściciel zrezygnujesz w ciągu 2 lat. Zwrot obejmuje należność za powierzchnię niewyłączoną i następuje w terminie do trzech miesięcy od zgłoszenia rezygnacji (art. 12 ust. 2)."
+  },
+  {
+   "q": "Czy przy domu jednorodzinnym płaci się opłatę za wyłączenie gruntu z produkcji?",
+   "a": "Nie płaci się należności i opłat rocznych przy wyłączeniu do 0,05 ha pod budynek jednorodzinny (art. 12a pkt 1). Przy większej powierzchni sprawdź, jak zwolnienie zastosowano w decyzji."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Masz warunki zabudowy, projekt jest prawie gotowy. Projektant mówi, że do wniosku o pozwolenie na budowę potrzebna jest jeszcze decyzja starosty o wyłączeniu gruntu z produkcji. Składasz wniosek, bo tak trzeba. Po kilku tygodniach przychodzi decyzja: opłata za wyłączenie gruntu z produkcji rolnej to ponad 80 tys. zł należności i do tego opłata roczna przez 10 lat."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "O tej opłacie wiele osób dowiaduje się dopiero z decyzji. Kwota z decyzji nie zawsze jest jednak kwotą, którą trzeba zapłacić. Ustawa każe pomniejszyć należność o wartość gruntu, a sądy mówią, że to obowiązek starosty, a nie ulga na wniosek. Pokażę to na przykładzie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Inwestor kupuje działkę o powierzchni 0,3 ha na skraju wsi. W ewidencji gruntów to grunt orny klasy IIIa. Gmina ma już plan ogólny, a działka leży w obszarze uzupełnienia zabudowy. Inwestor dostaje decyzję o warunkach zabudowy dla budynku usługowego z parkingiem."
+  ],
+  [
+   "p",
+   "Przed złożeniem wniosku o pozwolenie na budowę projektant przypomina o wyłączeniu gruntu z produkcji. Inwestor składa wniosek do starosty. Pod budynek, parking i dojazd wskazuje 0,25 ha."
+  ],
+  [
+   "p",
+   "Starosta wydaje decyzję: zezwala na wyłączenie 0,25 ha i ustala należność 80 148,75 zł oraz opłatę roczną 8 014,88 zł przez 10 lat. O wartości gruntu pisze jedno zdanie: należność zostanie pomniejszona odrębną decyzją, ale tylko na wniosek inwestora z udokumentowaną wartością rynkową gruntu."
+  ],
+  [
+   "p",
+   "Inwestor był przekonany, że skoro działka leży w obszarze uzupełnienia zabudowy, sprawa „rolna” jest zamknięta. Z kwotą ponad 160 tys. zł rozłożoną na 10 lat się nie liczył. Według decyzji wycenę miałby zamówić sam, a bez wniosku zapłaciłby pełną należność."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Problemy są dwa."
+  ],
+  [
+   "p",
+   "Pierwszy to pomylenie dwóch różnych instytucji: przeznaczenia gruntu na cele nierolnicze i wyłączenia gruntu z produkcji. Obszar uzupełnienia zabudowy zwalnia z pierwszego, czyli ze zgody ministra. Z drugiego nie zwalnia."
+  ],
+  [
+   "p",
+   "Drugi to sama decyzja. Starosta uzależnił pomniejszenie od wniosku i od wyceny przedstawionej przez inwestora. Tymczasem przepis jest sformułowany stanowczo: należność „pomniejsza się” o wartość gruntu."
+  ],
+  [
+   "p",
+   "Kiedy analizuję taką decyzję, zaczynam od trzech rzeczy. Klasa gruntu w ewidencji, powierzchnia wyłączenia w decyzji i to, co organ napisał o wartości gruntu. Na nich zwykle opiera się odwołanie."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Ustawa o ochronie gruntów rolnych i leśnych (dalej: u.o.g.r.l.) definiuje wyłączenie gruntów z produkcji jako:"
+  ],
+  [
+   "quote",
+   "„rozpoczęcie innego niż rolnicze lub leśne użytkowanie gruntów”"
+  ],
+  [
+   "p",
+   "To art. 4 pkt 11. Należność to „jednorazowa opłata z tytułu trwałego wyłączenia gruntów z produkcji” (art. 4 pkt 12). Opłata roczna wynosi 10% należności. Przy trwałym wyłączeniu płaci się ją przez 10 lat (art. 4 pkt 13)."
+  ],
+  [
+   "p",
+   "Kiedy potrzebna jest decyzja, mówi art. 11 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Wyłączenie z produkcji użytków rolnych wytworzonych z gleb pochodzenia mineralnego i organicznego, zaliczonych do klas I, II, III, IIIa, IIIb, oraz użytków rolnych klas IV, IVa, IVb, V i VI wytworzonych z gleb pochodzenia organicznego (...) przeznaczonych na cele nierolnicze i nieleśne - może nastąpić po wydaniu decyzji zezwalających na takie wyłączenie.”"
+  ],
+  [
+   "p",
+   "Decyzję wydaje starosta (art. 5 ust. 1). Wydaje się ją przed uzyskaniem pozwolenia na budowę albo dokonaniem zgłoszenia i dołącza do wniosku o pozwolenie lub do zgłoszenia (art. 11 ust. 4 i 4a). Wydaje się ją więc, zanim grunt zostanie faktycznie wyłączony."
+  ],
+  [
+   "p",
+   "Obowiązek zapłaty wynika z art. 12 ust. 1:"
+  ],
+  [
+   "quote",
+   "„Osoba, która uzyskała zezwolenie na wyłączenie gruntów z produkcji, jest obowiązana uiścić należność i opłaty roczne (…). Obowiązek taki powstaje od dnia faktycznego wyłączenia gruntów z produkcji.”"
+  ],
+  [
+   "p",
+   "Najważniejszy dla kazusu jest art. 12 ust. 6:"
+  ],
+  [
+   "quote",
+   "„Należność pomniejsza się o wartość gruntu, ustaloną według cen rynkowych stosowanych w danej miejscowości w obrocie gruntami, w dniu faktycznego wyłączenia tego gruntu z produkcji.”"
+  ],
+  [
+   "p",
+   "A teraz reforma planistyczna. Przeznaczenie na cele nierolnicze użytków rolnych klas I–III wymaga co do zasady zgody ministra właściwego do spraw rozwoju wsi (art. 7 ust. 2 pkt 1). Wyjątek przewiduje art. 7 ust. 2a, w obecnym brzmieniu obowiązujący od 24.09.2023:"
+  ],
+  [
+   "quote",
+   "„Nie wymaga uzyskania zgody ministra właściwego do spraw rozwoju wsi przeznaczenie na cele nierolnicze i nieleśne gruntów rolnych stanowiących użytki rolne klas I-III położonych na obszarze uzupełnienia zabudowy w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym.”"
+  ],
+  [
+   "p",
+   "To otwiera drogę do warunków zabudowy (art. 61 ust. 1 pkt 1a i 4 ustawy o planowaniu i zagospodarowaniu przestrzennym). Art. 7 ust. 2a nie zmienia jednak ani art. 11, ani art. 12 u.o.g.r.l. Decyzja o wyłączeniu i należność zostają."
+  ],
+  [
+   "p",
+   "Ogólnie o procedurze piszę w tekście Wyłączenie z produkcji rolnej: kiedy jest potrzebne, ile kosztuje i jak złożyć wniosek."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Pomniejszenie nie zależy od wniosku.** W sprawie rozpoznanej przez NSA organ zapowiedział, że pomniejszy należność odrębną decyzją, jeśli inwestor złoży wniosek z udokumentowaną wartością gruntu. Wniosku nie było, więc należność ustalono w pełnej wysokości, a sąd pierwszej instancji to zaakceptował. NSA uchylił ten wyrok (wyrok NSA z 13.02.2014, II OSK 2093/12). Ustawodawca „nie uzależnił \"pomniejszenia\" od złożenia wniosku, lecz w sposób imperatywny wskazał, że \"należność się pomniejsza\"”. I dalej: „Wyliczenie tej kwoty należy do organu, gdyż on jest adresatem wskazanej normy prawnej.” Chodziło o grunt leśny, ale przepis jest ten sam. W tym samym wyroku NSA przywołał pogląd, że pomniejszenie nie dotyczy opłaty rocznej."
+  ],
+  [
+   "p",
+   "**Operat organ musi sprawdzić.** WSA w Poznaniu uchylił decyzje starosty i SKO o pomniejszeniu należności ([wyrok WSA w Poznaniu z 19.08.2015, IV SA/Po 201/15](https://orzeczenia.nsa.gov.pl/doc/80895DD5C7)). Pomniejszenie zapadło tam odrębną decyzją, już po faktycznym wyłączeniu gruntu. Działkę przeznaczoną w planie miejscowym pod konkretną inwestycję rzeczoznawca porównał z gruntami rolnymi „o potencjalnych możliwościach zmiany ich użytkowania na grunty inwestycyjne”. Sąd uznał, że porównano nieruchomości niepodobne. Organ nie może poprzestać na wniosku operatu, lecz „obowiązany jest sprawdzić, czy opinia jest logiczna, zupełna i wiarygodna”."
+  ],
+  [
+   "p",
+   "**Wyłączenie bez decyzji: bez pomniejszenia.** Gdy grunt przeznaczony w planie miejscowym wyłączono bez decyzji, starosta wydaje ją z urzędu i podwyższa należność o 10% (art. 28 ust. 2). WSA w Rzeszowie oddalił skargę właściciela, który bez decyzji utwardził plac składowy i domagał się pomniejszenia (wyrok WSA w Rzeszowie z 18.06.2025, II SA/Rz 367/25). Art. 12 ust. 6 „przewiduje pewien dodatkowy mechanizm, który jednakże może mieć zastosowanie tylko w określonych sytuacjach tj. legalnego wyłączenia.” Sąd powołał wcześniejsze wyroki, w tym NSA, w tym samym kierunku."
+  ],
+  [
+   "p",
+   "Jest też linia przeciwna. WSA w Krakowie uznał, że art. 28 ust. 2 „nie wyłącza w żadnym zakresie stosowania postanowień art. 12, (w tym ust. 6)”, i uchylił decyzje bez pomniejszenia (wyrok WSA w Krakowie z 25.01.2008, II SA/Kr 1029/07). Nowsze orzecznictwo idzie jednak w kierunku wyroku rzeszowskiego."
+  ],
+  [
+   "h2",
+   "5. Co zrobić: sprawdź, jak liczy się opłata za wyłączenie gruntu z produkcji rolnej"
+  ],
+  [
+   "p",
+   "Stawki za 1 ha podaje art. 12 ust. 7. Dla gruntów ornych klasy IIIa to 320 595 zł, dla klasy IIIb 262 305 zł, dla łąk i pastwisk trwałych klasy III 291 450 zł. W opisanej sprawie:"
+  ],
+  [
+   "ol",
+   [
+    "**Należność:** 0,25 ha × 320 595 zł = 80 148,75 zł.",
+    "**Opłata roczna:** 10% należności, czyli 8 014,88 zł rocznie.",
+    "**Opłaty roczne przez 10 lat:** 80 148,75 zł.",
+    "**Razem bez pomniejszenia:** 160 297,50 zł."
+   ]
+  ],
+  [
+   "p",
+   "Każdy ar gruntu ornego klasy IIIa to 3 205,95 zł samej należności. Dlatego powierzchnia w decyzji ma znaczenie."
+  ],
+  [
+   "p",
+   "Teraz pomniejszenie. Wycenia się grunt według cen rynkowych w danej miejscowości w dniu faktycznego wyłączenia, czyli według jego stanu i przeznaczenia z tego dnia. Przykład jest poglądowy: jeżeli wartość rynkowa tych 0,25 ha wyniesie 60 000 zł, należność spadnie do 20 148,75 zł. Przy działce z warunkami zabudowy wartość może być wyższa. Gdy przekroczy należność, należność spada do zera."
+  ],
+  [
+   "p",
+   "Uwaga na opłatę roczną. Art. 12 ust. 6 mówi tylko o pomniejszeniu należności. Opłatę roczną uiszcza się zaś, przyjmując „w odniesieniu do gruntów rolnych kwoty określone na podstawie ust. 7” (art. 12 ust. 14 pkt 1), czyli stawki bez pomniejszenia. Dlatego radzę planować budżet tak, jakby opłaty roczne zostały w pełnej wysokości."
+  ],
+  [
+   "p",
+   "Terminy zapłaty:"
+  ],
+  [
+   "ul",
+   [
+    "należność: w terminie do 60 dni od dnia, w którym decyzja stała się ostateczna, czyli nie przysługuje już od niej odwołanie (art. 12 ust. 13);",
+    "opłata roczna za dany rok: do 30 czerwca tego roku (art. 12 ust. 14)."
+   ]
+  ],
+  [
+   "p",
+   "**Krok 1: odwołanie do SKO w 14 dni.** Starosta jest organem powiatu, czyli jednostki samorządu terytorialnego. Organem wyższego stopnia jest więc samorządowe kolegium odwoławcze (art. 17 pkt 1 Kodeksu postępowania administracyjnego, dalej: k.p.a.). Odwołanie wnosi się za pośrednictwem starosty, w terminie 14 dni od doręczenia decyzji (art. 129 § 1 i 2 k.p.a.)."
+  ],
+  [
+   "p",
+   "Kiedy przygotowuję odwołanie od takiej decyzji, sprawdzam cztery możliwe zarzuty:"
+  ],
+  [
+   "ol",
+   [
+    "**Pomniejszenie pominięte albo uzależnione od wniosku (art. 12 ust. 6 u.o.g.r.l.).** Decyzja nie może przerzucać ustalenia wartości gruntu na inwestora, bo wycena to obowiązek organu. Własny operat szacunkowy (czyli wycena rzeczoznawcy majątkowego) nie jest warunkiem tego zarzutu. Może przyspieszyć sprawę i pozwala skontrolować wycenę organu, ale musi dotyczyć dnia faktycznego wyłączenia.",
+    "**Zawyżona powierzchnia.** Ten zarzut ma sens, gdy organ przyjął większą powierzchnię niż we wniosku albo w projekcie zagospodarowania działki. Dlatego już we wniosku wskazuj tylko powierzchnię faktycznie zajętą pod budynek, parking i dojazd.",
+    "**Zła klasa gruntu.** Gruntami rolnymi są grunty określone w ewidencji gruntów jako użytki rolne (art. 2 ust. 1 pkt 1). Sprawdź wypis z rejestru gruntów. Użytki klas IV–VI z gleb pochodzenia mineralnego co do zasady decyzji o wyłączeniu nie wymagają (art. 11 ust. 1).",
+    "**Pominięcie zwolnienia z art. 12a.** Dotyczy tylko budownictwa mieszkaniowego, więc przy budynku usługowym odpada."
+   ]
+  ],
+  [
+   "p",
+   "Do odwołania dołącz wypis z rejestru gruntów i projekt zagospodarowania działki. Zapisz datę doręczenia decyzji."
+  ],
+  [
+   "p",
+   "**Krok 2: po rozpoczęciu robót zgłoś datę faktycznego wyłączenia.** Faktyczne wyłączenie to rozpoczęcie innego niż rolnicze użytkowania gruntu (art. 4 pkt 11), w praktyce zwykle początek robót na działce. W takich sprawach zawiadamiam wtedy starostę pisemnie o tej dacie i żądam pomniejszenia należności według wartości gruntu z tego dnia. Jeżeli organ wyda decyzję o pomniejszeniu na podstawie operatu, który porównuje działkę z gruntami niepodobnymi, od niej też przysługuje odwołanie."
+  ],
+  [
+   "p",
+   "W opisanej sprawie najmocniejszy jest pierwszy zarzut. Ma oparcie wprost w ustawie i w wyroku NSA wydanym przy niemal identycznym zastrzeżeniu w decyzji. Nie mogę jednak obiecać wyniku. Końcowa kwota zależy od wyceny na dzień faktycznego wyłączenia."
+  ],
+  [
+   "p",
+   "Jeżeli SKO utrzyma decyzję, zostaje skarga do wojewódzkiego sądu administracyjnego. Wnosi się ją za pośrednictwem kolegium, w 30 dni od doręczenia jego decyzji (art. 53 § 1 i art. 54 § 1 Prawa o postępowaniu przed sądami administracyjnymi)."
+  ],
+  [
+   "p",
+   "Szerzej o całej drodze od gruntu rolnego do budowy piszę w tekście Przekształcenie działki rolnej w budowlaną – krok po kroku i ile to kosztuje."
+  ],
+  [
+   "h2",
+   "6. Zwolnienia, umorzenie i kara: czego się spodziewać"
+  ],
+  [
+   "p",
+   "**Zwolnienie mieszkaniowe.** Art. 12a u.o.g.r.l. zwalnia z należności i opłat rocznych wyłączenie gruntów na cele budownictwa mieszkaniowego:"
+  ],
+  [
+   "quote",
+   "„1) do 0,05 ha w przypadku budynku jednorodzinnego; 2) do 0,02 ha, na każdy lokal mieszkalny, w przypadku budynku wielorodzinnego.”"
+  ],
+  [
+   "p",
+   "Jeżeli pod dom wyłączasz więcej niż 0,05 ha, sprawdź w decyzji, jak starosta zastosował to zwolnienie."
+  ],
+  [
+   "p",
+   "**Umorzenie.** Art. 12 ust. 16 i 17 pozwalają marszałkowi województwa umorzyć należność i opłaty roczne, ale tylko na wniosek wójta, burmistrza lub innego organu samorządu i tylko przy niektórych inwestycjach publicznych. Prywatny inwestor sam o umorzenie nie wystąpi."
+  ],
+  [
+   "p",
+   "**Budowa bez decyzji.** Jeżeli grunty wyłączono z produkcji niezgodnie z ustawą, sprawcy ustala się opłatę w wysokości dwukrotnej należności (art. 28 ust. 1). W sytuacji z kazusu, bez planu miejscowego, groziłaby więc raczej ta opłata. Tryb z art. 28 ust. 2 (decyzja z urzędu i należność wyższa o 10%) dotyczy gruntów przeznaczonych na cele nierolnicze w planie miejscowym, a wtedy sądy przeważnie odmawiają pomniejszenia o wartość gruntu. Rozpoczęcie budowy bez decyzji nie oszczędza więc pieniędzy."
+  ],
+  [
+   "p",
+   "**Kupno działki z decyzją.** Jeżeli sprzedający uzyskał decyzję, a grunt nie został jeszcze wyłączony, należność i opłaty roczne płaci nabywca, który grunt wyłączył (art. 12 ust. 3). Przed zakupem działki rolnej pod inwestycję zapytaj więc o decyzję o wyłączeniu i poproś o jej kopię."
+  ],
+  [
+   "p",
+   "Kolejność kroków przy działce rolnej opisuję w tekście Warunki zabudowy na działce rolnej: najpierw WZ czy odrolnienie?"
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy obszar uzupełnienia zabudowy zwalnia z opłaty za wyłączenie gruntu z produkcji rolnej?"
+  ],
+  [
+   "p",
+   "Nie. Zwalnia tylko ze zgody ministra na przeznaczenie gruntów klas I–III na cele nierolnicze (art. 7 ust. 2a u.o.g.r.l.). Decyzja o wyłączeniu i należność zostają."
+  ],
+  [
+   "h3",
+   "Czy muszę sam zamówić wycenę, żeby starosta odjął wartość gruntu?"
+  ],
+  [
+   "p",
+   "Nie. Ustalenie wartości gruntu należy do organu (wyrok NSA z 13.02.2014, II OSK 2093/12). Własny operat może przyspieszyć sprawę i pomaga sprawdzić wycenę starosty."
+  ],
+  [
+   "h3",
+   "Kiedy trzeba zapłacić należność?"
+  ],
+  [
+   "p",
+   "W terminie do 60 dni od dnia, w którym decyzja stała się ostateczna (art. 12 ust. 13)."
+  ],
+  [
+   "h3",
+   "Czy odzyskam należność, jeśli zrezygnuję z budowy?"
+  ],
+  [
+   "p",
+   "Tak, jeżeli jako właściciel zrezygnujesz w ciągu 2 lat. Zwrot obejmuje należność za powierzchnię niewyłączoną i następuje w terminie do trzech miesięcy od zgłoszenia rezygnacji (art. 12 ust. 2)."
+  ],
+  [
+   "h3",
+   "Czy przy domu jednorodzinnym płaci się opłatę za wyłączenie gruntu z produkcji?"
+  ],
+  [
+   "p",
+   "Nie płaci się należności i opłat rocznych przy wyłączeniu do 0,05 ha pod budynek jednorodzinny (art. 12a pkt 1). Przy większej powierzchni sprawdź, jak zwolnienie zastosowano w decyzji."
+  ]
+ ]
+},
+{
  "slug": "aktualizacja-oplaty-uzytkowanie-wieczyste-wniosek-sko",
  "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz wypowiedzenie z kopertą albo potwierdzeniem odbioru, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Termin 30 dni na wniosek do SKO biegnie od dnia otrzymania wypowiedzenia.",
  "title": "Aktualizacja opłaty za użytkowanie wieczyste. Trzykrotna podwyżka i wniosek do SKO",
@@ -46240,6 +57396,318 @@ window.BLOG.push(
   [
    "p",
    "Nie. Wyklucza to art. 19f ust. 3 i art. 25d pkt 4 u.o.p.l. Jeżeli najemca nie ma dokąd pójść, komornik usuwa go do noclegowni, schroniska lub innej placówki wskazanej przez gminę (art. 1046 § 5^1 k.p.c.)."
+  ]
+ ]
+},
+{
+ "slug": "kara-za-uzytkowanie-domu-bez-zawiadomienia",
+ "cta": "Prześlij mi opis swojej sprawy przez formularz na stronie i dołącz protokoły kontroli oraz postanowienie o karze, a ja w ciągu 24 godzin roboczych odezwę się ze wstępną analizą i ofertą współpracy. Zażalenie składa się w 7 dni od doręczenia postanowienia.",
+ "title": "Kara za użytkowanie domu bez zawiadomienia. Kiedy PINB może ją nałożyć i co zrobić",
+ "metaTitle": "Kara za użytkowanie domu bez zawiadomienia PINB",
+ "metaDesc": "Wprowadziłeś się przed zawiadomieniem o zakończeniu budowy? Pokazuję, kiedy PINB może nałożyć 10 000 zł kary, jak liczyć 60 dni i co zrobić potem.",
+ "excerpt": "Rodzina wprowadziła się do domu przed zawiadomieniem o zakończeniu budowy i dostała 10 000 zł kary. Pokazuję, kiedy PINB może ją nałożyć i co da się jeszcze zrobić.",
+ "date": "2 stycznia 2027",
+ "iso": "2027-01-02",
+ "readTime": "11 min",
+ "category": "Proces budowlany",
+ "tags": [
+  "nielegalne użytkowanie",
+  "zawiadomienie o zakończeniu budowy",
+  "kara PINB",
+  "art. 59i Prawa budowlanego",
+  "dom jednorodzinny",
+  "zażalenie"
+ ],
+ "cover": "/assets/blog-kara-za-uzytkowanie-domu-bez-zawiadomienia.jpg",
+ "coverAlt": "Okładka wpisu: „10 000 zł kary za przeprowadzkę?”, obok nowo wybudowany dom jednorodzinny z kartonami przy drzwiach",
+ "related": [
+  "nadzor-budowlany-pinb"
+ ],
+ "faq": [
+  {
+   "q": "Czy PINB może nałożyć karę od razu, gdy zobaczy, że mieszkam w domu bez zawiadomienia?",
+   "a": "Nie. Najpierw musi pouczyć inwestora lub właściciela. Kara jest możliwa dopiero wtedy, gdy po 60 dniach od doręczenia pouczenia dom jest nadal użytkowany bez skutecznego zawiadomienia."
+  },
+  {
+   "q": "Ile wynosi kara za użytkowanie domu jednorodzinnego bez zawiadomienia?",
+   "a": "Pierwsza kara wynosi 10 000 zł. Każda kolejna, nakładana nie częściej niż co 30 dni, wynosi 5 000 zł."
+  },
+  {
+   "q": "Ile mam czasu na zażalenie na postanowienie o karze?",
+   "a": "7 dni od doręczenia postanowienia (art. 141 § 2 k.p.a.)."
+  },
+  {
+   "q": "Czy mogę zapłacić karę w ratach?",
+   "a": "Możesz złożyć wniosek do wojewody o rozłożenie na raty, odroczenie terminu płatności albo umorzenie w całości lub w części. Musisz wykazać ważny interes albo interes publiczny, a decyzja należy do wojewody."
+  },
+  {
+   "q": "Kiedy mogę legalnie zamieszkać w nowym domu?",
+   "a": "Po złożeniu zawiadomienia o zakończeniu budowy, jeżeli PINB w 14 dni od jego doręczenia nie wniesie sprzeciwu. Wcześniej tylko z zaświadczeniem PINB o braku podstaw do sprzeciwu, którego PINB nie musi wydać."
+  }
+ ],
+ "body": [
+  [
+   "lead",
+   "Dom stoi, woda i prąd są podłączone, a właściciel mieszkania, które wynajmujesz, wypowiedział umowę. Przeprowadzasz się, zanim złożysz zawiadomienie o zakończeniu budowy. Kilka tygodni po kontroli przychodzi postanowienie z nadzoru budowlanego: kara za użytkowanie domu bez zawiadomienia, 10 000 zł."
+  ],
+  [
+   "note",
+   "Opis sprawy oparty na orzecznictwie i typowym stanie faktycznym spraw tego rodzaju. Szczegóły zmienione. Stan prawny: 1.01.2027."
+  ],
+  [
+   "p",
+   "Wiele osób szuka wtedy sposobu, żeby tę kwotę „zbić”. Kary nie da się obniżyć w postępowaniu o jej wymiar, bo ustawa wylicza ją według sztywnego wzoru. Da się za to sprawdzić, czy PINB w ogóle mógł ją nałożyć, zatrzymać kolejne kary i złożyć wniosek o raty lub umorzenie."
+  ],
+  [
+   "h2",
+   "1. Sprawa"
+  ],
+  [
+   "p",
+   "Małżeństwo buduje dom jednorodzinny na pozwoleniu na budowę wydanym kilka lat przed 2020 r. Budowa jest skończona, ale dokumenty do zawiadomienia o zakończeniu budowy nie są kompletne. Wynajmujący mieszkanie wypowiada im najem, więc rodzina przeprowadza się do nowego domu."
+  ],
+  [
+   "p",
+   "Inspektor nadzoru budowlanego przyjeżdża na kontrolę i ustala, że dom jest w całości użytkowany. Po kilku tygodniach PINB wydaje postanowienie: 10 000 zł kary z tytułu nielegalnego użytkowania. W protokole kontroli nie ma pouczenia. PINB liczy karę według dawnego art. 57 ust. 7, bo pozwolenie na budowę wydano przed 19.09.2020."
+  ],
+  [
+   "p",
+   "Wojewódzki inspektor utrzymuje karę w mocy. Sąd administracyjny uchyla oba postanowienia, a Naczelny Sąd Administracyjny (NSA) to potwierdza. Kara upada, bo PINB pominął pouczenie."
+  ],
+  [
+   "h2",
+   "2. Problem"
+  ],
+  [
+   "p",
+   "Organ wyszedł z założenia, że kara należy się za samo wprowadzenie się przed zawiadomieniem. Tak było do 18.09.2020. Dziś za samo wprowadzenie się PINB najpierw poucza. Kara przychodzi dopiero wtedy, gdy po pouczeniu i upływie 60 dni dom jest nadal użytkowany bez skutecznego zawiadomienia. Stare pozwolenie na budowę niczego tu nie zmienia."
+  ],
+  [
+   "p",
+   "Uchylenie kary nie zamyka sprawy. Jeżeli po pouczeniu właściciele w 60 dni nie złożą skutecznego zawiadomienia, kara może wrócić, tym razem wymierzona prawidłowo."
+  ],
+  [
+   "p",
+   "Kiedy analizuję takie postanowienie, zaczynam od protokołów kontroli. W pierwszym sprawdzam, czy jest pouczenie i kiedy je doręczono. W drugim sprawdzam datę kontroli i to, co inspektor ustalił. Odpowiedź, czy z zażaleniem jest o co walczyć, zwykle jest w datach."
+  ],
+  [
+   "h2",
+   "3. Co mówi przepis"
+  ],
+  [
+   "p",
+   "Kiedy można zamieszkać w domu jednorodzinnym, mówi art. 54 ust. 1 Prawa budowlanego:"
+  ],
+  [
+   "quote",
+   "Do użytkowania obiektu budowlanego, na budowę którego jest wymagana decyzja o pozwoleniu na budowę albo zgłoszenie budowy, o której mowa w art. 29 ust. 1 pkt 1–2a, 3a i 3b, można przystąpić, z uwzględnieniem art. 55 i art. 57, po zawiadomieniu organu nadzoru budowlanego o zakończeniu budowy, jeżeli organ ten, w terminie 14 dni od dnia doręczenia zawiadomienia, nie zgłosi sprzeciwu w drodze decyzji."
+  ],
+  [
+   "p",
+   "Czyli: składasz zawiadomienie i czekasz 14 dni. Jeżeli PINB nie wniesie sprzeciwu, możesz się wprowadzić. Wcześniej tylko wtedy, gdy PINB z urzędu wyda zaświadczenie o braku podstaw do sprzeciwu (art. 54 ust. 2). Przy domu jednorodzinnym do zawiadomienia nie dołączasz m.in. oryginału dziennika budowy ani protokołów badań instalacji, z wyjątkiem protokołu badania szczelności instalacji gazowej (art. 57 ust. 1b)."
+  ],
+  [
+   "p",
+   "Co robi PINB, gdy stwierdzi, że mieszkasz bez zawiadomienia, reguluje art. 59i:"
+  ],
+  [
+   "quote",
+   "1. W przypadku stwierdzenia użytkowania obiektu budowlanego lub jego części z naruszeniem przepisów art. 54 i art. 55 organ nadzoru budowlanego poucza inwestora lub właściciela, że obiekt budowlany nie może być użytkowany bez uzyskania decyzji o pozwoleniu na użytkowanie lub dokonania skutecznego zawiadomienia o zakończeniu budowy. 3. Organ nadzoru budowlanego po upływie 60 dni od dnia doręczenia pouczenia sprawdza, czy obiekt budowlany lub jego część jest nadal użytkowany z naruszeniem art. 54 i art. 55. 4. W przypadku niezaprzestania użytkowania, o którym mowa w ust. 1, organ nadzoru budowlanego, w drodze postanowienia, wymierza karę z tytułu nielegalnego użytkowania obiektu budowlanego. Do kary stosuje się odpowiednio przepisy art. 59f, z tym że stawka opłaty podlega dziesięciokrotnemu podwyższeniu."
+  ],
+  [
+   "p",
+   "Pouczenie wpisuje się do protokołu kontroli, a pod nieobecność inwestora lub właściciela doręcza na piśmie (ust. 2). Kolejność jest więc stała: pouczenie, 60 dni, sprawdzenie, dopiero potem kara."
+  ],
+  [
+   "h2",
+   "4. Jak to rozstrzygają sądy"
+  ],
+  [
+   "p",
+   "**Kara bez pouczenia jest przedwczesna, nawet przy starym pozwoleniu.** NSA w wyroku z 12.03.2025, II OSK 586/24, oddalił skargę kasacyjną inspektora w sprawie domu jednorodzinnego budowanego na pozwoleniu z 2015 r. PINB wymierzył 10 000 zł bez pouczenia, według dawnego art. 57 ust. 7. O tym, który przepis stosować, decyduje data wszczęcia postępowania o karę, a nie data pozwolenia na budowę. NSA napisał: „Zatem jeśli przed dniem 19 września 2020 r. nie wszczęto postępowania w sprawie wymierzenia kary za nielegalne użytkowanie obiektu budowlanego i w konsekwencji nie wymierzono kary, stosować należy art. 59i Prawa budowlanego.”"
+  ],
+  [
+   "p",
+   "**Skuteczne zawiadomienie przed karą wyklucza karę.** WSA w Gliwicach w wyroku z 26.05.2022, II SA/Gl 352/21, oceniał budynek handlowo-usługowy, nie dom. Inwestor po pouczeniu złożył zawiadomienie. PINB wniósł sprzeciw, a w toku odwołania od sprzeciwu wymierzył karę. Sprzeciw później uchylono. Sąd uchylił postanowienia o karze jako przedwczesne: „Skoro zatem decyzja o wyrażeniu sprzeciwu od zawiadomienia o zakończeniu budowy obiektu budowlanego została wyeliminowana z obrotu prawnego to wspomniane zawiadomienie było złożone skutecznie i to przed datą wydania postanowienia o nałożeniu kary z tytułu nielegalnego użytkowania (…)”."
+  ],
+  [
+   "p",
+   "**Kara się przedawnia.** WSA w Poznaniu w wyroku z 5.08.2026, II SA/Po 208/26, uchylił karę za dom jednorodzinny. Sąd, powołując się na wcześniejsze wyroki NSA, przyjął, że do tej kary stosuje się art. 68 § 1 Ordynacji podatkowej. Postanowienie o karze musi być doręczone przed upływem 3 lat od końca roku, w którym zaczęło się nielegalne użytkowanie. Osoba mieszkająca w domu oświadczyła, że mieszka tam od kilku lat, a organy tego nie zbadały. Sąd napisał: „Konieczne było przede wszystkim ustalenie, od kiedy obiekt ten był faktycznie użytkowany z naruszeniem wskazanych przepisów.”"
+  ],
+  [
+   "h2",
+   "5. Kara za użytkowanie domu bez zawiadomienia: skąd 10 000 zł i co się zmieniło w 2020 r."
+  ],
+  [
+   "p",
+   "Karę liczy się według art. 59f. To iloczyn, czyli wynik mnożenia, stawki opłaty (500 zł), współczynnika kategorii obiektu (k) i współczynnika wielkości obiektu (w). Dla budynku mieszkalnego jednorodzinnego (kategoria I w załączniku do ustawy) k wynosi 2,0, a w wynosi 1,0. Przy pierwszej karze stawka jest dziesięciokrotnie podwyższona."
+  ],
+  [
+   "table",
+   [
+    [
+     "Kara",
+     "Wyliczenie",
+     "Kwota"
+    ],
+    [
+     "Pierwsza (art. 59i ust. 4)",
+     "500 zł × 10 × 2,0 × 1,0",
+     "10 000 zł"
+    ],
+    [
+     "Każda kolejna (art. 59i ust. 6)",
+     "500 zł × 5 × 2,0 × 1,0",
+     "5 000 zł"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Po 30 dniach od doręczenia pierwszego postanowienia PINB sprawdza dom ponownie. Kolejne kary może wymierzać wielokrotnie, nie częściej niż co 30 dni od poprzedniego postanowienia (art. 59i ust. 5–7)."
+  ],
+  [
+   "p",
+   "Przed 19.09.2020 karę przewidywał art. 57 ust. 7, bez pouczenia i bez 60 dni. Trybunał Konstytucyjny uznał go za zgodny z Konstytucją (wyrok z 15.01.2007, [P 19/06](https://www.saos.org.pl/judgments/108103)). Przypomniał, że taka odpowiedzialność jest „oparta na zasadzie winy obiektywnej” i może „posługiwać się sankcjami bezwzględnie oznaczonymi”."
+  ],
+  [
+   "p",
+   "Ustawa z 13.02.2020 uchyliła art. 57 ust. 7 i dodała art. 59i od 19.09.2020. Jeżeli karę z dawnego przepisu wymierzono przed tą datą, art. 59i się nie stosuje (art. 33 tej ustawy). Przy postępowaniu wszczętym później PINB musi stosować art. 59i, także przy starym pozwoleniu. Dlatego najpierw sprawdzam, według którego przepisu PINB liczył karę."
+  ],
+  [
+   "h2",
+   "6. Co zrobić"
+  ],
+  [
+   "p",
+   "**Jeżeli dostałeś dopiero pouczenie**"
+  ],
+  [
+   "ol",
+   [
+    "Zapisz datę doręczenia pouczenia. Od niej biegnie 60 dni. Przy wpisie do protokołu w Twojej obecności jest to dzień kontroli.",
+    "Złóż zawiadomienie o zakończeniu budowy od razu, nie w ostatnim tygodniu. Zawiadomienie staje się skuteczne, gdy PINB w 14 dni od jego doręczenia nie wniesie sprzeciwu. Liczy się dzień nadania sprzeciwu (art. 30 ust. 6a, do którego odsyła art. 54 ust. 1), więc decyzja może dojść już po 14 dniach. Sprawdź w PINB, czy jej nie wysłano.",
+    "Jeżeli nie wszystkie roboty są wykonane, samo zawiadomienie nie wystarczy. Przystąpienie do użytkowania przed wykonaniem wszystkich robót budowlanych wymaga decyzji o pozwoleniu na użytkowanie (art. 55 ust. 1 pkt 3).",
+    "Jeżeli w 60 dni nie zdążysz z dokumentami, drugą drogą jest zaprzestanie użytkowania do czasu skutecznego zawiadomienia."
+   ]
+  ],
+  [
+   "p",
+   "**Jeżeli dostałeś postanowienie o karze**"
+  ],
+  [
+   "p",
+   "Na postanowienie przysługuje zażalenie (art. 59i ust. 8). Masz na nie 7 dni od doręczenia postanowienia (art. 141 § 2 Kodeksu postępowania administracyjnego, dalej: k.p.a.). To nie jest odwołanie i nie ma 14 dni. Zażalenie kierujesz do wojewódzkiego inspektora nadzoru budowlanego, ale składasz je za pośrednictwem PINB, który wydał postanowienie (art. 129 § 1 k.p.a., stosowany do zażaleń przez art. 144 k.p.a.). Na postanowienie wojewódzkiego inspektora przysługuje skarga do WSA."
+  ],
+  [
+   "p",
+   "W zażaleniu w takiej sprawie sprawdzam przede wszystkim:"
+  ],
+  [
+   "ol",
+   [
+    "**Czy było pouczenie.** Jeżeli PINB wymierzył karę już na pierwszej kontroli, bez pouczenia, pominął obowiązkowy etap z art. 59i ust. 1–2. To samo, gdy liczył karę według dawnego art. 57 ust. 7 w postępowaniu wszczętym po 19.09.2020.",
+    "**Czy minęło 60 dni.** Liczę od dnia doręczenia pouczenia do dnia drugiej kontroli. Sprawdzam też, czy pouczenie doręczono prawidłowo (art. 59i ust. 2).",
+    "**Czy ustalono użytkowanie.** Sprawdzam, czy protokół drugiej kontroli rzeczywiście opisuje dalsze użytkowanie domu.",
+    "**Czy zawiadomienie nie było już skuteczne.** Jeżeli złożyłeś zawiadomienie po pouczeniu, a PINB nie wniósł sprzeciwu w 14 dni, sprawdzam daty względem drugiej kontroli. Jeżeli PINB wniósł sprzeciw, a odwołanie od niego jest w toku, podnoszę, że kara jest przedwczesna.",
+    "**Czy kara nie jest przedawniona.** Liczę 3 lata od końca roku, w którym zaczęło się nielegalne użytkowanie (art. 68 § 1 Ordynacji podatkowej, stosowany przez art. 59i ust. 10). Sprawdzam, czy PINB w ogóle ustalił tę datę.",
+    "**Czy kwota jest dobrze policzona.** Kategoria obiektu, współczynniki i krotność stawki (10 przy pierwszej karze, 5 przy kolejnej)."
+   ]
+  ],
+  [
+   "p",
+   "Jeżeli PINB zrobił wszystko prawidłowo, zażalenie kwoty nie zmieni. Wtedy liczą się dwie rzeczy:"
+  ],
+  [
+   "ol",
+   [
+    "**Zatrzymać kolejne kary.** Złóż zawiadomienie o zakończeniu budowy natychmiast. Każde 30 dni zwłoki to ryzyko kolejnego postanowienia na 5 000 zł.",
+    "**Złożyć wniosek o ulgę.** Do kar z art. 59i stosuje się odpowiednio przepisy Ordynacji podatkowej o zobowiązaniach i ulgach w zapłacie (dział III), a uprawnienia organu podatkowego ma wojewoda (art. 59i ust. 10)."
+   ]
+  ],
+  [
+   "p",
+   "Podstawą wniosku jest art. 67a § 1 Ordynacji podatkowej:"
+  ],
+  [
+   "quote",
+   "Organ podatkowy, na wniosek podatnika, z zastrzeżeniem art. 67b, w przypadkach uzasadnionych ważnym interesem podatnika lub interesem publicznym, może: 1) odroczyć termin płatności podatku lub rozłożyć zapłatę podatku na raty; (…) 3) umorzyć w całości albo w części podatek, zaległość podatkową, odsetki za zwłokę lub opłatę prolongacyjną."
+  ],
+  [
+   "p",
+   "Jeżeli termin zapłaty już minął, pkt 2 pozwala odroczyć lub rozłożyć na raty zaległość z odsetkami."
+  ],
+  [
+   "p",
+   "Przepis mówi „może”, więc wojewoda nie ma obowiązku udzielić ulgi. We wniosku opisuję konkretnie „ważny interes”: dochody rodziny, liczbę osób na utrzymaniu, kredyt na budowę, powód przeprowadzki, i dołączam dokumenty."
+  ],
+  [
+   "p",
+   "Sprawdź też w postanowieniu, do kiedy i na jaki rachunek płacisz. Nieuiszczoną karę wojewoda ściąga w egzekucji administracyjnej, czyli przymusowo, np. z rachunku bankowego (art. 59g ust. 3–4, do których odsyła art. 59i ust. 11)."
+  ],
+  [
+   "h2",
+   "7. Czego nie oczekiwać"
+  ],
+  [
+   "p",
+   "K.p.a. przewiduje odstąpienie od nałożenia kary i poprzestanie na pouczeniu, gdy waga naruszenia jest znikoma, a strona zaprzestała naruszania prawa (art. 189f § 1). Tych przepisów nie stosuje się, gdy przepis odrębny sam reguluje daną kwestię (art. 189a § 2 k.p.a.). Sądy oceniają to różnie. WSA w Gliwicach (II SA/Gl 352/21) uznał, że „od kary z tytułu nielegalnego przystąpienia do użytkowania obiektu budowlanego nie można odstąpić w sposób określony w przepisach ogólnych k.p.a. o karach.” WSA w Poznaniu (II SA/Po 208/26) przyjął odwrotnie: Prawo budowlane nie reguluje odstąpienia od kary, więc organ musi je rozważyć."
+  ],
+  [
+   "p",
+   "W sprawie poznańskiej fakty były nietypowe. Ukarany właściciel nie mieszkał w domu, nie miał wpływu na osobę, która w nim mieszkała, i sam zawiadomił PINB. Przy zwykłym zignorowaniu pouczenia przesłanka „strona zaprzestała naruszania prawa” zwykle nie będzie spełniona, bo kara dotyczy właśnie dalszego użytkowania. Wniosek o odstąpienie od kary ma więc sens tylko w wyjątkowych sytuacjach."
+  ],
+  [
+   "p",
+   "Drugie nieporozumienie: dom jednorodzinny co do zasady nie wymaga pozwolenia na użytkowanie, wystarcza skuteczne zawiadomienie. Pozwolenie jest potrzebne m.in. przy zamieszkaniu przed wykonaniem wszystkich robót (art. 55 ust. 1 pkt 3) i po legalizacji samowoli (pkt 2)."
+  ],
+  [
+   "p",
+   "O tym, jak wygląda kontrola nadzoru i jakie masz na niej prawa, piszę w tekście Nadzór budowlany (PINB): kontrola, zgłoszenie rozpoczęcia budowy i Twoje prawa. Innego pouczenia, przy robotach prowadzonych niezgodnie z pozwoleniem lub projektem, dotyczy tekst Żółta kartka od nadzoru budowlanego: pouczenie PINB z art. 51a i co zrobić w 60 dni."
+  ],
+  [
+   "h2",
+   "Najczęstsze pytania"
+  ],
+  [
+   "h3",
+   "Czy PINB może nałożyć karę od razu, gdy zobaczy, że mieszkam w domu bez zawiadomienia?"
+  ],
+  [
+   "p",
+   "Nie. Najpierw musi pouczyć inwestora lub właściciela. Kara jest możliwa dopiero wtedy, gdy po 60 dniach od doręczenia pouczenia dom jest nadal użytkowany bez skutecznego zawiadomienia."
+  ],
+  [
+   "h3",
+   "Ile wynosi kara za użytkowanie domu jednorodzinnego bez zawiadomienia?"
+  ],
+  [
+   "p",
+   "Pierwsza kara wynosi 10 000 zł. Każda kolejna, nakładana nie częściej niż co 30 dni, wynosi 5 000 zł."
+  ],
+  [
+   "h3",
+   "Ile mam czasu na zażalenie na postanowienie o karze?"
+  ],
+  [
+   "p",
+   "7 dni od doręczenia postanowienia (art. 141 § 2 k.p.a.)."
+  ],
+  [
+   "h3",
+   "Czy mogę zapłacić karę w ratach?"
+  ],
+  [
+   "p",
+   "Możesz złożyć wniosek do wojewody o rozłożenie na raty, odroczenie terminu płatności albo umorzenie w całości lub w części. Musisz wykazać ważny interes albo interes publiczny, a decyzja należy do wojewody."
+  ],
+  [
+   "h3",
+   "Kiedy mogę legalnie zamieszkać w nowym domu?"
+  ],
+  [
+   "p",
+   "Po złożeniu zawiadomienia o zakończeniu budowy, jeżeli PINB w 14 dni od jego doręczenia nie wniesie sprzeciwu. Wcześniej tylko z zaświadczeniem PINB o braku podstaw do sprzeciwu, którego PINB nie musi wydać."
   ]
  ]
 }
